@@ -8,9 +8,9 @@ stand: 2026-10-21
 # STAND — Entwickler-Website
 
 Hier steht nur, was heute gilt. Aufbau, Prüfweg, Veröffentlichen und alle Fallen stehen im
-Skill `entwickler-website` (vor jeder Arbeit laden), die Lehren im Vault. Erledigtes wird
+Skill `entwickler-website` (vor jeder Arbeit laden), die Lehren im Vault FaNiCa Brain. Erledigtes wird
 nicht hier gesammelt, sondern als Wissen abgelegt und von hier entfernt.
-Projekt: [[entwickler-website]]
+Projekt: `FaNiCa Brain\06_Projekte\Web\Entwickler_Website\INDEX.md`
 
 ## Grundsatz
 Die Seite ist online und läuft. Geändert wird nur auf Falks Auftrag. Der Ordner IST das
@@ -77,12 +77,12 @@ Geprüft wird nur über einen echten lokalen Server, nie per Datei-URL.
   wandert zwischen Karte und Produktseite; ohne Browserunterstützung normaler Wechsel,
   bei reduzierter Bewegung aus.
 - Jede Unterseite hat ein eigenes Kapitel-Erlebnis im ersten Bildschirm.
-  → [[kapitel-erlebnis-je-app-statt-gleicher-kopf]]
+  → `FaNiCa Brain\03_Design\Layouts\Layouts_Kapitelkopf_App_Seiten.md`
 - Vergleichstabelle „Welche App ist für dich?“ führt elf Produkte (`app-1` … `app-11`, PROJECT EMPIRE ist `app-11`) in voller Länge; die
   Instinct Familie steht bewusst nicht drin (keine einzelne App). Farbe und Breite hängen an
   der Spaltennummer `app-N`, nicht am Namen.
 - Ein neues Produkt braucht die volle Checkliste im Skill.
-  → [[neue-app-auf-webseite-braucht-sechs-stellen]]
+  → `FaNiCa Brain\06_Projekte\Web\Entwickler_Website\Entwickler_Website_Produkt_ergaenzen.md`
 - HTML ohne Kommentare.
 - `texte.js` enthält nur Schlüssel, die eine Seite wirklich abruft (am 01.10.2026 per
   Laufzeitmessung über alle Seiten DE + EN von 682 auf 267 gekürzt). Ein neuer Schlüssel
@@ -101,7 +101,7 @@ Geprüft wird nur über einen echten lokalen Server, nie per Datei-URL.
   wird erst bei `"live"` zum Link; vor dem Umstellen die Store-Adresse per `curl` bzw.
   iTunes-Lookup prüfen.
 - Keine Browser-Fassung wird mehr verlinkt; die alten Web-Fassungen liegen nur unverlinkt
-  online. → [[browser-fassungen-nicht-mehr-verlinken]]
+  online. → `FaNiCa Brain\04_Wissen\Web\Web_Entwicklerseite_Pflege_und_Fallen.md`
 
 **Zahlen und Aussagen**
 - Tipprunden-Zahlen kommen aus `runde.js`, erzeugt von `_werkzeuge_runde_bauen.py` mit
@@ -114,17 +114,17 @@ Geprüft wird nur über einen echten lokalen Server, nie per Datei-URL.
   `assets/regeln/dsb-2026.json` der Instinct-App `"geprueft": true` trägt (heute: true).
 - Alle Zahlen und Preise aus dem App-Code, nie geschätzt. Jede Preis-, Versions- oder
   Kennzahländerung einer App ist auch eine Website-Aufgabe.
-  → [[preisaenderung-immer-auch-website-aufgabe]]
+  → `FaNiCa Brain\00_Regeln_System\Gebietsregeln_Web.md` Abschnitt 1
 - Keine Entwickler-Kennzahlen (Testzahlen) und kein „Ehrlicher Stand“ auf der Seite.
-  → [[kein-ehrlicher-stand-auf-der-website]]
+  → `FaNiCa Brain\00_Regeln_System\Gebietsregeln_Web.md` Abschnitt 2
 
 **Aussehen**
 - Die Entwicklerseite bleibt ruhig: keine dauerhaft animierten Vollflächen-Hintergründe —
   die gehören auf die App-eigenen Seiten.
 - Falks sechs Hover-Effekte sind alle im Einsatz, nach Bedeutung zugeordnet.
-- App-Aufnahmen nur echt und im Dunkelmodus. → [[app-aufnahmen-gehoeren-in-den-dunkelmodus]]
+- App-Aufnahmen nur echt und im Dunkelmodus. → `FaNiCa Brain\04_Wissen\Apps\UI\UI_Dunkelmodus_Aufnahmen.md`
 - Fürs Handy gilt Fläche × Blur als Bremse, nicht die Zahl der Animationen.
-  → [[bewegte-weichzeichner-sind-die-bremse]]
+  → `FaNiCa Brain\04_Wissen\Web\Web_Performance_Bewegte_Weichzeichner.md`
 
 **Nachbarn**
 - Die Instinct-Seite ist ein eigenes Repo (`Projekte\Web\Instinct-Website\`) mit
@@ -140,7 +140,7 @@ Geprüft wird nur über einen echten lokalen Server, nie per Datei-URL.
 
 - PROJECT EMPIRE (`project-empire.html`, `daten/empire.js`, Erlebnis `epochenlauf.js`/`.css`, Farbe
   Gold `#FFDE26`/`#E6C80B`, Knopf `b-heat`): kurz und knapp, KEIN anderes Spiel und keine Spielmarke
-  nennen (Falk 21.10.2026, rechtlich) → [[project-empire-oeffentlich-kurz-und-ohne-fremde-spiele]].
+  nennen (Falk 21.10.2026, rechtlich) → `FaNiCa Brain\06_Projekte\Web\Entwickler_Website\DECISIONS.md`.
   Stand „In Arbeit“, kein Download, kein Preis. Bilder nur echte Spielaufnahmen ohne private Daten
   (die Internet-Lobby-Aufnahme zeigt Falks IP-Adresse und bleibt draußen). Fakten aus den
   Spieldaten (`Content\Empire\Data`, `Core\data`), nie aus der Planung.
@@ -175,4 +175,4 @@ Geprüft wird nur über einen echten lokalen Server, nie per Datei-URL.
    (Silverstone, Juli 2026), ebenso `rundendaten.json` der App. Neue Zahlen erst, wenn eine
    aktuelle Quelle vorliegt; dann `_werkzeuge_runde_bauen.py` laufen lassen.
 
-**Wissen:** Skill `entwickler-website` · [[statische-website-bauen-und-veroeffentlichen]]
+**Wissen:** Skill `entwickler-website` · `FaNiCa Brain\04_Wissen\Web\Web_Statische_Website_Bauen_Veroeffentlichen.md`
