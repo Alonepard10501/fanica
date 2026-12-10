@@ -50,11 +50,11 @@ window.PRODUKT_DATEN = {
       { titel: "Aufsteigen", text: "Schlüsseltechnik erforschen, im Hauptgebäude aufsteigen." }
     ],
     fragen: [
-      { frage: "Kann ich PROJECT EMPIRE schon spielen?", antwort: "Noch nicht. Die Testfassung läuft nur bei mir; einen Download gibt es nicht." },
+      { frage: "Kann ich PROJECT EMPIRE spielen?", antwort: "Nein. Das Projekt ist gescheitert und eingestellt; es gibt keinen Download und es kommt keiner mehr." },
       { frage: "Welche Völker kann ich spielen?", antwort: "Römer und Mongolen, in allen acht Epochen. Sechs weitere stehen schon in der Auswahl, sind aber gesperrt." },
       { frage: "Brauche ich ein Konto oder Internet?", antwort: "Kein Konto, und allein oder im Heimnetz auch kein Internet. Übers Internet tauschen Gastgeber und Mitspieler ihre Adressen verschlüsselt über ntfy.sh und ntfy.envs.net aus, und das Spiel fragt öffentliche STUN-Server nach der eigenen Adresse." }
     ],
-    abschluss: { titel: "Eine Welt. Acht Epochen.", text: "Deine Strategie.", stand: "In Arbeit — kein Download, nichts zu kaufen." }
+    abschluss: { titel: "Eine Welt. Acht Epochen.", text: "Deine Strategie.", stand: "Gescheitert — eingestellt, kein Download." }
   },
   en: {
     fakten: ["Windows PC", "1 to 4 players", "No account"],
@@ -98,10 +98,10 @@ window.PRODUKT_DATEN = {
       { titel: "Advance", text: "Research the key technology, advance at the main building." }
     ],
     fragen: [
-      { frage: "Can I play PROJECT EMPIRE yet?", antwort: "Not yet. The test build only runs on my own computers; there is no download." },
+      { frage: "Can I play PROJECT EMPIRE?", antwort: "No. The project failed and has been discontinued; there is no download and none is coming." },
       { frage: "Which nations can I play?", antwort: "Romans and Mongols, in all eight eras. Six more are already in the selection but locked." },
       { frage: "Do I need an account or internet?", antwort: "No account, and no internet for playing alone or on your home network. Over the internet, host and players exchange their addresses encrypted via ntfy.sh and ntfy.envs.net, and the game asks public STUN servers for its own address." }
     ],
-    abschluss: { titel: "One world. Eight eras.", text: "Your strategy.", stand: "In progress — no download, nothing to buy." }
+    abschluss: { titel: "One world. Eight eras.", text: "Your strategy.", stand: "Failed — discontinued, no download." }
   }
 };

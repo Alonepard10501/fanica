@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>FaNiCa — Apps und Werkzeuge aus einem Ein-Mann-Studio in Nordfriesland</title>
-<meta name="description" content="Vierzehn Produkte aus einem Ein-Mann-Medienstudio — drei erhältlich, sieben im Test, drei in Arbeit, eins privat: FaNiCa Fun (Tipprunde), Instinct Scoring (Bogensport), NeonPunkt (Klick-Spiel), die SetUpLeiste für Windows sowie Campus Clash, YourFilm, ZeitAnker, Tankspur, ScheinBar, AblesBar, die Instinct Familie, das PC-Strategiespiel PROJECT EMPIRE, Grow All-In-One und das private Aktienprogramm ScoreWerk.">
+<meta name="description" content="Vierzehn Produkte aus einem Ein-Mann-Medienstudio — drei erhältlich, sieben im Test, zwei in Arbeit, eins privat, eins gescheitert: FaNiCa Fun (Tipprunde), Instinct Scoring (Bogensport), NeonPunkt (Klick-Spiel), die SetUpLeiste für Windows sowie Campus Clash, YourFilm, ZeitAnker, Tankspur, ScheinBar, AblesBar, die Instinct Familie, das PC-Strategiespiel PROJECT EMPIRE, Grow All-In-One und das private Aktienprogramm ScoreWerk.">
 <meta name="author" content="FaNiCa">
 <meta name="theme-color" content="#07070A">
 <meta name="color-scheme" content="dark">
@@ -33,7 +33,7 @@
 </script>
 <link rel="apple-touch-icon" href="bilder/marke/icon-192.png">
 <link rel="stylesheet" href="style.css">
-<link rel="stylesheet" href="start.css?v=20261210a">
+<link rel="stylesheet" href="start.css?v=20261210b">
 <link rel="stylesheet" href="gemeinsam.css">
 <script src="uebergang.js"></script>
 </head>
@@ -183,7 +183,8 @@
              loading="lazy">
         <b>PROJECT EMPIRE</b>
         <span class="karte-kurz" data-t="empire.karteKurz"></span>
-        <span class="karte-status" data-t="start.filterBau"></span>
+        <span class="karte-status" data-t="start.filterGescheitert"></span>
+        <span class="stempel" aria-hidden="true" data-t="start.stempel">Gescheitert</span>
       </a>
       <a class="app-karte" href="grow-all-in-one.html" style="--i:12;--af:#2EB872"
          data-karte="12">
@@ -468,10 +469,11 @@
       </div>
     </article>
 
-    <article class="produkt auf" id="empire" data-kapitel="empire" data-stufe="bau">
+    <article class="produkt auf" id="empire" data-kapitel="empire" data-stufe="gescheitert">
+      <span class="stempel" aria-hidden="true" data-t="start.stempel">Gescheitert</span>
       <div class="produkt-kopf">
         <span class="produkt-nr">12</span>
-        <span class="produkt-stufe" data-t="start.filterBau"></span>
+        <span class="produkt-stufe" data-t="start.filterGescheitert"></span>
       </div>
       <div class="produkt-marke">
         <img class="produkt-symbol" data-seite="project-empire.html" src="bilder/marke/app-empire.webp" alt=""

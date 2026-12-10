@@ -366,7 +366,7 @@ de: {
     ],
 
     karteKurz: "Ein Reich durch acht Epochen führen",
-    statusPille: "In Arbeit — Testfassung nur privat",
+    statusPille: "Gescheitert — Entwicklung eingestellt",
     untertitel: "Echtzeitstrategie für den PC",
     claim: "Eine Welt. Acht Epochen.",
     claimZwei: "Deine Strategie.",
@@ -417,6 +417,8 @@ de: {
     filterTest: "Im Test",
     filterBau: "In Arbeit",
     filterPrivat: "Privat",
+    filterGescheitert: "Gescheitert",
+    stempel: "Gescheitert",
     filterStand: "{anzahl} Produkte angezeigt",
     wegWindows: "Download für Windows · {groesse}"
   },
@@ -486,7 +488,7 @@ de: {
       { name: "Premium ab",    werte: ["1,99 € / 4 Wochen", "1,99 € — Plus 2,99 €", "0,49 € / 4 Wochen", "—", "noch offen", "0,99 € / 4 Wochen", "0,49 € / 4 Wochen", "—", "0,49 € / 4 Wochen", "noch offen", "—"] },
       { name: "Plattform",     werte: ["Android · iOS", "Android · iOS", "Android · iOS", "Windows", "Android", "Android", "Android · iOS", "Android · iOS", "Android", "Android", "Windows"] }
     ],
-    fuss: "Preise gelten für die Apps mit Premium. Instinct Scoring, NeonPunkt und ScheinBar lassen sich sieben Tage kostenlos testen, die Probe endet von selbst; FaNiCa Fun hat keine Probezeit, bei YourFilm sind stattdessen 40 Exemplare frei. Noch in keinem Store zu kaufen sind die Abos von NeonPunkt (bei Google Play erst im Test), YourFilm, ZeitAnker und ScheinBar. Die SetUpLeiste ist ganz kostenlos; bei Campus Clash und AblesBar steht noch nicht fest, ob und was etwas kosten wird. PROJECT EMPIRE ist noch nicht erhältlich."
+    fuss: "Preise gelten für die Apps mit Premium. Instinct Scoring, NeonPunkt und ScheinBar lassen sich sieben Tage kostenlos testen, die Probe endet von selbst; FaNiCa Fun hat keine Probezeit, bei YourFilm sind stattdessen 40 Exemplare frei. Noch in keinem Store zu kaufen sind die Abos von NeonPunkt (bei Google Play erst im Test), YourFilm, ZeitAnker und ScheinBar. Die SetUpLeiste ist ganz kostenlos; bei Campus Clash und AblesBar steht noch nicht fest, ob und was etwas kosten wird. PROJECT EMPIRE ist gescheitert und eingestellt."
   },
 
   fragen: {
@@ -501,7 +503,7 @@ de: {
         a: "Sie liegen auf deinem Gerät. Keine der Apps hat Werbung oder eigene Analyse-Werkzeuge, und Daten werden nicht verkauft — Einnahmen kommen ausschließlich aus Käufen in den Apps: den Abos und bei FaNiCa Fun einem freiwilligen Trinkgeld. Das Wichtigste, was doch hinausgeht: FaNiCa Fun, Campus Clash und YourFilm gleichen Tipprunden, Freunde und Allianzen über die Weiterleitungs-Server ntfy.sh und ntfy.envs.net ab; YourFilm schickt dafür einen Auszug deiner Sammlung bei jedem Start und nach Änderungen dorthin, auch ohne verbundenen Freund. FaNiCa Fun schickt außerdem deine E-Mail-Adresse für Bestätigungs- und Passwort-Codes an meinen Mail-Dienst bei Google (Apps Script), bei Einladungen auch die Adresse des Eingeladenen; Rückmeldungen kommen per Mail und über ntfy bei mir an, die Diagnose auf Knopfdruck über ntfy. Die Parcours-Suche von Instinct Scoring schickt die Postleitzahl an Nominatim und die Koordinaten an Overpass (beides Dienste für OpenStreetMap-Daten). Die SetUpLeiste fragt für ihre Ping-Anzeige laufend 1.1.1.1 bei Cloudflare an und lädt für die Leitungsmessung nur auf Knopfdruck Testdaten von dort. Grow All-In-One schickt Fotos nur, wenn du die Bildanalyse mit eigenem Schlüssel einschaltest, an Anthropic oder an deinen eigenen Rechner. PROJECT EMPIRE tauscht für ein Internet-Spiel die Netzwerkadressen von Gastgeber und Mitspielern verschlüsselt über dieselben ntfy-Server aus und erfragt die eigene Adresse bei öffentlichen STUN-Servern (unter anderem von Google und Cloudflare); gespielt wird direkt zwischen den Rechnern. Wo die Kamera Text oder Codes liest — Campus Clash, YourFilm, Tankspur, ScheinBar und AblesBar —, sendet eine mitgelieferte Komponente aus Googles ML Kit technische Nutzungsdaten an Google. Die Android-Sicherung (in deinem Google-Konto, sofern eingeschaltet, und beim Umzug auf ein neues Gerät) nimmt die Daten von FaNiCa Fun, Instinct Scoring, der Instinct Familie, ZeitAnker, Tankspur, ScheinBar und AblesBar mit, bei NeonPunkt nur den Spielstand; Campus Clash und YourFilm sind davon ausgenommen. Alles Weitere steht in der Datenschutzerklärung jeder App.",
         l: "Datenschutz und die Erklärungen aller Apps" },
       { f: "Was kostet mich das?",
-        a: "Jede App ist kostenlos nutzbar. Premium schaltet Zusatzfunktionen frei und beginnt bei 0,49 € je vier Wochen. Instinct Scoring, NeonPunkt und ScheinBar kannst du sieben Tage kostenlos testen; die Probe endet von selbst, kündigen musst du nichts. FaNiCa Fun hat keine Probezeit. Die SetUpLeiste kostet gar nichts, YourFilm ist bis 40 Exemplare kostenlos, und bei Campus Clash und AblesBar steht noch nicht fest, ob und was etwas kosten wird. PROJECT EMPIRE ist noch nicht erhältlich." },
+        a: "Jede App ist kostenlos nutzbar. Premium schaltet Zusatzfunktionen frei und beginnt bei 0,49 € je vier Wochen. Instinct Scoring, NeonPunkt und ScheinBar kannst du sieben Tage kostenlos testen; die Probe endet von selbst, kündigen musst du nichts. FaNiCa Fun hat keine Probezeit. Die SetUpLeiste kostet gar nichts, YourFilm ist bis 40 Exemplare kostenlos, und bei Campus Clash und AblesBar steht noch nicht fest, ob und was etwas kosten wird. PROJECT EMPIRE ist gescheitert und eingestellt." },
       { f: "Verliere ich meine Daten, wenn ich nicht bezahle?",
         a: "Nein. Ohne Abo werden nur Funktionen gesperrt, nichts gelöscht. Bei NeonPunkt pausiert das Spiel nach 500 Klicks — Zähler und Bestenlisten bleiben erhalten." },
       { f: "Wer steckt hinter den Apps?",
@@ -920,7 +922,7 @@ en: {
     ],
 
     karteKurz: "Lead an empire through eight eras",
-    statusPille: "In progress — private test build only",
+    statusPille: "Failed — development discontinued",
     untertitel: "Real-time strategy for the PC",
     claim: "One world. Eight eras.",
     claimZwei: "Your strategy.",
@@ -971,6 +973,8 @@ en: {
     filterTest: "In testing",
     filterBau: "In progress",
     filterPrivat: "Private",
+    filterGescheitert: "Failed",
+    stempel: "Failed",
     filterStand: "{anzahl} products shown",
     wegWindows: "Windows download · {groesse}"
   },
@@ -1017,7 +1021,7 @@ en: {
       { name: "Premium from",   werte: ["€1.99 / 4 weeks", "€1.99 — Plus €2.99", "€0.49 / 4 weeks", "—", "not decided yet", "€0.99 / 4 weeks", "€0.49 / 4 weeks", "—", "€0.49 / 4 weeks", "not decided yet", "—"] },
       { name: "Platform",       werte: ["Android · iOS", "Android · iOS", "Android · iOS", "Windows", "Android", "Android", "Android · iOS", "Android · iOS", "Android", "Android", "Windows"] }
     ],
-    fuss: "Prices apply to the apps with Premium. Instinct Scoring, NeonPunkt and ScheinBar can be tried free for seven days, and the trial ends on its own; FaNiCa Fun has no trial, and YourFilm is free up to 40 copies instead. The subscriptions of NeonPunkt (only in testing on Google Play so far), YourFilm, ZeitAnker and ScheinBar cannot be bought in any store yet. SetUpLeiste is entirely free; for Campus Clash and AblesBar it is not yet decided whether anything will cost money. PROJECT EMPIRE is not available yet."
+    fuss: "Prices apply to the apps with Premium. Instinct Scoring, NeonPunkt and ScheinBar can be tried free for seven days, and the trial ends on its own; FaNiCa Fun has no trial, and YourFilm is free up to 40 copies instead. The subscriptions of NeonPunkt (only in testing on Google Play so far), YourFilm, ZeitAnker and ScheinBar cannot be bought in any store yet. SetUpLeiste is entirely free; for Campus Clash and AblesBar it is not yet decided whether anything will cost money. PROJECT EMPIRE failed and has been discontinued."
   },
 
   fragen: {
@@ -1032,7 +1036,7 @@ en: {
         a: "It is kept on your device. None of the apps has ads or analytics of its own, and no data is sold — the income comes purely from in-app purchases: the subscriptions and, in FaNiCa Fun, an optional tip. The main things that do leave the device: FaNiCa Fun, Campus Clash and YourFilm sync prediction rounds, friends and alliances via the relay servers ntfy.sh and ntfy.envs.net; YourFilm sends an excerpt of your collection there on every start and after changes, even without a connected friend. FaNiCa Fun also sends your e-mail address for confirmation and password codes to my mail service at Google (Apps Script), and for invitations the invitee’s address too; feedback reaches me by e-mail and via ntfy, diagnostics via ntfy at the press of a button. The course search in Instinct Scoring sends the postcode to Nominatim and the coordinates to Overpass (both services for OpenStreetMap data). SetUpLeiste contacts Cloudflare’s 1.1.1.1 continuously for its ping reading and only loads test data from there for the line test at the push of a button. Grow All-In-One only sends photos if you switch on the image analysis with your own key, to Anthropic or to your own computer. For an internet match, PROJECT EMPIRE exchanges the network addresses of host and players encrypted via the same ntfy servers and asks public STUN servers (including Google’s and Cloudflare’s) for its own address; the match runs directly between the computers. Where the camera reads text or codes — Campus Clash, YourFilm, Tankspur, ScheinBar and AblesBar — a bundled component of Google’s ML Kit sends technical usage data to Google. Android’s backup (in your Google account, if switched on, and when moving to a new device) takes along the data of FaNiCa Fun, Instinct Scoring, the Instinct Family, ZeitAnker, Tankspur, ScheinBar and AblesBar, and only the game state of NeonPunkt; Campus Clash and YourFilm are excluded from it. Everything else is in each app’s privacy policy.",
         l: "Privacy and the statements of every app" },
       { f: "What does it cost me?",
-        a: "Every app is free to use. Premium unlocks extra features and starts at €0.49 per four weeks. Instinct Scoring, NeonPunkt and ScheinBar can be tried free for seven days; the trial ends on its own, with nothing to cancel. FaNiCa Fun has no trial. SetUpLeiste costs nothing at all, YourFilm is free up to 40 copies, and for Campus Clash and AblesBar it is not yet decided whether anything will cost money. PROJECT EMPIRE is not available yet." },
+        a: "Every app is free to use. Premium unlocks extra features and starts at €0.49 per four weeks. Instinct Scoring, NeonPunkt and ScheinBar can be tried free for seven days; the trial ends on its own, with nothing to cancel. FaNiCa Fun has no trial. SetUpLeiste costs nothing at all, YourFilm is free up to 40 copies, and for Campus Clash and AblesBar it is not yet decided whether anything will cost money. PROJECT EMPIRE failed and has been discontinued." },
       { f: "Do I lose my data if I don't pay?",
         a: "No. Without a subscription features are locked, nothing is deleted. In NeonPunkt the game pauses after 500 taps — counters and leaderboards stay intact." },
       { f: "Who is behind the apps?",
