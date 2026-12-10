@@ -6,7 +6,8 @@
     { stufe: "alle", text: "start.filterAlle" },
     { stufe: "live", text: "start.filterLive" },
     { stufe: "test", text: "start.filterTest" },
-    { stufe: "bau",  text: "start.filterBau" }
+    { stufe: "bau",  text: "start.filterBau" },
+    { stufe: "privat", text: "start.filterPrivat" }
   ];
 
   const sicher = (s) => String(s == null ? "" : s)

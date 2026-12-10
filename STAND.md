@@ -2,7 +2,7 @@
 name: stand-entwickler-website
 description: "Die eine Stand-Datei für die Entwickler-Website: aktueller Stand, geltende Regeln der Seite, echte offene Punkte."
 tags: [projekt, webseite, stand]
-stand: 2026-10-21
+stand: 2026-12-10
 ---
 
 # STAND — Entwickler-Website
@@ -23,12 +23,12 @@ Geprüft wird nur über einen echten lokalen Server, nie per Datei-URL.
 |---|---|
 | Adresse | https://alonepard10501.github.io/fanica/ |
 | Repo | `Alonepard10501/fanica`, Zweig `main`, Pages aus der Wurzel |
-| Git | `origin/main` = Schriftzug STUDIO am Desktop auf 46rem begrenzt (21.10.2026, nach PROJECT EMPIRE als Kapitel 12 und Abgleich aller Produktseiten), live nachgemessen — Push nur auf Falks Wort |
-| Produkte | dreizehn Kapitel: FaNiCa Fun 01 · Instinct Scoring 02 · NeonPunkt 03 · SetUpLeiste 04 · Campus Clash 05 · YourFilm 06 · ZeitAnker 07 · Instinct Familie 08 · Tankspur 09 · ScheinBar 10 · AblesBar 11 · PROJECT EMPIRE 12 (PC-Spiel, seit 21.10.2026) · Grow All-In-One 13 (seit 21.10.2026) |
+| Git | lokal vor `origin/main`: ScoreWerk als Kapitel 14 (privat) und Schriftzug STUDIO schlicht in Rot/Schwarz mit Schein und Schatten, ohne Lauflicht (10.12.2026) — Push nur auf Falks Wort |
+| Produkte | vierzehn Kapitel: FaNiCa Fun 01 · Instinct Scoring 02 · NeonPunkt 03 · SetUpLeiste 04 · Campus Clash 05 · YourFilm 06 · ZeitAnker 07 · Instinct Familie 08 · Tankspur 09 · ScheinBar 10 · AblesBar 11 · PROJECT EMPIRE 12 (PC-Spiel, seit 21.10.2026) · Grow All-In-One 13 (seit 21.10.2026) · ScoreWerk 14 (privates Windows-Programm, seit 10.12.2026) |
 | Store-Wege (`BEZUG` in `inhalte.js`) | FaNiCa Play + Apple `live` · Instinct Apple `live`, Play `test` · NeonPunkt Play `test`, Apple `spaeter` (ruht nach Ablehnung) · SetUpLeiste GitHub-Release 1.0.0 |
 | Store-Gegenprobe 21.10.2026 | FaNiCa Play 1.209.0 (18.10.2026), Apple 1.210.0 (20.10.2026) · Instinct Apple 1.0.1, Play 404 · NeonPunkt Play 404, Apple-Lookup `resultCount 0` · SetUpLeiste-Download 206 auf Teilabruf, einziges Release `setupleiste-v1.0.0` |
 | „Neu in der App“ (`daten/<app>.js`) | FaNiCa 1.210.0 (App Store; Play hat 1.209.0 — nach dem Play-Update den Zusatz „(App Store)“ und den funktionenSatz in daten/fanica.js anpassen) · Campus Clash 4.18.0 · ScheinBar 1.0.19 · YourFilm 2.8.0 · AblesBar 1.4.0 · Instinct 1.0.1 — `aufbau.js` zeigt höchstens fünf Punkte, DE und EN |
-| Stand je Produkt | erhältlich: FaNiCa Fun, Instinct Scoring, SetUpLeiste · im Test (nicht in den Stores): NeonPunkt (Play-Test), YourFilm, ZeitAnker, Tankspur, ScheinBar, AblesBar, Grow All-In-One · in Arbeit: Campus Clash, Instinct Familie, PROJECT EMPIRE — steht als `data-stufe` an jeder Produktkarte in `index.html` |
+| Stand je Produkt | erhältlich: FaNiCa Fun, Instinct Scoring, SetUpLeiste · im Test (nicht in den Stores): NeonPunkt (Play-Test), YourFilm, ZeitAnker, Tankspur, ScheinBar, AblesBar, Grow All-In-One · in Arbeit: Campus Clash, Instinct Familie, PROJECT EMPIRE · privat (Stufe `privat`, eigener Filter „Privat“): ScoreWerk — steht als `data-stufe` an jeder Produktkarte in `index.html` |
 
 ## So arbeitet die Seite heute (nicht brechen)
 

@@ -90,6 +90,10 @@ main.unterseite .app-symbol .symbol-bild { view-transition-name: app-symbol; }
 .produkt-stufe[data-stufe="bau"] { border-style: dashed; }
 [data-stufe="bau"] .produkt-stufe::before,
 .produkt-stufe[data-stufe="bau"]::before { background: none; box-shadow: inset 0 0 0 1.5px currentColor; }
+[data-stufe="privat"] .produkt-stufe,
+.produkt-stufe[data-stufe="privat"] { border-style: dotted; }
+[data-stufe="privat"] .produkt-stufe::before,
+.produkt-stufe[data-stufe="privat"]::before { border-radius: 2px; }
 
 .produkt-wege { display: flex; flex-wrap: wrap; gap: 8px; }
 .produkt-wege:empty { display: none; }

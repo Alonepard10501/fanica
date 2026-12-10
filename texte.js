@@ -12,7 +12,7 @@ de: {
   meta: {
     kapitelWort: "Kapitel",
     titel: "FaNiCa — Falk Carstensen · Apps aus einem Ein-Mann-Studio",
-    beschreibung: "Zwölf Produkte aus einem Ein-Mann-Medienstudio: FaNiCa Fun, Instinct Scoring, NeonPunkt, die SetUpLeiste für Windows sowie Campus Clash, YourFilm, ZeitAnker, Tankspur, ScheinBar, AblesBar, die Instinct Familie, das PC-Strategiespiel PROJECT EMPIRE und Grow All-In-One.",
+    beschreibung: "Vierzehn Produkte aus einem Ein-Mann-Medienstudio: FaNiCa Fun, Instinct Scoring, NeonPunkt, die SetUpLeiste für Windows sowie Campus Clash, YourFilm, ZeitAnker, Tankspur, ScheinBar, AblesBar, die Instinct Familie, das PC-Strategiespiel PROJECT EMPIRE, Grow All-In-One und das private Aktienprogramm ScoreWerk.",
     sprachknopf: "EN",
     sprachtitel: "Switch to English"
   },
@@ -384,6 +384,16 @@ de: {
     mehrKnopf: "Alles über Grow All-In-One"
   },
 
+  scorewerk: {
+    karteKurz: "Aktien nach Punkteregeln bewerten",
+    statusPille: "Privates Projekt — kein Download",
+    untertitel: "Aktienbewertung nach Punkteregeln für Windows",
+    claim: "Punkte statt Bauchgefühl.",
+    claimZwei: "Ein privates Werkzeug, das nur ich nutze.",
+    positionierung: "Ein Windows-Programm, das Aktien nach den Punkteregeln von Levermann bewertet, eigene Profile erlaubt und zeigt, wie sich Punkte und Kurse mit jeder Aktualisierung entwickeln. Privat, ohne Download.",
+    mehrKnopf: "Alles über ScoreWerk"
+  },
+
   /* ============ LIVE — automatisch geladene Renndaten ============ */
   produkt: {
     inhaltName: "Auf dieser Seite",
@@ -399,13 +409,14 @@ de: {
     karussellWahl: "Produkt nach vorn holen",
     karussellStand: "{name} vorn — {nr} von {anzahl}",
     produkteKennung: "Die Produkte",
-    produkteTitel: "Dreizehn Produkte, ein Studio",
-    produkteText: "Apps fürs Handy, ein Programm und ein Strategiespiel für Windows — jedes mit eigener Farbe und eigener Seite. Hier steht das Wichtigste in einem Satz, alle Einzelheiten stehen auf der Seite des Produkts.",
+    produkteTitel: "Vierzehn Produkte, ein Studio",
+    produkteText: "Apps fürs Handy, zwei Programme und ein Strategiespiel für Windows — jedes mit eigener Farbe und eigener Seite. Hier steht das Wichtigste in einem Satz, alle Einzelheiten stehen auf der Seite des Produkts.",
     filterName: "Produkte nach Stand filtern",
     filterAlle: "Alle",
     filterLive: "Erhältlich",
     filterTest: "Im Test",
     filterBau: "In Arbeit",
+    filterPrivat: "Privat",
     filterStand: "{anzahl} Produkte angezeigt",
     wegWindows: "Download für Windows · {groesse}"
   },
@@ -450,7 +461,7 @@ de: {
     ],
 
     zahlen: [
-      { zahl: "13", text: "Produkte" },
+      { zahl: "14", text: "Produkte" },
       { zahl: "2", text: "Stores" },
       { zahl: "16", text: "Sprachen" }
     ]
@@ -461,7 +472,7 @@ de: {
     kennung: "Auf einen Blick",
     titel: "Welche App ist für dich?",
     tabelleName: "Vergleich der Produkte, waagerecht scrollbar",
-    text: "Elf Produkte, elf völlig verschiedene Zwecke — drei zu haben, sechs im Test, zwei noch im Bau. Was sie verbindet: Ihr Kern läuft ohne Netz, sie werten dich nicht aus, und ein Konto bei uns gibt es nicht — Profile wie bei FaNiCa Fun liegen auf dem Gerät. An mich geht nur, was du selbst auslöst: eine Rückmeldung, eine Diagnose oder bei FaNiCa Fun die E-Mail-Adressen für Codes und Einladungen. Die Instinct Familie steht hier nicht mit drin — sie ist keine einzelne App, sondern zehn, und außer Instinct Scoring ist noch keine davon zu haben. Grow All-In-One fehlt in der Tabelle ebenfalls; es ist eine Testfassung für Erwachsene, ohne Konto, mit Daten auf dem Gerät.",
+    text: "Elf Produkte, elf völlig verschiedene Zwecke — drei zu haben, sechs im Test, zwei noch im Bau. Was sie verbindet: Ihr Kern läuft ohne Netz, sie werten dich nicht aus, und ein Konto bei uns gibt es nicht — Profile wie bei FaNiCa Fun liegen auf dem Gerät. An mich geht nur, was du selbst auslöst: eine Rückmeldung, eine Diagnose oder bei FaNiCa Fun die E-Mail-Adressen für Codes und Einladungen. Die Instinct Familie steht hier nicht mit drin — sie ist keine einzelne App, sondern zehn, und außer Instinct Scoring ist noch keine davon zu haben. Grow All-In-One fehlt in der Tabelle ebenfalls; es ist eine Testfassung für Erwachsene, ohne Konto, mit Daten auf dem Gerät. ScoreWerk steht auch nicht drin: Es ist ein privates Windows-Programm, das ich nur selbst nutze.",
     spalten: ["", "FaNiCa Fun", "Instinct Scoring", "NeonPunkt", "SetUp­Leiste", "Campus Clash", "YourFilm", "ZeitAnker", "Tankspur", "ScheinBar", "AblesBar", "PROJECT EMPIRE"],
     zeilen: [
       { name: "Wofür",        werte: ["Mit Freunden tippen", "Bogensport dokumentieren", "Nichts. Genau das ist der Reiz.", "Sehen, was der Rechner gerade tut", "Endlos aufsteigen im Schulspiel", "Filmsammlung ordnen und bewerten", "Arbeitszeit erfassen und nachweisen", "Spritkosten im Blick behalten", "Spielscheine prüfen und auswerten", "Zählerstände ablesen, Nebenkosten prüfen", "Ein Reich durch acht Epochen führen"] },
@@ -562,7 +573,7 @@ en: {
   meta: {
     kapitelWort: "Chapter",
     titel: "FaNiCa — Falk Carstensen · Apps from a one-man studio",
-    beschreibung: "Twelve products from a one-man media studio: FaNiCa Fun, Instinct Scoring, NeonPunkt, the SetUpLeiste for Windows, plus Campus Clash, YourFilm, ZeitAnker, Tankspur, ScheinBar, AblesBar, the Instinct family, the PC strategy game PROJECT EMPIRE and Grow All-In-One.",
+    beschreibung: "Fourteen products from a one-man media studio: FaNiCa Fun, Instinct Scoring, NeonPunkt, the SetUpLeiste for Windows, plus Campus Clash, YourFilm, ZeitAnker, Tankspur, ScheinBar, AblesBar, the Instinct family, the PC strategy game PROJECT EMPIRE, Grow All-In-One and the private share program ScoreWerk.",
     sprachknopf: "DE",
     sprachtitel: "Auf Deutsch umschalten"
   },
@@ -927,6 +938,16 @@ en: {
     mehrKnopf: "All about Grow All-In-One"
   },
 
+  scorewerk: {
+    karteKurz: "Rating shares by point rules",
+    statusPille: "Private project — no download",
+    untertitel: "Share rating by point rules for Windows",
+    claim: "Points, not gut feeling.",
+    claimZwei: "A private tool that only I use.",
+    positionierung: "A Windows program that rates shares by Levermann's point rules, allows profiles of your own and shows how points and prices develop with every update. Private, no download.",
+    mehrKnopf: "All about ScoreWerk"
+  },
+
   /* ============ LIVE — automatically loaded race data ============ */
   produkt: {
     inhaltName: "On this page",
@@ -942,13 +963,14 @@ en: {
     karussellWahl: "Bring a product to the front",
     karussellStand: "{name} in front — {nr} of {anzahl}",
     produkteKennung: "The products",
-    produkteTitel: "Thirteen products, one studio",
-    produkteText: "Apps for your phone, plus a program and a strategy game for Windows — each with its own colour and its own page. Here is the gist in one sentence; every detail is on the product's own page.",
+    produkteTitel: "Fourteen products, one studio",
+    produkteText: "Apps for your phone, plus two programs and a strategy game for Windows — each with its own colour and its own page. Here is the gist in one sentence; every detail is on the product's own page.",
     filterName: "Filter products by status",
     filterAlle: "All",
     filterLive: "Available",
     filterTest: "In testing",
     filterBau: "In progress",
+    filterPrivat: "Private",
     filterStand: "{anzahl} products shown",
     wegWindows: "Windows download · {groesse}"
   },
@@ -981,7 +1003,7 @@ en: {
     kennung: "At a glance",
     titel: "Which app is for you?",
     tabelleName: "Comparison of the products, scrolls sideways",
-    text: "Eleven products, eleven entirely different purposes — three available, six in testing, two still being built. What they share: their core works offline, they don’t profile you, and there is no account with us — profiles such as in FaNiCa Fun live on the device. I only receive what you trigger yourself: feedback, diagnostics or, in FaNiCa Fun, the e-mail addresses for codes and invitations. The Instinct Family is not listed here: it is not a single app but ten, and apart from Instinct Scoring none of them is available yet. Grow All-In-One is not in the table either; it is a test build for adults, with no account and data on the device.",
+    text: "Eleven products, eleven entirely different purposes — three available, six in testing, two still being built. What they share: their core works offline, they don’t profile you, and there is no account with us — profiles such as in FaNiCa Fun live on the device. I only receive what you trigger yourself: feedback, diagnostics or, in FaNiCa Fun, the e-mail addresses for codes and invitations. The Instinct Family is not listed here: it is not a single app but ten, and apart from Instinct Scoring none of them is available yet. Grow All-In-One is not in the table either; it is a test build for adults, with no account and data on the device. ScoreWerk is not listed either: it is a private Windows program that only I use.",
     spalten: ["", "FaNiCa Fun", "Instinct Scoring", "NeonPunkt", "SetUp­Leiste", "Campus Clash", "YourFilm", "ZeitAnker", "Tankspur", "ScheinBar", "AblesBar", "PROJECT EMPIRE"],
     zeilen: [
       { name: "What for",       werte: ["Predicting with friends", "Recording archery", "Nothing. That's the appeal.", "Seeing what your PC is doing", "Endless school progression", "Organise and value a film collection", "Tracking and proving working hours", "Keeping fuel costs in view", "Checking and analysing lottery tickets", "Reading meters, checking utility bills", "Leading an empire through eight eras"] },
@@ -1038,7 +1060,7 @@ en: {
     ],
 
     zahlen: [
-      { zahl: "13", text: "products" },
+      { zahl: "14", text: "products" },
       { zahl: "2", text: "stores" },
       { zahl: "16", text: "languages" }
     ]

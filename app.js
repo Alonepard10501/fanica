@@ -129,6 +129,10 @@
       grund: "linear-gradient(180deg, #040A07, #0A1A12 52%, #050C08)",
       akzent: "#1E8F55", akzentHell: "#2EB872"
     },
+    scorewerk: {
+      grund: "linear-gradient(180deg, #03080B, #071820 52%, #04090C)",
+      akzent: "#0E9FBF", akzentHell: "#22D3EE"
+    },
     // „Auf einen Blick" vergleicht alle drei Apps — bewusst NEUTRAL,
     // damit die Tabelle nicht nach einer einzelnen App aussieht.
     // (Falk 31.07.: „hat noch die falschen Farben in der Überschrift".)
