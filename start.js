@@ -5,7 +5,7 @@
   const GRUPPEN = ["alle", "freunde", "sport", "spielen", "alltag", "windows"];
 
   const PRODUKTE = {
-    fanica:      { stil: "b-ripple",  bilder: ["app/fanica-tippen", "app/fanica-start", "app/fanica-ergebnisse"] },
+    fanica:      { stil: "b-ripple",  bilder: ["app/fanica-tippen-1210", "app/fanica-start-1210", "app/fanica-ergebnisse-1210"] },
     instinct:    { stil: "b-grass",   bilder: ["app/instinct-1-start", "app/instinct-2-ziel", "app/instinct-3-statistik"] },
     setupleiste: { stil: "b-lantern", bilder: [] },
     neonpunkt:   { stil: "b-helix",   bilder: ["app/neonpunkt-spiel", "app/neonpunkt-start", "app/neonpunkt-bestenliste"] },

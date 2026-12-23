@@ -40,7 +40,7 @@ de: {
     statusPille: "Im App Store · bei Play im Test",
     kooperation: "by Bogensport Instinct · in Kooperation mit FaNiCa Fun",
     claimDeutsch: "Dein Parcours. Deine Leistung. Dein Fortschritt.",
-    positionierung: "Die Scoring-App für traditionelles und instinktives Bogenschießen auf 3D- und Feldparcours. Sie ersetzt den Papierzettel. Komplett offline. Sie bewertet nichts und korrigiert nichts — sie dokumentiert.",
+    positionierung: "Die Scoring-App für traditionelles und instinktives Bogenschießen auf 3D- und Feldparcours. Sie ersetzt den Papierzettel. Gewertet wird ohne Internet. Sie bewertet nichts und korrigiert nichts — sie dokumentiert.",
 
     scheibeSpalte: "Zone",
     scheibeFussnote: "Werte des ersten Pfeils. „Freizeit 3D“ ist eine Vereinsvariante, keine offizielle Verbandswertung.",
@@ -72,17 +72,17 @@ de: {
 
     mehrKnopf: "Alles über FaNiCa Fun",
     rundeTitel: "Wie es wirklich aussieht",
-    rundeQuelle: "Momentaufnahme nach Rennen {n} der Saison {saison} ({ort}, {stand}): echte Zahlen einer laufenden Runde, mit den Profilnamen der Mitspieler.",
+    rundeQuelle: "Momentaufnahme nach Rennen {n} der Saison {saison} ({ort}, {stand}): echte Zahlen einer Runde, mit den Profilnamen der Mitspieler. Der automatische Vergleichsplatz „Quali“ ist mitgezählt.",
 
     rundeZahlen: [
       { einheit: "Jahre",   text: "läuft die Runde schon" },
-      { einheit: "Tipps",   text: "insgesamt abgegeben" },
-      { einheit: "Spieler", text: "in dieser Saison" },
+      { einheit: "Tipps",   text: "auf einzelne Fahrer" },
+      { einheit: "Spieler", text: "2026, mit „Quali“" },
       { einheit: "Punkt",   text: "trennt Platz 1 von Platz 2" }
     ],
     rundeBilanz: ["exakt richtig", "Fahrer richtig, Platz daneben", "daneben"],
     rundePunkte: "Punkte",
-    rundeLaeuftNoch: "läuft noch",
+    rundeLaeuftNoch: "Stand Juli",
     rundeTrefferTitel: "Wie oft trifft man überhaupt?",
 
     rundeSiegerTitel: "Fünf Jahre, fünf Geschichten"
@@ -607,7 +607,7 @@ en: {
     statusPille: "On the App Store · Play in testing",
     kooperation: "by Bogensport Instinct · in cooperation with FaNiCa Fun",
     claimDeutsch: "Your course. Your performance. Your progress.",
-    positionierung: "The scoring app for traditional and instinctive archery on 3D and field courses. It replaces the paper scorecard. Fully offline. It doesn't judge and it doesn't correct — it records.",
+    positionierung: "The scoring app for traditional and instinctive archery on 3D and field courses. It replaces the paper scorecard. Scoring works without internet. It doesn't judge and it doesn't correct — it records.",
 
     scheibeSpalte: "Zone",
     scheibeFussnote: "First-arrow values. “Club 3D” is a club variant, not an official governing-body scoring system.",
@@ -639,17 +639,17 @@ en: {
 
     mehrKnopf: "Everything about FaNiCa Fun",
     rundeTitel: "What it actually looks like",
-    rundeQuelle: "Snapshot after race {n} of the {saison} season ({ort}, {stand}): real figures from a running round, with the players’ profile names.",
+    rundeQuelle: "Snapshot after race {n} of the {saison} season ({ort}, {stand}): real figures from a round, with the players’ profile names. The automatic player “Quali” is included.",
 
     rundeZahlen: [
       { einheit: "years",   text: "the round has been running" },
-      { einheit: "picks",   text: "submitted in total" },
-      { einheit: "players", text: "this season" },
+      { einheit: "picks",   text: "on single drivers" },
+      { einheit: "players", text: "2026, incl. “Quali”" },
       { einheit: "point",   text: "separates first from second" }
     ],
     rundeBilanz: ["exactly right", "right driver, wrong place", "wide of the mark"],
     rundePunkte: "points",
-    rundeLaeuftNoch: "still running",
+    rundeLaeuftNoch: "as of July",
     rundeTrefferTitel: "How often do you actually get it right?",
 
     rundeSiegerTitel: "Five years, five stories"
