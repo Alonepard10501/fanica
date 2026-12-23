@@ -30,12 +30,14 @@
               <em>· ${sicher(wartet(stand))}</em></span></span>`);
       });
       if (b.webseite && ort.dataset.webseite !== undefined) {
-        wege.push(`<a class="weg" href="${sicher(b.webseite)}" target="_blank" rel="noopener">
+        wege.push(`<a class="weg weg-seite" href="${sicher(b.webseite)}" target="_blank" rel="noopener">
           ${zeichen.webseite || ""}<span>${sicher(T("aktion.webseiteKnopf"))} ↗</span></a>`);
       }
       ort.innerHTML = wege.join("");
     });
   }
+
+  window.wegeEinrichten = wegeEinrichten;
 
   if (document.readyState === "loading") document.addEventListener("DOMContentLoaded", wegeEinrichten);
   else wegeEinrichten();

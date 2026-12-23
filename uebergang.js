@@ -25,7 +25,7 @@
     if (!link || link.target === "_blank" || link.origin !== location.origin) return;
     const bild = link.classList.contains("app-karte")
       ? link.querySelector("img")
-      : link.closest(".produkt")?.querySelector(".produkt-symbol");
+      : link.closest(".finder") && document.querySelector(`.produkt-symbol[data-seite="${datei(link.href)}"]`);
     if (bild) setzen(bild);
   }, true);
 

@@ -2,7 +2,7 @@
 name: stand-entwickler-website
 description: "Die eine Stand-Datei für die Entwickler-Website: aktueller Stand, geltende Regeln der Seite, echte offene Punkte."
 tags: [projekt, webseite, stand]
-stand: 2026-12-10
+stand: 2026-12-23
 ---
 
 # STAND — Entwickler-Website
@@ -28,18 +28,22 @@ Geprüft wird nur über einen echten lokalen Server, nie per Datei-URL.
 | Store-Wege (`BEZUG` in `inhalte.js`) | FaNiCa Play + Apple `live` · Instinct Apple `live`, Play `test` · NeonPunkt Play `test`, Apple `spaeter` (ruht nach Ablehnung) · SetUpLeiste GitHub-Release 1.0.0 |
 | Store-Gegenprobe 21.10.2026 | FaNiCa Play 1.209.0 (18.10.2026), Apple 1.210.0 (20.10.2026) · Instinct Apple 1.0.1, Play 404 · NeonPunkt Play 404, Apple-Lookup `resultCount 0` · SetUpLeiste-Download 206 auf Teilabruf, einziges Release `setupleiste-v1.0.0` |
 | „Neu in der App“ (`daten/<app>.js`) | FaNiCa 1.210.0 (App Store; Play hat 1.209.0 — nach dem Play-Update den Zusatz „(App Store)“ und den funktionenSatz in daten/fanica.js anpassen) · Campus Clash 4.18.0 · ScheinBar 1.0.19 · YourFilm 2.8.0 · AblesBar 1.4.0 · Instinct 1.0.1 — `aufbau.js` zeigt höchstens fünf Punkte, DE und EN |
-| Stand je Produkt | erhältlich: FaNiCa Fun, Instinct Scoring, SetUpLeiste · im Test (nicht in den Stores): NeonPunkt (Play-Test), YourFilm, ZeitAnker, Tankspur, ScheinBar, AblesBar, Grow All-In-One · in Arbeit: Campus Clash, Instinct Familie · gescheitert (Stufe `gescheitert`, roter Stempel über Karte, Karussellkarte und Produktkopf): PROJECT EMPIRE · privat (Stufe `privat`, eigener Filter „Privat“): ScoreWerk — steht als `data-stufe` an jeder Produktkarte in `index.html` |
+| Stand je Produkt | erhältlich: FaNiCa Fun, Instinct Scoring, SetUpLeiste · im Test (nicht in den Stores): NeonPunkt (Play-Test), YourFilm, ZeitAnker, Tankspur, ScheinBar, AblesBar, Grow All-In-One · in Arbeit: Campus Clash, Instinct Familie · gescheitert (Stufe `gescheitert`, roter Stempel über Karte, Karussellkarte und Produktkopf): PROJECT EMPIRE · privat (Stufe `privat`, eigener Filter „Privat“): ScoreWerk — steht als `data-stand` an jeder Finder-Zeile in `index.html` |
 
 ## So arbeitet die Seite heute (nicht brechen)
 
 **Inhalt und Aufbau**
 - Alle Texte DE + EN stehen in `texte.js` — nur dort Inhalte ändern, neuer Text immer in
   beiden Sprachblöcken.
-- Startseite seit 01.10.2026: Hero mit Karussell → „Die Produkte“ (dreizehn Karten im Raster,
-  Filter Alle/Erhältlich/Im Test/In Arbeit, Verteilungsbalken) → Vergleich → Über mich →
-  Fragen → Kontakt. Je Karte: Nummer, Stand, Symbol, Name, Kernsatz, Bezugswege aus `BEZUG`,
-  Knopf mit Falks Hover-Effekt. Alles Ausführliche steht auf der Unterseite je Produkt.
-  Kapitelreihenfolge ist fest; die Karten tragen die alten Anker (`#fanica` …).
+- Startseite seit 23.12.2026: Hero mit Karussell → Finder „Was möchtest du machen?“ → Vergleich →
+  Über mich → Fragen → Kontakt. Der Finder (`#produkte`) zeigt links alle vierzehn Produkte, nach
+  Stand sortiert und nach Zweck filterbar, rechts die Tafel des gewählten Produkts: Aufnahmen,
+  Kernsatz, Bezugswege aus `BEZUG`, Knopf mit Hover-Effekt, Werte und Vergleich mit einem zweiten
+  Produkt. Bis 860 px klappt die Tafel in der Liste auf. Liste, Stand, Zweck und Tafelfarbe stehen
+  in `index.html` (`data-stand`, `data-gruppen`, `--tief`), Aufnahmen und Knopf-Effekt in
+  `PRODUKTE` in `start.js`, die Werte kommen aus `vergleich` in `texte.js`. Die alten Anker
+  (`#fanica` …) wählen das Produkt aus.
+- Bis 640 px ersetzt ein Menü-Knopf (`.kopf-menue`) die Sprungmarken im Kopf der Startseite.
 - Neue Startseiten-Teile liegen in `start.css`/`start.js`, nicht in `style.css`/`app.js`.
 - Kopf der Startseite: Logos, darunter der Neon-Schriftzug „STUDIO“ als reines CSS
   (`.studio-neon` in `start.css`, einmaliges Einschalt-Flackern, bei reduzierter Bewegung
@@ -60,7 +64,7 @@ Geprüft wird nur über einen echten lokalen Server, nie per Datei-URL.
   (`?v=…`) laden und bei jeder Änderung hochzählen (GitHub Pages hält Dateien zehn Minuten).
   Verworfen: Magenta mit Spiegelung (`0ad4574`), SVG-Umweg (`7ba0e4b`), reine CSS-Schichten
   (`3d3cc90`, `aa4027e`). Kein Knopf und kein Satz im Kopf; der Leitsatz steht als Abschluss unter dem
-  Produktraster (`start.leitsatz`). Karussell bei 1366×768 ab 366 px.
+  Finder (`start.leitsatz`). Karussell bei 1366×768 ab 366 px.
 - Produktseiten (alle dreizehn) auf einem Gerüst: Kopfkarte (`produkt.css`, `wege.js`) und darunter
   alles aus EINER Vorlage `aufbau.js` + `aufbau.css`, befüllt aus `daten/<app>.js` (DE + EN,
   Symbole aus `symbole.js`). Reihenfolge: Auf einen Blick → Erlebnis (der app-eigene Block, steht
@@ -165,8 +169,10 @@ Geprüft wird nur über einen echten lokalen Server, nie per Datei-URL.
    (Schule und Markt seit 4.16/4.18 neu geordnet), ScheinBar 1.0.16 (Schein-Detail vor 1.0.17) und
    eine Statistik aus einer früheren Testfassung, FaNiCa 1.200.0, PROJECT EMPIRE die Testfassung vom
    11.10.2026. Neue Dunkelmodus-Aufnahmen brauchen Falks Gerät bzw. das laufende Spiel.
-4. **Zahlwort „Zwölf Produkte“** steht in `start.produkteTitel` und an weiteren Stellen (DE + EN) —
+4. **Zahlwörter** („Vierzehn“, „Elf Produkte“) stehen in `index.html` und `texte.js` (DE + EN) —
    beim nächsten Produkt mit dem Suchlauf aus dem Skill mitziehen.
+   **Karussell zwischen 701 und 900 px:** die Nachbarkarten überdecken die vordere, der Radius in
+   `style.css` (250 px) ist für vierzehn Karten zu klein.
 5. **Grow All-In-One ergänzen:** seit 21.10.2026 Kapitel 13 (Falk: „Mache das fertig und Pushe“), ohne
    Vergleichsspalte, Erlebnis-Block und Galerie — `vergleich.text` sagt, dass Grow nicht in der Tabelle
    steht. Bei Gelegenheit Spalte `app-12`, eine Zeile in `bildquellen.html` zum selbst gezeichneten

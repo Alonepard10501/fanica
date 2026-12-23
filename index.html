@@ -11,7 +11,7 @@
 
 <meta property="og:type" content="website">
 <meta property="og:title" content="FaNiCa — Vierzehn Produkte aus einem Ein-Mann-Studio">
-<meta property="og:description" content="FaNiCa Fun, Instinct Scoring, NeonPunkt, die SetUpLeiste und neun weitere — ohne Tracking, ohne Konto.">
+<meta property="og:description" content="FaNiCa Fun, Instinct Scoring, NeonPunkt, die SetUpLeiste und zehn weitere — ohne Tracking, ohne Konto.">
 <meta property="og:url" content="https://alonepard10501.github.io/fanica/">
 <meta property="og:image" content="https://alonepard10501.github.io/fanica/bilder/marke/og-bild.png">
 <meta property="og:image:width" content="1200">
@@ -19,7 +19,7 @@
 <meta property="og:locale" content="de_DE">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:title" content="FaNiCa — Vierzehn Produkte aus einem Ein-Mann-Studio">
-<meta name="twitter:description" content="FaNiCa Fun, Instinct Scoring, NeonPunkt, die SetUpLeiste und neun weitere — ohne Tracking, ohne Konto.">
+<meta name="twitter:description" content="FaNiCa Fun, Instinct Scoring, NeonPunkt, die SetUpLeiste und zehn weitere — ohne Tracking, ohne Konto.">
 <meta name="twitter:image" content="https://alonepard10501.github.io/fanica/bilder/marke/og-bild.png">
 
 <link rel="canonical" href="https://alonepard10501.github.io/fanica/">
@@ -33,7 +33,7 @@
 </script>
 <link rel="apple-touch-icon" href="bilder/marke/icon-192.png">
 <link rel="stylesheet" href="style.css">
-<link rel="stylesheet" href="start.css?v=20261210b">
+<link rel="stylesheet" href="start.css?v=20261223a">
 <link rel="stylesheet" href="gemeinsam.css">
 <script src="uebergang.js"></script>
 </head>
@@ -60,6 +60,16 @@
     <a href="#vergleich" data-t="nav.vergleich">Vergleich</a>
     <a href="#ueber" data-t="nav.ueber">Über mich</a>
     <a href="#kontakt" data-t="nav.kontakt">Kontakt</a>
+    <details class="produktwahl kopf-menue">
+      <summary data-t="nav.menue">Menü</summary>
+      <ul>
+        <li><a href="#produkte" data-t="nav.apps">Die Apps</a></li>
+        <li><a href="#vergleich" data-t="nav.vergleich">Vergleich</a></li>
+        <li><a href="#ueber" data-t="nav.ueber">Über mich</a></li>
+        <li><a href="#fragen" data-t="fragen.kennung">Häufige Fragen</a></li>
+        <li><a href="#kontakt" data-t="nav.kontakt">Kontakt</a></li>
+      </ul>
+    </details>
     <button class="sprachknopf" id="sprachknopf" data-t="meta.sprachknopf"
             title="Switch to English">EN</button>
   </nav>
@@ -217,324 +227,129 @@
 </section>
 
 <section class="abschnitt start-abschnitt" id="produkte" data-kapitel="produkte">
+  <div class="finder">
+    <div class="finder-links">
+      <h2 data-t="start.finderTitel">Was möchtest du machen?</h2>
+      <div class="finder-wahl" id="finder-wahl" role="group"
+           data-t="start.finderName" data-t-attr="aria-label"></div>
+      <ul class="finder-liste" id="finder-liste">
+        <li id="fanica" data-stand="live" data-gruppen="freunde sport" data-seite="fanica-fun.html" style="--tief:#4A0B14">
+          <button type="button" class="finder-zeile" aria-expanded="false">
+            <img class="produkt-symbol" data-seite="fanica-fun.html" src="bilder/marke/app-fanica.webp" alt=""
+                 width="44" height="44" decoding="async">
+            <span><b>FaNiCa Fun</b><small data-t="fanica.karteKurz"></small></span>
+            <i data-t="start.filterLive"></i>
+          </button>
+        </li>
+        <li id="instinct" data-stand="live" data-gruppen="sport" data-seite="instinct-scoring.html" style="--tief:#2B3315">
+          <button type="button" class="finder-zeile" aria-expanded="false">
+            <img class="produkt-symbol" data-seite="instinct-scoring.html" src="bilder/marke/app-instinct.webp" alt=""
+                 width="44" height="44" decoding="async">
+            <span><b>Instinct Scoring</b><small data-t="instinct.karteKurz"></small></span>
+            <i data-t="start.filterLive"></i>
+          </button>
+        </li>
+        <li id="setupleiste" data-stand="live" data-gruppen="windows" data-seite="setupleiste.html" style="--tief:#0C2F47">
+          <button type="button" class="finder-zeile" aria-expanded="false">
+            <img class="produkt-symbol" data-seite="setupleiste.html" src="bilder/marke/app-setupleiste.webp" alt=""
+                 width="44" height="44" decoding="async">
+            <span><b>SetUpLeiste</b><small data-t="setupleiste.karteKurz"></small></span>
+            <i data-t="start.filterLive"></i>
+          </button>
+        </li>
+        <li id="neonpunkt" data-stand="test" data-gruppen="spielen" data-seite="neonpunkt.html" style="--tief:#0F3A12">
+          <button type="button" class="finder-zeile" aria-expanded="false">
+            <img class="produkt-symbol" data-seite="neonpunkt.html" src="bilder/marke/app-neonpunkt.webp" alt=""
+                 width="44" height="44" decoding="async">
+            <span><b>NeonPunkt</b><small data-t="neonpunkt.karteKurz"></small></span>
+            <i data-t="start.filterTest"></i>
+          </button>
+        </li>
+        <li id="yourfilm" data-stand="test" data-gruppen="alltag freunde" data-seite="yourfilm.html" style="--tief:#311450">
+          <button type="button" class="finder-zeile" aria-expanded="false">
+            <img class="produkt-symbol" data-seite="yourfilm.html" src="bilder/marke/app-yourfilm.webp" alt=""
+                 width="44" height="44" decoding="async">
+            <span><b>YourFilm</b><small data-t="yourfilm.karteKurz"></small></span>
+            <i data-t="start.filterTest"></i>
+          </button>
+        </li>
+        <li id="zeitwissen" data-stand="test" data-gruppen="alltag" data-seite="zeitwissen.html" style="--tief:#0B3A3C">
+          <button type="button" class="finder-zeile" aria-expanded="false">
+            <img class="produkt-symbol" data-seite="zeitwissen.html" src="bilder/marke/app-zeitwissen.webp" alt=""
+                 width="44" height="44" decoding="async">
+            <span><b>ZeitAnker</b><small data-t="zeitwissen.karteKurz"></small></span>
+            <i data-t="start.filterTest"></i>
+          </button>
+        </li>
+        <li id="tankspur" data-stand="test" data-gruppen="alltag" data-seite="tankspur.html" style="--tief:#46260D">
+          <button type="button" class="finder-zeile" aria-expanded="false">
+            <img class="produkt-symbol" data-seite="tankspur.html" src="bilder/marke/app-tankspur.webp" alt=""
+                 width="44" height="44" decoding="async">
+            <span><b>Tankspur</b><small data-t="tankspur.karteKurz"></small></span>
+            <i data-t="start.filterTest"></i>
+          </button>
+        </li>
+        <li id="scheinbar" data-stand="test" data-gruppen="alltag" data-seite="scheinbar.html" style="--tief:#4A1230">
+          <button type="button" class="finder-zeile" aria-expanded="false">
+            <img class="produkt-symbol" data-seite="scheinbar.html" src="bilder/marke/app-scheinbar.webp" alt=""
+                 width="44" height="44" decoding="async">
+            <span><b>ScheinBar</b><small data-t="scheinbar.karteKurz"></small></span>
+            <i data-t="start.filterTest"></i>
+          </button>
+        </li>
+        <li id="ablesbar" data-stand="test" data-gruppen="alltag" data-seite="ablesbar.html" style="--tief:#12304A">
+          <button type="button" class="finder-zeile" aria-expanded="false">
+            <img class="produkt-symbol" data-seite="ablesbar.html" src="bilder/marke/app-ablesbar.webp" alt=""
+                 width="44" height="44" decoding="async">
+            <span><b>AblesBar</b><small data-t="ablesbar.karteKurz"></small></span>
+            <i data-t="start.filterTest"></i>
+          </button>
+        </li>
+        <li id="grow" data-stand="test" data-gruppen="alltag" data-seite="grow-all-in-one.html" style="--tief:#0D3A24">
+          <button type="button" class="finder-zeile" aria-expanded="false">
+            <img class="produkt-symbol" data-seite="grow-all-in-one.html" src="bilder/marke/app-grow.webp" alt=""
+                 width="44" height="44" decoding="async">
+            <span><b>Grow All-In-One</b><small data-t="grow.karteKurz"></small></span>
+            <i data-t="start.filterTest"></i>
+          </button>
+        </li>
+        <li id="campus" data-stand="bau" data-gruppen="spielen freunde" data-seite="campus-clash.html" style="--tief:#4A2E06">
+          <button type="button" class="finder-zeile" aria-expanded="false">
+            <img class="produkt-symbol" data-seite="campus-clash.html" src="bilder/marke/app-campus.webp" alt=""
+                 width="44" height="44" decoding="async">
+            <span><b>Campus Clash</b><small data-t="campus.karteKurz"></small></span>
+            <i data-t="start.filterBau"></i>
+          </button>
+        </li>
+        <li id="familie" data-stand="bau" data-gruppen="sport" data-seite="instinct-familie.html" style="--tief:#2F3A12">
+          <button type="button" class="finder-zeile" aria-expanded="false">
+            <img class="produkt-symbol" data-seite="instinct-familie.html" src="bilder/marke/app-familie.webp" alt=""
+                 width="44" height="44" decoding="async">
+            <span><b>Instinct Familie</b><small data-t="familie.karteKurz"></small></span>
+            <i data-t="start.filterBau"></i>
+          </button>
+        </li>
+        <li id="scorewerk" data-stand="privat" data-gruppen="windows" data-seite="scorewerk.html" style="--tief:#083B45">
+          <button type="button" class="finder-zeile" aria-expanded="false">
+            <img class="produkt-symbol" data-seite="scorewerk.html" src="bilder/marke/app-scorewerk.webp" alt=""
+                 width="44" height="44" decoding="async">
+            <span><b>ScoreWerk</b><small data-t="scorewerk.karteKurz"></small></span>
+            <i data-t="start.filterPrivat"></i>
+          </button>
+        </li>
+        <li id="empire" data-stand="gescheitert" data-gruppen="spielen windows" data-seite="project-empire.html" style="--tief:#3D350A">
+          <button type="button" class="finder-zeile" aria-expanded="false">
+            <img class="produkt-symbol" data-seite="project-empire.html" src="bilder/marke/app-empire.webp" alt=""
+                 width="44" height="44" decoding="async">
+            <span><b>PROJECT EMPIRE</b><small data-t="empire.karteKurz"></small></span>
+            <i data-t="start.filterGescheitert"></i>
+          </button>
+        </li>
+      </ul>
+    </div>
+    <div class="finder-rechts" id="finder-rechts" aria-live="polite"></div>
+  </div>
   <div class="huelle">
-    <header class="abschnitt-kopf auf">
-      <p class="kennung" data-t="start.produkteKennung">Die Produkte</p>
-      <h2 data-t="start.produkteTitel">Vierzehn Produkte, ein Studio</h2>
-      <p data-t="start.produkteText"></p>
-    </header>
-
-    <div class="filterleiste auf">
-      <div class="filter" id="produkt-filter" role="group"
-           data-t="start.filterName" data-t-attr="aria-label"></div>
-      <div class="verteilung" id="produkt-verteilung" aria-hidden="true"></div>
-    </div>
-
-    <div class="produkte" id="produkt-liste">
-
-    <article class="produkt auf" id="fanica" data-kapitel="fanica" data-stufe="live">
-      <div class="produkt-kopf">
-        <span class="produkt-nr">01</span>
-        <span class="produkt-stufe" data-t="start.filterLive"></span>
-      </div>
-      <div class="produkt-marke">
-        <img class="produkt-symbol" data-seite="fanica-fun.html" src="bilder/marke/app-fanica.webp" alt=""
-             width="64" height="64" loading="lazy" decoding="async">
-        <div>
-          <h3>FaNiCa Fun</h3>
-          <p class="produkt-art" data-t="fanica.untertitel"></p>
-        </div>
-      </div>
-      <p class="produkt-claim"><b data-t="fanica.claim"></b>
-        <span data-t="fanica.claimZwei"></span></p>
-      <div class="produkt-wege" data-wege="fanica"></div>
-      <div class="produkt-fuss">
-        <a class="nbtn b-ripple" href="fanica-fun.html"><span data-t="fanica.mehrKnopf">Alles über FaNiCa Fun</span></a>
-        <a class="produkt-extern" href="https://alonepard10501.github.io/fanica-fun/" target="_blank" rel="noopener"
-           data-t="aktion.zurWebseite">Zur App-Webseite ↗</a>
-      </div>
-    </article>
-
-    <article class="produkt auf" id="instinct" data-kapitel="instinct" data-stufe="live">
-      <div class="produkt-kopf">
-        <span class="produkt-nr">02</span>
-        <span class="produkt-stufe" data-t="start.filterLive"></span>
-      </div>
-      <div class="produkt-marke">
-        <img class="produkt-symbol" data-seite="instinct-scoring.html" src="bilder/marke/app-instinct.webp" alt=""
-             width="64" height="64" loading="lazy" decoding="async">
-        <div>
-          <h3>Instinct Scoring</h3>
-          <p class="produkt-art" data-t="instinct.kooperation"></p>
-        </div>
-      </div>
-      <p class="produkt-claim"><b>Track. Score. Improve.</b>
-        <span data-t="instinct.claimDeutsch"></span></p>
-      <div class="produkt-wege" data-wege="instinct"></div>
-      <div class="produkt-fuss">
-        <a class="nbtn b-grass" href="instinct-scoring.html"><span data-t="instinct.mehrKnopf">Alles über Instinct Scoring</span></a>
-        <a class="produkt-extern" href="https://alonepard10501.github.io/instinct-scoring-web/" target="_blank" rel="noopener"
-           data-t="aktion.zurWebseite">Zur App-Webseite ↗</a>
-      </div>
-    </article>
-
-    <article class="produkt auf" id="neonpunkt" data-kapitel="neonpunkt" data-stufe="test">
-      <div class="produkt-kopf">
-        <span class="produkt-nr">03</span>
-        <span class="produkt-stufe" data-t="start.filterTest"></span>
-      </div>
-      <div class="produkt-marke">
-        <img class="produkt-symbol" data-seite="neonpunkt.html" src="bilder/marke/app-neonpunkt.webp" alt=""
-             width="64" height="64" loading="lazy" decoding="async">
-        <div>
-          <h3>NeonPunkt</h3>
-          <p class="produkt-art" data-t="neonpunkt.untertitel"></p>
-        </div>
-      </div>
-      <p class="produkt-claim"><b data-t="neonpunkt.claim"></b>
-        <span data-t="neonpunkt.claimZwei"></span></p>
-      <div class="produkt-wege" data-wege="neonpunkt"></div>
-      <div class="produkt-fuss">
-        <a class="nbtn b-helix" href="neonpunkt.html"><span data-t="neonpunkt.mehrKnopf">Alles über NeonPunkt</span></a>
-        <a class="produkt-extern" href="https://alonepard10501.github.io/fanica-fun/neonpunkt-info/" target="_blank" rel="noopener"
-           data-t="aktion.zurWebseite">Zur App-Webseite ↗</a>
-      </div>
-    </article>
-
-    <article class="produkt auf" id="setupleiste" data-kapitel="setupleiste" data-stufe="live">
-      <div class="produkt-kopf">
-        <span class="produkt-nr">04</span>
-        <span class="produkt-stufe" data-t="start.filterLive"></span>
-      </div>
-      <div class="produkt-marke">
-        <img class="produkt-symbol" data-seite="setupleiste.html" src="bilder/marke/app-setupleiste.webp" alt=""
-             width="64" height="64" loading="lazy" decoding="async">
-        <div>
-          <h3>SetUpLeiste</h3>
-          <p class="produkt-art" data-t="setupleiste.untertitel"></p>
-        </div>
-      </div>
-      <p class="produkt-claim"><b data-t="setupleiste.claim"></b>
-        <span data-t="setupleiste.claimZwei"></span></p>
-      <div class="produkt-wege" data-wege="setupleiste"></div>
-      <div class="produkt-fuss">
-        <a class="nbtn b-lantern" href="setupleiste.html"><span data-t="setupleiste.mehrKnopf">Alles über SetUpLeiste</span></a>
-      </div>
-    </article>
-
-    <article class="produkt auf" id="campus" data-kapitel="campus" data-stufe="bau">
-      <div class="produkt-kopf">
-        <span class="produkt-nr">05</span>
-        <span class="produkt-stufe" data-t="start.filterBau"></span>
-      </div>
-      <div class="produkt-marke">
-        <img class="produkt-symbol" data-seite="campus-clash.html" src="bilder/marke/app-campus.webp" alt=""
-             width="64" height="64" loading="lazy" decoding="async">
-        <div>
-          <h3>Campus Clash</h3>
-          <p class="produkt-art" data-t="campus.untertitel"></p>
-        </div>
-      </div>
-      <p class="produkt-claim"><b data-t="campus.claim"></b>
-        <span data-t="campus.claimZwei"></span></p>
-      <div class="produkt-wege" data-wege="campus"></div>
-      <div class="produkt-fuss">
-        <a class="nbtn b-heat" href="campus-clash.html"><span data-t="campus.mehrKnopf">Alles über Campus Clash</span></a>
-      </div>
-    </article>
-
-    <article class="produkt auf" id="yourfilm" data-kapitel="yourfilm" data-stufe="test">
-      <div class="produkt-kopf">
-        <span class="produkt-nr">06</span>
-        <span class="produkt-stufe" data-t="start.filterTest"></span>
-      </div>
-      <div class="produkt-marke">
-        <img class="produkt-symbol" data-seite="yourfilm.html" src="bilder/marke/app-yourfilm.webp" alt=""
-             width="64" height="64" loading="lazy" decoding="async">
-        <div>
-          <h3>YourFilm</h3>
-          <p class="produkt-art" data-t="yourfilm.untertitel"></p>
-        </div>
-      </div>
-      <p class="produkt-claim"><b data-t="yourfilm.claim"></b>
-        <span data-t="yourfilm.claimZwei"></span></p>
-      <div class="produkt-wege" data-wege="yourfilm"></div>
-      <div class="produkt-fuss">
-        <a class="nbtn b-heat" href="yourfilm.html"><span data-t="yourfilm.mehrKnopf">Alles über YourFilm</span></a>
-      </div>
-    </article>
-
-    <article class="produkt auf" id="zeitwissen" data-kapitel="zeitwissen" data-stufe="test">
-      <div class="produkt-kopf">
-        <span class="produkt-nr">07</span>
-        <span class="produkt-stufe" data-t="start.filterTest"></span>
-      </div>
-      <div class="produkt-marke">
-        <img class="produkt-symbol" data-seite="zeitwissen.html" src="bilder/marke/app-zeitwissen.webp" alt=""
-             width="64" height="64" loading="lazy" decoding="async">
-        <div>
-          <h3>ZeitAnker</h3>
-          <p class="produkt-art" data-t="zeitwissen.untertitel"></p>
-        </div>
-      </div>
-      <p class="produkt-claim"><b data-t="zeitwissen.claim"></b>
-        <span data-t="zeitwissen.claimZwei"></span></p>
-      <div class="produkt-wege" data-wege="zeitwissen"></div>
-      <div class="produkt-fuss">
-        <a class="nbtn b-heat" href="zeitwissen.html"><span data-t="zeitwissen.mehrKnopf">Alles über ZeitAnker</span></a>
-      </div>
-    </article>
-
-    <article class="produkt auf" id="familie" data-kapitel="familie" data-stufe="bau">
-      <div class="produkt-kopf">
-        <span class="produkt-nr">08</span>
-        <span class="produkt-stufe" data-t="start.filterBau"></span>
-      </div>
-      <div class="produkt-marke">
-        <img class="produkt-symbol" data-seite="instinct-familie.html" src="bilder/marke/app-familie.webp" alt=""
-             width="64" height="64" loading="lazy" decoding="async">
-        <div>
-          <h3>Instinct Familie</h3>
-          <p class="produkt-art" data-t="familie.untertitel"></p>
-        </div>
-      </div>
-      <p class="produkt-claim"><b data-t="familie.claim"></b>
-        <span data-t="familie.claimZwei"></span></p>
-      <div class="produkt-wege" data-wege="familie"></div>
-      <div class="produkt-fuss">
-        <a class="nbtn b-grass" href="instinct-familie.html"><span data-t="familie.mehrKnopf">Alles über Instinct Familie</span></a>
-      </div>
-    </article>
-
-    <article class="produkt auf" id="tankspur" data-kapitel="tankspur" data-stufe="test">
-      <div class="produkt-kopf">
-        <span class="produkt-nr">09</span>
-        <span class="produkt-stufe" data-t="start.filterTest"></span>
-      </div>
-      <div class="produkt-marke">
-        <img class="produkt-symbol" data-seite="tankspur.html" src="bilder/marke/app-tankspur.webp" alt=""
-             width="64" height="64" loading="lazy" decoding="async">
-        <div>
-          <h3>Tankspur</h3>
-          <p class="produkt-art" data-t="tankspur.untertitel"></p>
-        </div>
-      </div>
-      <p class="produkt-claim"><b data-t="tankspur.claim"></b>
-        <span data-t="tankspur.claimZwei"></span></p>
-      <div class="produkt-wege" data-wege="tankspur"></div>
-      <div class="produkt-fuss">
-        <a class="nbtn b-heat" href="tankspur.html"><span data-t="tankspur.mehrKnopf">Alles über Tankspur</span></a>
-      </div>
-    </article>
-
-    <article class="produkt auf" id="scheinbar" data-kapitel="scheinbar" data-stufe="test">
-      <div class="produkt-kopf">
-        <span class="produkt-nr">10</span>
-        <span class="produkt-stufe" data-t="start.filterTest"></span>
-      </div>
-      <div class="produkt-marke">
-        <img class="produkt-symbol" data-seite="scheinbar.html" src="bilder/marke/app-scheinbar.webp" alt=""
-             width="64" height="64" loading="lazy" decoding="async">
-        <div>
-          <h3>ScheinBar</h3>
-          <p class="produkt-art" data-t="scheinbar.untertitel"></p>
-        </div>
-      </div>
-      <p class="produkt-claim"><b data-t="scheinbar.claim"></b>
-        <span data-t="scheinbar.claimZwei"></span></p>
-      <div class="produkt-wege" data-wege="scheinbar"></div>
-      <div class="produkt-fuss">
-        <a class="nbtn b-lantern" href="scheinbar.html"><span data-t="scheinbar.mehrKnopf">Alles über ScheinBar</span></a>
-      </div>
-    </article>
-
-    <article class="produkt auf" id="ablesbar" data-kapitel="ablesbar" data-stufe="test">
-      <div class="produkt-kopf">
-        <span class="produkt-nr">11</span>
-        <span class="produkt-stufe" data-t="start.filterTest"></span>
-      </div>
-      <div class="produkt-marke">
-        <img class="produkt-symbol" data-seite="ablesbar.html" src="bilder/marke/app-ablesbar.webp" alt=""
-             width="64" height="64" loading="lazy" decoding="async">
-        <div>
-          <h3>AblesBar</h3>
-          <p class="produkt-art" data-t="ablesbar.untertitel"></p>
-        </div>
-      </div>
-      <p class="produkt-claim"><b data-t="ablesbar.claim"></b>
-        <span data-t="ablesbar.claimZwei"></span></p>
-      <div class="produkt-wege" data-wege="ablesbar"></div>
-      <div class="produkt-fuss">
-        <a class="nbtn b-lantern" href="ablesbar.html"><span data-t="ablesbar.mehrKnopf">Alles über AblesBar</span></a>
-      </div>
-    </article>
-
-    <article class="produkt auf" id="empire" data-kapitel="empire" data-stufe="gescheitert">
-      <span class="stempel" aria-hidden="true" data-t="start.stempel">Gescheitert</span>
-      <div class="produkt-kopf">
-        <span class="produkt-nr">12</span>
-        <span class="produkt-stufe" data-t="start.filterGescheitert"></span>
-      </div>
-      <div class="produkt-marke">
-        <img class="produkt-symbol" data-seite="project-empire.html" src="bilder/marke/app-empire.webp" alt=""
-             width="64" height="64" loading="lazy" decoding="async">
-        <div>
-          <h3>PROJECT EMPIRE</h3>
-          <p class="produkt-art" data-t="empire.untertitel"></p>
-        </div>
-      </div>
-      <p class="produkt-claim"><b data-t="empire.claim"></b>
-        <span data-t="empire.claimZwei"></span></p>
-      <div class="produkt-wege" data-wege="empire"></div>
-      <div class="produkt-fuss">
-        <a class="nbtn b-heat" href="project-empire.html"><span data-t="empire.mehrKnopf">Alles über PROJECT EMPIRE</span></a>
-      </div>
-    </article>
-
-    <article class="produkt auf" id="grow" data-kapitel="grow" data-stufe="test">
-      <div class="produkt-kopf">
-        <span class="produkt-nr">13</span>
-        <span class="produkt-stufe" data-t="start.filterTest"></span>
-      </div>
-      <div class="produkt-marke">
-        <img class="produkt-symbol" data-seite="grow-all-in-one.html" src="bilder/marke/app-grow.webp" alt=""
-             width="64" height="64" loading="lazy" decoding="async">
-        <div>
-          <h3>Grow All-In-One</h3>
-          <p class="produkt-art" data-t="grow.untertitel"></p>
-        </div>
-      </div>
-      <p class="produkt-claim"><b data-t="grow.claim"></b>
-        <span data-t="grow.claimZwei"></span></p>
-      <div class="produkt-wege" data-wege="grow"></div>
-      <div class="produkt-fuss">
-        <a class="nbtn b-grass" href="grow-all-in-one.html"><span data-t="grow.mehrKnopf">Alles über Grow All-In-One</span></a>
-      </div>
-    </article>
-
-    <article class="produkt auf" id="scorewerk" data-kapitel="scorewerk" data-stufe="privat">
-      <div class="produkt-kopf">
-        <span class="produkt-nr">14</span>
-        <span class="produkt-stufe" data-t="start.filterPrivat"></span>
-      </div>
-      <div class="produkt-marke">
-        <img class="produkt-symbol" data-seite="scorewerk.html" src="bilder/marke/app-scorewerk.webp" alt=""
-             width="64" height="64" loading="lazy" decoding="async">
-        <div>
-          <h3>ScoreWerk</h3>
-          <p class="produkt-art" data-t="scorewerk.untertitel"></p>
-        </div>
-      </div>
-      <p class="produkt-claim"><b data-t="scorewerk.claim"></b>
-        <span data-t="scorewerk.claimZwei"></span></p>
-      <div class="produkt-wege" data-wege="scorewerk"></div>
-      <div class="produkt-fuss">
-        <a class="nbtn b-lantern" href="scorewerk.html"><span data-t="scorewerk.mehrKnopf">Alles über ScoreWerk</span></a>
-      </div>
-    </article>
-
-    </div>
-    <p class="filter-leer" id="filter-stand" aria-live="polite"></p>
     <p class="leitsatz auf" data-t="start.leitsatz"></p>
   </div>
 </section>
@@ -662,11 +477,11 @@
   </div>
 </footer>
 
-<script src="texte.js"></script>
+<script src="texte.js?v=20261223a"></script>
 <script src="inhalte.js"></script>
-<script src="wege.js"></script>
+<script src="wege.js?v=20261223a"></script>
 <script src="app.js"></script>
-<script src="start.js"></script>
+<script src="start.js?v=20261223a"></script>
 <script src="studio.js?v=20261210a"></script>
 </body>
 </html>
