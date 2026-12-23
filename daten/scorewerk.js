@@ -25,18 +25,23 @@ window.PRODUKT_DATEN = {
     ] },
     funktionen: [
       { gruppe: "Bewerten", symbol: "liste", liste: [
-        { symbol: "haken", name: "Klassisches Profil", text: "Die Levermann-Regeln mit eigenen Tabellen für Large Caps, Small & Mid Caps und Finanzwerte." },
+        { symbol: "haken", name: "Klassisches Profil", text: "Die 13 Kriterien nach Levermann mit eigenen Tabellen für Large Caps, Small & Mid Caps und Finanzwerte." },
         { symbol: "zahnrad", name: "Mein Profil", text: "Eine eigene Kopie mit anpassbaren Bändern, Punkten und Stufengrenzen." },
+        { symbol: "stift", name: "Eigene Werte", text: "Kennzahlen von Hand eintragen oder aus einer CSV-Datei einlesen, Ergebnisse als CSV oder Excel ausgeben." },
+        { symbol: "ziel", name: "Datenabdeckung", text: "Fehlende Werte geben keine Punkte. Die Detailseite zeigt, wie viel Prozent der Kriterien bewertet werden konnten." },
         { symbol: "suche", name: "Herleitung", text: "Zeigt zu jedem Wert, wie er entsteht und was sich für die nächste Stufe ändern müsste." }
       ] },
       { gruppe: "Beobachten", symbol: "auge", liste: [
         { symbol: "globus", name: "Aus Index wählen", text: "Aktien aus DAX, Dow Jones, Nasdaq 100 und S&P 500 übernehmen." },
-        { symbol: "stern", name: "Favoriten", text: "Eigener Kaufkurs, Gewinn oder Verlust in Prozent und Stufe je Aktie." },
+        { symbol: "stern", name: "Favoriten", text: "Eigener Kaufkurs, Gewinn oder Verlust in Prozent und Stufe je Aktie. Nach einem Aktiensplit passt du den Kaufkurs von Hand an." },
+        { symbol: "duell", name: "Vergleich", text: "Zwei bis sechs Aktien nebeneinander: Kennzahlen, Punkte und Gesamtbewertung." },
+        { symbol: "liste", name: "Watchlists", text: "Mehrere eigene Listen zum Beobachten anlegen." },
         { symbol: "diagramm", name: "Chart", text: "Kerzen oder Linie, Durchschnittslinien, eigene Linien per Klick." }
       ] },
       { gruppe: "Verlauf", symbol: "kurve", liste: [
         { symbol: "kurve", name: "Punkteverlauf", text: "Wie sich die Punkte mit jeder Aktualisierung verändert haben." },
         { symbol: "kalender", name: "Stichtage", text: "Zwei Zeitpunkte vergleichen und sehen, welche Kriterien die Änderung verursacht haben." },
+        { symbol: "schild", name: "Sicherung", text: "Die Datenbank wird täglich automatisch gesichert, die letzten zehn Stände bleiben erhalten." },
         { symbol: "wiederholen", name: "Sparsame Abrufe", text: "Kurse beim Start, Kennzahlen nur für Favoriten und ausgewählte Aktien." }
       ] }
     ],
@@ -48,6 +53,7 @@ window.PRODUKT_DATEN = {
     fragen: [
       { frage: "Kann ich ScoreWerk bekommen?", antwort: "Nein. ScoreWerk ist ein privates Projekt, das ich nur selbst nutze; es gibt keinen Download und nichts zu kaufen." },
       { frage: "Ist das eine Anlageberatung?", antwort: "Nein. Das Programm rechnet feste Regeln nach. Die Stufen Kaufen, Halten und Verkaufen sind das Ergebnis dieser Regeln, keine Empfehlung." },
+      { frage: "In welcher Sprache läuft das Programm?", antwort: "Nur auf Deutsch." },
       { frage: "Woher kommen die Daten?", antwort: "Kurse und Kennzahlen aus frei zugänglichen Finanzquellen im Netz, die Index-Listen aus Wikipedia. Gespeichert wird alles nur auf dem eigenen Rechner." }
     ],
     abschluss: { titel: "Punkte statt Bauchgefühl.", text: "Feste Regeln, nachvollziehbar bis zum einzelnen Wert.", stand: "Privates Projekt — kein Download, nichts zu kaufen." }
@@ -69,18 +75,23 @@ window.PRODUKT_DATEN = {
     ] },
     funktionen: [
       { gruppe: "Rate", symbol: "liste", liste: [
-        { symbol: "haken", name: "Classic profile", text: "Levermann's rules with separate tables for large caps, small & mid caps and financials." },
+        { symbol: "haken", name: "Classic profile", text: "Levermann's 13 criteria with separate tables for large caps, small & mid caps and financials." },
         { symbol: "zahnrad", name: "My profile", text: "A copy of your own with adjustable bands, points and level thresholds." },
+        { symbol: "stift", name: "Your own values", text: "Enter key figures by hand or import them from a CSV file, and export results as CSV or Excel." },
+        { symbol: "ziel", name: "Data coverage", text: "Missing values score no points. The detail page shows what percentage of the criteria could be rated." },
         { symbol: "suche", name: "Derivation", text: "Shows how each value comes about and what would have to change for the next level." }
       ] },
       { gruppe: "Watch", symbol: "auge", liste: [
         { symbol: "globus", name: "Pick from an index", text: "Add shares from the DAX, Dow Jones, Nasdaq 100 and S&P 500." },
-        { symbol: "stern", name: "Favourites", text: "Your own purchase price, gain or loss in percent and the level per share." },
+        { symbol: "stern", name: "Favourites", text: "Your own purchase price, gain or loss in percent and the level per share. After a stock split you adjust the purchase price by hand." },
+        { symbol: "duell", name: "Comparison", text: "Two to six shares side by side: key figures, points and overall rating." },
+        { symbol: "liste", name: "Watchlists", text: "Create several watchlists of your own." },
         { symbol: "diagramm", name: "Chart", text: "Candles or line, moving averages, your own lines with a click." }
       ] },
       { gruppe: "History", symbol: "kurve", liste: [
         { symbol: "kurve", name: "Points history", text: "How the points changed with every update." },
         { symbol: "kalender", name: "Key dates", text: "Compare two points in time and see which criteria caused the change." },
+        { symbol: "schild", name: "Backup", text: "The database is backed up automatically every day, and the last ten copies are kept." },
         { symbol: "wiederholen", name: "Few requests", text: "Prices at start-up, key figures only for favourites and selected shares." }
       ] }
     ],
@@ -92,6 +103,7 @@ window.PRODUKT_DATEN = {
     fragen: [
       { frage: "Can I get ScoreWerk?", antwort: "No. ScoreWerk is a private project that only I use; there is no download and nothing to buy." },
       { frage: "Is this investment advice?", antwort: "No. The program works through fixed rules. The levels buy, hold and sell are the result of those rules, not a recommendation." },
+      { frage: "Which language does the program use?", antwort: "German only." },
       { frage: "Where does the data come from?", antwort: "Prices and key figures from freely available financial sources on the web, the index lists from Wikipedia. Everything is stored only on your own computer." }
     ],
     abschluss: { titel: "Points, not gut feeling.", text: "Fixed rules, traceable down to every single value.", stand: "Private project — no download, nothing to buy." }

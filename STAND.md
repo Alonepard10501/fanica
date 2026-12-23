@@ -107,6 +107,10 @@ Geprüft wird nur über einen echten lokalen Server, nie per Datei-URL.
   nennt sich „Momentaufnahme“ und setzt Rennen, Ort und Monat aus `runde.js` ein (`stand`, `zuletzt`).
 - Instinct Scoring sichert nur Runden, Schützen und Parcours (`backup_actions.dart`) — die Seite
   verspricht keine vollständige Sicherung, bis die App mehr mitnimmt.
+- Kostenlose Probe: bei Instinct Scoring, NeonPunkt und ScheinBar läuft sie in der App und endet von selbst;
+  bei ZeitAnker gehört sie zum Store-Abo und wird ohne Kündigung kostenpflichtig. Nie in einem Satz vermischen.
+- Instinct-Preise: App Store je Monat, Google Play je vier Wochen — immer beides nennen.
+- Was eine App ins Netz schickt, steht je App in `datenschutz.html`; ändert sich das, dort mitziehen.
 - Alle Zahlen und Preise aus dem App-Code, nie geschätzt. Jede Preis-, Versions- oder
   Kennzahländerung einer App ist auch eine Website-Aufgabe.
   → `FaNiCa Brain\00_Regeln_System\Gebietsregeln_Web.md` Abschnitt 1
@@ -158,7 +162,7 @@ Geprüft wird nur über einen echten lokalen Server, nie per Datei-URL.
    mitentfernen.
 3. **Galerien mit älterer Fassung** (die Galerie-Texte sagen das): Campus Clash zeigt 4.13.0
    (Schule und Markt seit 4.16/4.18 neu geordnet), ScheinBar 1.0.16 (Schein-Detail vor 1.0.17) und
-   eine Statistik aus einer früheren Testfassung, FaNiCa 1.200.0, PROJECT EMPIRE die Testfassung vom
+   eine Statistik aus einer früheren Testfassung, PROJECT EMPIRE die Testfassung vom
    11.10.2026. Neue Dunkelmodus-Aufnahmen brauchen Falks Gerät bzw. das laufende Spiel.
 4. **Zahlwörter** („Vierzehn“, „Elf Produkte“) stehen in `index.html` und `texte.js` (DE + EN) —
    beim nächsten Produkt mit dem Suchlauf aus dem Skill mitziehen.

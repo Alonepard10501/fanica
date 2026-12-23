@@ -1301,7 +1301,7 @@
       buehne.appendChild(knopf);
 
       const anteil = tag.heute ? 0 : Math.min(1, Math.abs(diff) / groesste);
-      return { knopf, saeule, diff: tag.heute ? 0 : diff, heute: !!tag.heute, anteil };
+      return { knopf, saeule, diff: tag.heute ? tag.ist : diff, heute: !!tag.heute, anteil };
     });
 
     const standSetzen = (min, offen) => {

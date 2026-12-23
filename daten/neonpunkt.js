@@ -19,7 +19,7 @@ window.PRODUKT_DATEN = {
     erlebnis: { titel: "48 Stunden in zwölf Sekunden", kurz: "Zeitraffer", text: "So wächst der Punkt wirklich, nur im Zeitraffer — und darunter liegt ein echter Punkt zum Antippen." },
     galerie: { text: "Drei Aufnahmen aus Fassung 2.30 auf einem Android-Gerät.", bilder: [
       { titel: "Der Start", text: "Die Runde dauert 48 Stunden — es sei denn, du klickst den Punkt an. Oben stellst du die Sprache ein, unten wartet die Einführung." },
-      { titel: "Das Spielfeld", text: "Oben rechts wächst der Punkt; links oben stehen Klicks und Spielzeit in Wochen, Tagen, Stunden, Minuten und Sekunden, unten der Gesamtzähler." },
+      { titel: "Das Spielfeld", text: "Der Punkt wächst an zufälliger Stelle. Oben in der Mitte stehen Klicks und Spielzeit in Wochen, Tagen, Stunden, Minuten und Sekunden, unten die laufende Sitzung und der Gesamtzähler." },
       { titel: "Die Bestenliste", text: "Bestenliste, Meiste Klicks pro Sitzung und Durchschnitt gehören zu Premium; ohne Premium zeigt die Seite einen Hinweis." }
     ] },
     funktionen: [
@@ -34,13 +34,13 @@ window.PRODUKT_DATEN = {
         { symbol: "uhr", name: "Klicks und Spielzeit", text: "Oben laufen Klickstand und Spielzeit in Wochen, Tagen, Stunden, Minuten und Sekunden." },
         { symbol: "pokal", name: "Bestenliste", text: "Die fünf besten beendeten Runden nach Klicks, jeweils mit ihrer Spieldauer." },
         { symbol: "blitz", name: "Meiste Klicks pro Sitzung", text: "Eine zweite Liste mit fünf Plätzen für die stärksten Sitzungen." },
-        { symbol: "diagramm", name: "Durchschnitt", text: "Die Klicks pro Sitzung im Schnitt, auf eine Nachkommastelle." },
+        { symbol: "diagramm", name: "Durchschnitt", text: "Die Klicks je beendeter Runde im Schnitt, auf eine Nachkommastelle." },
         { symbol: "stapel", name: "Gesamtzähler", text: "Alle Klicks über alle Runden hinweg." }
       ] },
       { gruppe: "Rund ums Spiel", symbol: "telefon", liste: [
         { symbol: "monitor", name: "Widget", text: "Der Punkt auf dem Startbildschirm — ein Tipp darauf zählt wie in der App." },
         { symbol: "download", name: "Nichts geht verloren", text: "Punkt, Klicks und Spielzeit bleiben nach dem Schließen genau erhalten." },
-        { symbol: "globus", name: "16 Sprachen", text: "Von Deutsch und Englisch bis Japanisch und Koreanisch." },
+        { symbol: "globus", name: "16 Sprachen", text: "Deutsch, Englisch, Spanisch, Französisch, Italienisch, Portugiesisch, Niederländisch, Polnisch, Türkisch, Russisch, Ukrainisch, Arabisch, Hindi, Chinesisch, Japanisch und Koreanisch." },
         { symbol: "buch", name: "Einführung", text: "Zehn Seiten erklären beim ersten Start alles, jederzeit über „? Einführung“ wieder aufrufbar." },
         { symbol: "wiederholen", name: "Reset", text: "Die Runde beginnt von vorn, die Klicks stehen wieder auf null." }
       ] }
@@ -57,15 +57,17 @@ window.PRODUKT_DATEN = {
           "Das ganze Spiel mit allen 16 Farben", "Zähler und Uhr", "Sitzungsanzeige und Gesamtzähler", "Widget und alle 16 Sprachen"
         ] },
         { name: "Premium", preis: "0,49 €", zusatz: "je 4 Wochen · oder 4,99 € im Jahr", punkte: [
-          "Klicks ohne Limit", "Beide Bestenlisten", "Durchschnitt pro Sitzung", "Gilt genauso im Widget"
+          "Klicks ohne Limit", "Beide Bestenlisten", "Durchschnitt je Runde", "Gilt genauso im Widget"
         ] }
       ],
       fuss: "Nach 500 Klicks pausiert die Runde nur — Punkt, Klicks und Spielzeit bleiben erhalten. Es gilt der Preis, den der Store beim Kauf anzeigt."
     },
     fragen: [
-      { frage: "Was passiert, wenn ich nicht tippe?", antwort: "Nach 48 Stunden füllt der Punkt den Bildschirm. Der nächste Tipp beendet die Runde, sie wandert in die Bestenliste, und eine neue beginnt." },
-      { frage: "Was ist nach 500 Klicks?", antwort: "Ohne Premium pausiert die Runde. Nichts geht verloren — mit Premium geht es ohne Limit weiter." },
-      { frage: "Brauche ich Internet oder ein Konto?", antwort: "Ein Konto gibt es nicht, Werbung auch nicht. Gespielt wird ohne Internet; Netz braucht nur der Kauf von Premium." },
+      { frage: "Was passiert, wenn ich nicht tippe?", antwort: "Nach 48 Stunden füllt der Punkt den Bildschirm. Der nächste Tipp beendet die Runde und bringt dich zum Startbildschirm; von dort startest du die nächste. In die Bestenliste kommt sie, wenn sie zu deinen besten fünf gehört." },
+      { frage: "Was ist nach 500 Klicks?", antwort: "Ab 450 Klicks warnt dich die App, bei 500 pausiert die Runde ohne Premium. Nichts geht verloren — mit Premium geht es ohne Limit weiter." },
+      { frage: "Brauche ich Internet oder ein Konto?", antwort: "Ein Konto gibt es nicht, Werbung auch nicht. Gespielt wird ohne Internet. Netz braucht nur Premium: für Preise, Kauf und die Abfrage deines Abos bei Google Play." },
+      { frage: "Wie läuft das Abo?", antwort: "Premium verlängert sich automatisch, alle vier Wochen oder jährlich, und ist jederzeit bei Google Play kündbar. Die sieben Tage nach der Einführung gehören nicht zum Abo und enden von selbst. Bietet der Store zusätzlich eine kostenlose Probezeit an, steht sie vor dem Kauf in der App; sie geht in das bezahlte Abo über, wenn du nicht vorher kündigst." },
+      { frage: "Welches Gerät brauche ich?", antwort: "Ein Android-Gerät ab Android 8.0. Gespielt wird im Hochformat." },
       { frage: "Wo bekomme ich NeonPunkt?", antwort: "NeonPunkt läuft im geschlossenen Test bei Google Play und ist noch nicht öffentlich erhältlich; eine iPhone-Fassung ist noch nicht im App Store." }
     ],
     abschluss: { titel: "Ein Punkt. 48 Stunden.", text: "Du kannst ihn nie aufhalten — nur hinauszögern.", stand: "Im Test — noch nicht öffentlich im Store." }
@@ -82,7 +84,7 @@ window.PRODUKT_DATEN = {
     erlebnis: { titel: "48 hours in twelve seconds", kurz: "Time-lapse", text: "This is how the dot really grows, only in time-lapse — and below sits a real dot to tap." },
     galerie: { text: "Three captures of version 2.30 on an Android device.", bilder: [
       { titel: "The start", text: "A round lasts 48 hours — unless you click the dot. Language is set at the top, the introduction waits at the bottom." },
-      { titel: "The playfield", text: "The dot grows at the top right; top left shows clicks and play time in weeks, days, hours, minutes and seconds, the total counter at the bottom." },
+      { titel: "The playfield", text: "The dot grows at a random spot. Clicks and play time in weeks, days, hours, minutes and seconds sit at the top centre, the current session and the total counter at the bottom." },
       { titel: "The leaderboard", text: "The leaderboard, most clicks per session and the average belong to Premium; without Premium the page shows a note." }
     ] },
     funktionen: [
@@ -97,13 +99,13 @@ window.PRODUKT_DATEN = {
         { symbol: "uhr", name: "Clicks and play time", text: "At the top run the click count and play time in weeks, days, hours, minutes and seconds." },
         { symbol: "pokal", name: "Leaderboard", text: "The five best finished rounds by clicks, each with its duration." },
         { symbol: "blitz", name: "Most clicks per session", text: "A second list with five places for the strongest sessions." },
-        { symbol: "diagramm", name: "Average", text: "Clicks per session on average, to one decimal place." },
+        { symbol: "diagramm", name: "Average", text: "Average clicks per finished round, to one decimal place." },
         { symbol: "stapel", name: "Total counter", text: "All clicks across all rounds." }
       ] },
       { gruppe: "Around the game", symbol: "telefon", liste: [
         { symbol: "monitor", name: "Widget", text: "The dot on your home screen — a tap on it counts just like in the app." },
         { symbol: "download", name: "Nothing gets lost", text: "Dot, clicks and play time are kept exactly when you close the app." },
-        { symbol: "globus", name: "16 languages", text: "From German and English to Japanese and Korean." },
+        { symbol: "globus", name: "16 languages", text: "German, English, Spanish, French, Italian, Portuguese, Dutch, Polish, Turkish, Russian, Ukrainian, Arabic, Hindi, Chinese, Japanese and Korean." },
         { symbol: "buch", name: "Guide", text: "Ten pages explain everything on first start; reopen any time via “? Guide”." },
         { symbol: "wiederholen", name: "Reset", text: "The round starts over, clicks back to zero." }
       ] }
@@ -120,15 +122,17 @@ window.PRODUKT_DATEN = {
           "The whole game with all 16 colours", "Counter and clock", "Session display and total counter", "Widget and all 16 languages"
         ] },
         { name: "Premium", preis: "€0.49", zusatz: "per 4 weeks · or €4.99 a year", punkte: [
-          "Unlimited clicks", "Both leaderboards", "Average per session", "Works the same in the widget"
+          "Unlimited clicks", "Both leaderboards", "Average per round", "Works the same in the widget"
         ] }
       ],
       fuss: "After 500 clicks the round only pauses — dot, clicks and play time are kept. The price shown by the store at purchase applies."
     },
     fragen: [
-      { frage: "What happens if I don’t tap?", antwort: "After 48 hours the dot fills the screen. The next tap ends the round, it moves to the leaderboard and a new one begins." },
-      { frage: "What happens after 500 clicks?", antwort: "Without Premium the round pauses. Nothing is lost — with Premium it carries on without a limit." },
-      { frage: "Do I need internet or an account?", antwort: "There is no account and no advertising. You play without internet; only buying Premium needs a connection." },
+      { frage: "What happens if I don’t tap?", antwort: "After 48 hours the dot fills the screen. The next tap ends the round and takes you to the start screen, where you begin the next one. The round joins the leaderboard if it is among your best five." },
+      { frage: "What happens after 500 clicks?", antwort: "From 450 clicks on the app warns you, at 500 the round pauses without Premium. Nothing is lost — with Premium it carries on without a limit." },
+      { frage: "Do I need internet or an account?", antwort: "There is no account and no advertising. You play without internet. Only Premium needs a connection: for prices, the purchase and checking your subscription with Google Play." },
+      { frage: "How does the subscription work?", antwort: "Premium renews automatically, every four weeks or yearly, and can be cancelled any time in Google Play. The seven days after the guide are not part of the subscription and end on their own. If the store also offers a free trial, the app shows it before you buy; it turns into the paid subscription unless you cancel first." },
+      { frage: "Which device do I need?", antwort: "An Android device with Android 8.0 or later. The game runs in portrait mode." },
       { frage: "Where can I get NeonPunkt?", antwort: "NeonPunkt is in closed testing on Google Play and not publicly available yet; an iPhone version is not in the App Store yet." }
     ],
     abschluss: { titel: "One dot. 48 hours.", text: "You can never stop it — only delay it.", stand: "In testing — not publicly in any store yet." }

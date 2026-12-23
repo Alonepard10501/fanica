@@ -10,7 +10,7 @@
 <meta name="color-scheme" content="dark">
 <link rel="icon" href="bilder/marke/favicon.svg" type="image/svg+xml">
 <link rel="stylesheet" href="style.css">
-<link rel="stylesheet" href="gemeinsam.css?v=20261223f">
+<link rel="stylesheet" href="gemeinsam.css?v=20261223g">
 </head>
 <body>
 
@@ -63,20 +63,59 @@
   <h2>Die Apps</h2>
   <p>
     Die Apps speichern deine Inhalte grundsätzlich auf deinem Gerät und brauchen kein
-    Konto. Einzelne Funktionen sprechen jedoch Dienste im Internet an — etwa
-    F1-Renndaten bei FaNiCa Fun, die Filmdatenbanken bei YourFilm, ntfy-Relais für den
-    Runden- bzw. Freunde-Abgleich bei FaNiCa Fun, Campus Clash und YourFilm, Turnier- und
-    Update-Abfragen bei Instinct Scoring, das Nachladen der Ziehungen und die Abo-Abfrage bei
-    ScheinBar sowie die Update-Abfrage auf Knopfdruck bei Campus Clash, YourFilm, Tankspur,
-    ScheinBar und AblesBar (bei GitHub). YourFilm schickt einen Auszug deiner Sammlung bei
-    jedem Start und nach Änderungen über ntfy.sh bzw. ntfy.envs.net, damit verbundene Freunde
-    ihn sehen; die Ausleih-Nachrichten laufen ebenso — per HTTPS, aber nicht
-    Ende-zu-Ende-verschlüsselt. Die SetUpLeiste für Windows
-    fragt für ihre Ping-Anzeige laufend den Cloudflare-Server 1.1.1.1 an und lädt für die
-    Leitungsmessung nur auf Knopfdruck Testdaten von speed.cloudflare.com; ihre Werte
-    bleiben in %APPDATA%\SetUpLeiste. Wo die Kamera Text oder Codes
-    liest — bei Campus Clash, YourFilm, Tankspur, ScheinBar und AblesBar —, ist Googles
-    ML&nbsp;Kit eingebaut. Eine mitgelieferte Komponente (Google Data Transport) sendet
+    Konto bei mir. Einzelne Funktionen sprechen jedoch Dienste im Internet an:
+  </p>
+  <ul>
+    <li>
+      <strong>FaNiCa Fun</strong> lädt F1-Renndaten und gleicht Tipprunden über die
+      Weiterleitungs-Server ntfy.sh und ntfy.envs.net ab. Für Bestätigungs- und Passwort-Codes
+      geht deine E-Mail-Adresse an meinen Mail-Dienst bei Google (Apps Script), bei Einladungen
+      auch die Adresse des Eingeladenen. Rückmeldungen kommen per Mail und über ntfy bei mir an,
+      die Diagnose auf Knopfdruck über ntfy.
+    </li>
+    <li>
+      <strong>Instinct Scoring</strong> fragt Turniere und Updates ab. Die Parcours-Suche schickt
+      die Postleitzahl an Nominatim und die Koordinaten an Overpass (Dienste für
+      OpenStreetMap-Daten).
+    </li>
+    <li>
+      <strong>Instinct Familie</strong> (noch nicht erhältlich) schickt für das Wetter die
+      Koordinaten des gewählten Orts und den Suchtext der Ortssuche an Open-Meteo, eine
+      Postleitzahl an zippopotam.us. Der Scoring-Teil nutzt dieselben Dienste wie Instinct
+      Scoring.
+    </li>
+    <li>
+      <strong>Campus Clash</strong> meldet Spielkennung, Spielername, Level, Fachstufen, Stärke,
+      Punkte sowie Geschlecht und Farbe der Spielfigur an ntfy.sh und ntfy.envs.net, auch ohne
+      Freunde. Chat und Mitgliederliste der Allianz sind zusätzlich verschlüsselt, Einladungen,
+      Direktnachrichten und der Spielerstand nicht.
+    </li>
+    <li>
+      <strong>YourFilm</strong> schickt einen Auszug deiner Sammlung mit einer zufälligen Kennung
+      bei jedem Start und nach Änderungen an ntfy.sh bzw. ntfy.envs.net, auch ohne verbundenen
+      Freund; verbundene Freunde erhalten außerdem deinen Anzeigenamen. Die Ausleih-Nachrichten
+      laufen ebenso — per HTTPS, aber nicht Ende-zu-Ende-verschlüsselt. Barcodes fragt die App bei
+      UPCitemdb ab, auch beim Öffnen eines Films, dem ein Preis fehlt, Filmtitel bei Wikidata,
+      Wikipedia und Cinemeta, mit eigenem Schlüssel auch bei TMDb.
+    </li>
+    <li>
+      <strong>ScheinBar</strong> lädt die Ziehungen nach und fragt das Abo im Store ab;
+      <strong>NeonPunkt</strong> und <strong>ZeitAnker</strong> brauchen Netz nur für das Abo im
+      Store.
+    </li>
+    <li>
+      <strong>Campus Clash, YourFilm, Tankspur, ScheinBar und AblesBar</strong> fragen auf
+      Knopfdruck bei GitHub nach Updates.
+    </li>
+    <li>
+      <strong>SetUpLeiste</strong> fragt für ihre Ping-Anzeige laufend den Cloudflare-Server
+      1.1.1.1 an und lädt für die Leitungsmessung nur auf Knopfdruck Testdaten von
+      speed.cloudflare.com; ihre Werte bleiben in %APPDATA%\SetUpLeiste.
+    </li>
+  </ul>
+  <p>
+    Wo die Kamera Text oder Codes liest — bei Campus Clash, YourFilm, Tankspur, ScheinBar
+    und AblesBar —, ist Googles ML&nbsp;Kit eingebaut. Eine mitgelieferte Komponente (Google Data Transport) sendet
     technische Nutzungsdaten an Google, ohne Zutun der App und ohne Abschaltmöglichkeit;
     Bilder und deine Eingaben gehören laut Google nicht dazu, ich erhalte davon nichts. Die
     Android-Sicherung (in deinem Google-Konto, sofern eingeschaltet, und beim Umzug auf ein
@@ -131,7 +170,9 @@
     Grow All-In-One ist eine Testfassung außerhalb der Stores und hat noch keine eigene
     Erklärung. Die Daten liegen auf dem Gerät; Fotos gehen nur hinaus, wenn du die Bildanalyse
     mit eigenem Zugangsschlüssel einschaltest (an Anthropic) oder einen eigenen Rechner im
-    Heimnetz einträgst. Außerdem fragt die App bei GitHub nach Updates.
+    Heimnetz einträgst. Mitgeschickt werden dann Angaben zum Durchgang: Sorte, Phase,
+    Messwerte, Lampe, Fläche und die letzten Befunde. Auf Knopfdruck fragt die App außerdem
+    bei GitHub nach Updates.
   </p>
 
   <h2>Live-Renndaten (api.jolpi.ca)</h2>

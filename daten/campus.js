@@ -36,16 +36,16 @@ window.PRODUKT_DATEN = {
         { symbol: "muenze", name: "Alltag", text: "Vereine, Nebenjobs, Aufträge und Jobs bringen Geld — jeder Bereich mit eigener Seite." },
         { symbol: "stapel", name: "Markt, Fahrzeuge und Serien", text: "Täglich sieben Kleidungsstücke im Angebot, ab Level 10 Fahrzeuge vom Bobby Car bis zum Privatjet; eine voll eingefügte Serie gibt dauerhaft die Hälfte ihrer Boni." },
         { symbol: "werkzeug", name: "Schmiede", text: "Gegenstände mit Diamanten eine Seltenheit höher aufwerten, bis Mythisch; zwei gleichartige Stücke lassen sich auch ohne Diamanten zu einem selteneren kombinieren." },
-        { symbol: "geschenk", name: "Kisten und Truhen", text: "Jeder Levelaufstieg bringt drei verdeckte Kisten: Geld, Diamanten oder einen 24-Stunden-Schub. Truhen gibt es für Erfolge, Siege und Aufgaben." },
-        { symbol: "spiel", name: "Sechs Minispiele", text: "Münzwurf, Rot oder Schwarz, Schere-Stein-Papier, Vier gewinnt, Paare und Tic Tac Toe — um Diamanten." },
+        { symbol: "geschenk", name: "Kisten und Truhen", text: "Jeder Levelaufstieg bringt drei verdeckte Kisten: Geld, Diamanten oder einen 24-Stunden-Schub. Truhen gibt es für Erfolge, Siege, die Allianzmauer und sieben Tage Einloggen am Stück." },
+        { symbol: "spiel", name: "Sechs Minispiele", text: "Münzwurf, Rot oder Schwarz, Schere-Stein-Papier, Vier gewinnt, Paare und Tic Tac Toe — um Diamanten, jedes alle vier Stunden, ohne Einsatz." },
         { symbol: "stern", name: "Diamanten-Shop", text: "Für erspielte Diamanten: alle Truhen und Kisten, Tonarten zum Probehören und für sieben Tage ein Tutor oder eine Aushilfe als zusätzlicher Platz." }
       ] },
       { gruppe: "Duell und Kampf", symbol: "duell", liste: [
         { symbol: "duell", name: "Rundenkampf", text: "100 Lebenspunkte je Seite; die Stärke wirkt über die Trefferchance." },
         { symbol: "person", name: "Mitschüler", text: "Mitschüler anfreunden oder herausfordern — die Gegnerwahl zeigt ihre Stärke." },
         { symbol: "gruppe", name: "Freundes-Bots", text: "Eigene Bots ausbilden, alle sechs Stunden herausfordern — ein Minispiel entscheidet — und als Helfer einsetzen." },
-        { symbol: "spiel", name: "Freundesduell", text: "Freunde zu drei Runden eines Minispiels herausfordern, bis zu fünf Herausforderungen am Tag; der Sieger bekommt eine Duell-Truhe." },
-        { symbol: "pokal", name: "Aufgaben und Erfolge", text: "Wochen- und Monatsaufgaben sowie Erfolge, belohnt mit Kisten und Truhen." },
+        { symbol: "spiel", name: "Freundesduell", text: "Freunde zu drei Runden eines Minispiels herausfordern, bis zu fünf Herausforderungen am Tag; der Sieger bekommt eine Duell-Truhe. Damit die Herausforderung ankommt, muss dein Freund die App innerhalb von zwölf Stunden öffnen." },
+        { symbol: "pokal", name: "Aufgaben und Erfolge", text: "Tages-, Wochen- und Monatsaufgaben bringen Geld, Diamanten und Levelpunkte. Sind alle Wochenaufgaben geschafft, öffnet sich die Wochenkiste; Erfolge bringen Truhen." },
         { symbol: "kalender", name: "Tagesereignisse", text: "Etwa jeden dritten Tag verändert ein Ereignis das Spiel für einen Tag." }
       ] },
       { gruppe: "Freunde und Allianz", symbol: "gruppe", liste: [
@@ -54,7 +54,7 @@ window.PRODUKT_DATEN = {
         { symbol: "schild", name: "Allianz", text: "Bis zu zehn Mitglieder mit Rang, Wappen, Rechten, gemeinsamen Ausbaupfaden und gewählten Klassen- und Schulsprechern." },
         { symbol: "pokal", name: "Woche und Turnier", text: "Drei Wochenprojekte zur Wahl, eine Tages-Herausforderung mit einer Runde alle drei Stunden und am Wochenende ein Turnier in sechs Stufen mit einem Turnierspiel jede halbe Stunde." },
         { symbol: "ebenen", name: "Allianzmauer", text: "Jedes Mitglied setzt Steine für die Sport- und Wissensstärke der Allianz; jede Mauerstufe bringt eine Mauer-Truhe." },
-        { symbol: "schloss", name: "Verschlüsselt", text: "Allianz-Nachrichten reisen verschlüsselt; wer geht, bekommt den neuen Schlüssel nicht." }
+        { symbol: "schloss", name: "Verschlüsselt", text: "Chat und Mitgliederliste der Allianz reisen verschlüsselt; wer geht, bekommt den neuen Schlüssel nicht. Einladungen und Direktnachrichten sind nicht zusätzlich verschlüsselt." }
       ] }
     ],
     schritte: [
@@ -70,11 +70,14 @@ window.PRODUKT_DATEN = {
       "Allianz: acht weitere Mitgliedsfarben, Turnierspiel jede halbe Stunde, neu gestaltete Mauer-Seite"
     ] },
     fragen: [
-      { frage: "Kostet Campus Clash etwas?", antwort: "Gespielt wird kostenlos. Ein Premium mit doppelten Plätzen, Direktnachrichten unter Freunden und weiteren App-Symbolen ist vorbereitet, aber noch nicht käuflich. Auch die Diamanten-Pakete im Shop sind noch nicht zu haben — Diamanten gibt es nur im Spiel." },
+      { frage: "Kostet Campus Clash etwas?", antwort: "Gespielt wird kostenlos. Ein Premium ist vorbereitet, aber noch nicht käuflich: sechs statt drei Plätze im Werdegang, zwei statt einem im Alltag mit bis zu sechs statt drei Durchläufen, Direktnachrichten an Freunde und zwei weitere App-Symbole. In der Testfassung lässt es sich gratis für 30 Tage einschalten. Auch die Diamanten-Pakete im Shop sind noch nicht zu haben — Diamanten gibt es nur im Spiel." },
       { frage: "Ist das Pay-to-Win?", antwort: "Nein. Premium kauft Tempo und Komfort, nie Werte, die ein Gratis-Spieler nicht auch erreichen kann." },
       { frage: "Brauche ich Internet oder ein Konto?", antwort: "Ein Konto gibt es nicht. Das ganze Einzelspiel läuft offline; Netz brauchen nur Freunde, Allianz und Direktnachrichten — ohne eigenen Server — sowie die Suche nach einer neuen Fassung in den Einstellungen." },
-      { frage: "Was geht von meinem Spielstand hinaus?", antwort: "Sobald du mit Netz spielst, meldet die App Spielkennung, Spielername, Level, Fachstufen, Stärke, Punkte sowie Geschlecht und Farbe der Spielfigur an die öffentlichen Weiterleitungs-Server ntfy.sh und ntfy.envs.net — auch ohne Freunde. Allianz-Nachrichten sind zusätzlich verschlüsselt, Direktnachrichten und dein Spielerstand nicht. Nimm deshalb keinen echten Namen als Spielernamen." },
-      { frage: "Wie sichere ich meinen Spielstand?", antwort: "In den Einstellungen lässt sich der Spielstand als Text sichern und wieder laden. Eine automatische Cloud-Sicherung gibt es nicht." },
+      { frage: "Was geht von meinem Spielstand hinaus?", antwort: "Sobald du mit Netz spielst, meldet die App Spielkennung, Spielername, Level, Fachstufen, Stärke, Punkte sowie Geschlecht und Farbe der Spielfigur an die öffentlichen Weiterleitungs-Server ntfy.sh und ntfy.envs.net — auch ohne Freunde. Chat und Mitgliederliste der Allianz sind zusätzlich verschlüsselt, Einladungen, Direktnachrichten und dein Spielerstand nicht. Nimm deshalb keinen echten Namen als Spielernamen. Die Kamera wird nur zum Scannen eines QR-Codes gebraucht, Bilder werden weder gespeichert noch gesendet; unter Android schickt der eingebaute QR-Leser von Google technische Nutzungsdaten an Google." },
+      { frage: "Wie sichere ich meinen Spielstand?", antwort: "In den Einstellungen lässt sich der Spielstand als Text sichern und wieder laden — auch auf einem anderen Handy. Bewahre den Text außerhalb der App auf: Beim Deinstallieren wird der Spielstand gelöscht, und eine automatische Cloud-Sicherung gibt es nicht." },
+      { frage: "Meldet sich die App, wenn etwas fertig ist?", antwort: "Ja, wenn du Benachrichtigungen erlaubst: etwa für fertige Fächer, Jobs, Allianzaufgaben, Truhen und neue Tagesaufgaben. Jede Art lässt sich in den Einstellungen abschalten." },
+      { frage: "Welches Gerät brauche ich?", antwort: "Ein Handy mit Android 7.0 oder neuer. Eine Fassung für iPhone ab iOS 15 ist geplant." },
+      { frage: "Gibt es das Spiel auch in anderen Sprachen?", antwort: "Nein, bisher nur auf Deutsch." },
       { frage: "Ist das ein Lernspiel?", antwort: "Nein. „Mathe Level 12“ ist ein Spielwert, keine Schulnote — es werden keine echten Aufgaben gestellt." },
       { frage: "Wann kommt die App in die Stores?", antwort: "Campus Clash ist spielbar gebaut und wird geprüft; ein Store-Eintrag steht noch aus. Bis dahin kann sich am Umfang noch einiges ändern." }
     ],
@@ -108,16 +111,16 @@ window.PRODUKT_DATEN = {
         { symbol: "muenze", name: "Daily life", text: "Clubs, side jobs, assignments and jobs earn money — each area with its own page." },
         { symbol: "stapel", name: "Market, vehicles and series", text: "Seven pieces of clothing on offer every day, vehicles from a Bobby Car to a private jet from level 10; a fully inserted series permanently gives half of its bonuses." },
         { symbol: "werkzeug", name: "Forge", text: "Upgrade items with diamonds one rarity higher, up to mythic; two pieces of the same kind can also be combined into a rarer one without diamonds." },
-        { symbol: "geschenk", name: "Crates and chests", text: "Every level-up brings three hidden crates: money, diamonds or a 24-hour boost. Chests come from achievements, wins and tasks." },
-        { symbol: "spiel", name: "Six mini games", text: "Coin toss, red or black, rock-paper-scissors, four in a row, pairs and tic-tac-toe — for diamonds." },
+        { symbol: "geschenk", name: "Crates and chests", text: "Every level-up brings three hidden crates: money, diamonds or a 24-hour boost. Chests come from achievements, wins, the alliance wall and logging in seven days in a row." },
+        { symbol: "spiel", name: "Six mini games", text: "Coin toss, red or black, rock-paper-scissors, four in a row, pairs and tic-tac-toe — for diamonds, each every four hours, with no stake." },
         { symbol: "stern", name: "Diamond shop", text: "For diamonds you have earned: all chests and crates, sound sets to listen to first, and a tutor or helper as an extra slot for seven days." }
       ] },
       { gruppe: "Duel and fight", symbol: "duell", liste: [
         { symbol: "duell", name: "Turn-based fight", text: "100 hit points per side; strength works through the chance to hit." },
         { symbol: "person", name: "Classmates", text: "Befriend or challenge classmates — the opponent picker shows their strength." },
         { symbol: "gruppe", name: "Friend bots", text: "Train your own bots, challenge them every six hours — a mini game decides — and use them as helpers." },
-        { symbol: "spiel", name: "Friend duel", text: "Challenge friends to three rounds of a mini game, up to five challenges a day; the winner gets a duel chest." },
-        { symbol: "pokal", name: "Tasks and achievements", text: "Weekly and monthly tasks plus achievements, rewarded with crates and chests." },
+        { symbol: "spiel", name: "Friend duel", text: "Challenge friends to three rounds of a mini game, up to five challenges a day; the winner gets a duel chest. For the challenge to arrive, your friend has to open the app within twelve hours." },
+        { symbol: "pokal", name: "Tasks and achievements", text: "Daily, weekly and monthly tasks bring money, diamonds and level points. Complete every weekly task and the weekly crate opens; achievements bring chests." },
         { symbol: "kalender", name: "Daily events", text: "About every third day an event changes the game for one day." }
       ] },
       { gruppe: "Friends and alliance", symbol: "gruppe", liste: [
@@ -126,7 +129,7 @@ window.PRODUKT_DATEN = {
         { symbol: "schild", name: "Alliance", text: "Up to ten members with rank, crest, permissions, shared upgrade paths and elected class and school representatives." },
         { symbol: "pokal", name: "Week and tournament", text: "Three weekly projects to choose from, a daily challenge with a round every three hours and a weekend tournament in six stages with a tournament game every half hour." },
         { symbol: "ebenen", name: "Alliance wall", text: "Every member lays bricks for the alliance’s sport and knowledge strength; each wall stage brings a wall chest." },
-        { symbol: "schloss", name: "Encrypted", text: "Alliance messages travel encrypted; whoever leaves does not get the new key." }
+        { symbol: "schloss", name: "Encrypted", text: "Alliance chat and member list travel encrypted; whoever leaves does not get the new key. Invitations and direct messages are not additionally encrypted." }
       ] }
     ],
     schritte: [
@@ -142,11 +145,13 @@ window.PRODUKT_DATEN = {
       "Alliance: eight more member colours, tournament game every half hour, redesigned wall page"
     ] },
     fragen: [
-      { frage: "Does Campus Clash cost anything?", antwort: "Playing is free. A Premium with doubled slots, direct messages between friends and extra app icons is prepared but cannot be bought yet. The diamond packs in the shop are not available yet either — diamonds only come from playing." },
+      { frage: "Does Campus Clash cost anything?", antwort: "Playing is free. A Premium is prepared but cannot be bought yet: six instead of three career slots, two instead of one in daily life with up to six instead of three runs, direct messages to friends and two more app icons. In the test build it can be switched on for 30 days free of charge. The diamond packs in the shop are not available yet either — diamonds only come from playing." },
       { frage: "Is it pay-to-win?", antwort: "No. Premium buys speed and comfort, never stats a free player could not reach as well." },
       { frage: "Do I need internet or an account?", antwort: "There is no account. The whole single-player game runs offline; only friends, alliance and direct messages need a connection — without a server of our own — plus the search for a new version in the settings." },
-      { frage: "What of my game leaves the device?", antwort: "Once you play with a connection, the app reports your game ID, player name, level, subject levels, strength, points and your character’s gender and colour to the public relay servers ntfy.sh and ntfy.envs.net — even without friends. Alliance messages are additionally encrypted, direct messages and your player status are not. So don’t use your real name as player name." },
-      { frage: "How do I back up my game?", antwort: "In the settings you can save the game as text and load it again. There is no automatic cloud backup." },
+      { frage: "What of my game leaves the device?", antwort: "Once you play with a connection, the app reports your game ID, player name, level, subject levels, strength, points and your character’s gender and colour to the public relay servers ntfy.sh and ntfy.envs.net — even without friends. Alliance chat and member list are additionally encrypted, invitations, direct messages and your player status are not. So don’t use your real name as player name. The camera is only used to scan a QR code; images are neither stored nor sent. On Android, the built-in QR reader by Google sends technical usage data to Google." },
+      { frage: "How do I back up my game?", antwort: "In the settings you can save the game as text and load it again — on another phone, too. Keep the text outside the app: uninstalling deletes your game, and there is no automatic cloud backup." },
+      { frage: "Does the app tell me when something is done?", antwort: "Yes, if you allow notifications: for finished subjects, jobs, alliance tasks, chests and new daily tasks, among others. Each kind can be switched off in the settings." },
+      { frage: "Which device do I need?", antwort: "A phone with Android 7.0 or newer. A version for iPhone with iOS 15 or later is planned." },
       { frage: "Is the game available in English?", antwort: "No, so far it is in German only." },
       { frage: "Is it a learning game?", antwort: "No. “Maths level 12” is a game value, not a school grade — no real exercises are set." },
       { frage: "When will it be in the stores?", antwort: "Campus Clash is playable and being tested; a store listing is still to come. Until then the scope may still change." }
