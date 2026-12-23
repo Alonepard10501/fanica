@@ -33,7 +33,7 @@
 </script>
 <link rel="apple-touch-icon" href="bilder/marke/icon-192.png">
 <link rel="stylesheet" href="style.css">
-<link rel="stylesheet" href="start.css?v=20261223a">
+<link rel="stylesheet" href="start.css?v=20261223b">
 <link rel="stylesheet" href="gemeinsam.css">
 <script src="uebergang.js"></script>
 </head>
@@ -43,9 +43,6 @@
 <a class="sprunglink" href="#inhalt" data-t="nav.sprung">Zum Inhalt springen</a>
 
 <div class="kulisse" aria-hidden="true"></div>
-<div class="hologramm" aria-hidden="true"></div>
-<div class="gitter" aria-hidden="true"></div>
-<div class="koerner" aria-hidden="true"></div>
 
 <div class="fortschritt" aria-hidden="true"></div>
 
@@ -79,17 +76,17 @@
 <main id="inhalt">
 
 <section class="hero abschnitt" id="oben" data-kapitel="intro">
-  <div class="hero-logos">
+  <div class="hero-grund" aria-hidden="true"></div>
+  <div class="hero-schild">
     <img class="hero-logo" src="bilder/marke/logo-fanica.webp"
          alt="FaNiCa Fun — Logo" width="420" height="225" fetchpriority="high">
+    <h1 class="studio-zeichen">
+      <canvas class="studio-wort" width="756" height="141" role="img" aria-label="STUDIO">STUDIO</canvas>
+      <span class="kennung"><span data-t="hero.augenbraue">Ein-Mann-Medienstudio</span> <span class="studio-ort" data-t="hero.ort">Nordfriesland</span></span>
+    </h1>
     <img class="hero-logo hero-logo-klein" src="bilder/marke/logo-kooperation.webp"
          alt="In Kooperation mit Bogensport Instinct" width="300" height="264">
   </div>
-
-  <h1 class="studio-zeichen">
-    <canvas class="studio-neon" width="1600" height="1000" aria-hidden="true">STUDIO</canvas>
-    <span class="kennung"><span data-t="hero.augenbraue">Ein-Mann-Medienstudio</span> <span class="studio-ort" data-t="hero.ort">Nordfriesland</span></span>
-  </h1>
 
   <div class="karussell" role="region"
        data-t="start.karussellName" data-t-attr="aria-label" aria-label="Die Produkte">
@@ -482,6 +479,6 @@
 <script src="wege.js?v=20261223a"></script>
 <script src="app.js"></script>
 <script src="start.js?v=20261223a"></script>
-<script src="studio.js?v=20261210a"></script>
+<script src="studio.js?v=20261223b"></script>
 </body>
 </html>

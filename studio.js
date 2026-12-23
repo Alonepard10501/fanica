@@ -1,70 +1,72 @@
-/// Startseite: Schriftzug STUDIO als Canvas — schwarze Buchstaben mit rotem Neonrand, rotem Schein und Schlagschatten.
+/// Startseite: Schriftzug STUDIO als Canvas in Schablonenbuchstaben wie im FaNiCa-Logo.
 (function () {
   "use strict";
 
-  const BREITE = 1600, HOEHE = 1000, GRUNDLINIE = 600, WORT = "STUDIO", WORTBREITE = 864;
-  const FAMILIE = '"Saira", "Bahnschrift", "DIN Alternate", "Segoe UI", system-ui, sans-serif';
-  const ENG = 0.025;
-  const FARBE = { rand: "#FF2A3D", schein: "#E4192B", tief: "#7A0C16", deck: "#0A080C", schatten: "rgba(0,0,0,.85)" };
+  const BREITE = 756, HOEHE = 141, RAND = 8, ABSTAND = 22, STRECKUNG = 1.25;
+
+  const BUCHSTABEN = {
+    S: { breite: 120, teile: [
+      [14,0, 120,0, 110,25, 30,25, 30,38, 64,38, 52,62, 14,62, 0,48, 0,14],
+      [72,38, 106,38, 120,52, 120,86, 106,100, 0,100, 10,75, 90,75, 90,62, 60,62]] },
+    T: { breite: 116, teile: [
+      [10,0, 116,0, 106,25, 0,25],
+      [43,33, 73,33, 73,100, 43,100]] },
+    U: { breite: 120, teile: [
+      [0,0, 30,0, 30,75, 62,75, 52,100, 14,100, 0,86],
+      [90,0, 120,0, 120,86, 106,100, 60,100, 70,75, 90,75]] },
+    D: { breite: 120, teile: [
+      [0,0, 60,0, 50,25, 30,25, 30,75, 46,75, 36,100, 0,100],
+      [68,0, 98,0, 120,22, 120,78, 98,100, 44,100, 54,75, 90,75, 90,25, 58,25]] },
+    I: { breite: 30, teile: [
+      [0,0, 30,0, 30,100, 0,100]] },
+    O: { breite: 124, teile: [
+      [16,0, 60,0, 50,25, 30,25, 30,75, 46,75, 36,100, 16,100, 0,84, 0,16],
+      [68,0, 108,0, 124,16, 124,84, 108,100, 44,100, 54,75, 94,75, 94,25, 58,25]] }
+  };
 
   function zeichnen(leinwand) {
     const ctx = leinwand.getContext("2d");
     if (!ctx) return;
     const anzeige = leinwand.getBoundingClientRect().width || BREITE;
-    const dpr = Math.min(3, window.devicePixelRatio || 1) * Math.min(2, Math.max(0.4, anzeige / BREITE));
-    leinwand.width = Math.round(BREITE * dpr);
-    leinwand.height = Math.round(HOEHE * dpr);
+    const dichte = Math.min(3, window.devicePixelRatio || 1) * Math.max(.5, anzeige / BREITE);
+    leinwand.width = Math.round(BREITE * dichte);
+    leinwand.height = Math.round(HOEHE * dichte);
+    ctx.scale(dichte, dichte);
+    ctx.translate(RAND, RAND);
 
-    ctx.font = "800 100px " + FAMILIE;
-    const roh = [...WORT].reduce((a, z) => a + ctx.measureText(z).width, 0);
-    const groesse = WORTBREITE / (roh / 100 + ENG * (WORT.length - 1));
-    const k = groesse / 104;
-    const abstand = groesse * ENG;
-
-    ctx.setTransform(dpr, 0, 0, dpr, 0, 0);
-    ctx.font = "800 " + groesse.toFixed(1) + "px " + FAMILIE;
-    ctx.textBaseline = "alphabetic";
+    const verlauf = ctx.createLinearGradient(0, HOEHE - 2 * RAND, BREITE - 2 * RAND, 0);
+    [[0, "#0A0000"], [.42, "#3B0000"], [.75, "#8E0303"], [1, "#C40808"]]
+      .forEach(([stelle, farbe]) => verlauf.addColorStop(stelle, farbe));
+    ctx.fillStyle = verlauf;
+    ctx.strokeStyle = "#FFFFFF";
+    ctx.lineWidth = 6;
     ctx.lineJoin = "round";
-    const breiten = [...WORT].map(z => ctx.measureText(z).width);
-    const gesamt = breiten.reduce((a, b) => a + b, 0) + abstand * (WORT.length - 1);
-    let x = (BREITE - gesamt) / 2;
-    const buchstaben = [...WORT].map((z, i) => {
-      const b = { z, x };
-      x += breiten[i] + abstand;
-      return b;
-    });
-    const alle = (f) => buchstaben.forEach(b => f(b.z, b.x, GRUNDLINIE));
 
-    ctx.clearRect(0, 0, BREITE, HOEHE);
-    ctx.save();
-    ctx.shadowColor = FARBE.schatten;
-    ctx.shadowBlur = 18 * k * dpr;
-    ctx.shadowOffsetY = 14 * k * dpr;
-    ctx.shadowOffsetX = 6 * k * dpr;
-    ctx.fillStyle = FARBE.deck;
-    alle((z, bx, by) => ctx.fillText(z, bx, by));
-    ctx.restore();
-
-    ctx.lineWidth = 7 * k;
-    [[FARBE.tief, 60], [FARBE.schein, 28], [FARBE.rand, 10]].forEach(([farbe, unschaerfe]) => {
-      ctx.save();
-      ctx.shadowColor = farbe;
-      ctx.shadowBlur = unschaerfe * k * dpr;
-      ctx.strokeStyle = FARBE.rand;
-      alle((z, bx, by) => ctx.strokeText(z, bx, by));
-      ctx.restore();
-    });
-    ctx.fillStyle = FARBE.deck;
-    alle((z, bx, by) => ctx.fillText(z, bx, by));
+    let links = 0;
+    for (const zeichen of "STUDIO") {
+      const { breite, teile } = BUCHSTABEN[zeichen];
+      for (const punkte of teile) {
+        ctx.beginPath();
+        for (let i = 0; i < punkte.length; i += 2) {
+          ctx.lineTo(links + punkte[i], punkte[i + 1] * STRECKUNG);
+        }
+        ctx.closePath();
+        ctx.stroke();
+        ctx.fill();
+      }
+      links += breite + ABSTAND;
+    }
   }
 
   function start() {
-    const leinwand = document.querySelector("canvas.studio-neon");
+    const leinwand = document.querySelector("canvas.studio-wort");
     if (!leinwand) return;
-    const los = () => zeichnen(leinwand);
-    window.studioNeu = los;
-    if (document.fonts && document.fonts.ready) document.fonts.ready.then(los, los);
-    else los();
+    let warten = 0;
+    zeichnen(leinwand);
+    addEventListener("resize", () => {
+      clearTimeout(warten);
+      warten = setTimeout(() => zeichnen(leinwand), 150);
+    }, { passive: true });
   }
 
   if (document.readyState === "loading") document.addEventListener("DOMContentLoaded", start);

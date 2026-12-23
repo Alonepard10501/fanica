@@ -45,26 +45,18 @@ Geprüft wird nur über einen echten lokalen Server, nie per Datei-URL.
   (`#fanica` …) wählen das Produkt aus.
 - Bis 640 px ersetzt ein Menü-Knopf (`.kopf-menue`) die Sprungmarken im Kopf der Startseite.
 - Neue Startseiten-Teile liegen in `start.css`/`start.js`, nicht in `style.css`/`app.js`.
-- Kopf der Startseite: Logos, darunter der Neon-Schriftzug „STUDIO“ als reines CSS
-  (`.studio-neon` in `start.css`, einmaliges Einschalt-Flackern, bei reduzierter Bewegung
-  aus) mit „Ein-Mann-Medienstudio · Nordfriesland“ als Unterzeile — beides zusammen ist
-  die H1. Seit 19.10.2026 mit dem Knopf-Effekt aus dem Grow-Intro (`_TitelPille`): hohle
-  dunkle Buchstaben, Schein in Neon-Grün (Falk 19.10.2026), beim Laden läuft je Buchstabe ein Licht (um .2 s
-  versetzt, S zuerst) zwei Runden um die Umrandung und bleibt dann als Verlaufsrand Rot→Cyan
-  stehen — von Falk abgenommen, nicht verändern. Gezeichnet in `studio.js` auf ein
-  `<canvas class="studio-neon">` (seit 21.10.2026 auf Falks Wunsch fast über die ganze Breite mit engen Buchstaben: 1600×1000 logisch, Grundlinie 600, Schriftgröße per `measureText` so, dass das Wort 864 von 1600 Einheiten füllt, Abstand 2,5 % der Schriftgröße — Leinwandbreite `min(100vw - 2rem, 46rem)`: auf dem Handy fast ganze Breite (356 px bei 390, Falk: „perfekt“), am Desktop höchstens 782 px (1300 px war Falk zu groß); Strahlen-Radius fest 470 und Schatten-Weichzeichnung NICHT mit der Schrift wachsen lassen, sonst flutet das Grün am Desktop den ganzen Kopf; Logos per `z-index: 2` über dem Schein; DPR-skaliert; die Fläche ragt per negativem Rand über Wort und Kennung hinaus, damit das Strahlen bis zu den Logos reicht — Radialverlauf so bemessen, dass er innerhalb der Fläche auf null ausläuft, sonst gibt es eine Kante): Schein einmal in eine
-  Nebenfläche (sechs Schatten-Lagen, auf Falks Wunsch kräftig; `shadowBlur` und `shadowOffsetX` mit
-  `dpr` multiplizieren — Canvas-Schatten folgen der Transformation nicht, sonst fehlt der Schein auf
-  dem Handy), je Bild Rand per `strokeText` mit Verlauf, Lauflicht per
-  `createConicGradient` je Buchstabe, Deckfüllung `#110D18` obenauf; Zeitplan .2 s Einblenden,
-  Lauf ab 1,1 s, Rand ab 3,2 s, Ende 4,2 s; bei reduzierter Bewegung nur das Endbild.
-  Grund für Canvas: Samsung Internet dunkelt Seiten trotz `color-scheme: dark` nach — die
-  CSS-Fassung (dunkle Deckschrift, weiße Lichtsegmente) wurde dabei weiß bzw. unsichtbar;
-  eine Bildfläche färbt der Browser nicht um. `start.css` und `studio.js` mit Versionszusatz
-  (`?v=…`) laden und bei jeder Änderung hochzählen (GitHub Pages hält Dateien zehn Minuten).
-  Verworfen: Magenta mit Spiegelung (`0ad4574`), SVG-Umweg (`7ba0e4b`), reine CSS-Schichten
-  (`3d3cc90`, `aa4027e`). Kein Knopf und kein Satz im Kopf; der Leitsatz steht als Abschluss unter dem
-  Finder (`start.leitsatz`). Karussell bei 1366×768 ab 366 px.
+- Kopf der Startseite seit 23.12.2026: eine Reihe aus FaNiCa-Logo, Schriftzug „STUDIO“ mit Unterzeile
+  „Ein-Mann-Medienstudio · Nordfriesland“ (zusammen die H1) und Partnerlogo (~62 % Breite); bis 820 px
+  stehen die Logos nebeneinander über dem Schriftzug. Der Schriftzug sind eigene Schablonenbuchstaben wie
+  im Logo (Schwarz-Rot-Verlauf, weiße Kontur), als Punktlisten in `studio.js` auf
+  `<canvas class="studio-wort">` gezeichnet, ohne Schein und ohne Bewegung. Hintergrund `.hero-grund`:
+  Rot und Schwarz, schräg geteilt wie im Logo; Hologramm, Gitter und Körner gibt es nur noch auf den
+  Unterseiten. Canvas, weil Samsung Internet Seiten trotz `color-scheme: dark` nachdunkelt und eine
+  Bildfläche nicht umfärbt. `start.css` und `studio.js` mit Versionszusatz (`?v=…`) laden und bei jeder
+  Änderung hochzählen (GitHub Pages hält Dateien zehn Minuten). Kein Knopf und kein Satz im Kopf; der
+  Leitsatz steht als Abschluss unter dem Finder (`start.leitsatz`).
+- Karussell-Radius je Breite in `start.css`: Kartenbreite ÷ (2 × tan(180° ÷ Kartenzahl)) ist das Mindestmaß,
+  darunter überdecken die Nachbarkarten die vordere.
 - Produktseiten (alle dreizehn) auf einem Gerüst: Kopfkarte (`produkt.css`, `wege.js`) und darunter
   alles aus EINER Vorlage `aufbau.js` + `aufbau.css`, befüllt aus `daten/<app>.js` (DE + EN,
   Symbole aus `symbole.js`). Reihenfolge: Auf einen Blick → Erlebnis (der app-eigene Block, steht
@@ -171,8 +163,6 @@ Geprüft wird nur über einen echten lokalen Server, nie per Datei-URL.
    11.10.2026. Neue Dunkelmodus-Aufnahmen brauchen Falks Gerät bzw. das laufende Spiel.
 4. **Zahlwörter** („Vierzehn“, „Elf Produkte“) stehen in `index.html` und `texte.js` (DE + EN) —
    beim nächsten Produkt mit dem Suchlauf aus dem Skill mitziehen.
-   **Karussell zwischen 701 und 900 px:** die Nachbarkarten überdecken die vordere, der Radius in
-   `style.css` (250 px) ist für vierzehn Karten zu klein.
 5. **Grow All-In-One ergänzen:** seit 21.10.2026 Kapitel 13 (Falk: „Mache das fertig und Pushe“), ohne
    Vergleichsspalte, Erlebnis-Block und Galerie — `vergleich.text` sagt, dass Grow nicht in der Tabelle
    steht. Bei Gelegenheit Spalte `app-12`, eine Zeile in `bildquellen.html` zum selbst gezeichneten
