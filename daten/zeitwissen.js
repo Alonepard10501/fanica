@@ -35,7 +35,7 @@ window.PRODUKT_DATEN = {
       { gruppe: "Soll und Konto", symbol: "ziel", liste: [
         { symbol: "ziel", name: "Sollzeit frei wählbar", text: "Feste Zeit je Wochentag, Wochen-, Monats- oder Jahresstunden." },
         { symbol: "sanduhr", name: "Zeitkonto", text: "Über- und Fehlstunden mit Startsaldo und Korrekturen von Hand." },
-        { symbol: "kalender", name: "Vier Zeiträume", text: "Tag, Woche, Monat und Jahr zeigen dieselben Zeiten in vier Zoomstufen." },
+        { symbol: "kalender", name: "Vier Zeiträume", text: "Tag, Woche, Monat und — mit Premium — Jahr zeigen dieselben Zeiten in vier Zoomstufen." },
         { symbol: "ordner", name: "Eigenes Projekt-Soll", text: "Jedes Projekt kann eigene Stunden und ein eigenes Zeitkonto führen, getrennt vom persönlichen." },
         { symbol: "glocke", name: "Erinnerungen", text: "Meldungen zu Tages-, Wochen- und Monatssoll und ans Einstempeln, einzeln schaltbar." }
       ] },
@@ -55,8 +55,8 @@ window.PRODUKT_DATEN = {
     ],
     fragen: [
       { frage: "Was ist kostenlos?", antwort: "Stempeln, Aufgaben, Pausen, Zeitkonto, Tages-, Wochen- und Monatsansicht sowie drei Projekte. Premium öffnet Bericht, Verdienst, Jahresübersicht, Urlaub, beliebig viele Projekte und auf Android das Widget." },
-      { frage: "Kann ich Premium schon kaufen?", antwort: "Nein. ZeitAnker steht noch in keinem Store; der Preis kommt später allein aus dem Store." },
-      { frage: "Brauche ich ein Konto oder Internet?", antwort: "Ein Konto gibt es nicht. Das Erfassen läuft ohne Verbindung; die Daten bleiben auf dem Gerät. Netz braucht nur der Abo-Kauf über den Store." },
+      { frage: "Kann ich Premium schon kaufen?", antwort: "Nein. ZeitAnker steht noch in keinem Store. Geplant sind 0,49 € je vier Wochen oder 4,99 € im Jahr, jeweils mit sieben Tagen kostenloser Probe; verbindlich ist der Preis im Store." },
+      { frage: "Brauche ich ein Konto oder Internet?", antwort: "Ein Konto gibt es nicht. Das Erfassen läuft ohne Verbindung; die Daten liegen auf dem Gerät und gehen höchstens mit der Gerätesicherung deines Systems mit. Netz nutzt nur das Abo: für den Kauf und die Abfrage beim Start." },
       { frage: "Warum zählt der laufende Tag noch nicht?", antwort: "Er steht neutral auf der Soll-Linie, bis du ausstempelst — sonst stündest du jeden Morgen im Minus." },
       { frage: "Gibt es die App auf Englisch?", antwort: "Nein, die Oberfläche ist bisher nur auf Deutsch." }
     ],
@@ -89,7 +89,7 @@ window.PRODUKT_DATEN = {
       { gruppe: "Target and account", symbol: "ziel", liste: [
         { symbol: "ziel", name: "Flexible target", text: "Fixed time per weekday, or weekly, monthly or yearly hours." },
         { symbol: "sanduhr", name: "Time account", text: "Overtime and shortfall with an opening balance and manual corrections." },
-        { symbol: "kalender", name: "Four periods", text: "Day, week, month and year show the same times at four zoom levels." },
+        { symbol: "kalender", name: "Four periods", text: "Day, week, month and — with Premium — year show the same times at four zoom levels." },
         { symbol: "ordner", name: "Own project target", text: "Each project can keep its own hours and time account, separate from your personal one." },
         { symbol: "glocke", name: "Reminders", text: "Alerts for daily, weekly and monthly target and for clocking in, each switchable." }
       ] },
@@ -109,8 +109,8 @@ window.PRODUKT_DATEN = {
     ],
     fragen: [
       { frage: "What is free?", antwort: "Clocking, tasks, breaks, time account, day, week and month views and three projects. Premium unlocks the report, earnings, year overview, holidays, unlimited projects and the widget on Android." },
-      { frage: "Can I buy Premium yet?", antwort: "No. ZeitAnker is not in any store yet; the price will come from the store alone." },
-      { frage: "Do I need an account or internet?", antwort: "There is no account. Tracking works without a connection; the data stays on the device. Only buying the subscription through the store needs a connection." },
+      { frage: "Can I buy Premium yet?", antwort: "No. ZeitAnker is not in any store yet. Planned are €0.49 per four weeks or €4.99 per year, each with a seven-day free trial; the store price is binding." },
+      { frage: "Do I need an account or internet?", antwort: "There is no account. Tracking works without a connection; the data is stored on the device and only leaves it with your system’s device backup, if that is switched on. Only the subscription uses a connection: to buy it and to check it at start." },
       { frage: "Why does today not count yet?", antwort: "It sits neutrally on the target line until you clock out — otherwise you would start every morning in the minus." },
       { frage: "Is the app available in English?", antwort: "No, the interface is in German only so far." }
     ],

@@ -11,7 +11,7 @@ window.PRODUKT_DATEN = {
     { datei: "bilder/app/familie-modul.webp", b: 540, h: 1200 }
   ],
   de: {
-    fakten: ["Neun Apps in einer", "Eine Analyse über alle", "Daten bleiben auf dem Gerät"],
+    fakten: ["Neun Apps in einer", "Eine Analyse über alle", "Deine Einträge bleiben auf dem Gerät"],
     blickSatz: "Eine Dach-App für den Bogensport: die Instinct-Apps unter einem Start, verbunden über eine gemeinsame Drehscheibe.",
     vorteile: [
       { symbol: "ebenen", titel: "Ein Start für alle", text: "Ein Tipp öffnet die echte App mit voller Funktion, der Familien-Knopf führt zurück." },
@@ -56,7 +56,7 @@ window.PRODUKT_DATEN = {
       { titel: "Analyse aufrufen", text: "Der Knopf ANALYSE sammelt die Kennzahlen ein und zeigt deine Schützen und die Empfehlungen." }
     ],
     fragen: [
-      { frage: "Gibt es die Instinct Familie schon?", antwort: "Noch nicht. Die Dach-App und ihre Apps sind gebaut und werden geprüft; im Store ist keine davon. Erhältlich ist bisher allein Instinct Scoring." },
+      { frage: "Gibt es die Instinct Familie schon?", antwort: "Noch nicht. Die Dach-App mit neun Apps ist gebaut und wird geprüft, AI-Instinct entsteht noch. Im Store ist bisher allein Instinct Scoring." },
       { frage: "Brauche ich die Familie für Instinct Scoring?", antwort: "Nein. Instinct Scoring ist eine eigenständige App und funktioniert ohne die Familie." },
       { frage: "Bewertet die Familie meine Leistung?", antwort: "Es gilt der Leitsatz „Der Schütze entscheidet. Die App dokumentiert.“ Empfehlungen gibt es nur, wo Daten und ein Zielbereich vorliegen — sonst schweigt die App." },
       { frage: "Was kostet die Familie?", antwort: "Ein Preis steht noch nicht fest; es gibt noch nichts zu kaufen." },
@@ -65,7 +65,7 @@ window.PRODUKT_DATEN = {
     abschluss: { titel: "Zehn Apps. Ein Bogensport.", text: "Jede für sich. Alle zusammen.", stand: "In Arbeit — noch in keinem Store und nichts zu kaufen." }
   },
   en: {
-    fakten: ["Nine apps in one", "One analysis across all", "Data stays on the device"],
+    fakten: ["Nine apps in one", "One analysis across all", "Your entries stay on the device"],
     blickSatz: "One umbrella app for archery: the Instinct apps under one start, connected by a shared hub.",
     vorteile: [
       { symbol: "ebenen", titel: "One start for all", text: "A tap opens the real app with every feature, the family button takes you back." },
@@ -110,12 +110,12 @@ window.PRODUKT_DATEN = {
       { titel: "Open the analysis", text: "The ANALYSIS button collects the figures and shows your archers and the recommendations." }
     ],
     fragen: [
-      { frage: "Is the Instinct family available yet?", antwort: "Not yet. The umbrella app and its apps are built and being tested; none of them is in a store. So far only Instinct Scoring is available." },
+      { frage: "Is the Instinct family available yet?", antwort: "Not yet. The umbrella app with nine apps is built and being tested, AI-Instinct is still in the making. So far only Instinct Scoring is in a store." },
       { frage: "Do I need the family for Instinct Scoring?", antwort: "No. Instinct Scoring is a standalone app and works without the family." },
       { frage: "Does the family judge my performance?", antwort: "The motto applies: “The archer decides. The app documents.” There are recommendations only where data and a target range exist — otherwise the app stays silent." },
       { frage: "What does the family cost?", antwort: "A price has not been set yet; there is nothing to buy." },
       { frage: "Is AI-Instinct included?", antwort: "AI-Instinct belongs to the family but is not part of the umbrella app yet." }
     ],
-    abschluss: { titel: "Ten apps. One archery.", text: "Each on its own. All together.", stand: "In progress — not in any store yet and nothing to buy." }
+    abschluss: { titel: "Ten apps. One sport.", text: "Each on its own. All together.", stand: "In progress — not in any store yet and nothing to buy." }
   }
 };

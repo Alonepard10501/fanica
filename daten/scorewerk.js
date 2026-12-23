@@ -12,7 +12,7 @@ window.PRODUKT_DATEN = {
     fakten: ["Windows · 64 Bit", "Privat", "Ohne Konto"],
     blickSatz: "Ein Windows-Programm, das Aktien nach festen Punkteregeln bewertet und zeigt, wie sich Punkte und Kurse mit jeder Aktualisierung entwickeln.",
     vorteile: [
-      { symbol: "liste", titel: "Punkteregeln", text: "Bewertung nach den Checklisten von Levermann, getrennt für große, mittlere und Finanzwerte." },
+      { symbol: "liste", titel: "Punkteregeln", text: "Bewertung nach den Checklisten von Levermann, getrennt für große, kleine und mittlere sowie Finanzwerte." },
       { symbol: "zahnrad", titel: "Eigene Profile", text: "Grenzen, Punkte und Stufen für Kaufen, Halten und Verkaufen selbst festlegen." },
       { symbol: "kurve", titel: "Verlauf", text: "Jede Bewertung bleibt gespeichert und lässt sich im Diagramm nachverfolgen." },
       { symbol: "schloss", titel: "Auf dem Rechner", text: "Kein Konto, alle Daten liegen in einer Datei auf dem eigenen PC." }
@@ -21,7 +21,7 @@ window.PRODUKT_DATEN = {
       { titel: "Das Dashboard", text: "Bewertete Aktien, Stufen und die letzten Änderungen auf einen Blick." },
       { titel: "Die Bewertung", text: "Jedes Kriterium mit Wert, Quelle, Punkten und der Herleitung dahinter." },
       { titel: "Der Chart", text: "Kursverlauf mit Durchschnittslinien und automatisch erkannten Unterstützungs- und Widerstandszonen." },
-      { titel: "Die Favoriten", text: "Kaufkurs, Gewinn oder Verlust seit Kauf und seit jeder Aktualisierung, dazu Punkte und Empfehlung." }
+      { titel: "Die Favoriten", text: "Kaufkurs, Gewinn oder Verlust seit Kauf und seit jeder Aktualisierung, dazu Punkte und Stufe." }
     ] },
     funktionen: [
       { gruppe: "Bewerten", symbol: "liste", liste: [
@@ -31,7 +31,7 @@ window.PRODUKT_DATEN = {
       ] },
       { gruppe: "Beobachten", symbol: "auge", liste: [
         { symbol: "globus", name: "Aus Index wählen", text: "Aktien aus DAX, Dow Jones, Nasdaq 100 und S&P 500 übernehmen." },
-        { symbol: "stern", name: "Favoriten", text: "Eigener Kaufkurs, Gewinn oder Verlust in Prozent und Empfehlung je Aktie." },
+        { symbol: "stern", name: "Favoriten", text: "Eigener Kaufkurs, Gewinn oder Verlust in Prozent und Stufe je Aktie." },
         { symbol: "diagramm", name: "Chart", text: "Kerzen oder Linie, Durchschnittslinien, eigene Linien per Klick." }
       ] },
       { gruppe: "Verlauf", symbol: "kurve", liste: [
@@ -56,7 +56,7 @@ window.PRODUKT_DATEN = {
     fakten: ["Windows · 64-bit", "Private", "No account"],
     blickSatz: "A Windows program that rates shares by fixed point rules and shows how points and prices develop with every update.",
     vorteile: [
-      { symbol: "liste", titel: "Point rules", text: "Rating by Levermann's checklists, separate for large, mid-sized and financial stocks." },
+      { symbol: "liste", titel: "Point rules", text: "Rating by Levermann's checklists, separate for large, small and mid-sized, and financial stocks." },
       { symbol: "zahnrad", titel: "Own profiles", text: "Set the thresholds, points and the levels for buy, hold and sell yourself." },
       { symbol: "kurve", titel: "History", text: "Every rating is kept and can be followed in a chart." },
       { symbol: "schloss", titel: "On the computer", text: "No account, all data sits in one file on your own PC." }
@@ -65,7 +65,7 @@ window.PRODUKT_DATEN = {
       { titel: "The dashboard", text: "Rated shares, levels and the latest changes at a glance." },
       { titel: "The rating", text: "Every criterion with value, source, points and how it was derived." },
       { titel: "The chart", text: "Price history with moving averages and automatically detected support and resistance zones." },
-      { titel: "The favourites", text: "Purchase price, gain or loss since purchase and since every update, plus points and recommendation." }
+      { titel: "The favourites", text: "Purchase price, gain or loss since purchase and since every update, plus points and level." }
     ] },
     funktionen: [
       { gruppe: "Rate", symbol: "liste", liste: [
@@ -75,7 +75,7 @@ window.PRODUKT_DATEN = {
       ] },
       { gruppe: "Watch", symbol: "auge", liste: [
         { symbol: "globus", name: "Pick from an index", text: "Add shares from the DAX, Dow Jones, Nasdaq 100 and S&P 500." },
-        { symbol: "stern", name: "Favourites", text: "Your own purchase price, gain or loss in percent and a recommendation per share." },
+        { symbol: "stern", name: "Favourites", text: "Your own purchase price, gain or loss in percent and the level per share." },
         { symbol: "diagramm", name: "Chart", text: "Candles or line, moving averages, your own lines with a click." }
       ] },
       { gruppe: "History", symbol: "kurve", liste: [

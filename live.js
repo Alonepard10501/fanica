@@ -1,37 +1,10 @@
-/* ============================================================
-   live.js — die Website hält sich SELBST aktuell.
-   ------------------------------------------------------------
-   Falk 31.07.2026: „das soll automatisch passieren so wie die
-   aktualisierung aller daten und nächsten Rennen Countdown und
-   Alle Profile."
-
-   Vorher zeigte die Seite eine Momentaufnahme aus `runde.js`, die
-   nur von Hand neu erzeugt wurde — nach ein paar Wochen stand dort
-   ein veralteter Stand. Jetzt fragt die Seite bei jedem Aufruf
-   dieselbe öffentliche Quelle wie die App selbst:
-
-     api.jolpi.ca (Ergast)  — Kalender, Ergebnisse, nächstes Rennen
-
-   Die Quelle erlaubt Browser-Zugriff (`access-control-allow-origin: *`,
-   geprüft 31.07.2026). Es wird KEIN Schlüssel gebraucht und nichts
-   über Besucher gesendet.
-
-   🔴 GRUNDSATZ: Die Seite muss auch OHNE Netz vollständig aussehen.
-   `runde.js` bleibt die verlässliche Grundlage; live.js legt nur
-   Aktuelles obendrauf. Schlägt der Abruf fehl (Quelle weg, Handy
-   offline, Zeitüberschreitung), passiert schlicht nichts — kein
-   Fehler, keine Lücke, keine leere Kachel.
-   ============================================================ */
-
+/// Produktseite FaNiCa Fun: nächstes Rennen mit Countdown, nach Saisonende das letzte Rennen mit den ersten Fünf.
 (function () {
   "use strict";
 
   const QUELLE = "https://api.jolpi.ca/ergast/f1";
   const JAHR = new Date().getFullYear();
 
-  /* Wie lange ein Abruf im Browser zwischengespeichert wird.
-     Renndaten ändern sich höchstens einmal pro Woche — 6 Stunden
-     halten die Seite frisch, ohne die Quelle unnötig zu belasten. */
   const HALTBAR = 6 * 60 * 60 * 1000;
 
   /* ---------- kleiner Zwischenspeicher (überlebt Seitenwechsel) ---------- */
@@ -48,7 +21,7 @@
     try {
       localStorage.setItem("fanica_live_" + name,
         JSON.stringify({ zeit: Date.now(), wert: wert }));
-    } catch (e) { /* privater Modus o. Ä. — dann eben ohne */ }
+    } catch (e) { }
   }
 
   /* ---------- Abruf mit Zeitlimit ---------- */
@@ -65,7 +38,7 @@
       inSpeicher(weg, daten);
       return daten;
     } catch (e) {
-      return null;             // still scheitern, siehe Grundsatz oben
+      return null;
     } finally {
       clearTimeout(uhr);
     }
@@ -94,7 +67,7 @@
       const rest = ziel - Date.now();
       if (rest <= 0) {
         zahl.textContent = texte.laeuft;
-        return;                       // Rennen läuft/ist vorbei
+        return;
       }
       const tage = Math.floor(rest / 86400000);
       const std  = Math.floor((rest % 86400000) / 3600000);
@@ -104,77 +77,79 @@
         : std + " h " + String(min).padStart(2, "0") + " min";
     }
     tick();
-    /* Einmal pro Minute reicht — sekundengenau wäre nur Unruhe. */
     setInterval(tick, 60000);
   }
 
-  /* ---------- Das nächste Rennen anzeigen ---------- */
-  async function naechstesRennen() {
-    const kachel = document.getElementById("naechstes-rennen");
-    if (!kachel) return;
+  /* ---------- Rennkachel ---------- */
+  const erstesRennen = (daten) => daten?.MRData?.RaceTable?.Races?.[0];
 
-    const daten = await hole("/" + JAHR + "/next.json");
-    const rennen = daten && daten.MRData && daten.MRData.RaceTable
-      && daten.MRData.RaceTable.Races && daten.MRData.RaceTable.Races[0];
-    if (!rennen) return;             // nichts anzeigen statt Falsches
-
-    const texte = {
-      titel:  hol("live.naechstesTitel", "Das nächste Rennen"),
-      lauf:   hol("live.lauf", "Lauf"),
-      von:    hol("live.von", "von"),
-      start:  hol("live.start", "Start"),
-      rest:   hol("live.rest", "Noch"),
-      laeuft: hol("live.laeuft", "läuft gerade"),
-      tag:    hol("live.tag", "Tag"),
-      tage:   hol("live.tage", "Tage"),
-      quelle: hol("live.quelle", "Automatisch geladen — dieselbe Quelle wie in der App.")
-    };
-
-    const start = new Date(rennen.date + "T" + (rennen.time || "12:00:00Z"));
-    const ort = rennen.Circuit.Location;
-
-    /* 🔴 `MRData.total` der next-Abfrage ist die Zahl der TREFFER (also 1),
-       NICHT die Zahl der Rennen der Saison — daraus wurde „12 von 1".
-       Die Gesamtzahl steht nur in der Saison-Abfrage. Ein zusätzlicher,
-       winziger Abruf (limit=1) holt sie; schlägt er fehl, wird die Zahl
-       einfach weggelassen statt eine falsche zu zeigen. */
-    let gesamt = "";
-    const saison = await hole("/" + JAHR + ".json?limit=1");
-    if (saison && saison.MRData && saison.MRData.total) {
-      gesamt = saison.MRData.total;
+  async function letztesRennen() {
+    for (const jahr of [JAHR, JAHR - 1]) {
+      const rennen = erstesRennen(await hole("/" + jahr + "/last/results.json?limit=5"));
+      if (rennen && rennen.Results) return rennen;
     }
+    return null;
+  }
 
-    /* Datum und Uhrzeit vorher zusammensetzen — steht das mitten in der
-       Vorlage, landen die Zeilenumbrüche des Quelltextes im Text. */
-    const spracheDE = (window.SPRACHE || "de") !== "en";
-    const ortsCode = spracheDE ? "de-DE" : "en-GB";
-    const startText =
-      start.toLocaleDateString(ortsCode, { day: "numeric", month: "long" })
-      + ", "
-      + start.toLocaleTimeString(ortsCode, { hour: "2-digit", minute: "2-digit" })
-      + (spracheDE ? " " + hol("live.uhr", "Uhr") : "");
+  function zeitText(rennen, mitUhrzeit) {
+    const deutsch = window.SPRACHE !== "en";
+    const start = new Date(rennen.date + "T" + (rennen.time || "12:00:00Z"));
+    const code = deutsch ? "de-DE" : "en-GB";
+    const tag = start.toLocaleDateString(code, { day: "numeric", month: "long" });
+    if (!mitUhrzeit) return tag;
+    return tag + ", " + start.toLocaleTimeString(code, { hour: "2-digit", minute: "2-digit" })
+      + (deutsch ? " " + hol("live.uhr", "Uhr") : "");
+  }
 
+  function kachelFuellen(kachel, rennen, titel, felder, zusatz) {
+    const ort = rennen.Circuit.Location;
     kachel.innerHTML = `
       <div class="live-rennen">
         <div class="live-kopf">
           <span class="live-punkt" aria-hidden="true"></span>
-          <span>${esc(texte.titel)}</span>
+          <span>${esc(titel)}</span>
         </div>
         <b class="live-ort">${esc(ort.locality)}</b>
         <span class="live-land">${esc(land(ort.country))}</span>
         <div class="live-zahlen">
-          <div><em>${esc(texte.lauf)}</em>
-               <b>${esc(rennen.round)}${gesamt ? " " + esc(texte.von) + " " + esc(gesamt) : ""}</b></div>
-          <div><em>${esc(texte.start)}</em>
-               <b>${esc(startText)}</b></div>
-          <div><em>${esc(texte.rest)}</em>
-               <b data-countdown>—</b></div>
+          ${felder.map(([name, wert, merkmal]) =>
+            `<div><em>${esc(name)}</em><b${merkmal || ""}>${esc(wert)}</b></div>`).join("")}
         </div>
-        <p class="live-quelle">${esc(texte.quelle)}</p>
+        ${zusatz ? `<p class="live-fuenf">${esc(zusatz)}</p>` : ""}
+        <p class="live-quelle">${esc(hol("live.quelle", "Automatisch geladen — dieselbe Quelle wie in der App."))}</p>
       </div>`;
-
-    countdownStarten(kachel, start.getTime(), texte);
     kachel.classList.add("live-da");
+  }
+
+  async function rennenZeigen() {
+    const kachel = document.getElementById("naechstes-rennen");
+    if (!kachel) return;
+
+    const naechstes = erstesRennen(await hole("/current/next.json"));
+    if (naechstes) {
+      const saison = await hole("/" + naechstes.season + ".json?limit=1");
+      const gesamt = saison?.MRData?.total;
+      kachelFuellen(kachel, naechstes, hol("live.naechstesTitel", "Das nächste Rennen"), [
+        [hol("live.lauf", "Lauf"), naechstes.round + (gesamt ? " " + hol("live.von", "von") + " " + gesamt : "")],
+        [hol("live.start", "Start"), zeitText(naechstes, true)],
+        [hol("live.rest", "Noch"), "—", " data-countdown"]
+      ]);
+      countdownStarten(kachel, Date.parse(naechstes.date + "T" + (naechstes.time || "12:00:00Z")), {
+        laeuft: hol("live.laeuft", "läuft gerade"),
+        tag: hol("live.tag", "Tag"),
+        tage: hol("live.tage", "Tage")
+      });
+      return;
+    }
+
+    const letztes = await letztesRennen();
+    if (!letztes) return;
+    const fahrer = letztes.Results.map(r => r.Driver.givenName + " " + r.Driver.familyName);
+    kachelFuellen(kachel, letztes, hol("live.pauseTitel", "Winterpause — das letzte Rennen der Saison") + " " + letztes.season, [
+      [hol("live.lauf", "Lauf"), letztes.round],
+      [hol("live.datum", "Datum"), zeitText(letztes, false)],
+      [hol("live.sieger", "Sieger"), fahrer[0]]
+    ], hol("live.ersteFuenf", "Die ersten Fünf") + ": " + fahrer.map((f, i) => (i + 1) + ". " + f).join(" · "));
   }
 
   /* ---------- Hilfen ---------- */
@@ -183,8 +158,6 @@
       .replace(/&/g, "&amp;").replace(/</g, "&lt;")
       .replace(/>/g, "&gt;").replace(/"/g, "&quot;");
   }
-  /* Text aus texte.js holen, mit Rückfall — live.js darf nie an einem
-     fehlenden Schlüssel scheitern. */
   function hol(weg, ersatz) {
     try {
       const teile = weg.split(".");
@@ -199,7 +172,7 @@
 
   /* ---------- Start ---------- */
   function los() {
-    naechstesRennen();
+    rennenZeigen();
   }
   if (document.readyState === "loading") {
     document.addEventListener("DOMContentLoaded", los);

@@ -11,7 +11,7 @@ window.PRODUKT_DATEN = {
     { datei: "bilder/app/scheinbar-statistik.webp", b: 540, h: 1200 }
   ],
   de: {
-    fakten: ["Android", "BINGO! · Lotto · Eurojackpot", "Daten nur auf dem Gerät"],
+    fakten: ["Android", "BINGO! · Lotto · Eurojackpot", "Daten auf dem Gerät"],
     blickSatz: "Ein Begleiter für BINGO!, Lotto 6aus49 und Eurojackpot: Schein fotografieren, Zahlen prüfen — und sehen, ob und in welcher Gewinnklasse etwas dabei ist.",
     vorteile: [
       { symbol: "scan", titel: "Foto statt Abtippen", text: "Die Texterkennung auf dem Gerät liest Tippzahlen, Superzahl, Losnummer und Teilnahme vom Schein." },
@@ -75,8 +75,8 @@ window.PRODUKT_DATEN = {
     fragen: [
       { frage: "Ist ScheinBar ein Glücksspiel?", antwort: "Nein. Die App nimmt keine Tipps an, verkauft und vermittelt keine Scheine, lost nichts aus und zahlt nichts aus. Sie verwaltet Scheine, die schon gespielt sind." },
       { frage: "Sagt die Statistik Zahlen voraus?", antwort: "Nein. Sie beschreibt, was gezogen wurde, und verspricht keine besseren Gewinnchancen." },
-      { frage: "Kostet ScheinBar etwas?", antwort: "Scannen, Gewinnprüfung, BINGO! live, Sicherung, zehn aktive Scheine und die letzten zehn Ziehungen je Spiel sind frei. Premium öffnet die Statistik, das Zwölf-Monats-Archiv, unbegrenzt viele Scheine und den Excel-Import und lässt sich einmalig sieben Tage kostenlos testen; kaufen lässt es sich erst, wenn die Abos im Store freigeschaltet sind." },
-      { frage: "Brauche ich Internet?", antwort: "Nur zum Holen der Ziehungen, für einen Abo-Kauf und die Update-Prüfung. Erfassen, Prüfen und Auswerten laufen ohne Verbindung. Googles ML Kit, das die Texterkennung mitbringt, kann technische Nutzungsdaten an Google senden — Foto, Zahlen und Scheine gehören nicht dazu." },
+      { frage: "Kostet ScheinBar etwas?", antwort: "Scannen, Gewinnprüfung, BINGO! live, Sicherung, zehn aktive Scheine und die letzten zehn Ziehungen je Spiel sind frei. Premium öffnet die Statistik, das Zwölf-Monats-Archiv, unbegrenzt viele Scheine und den Excel-Import und lässt sich einmalig sieben Tage kostenlos testen; kaufen lässt es sich erst, wenn die Abos im Store freigeschaltet sind. Geplant sind 0,49 € je vier Wochen oder 4,99 € im Jahr." },
+      { frage: "Brauche ich Internet?", antwort: "Nur zum Holen der Ziehungen, für einen Abo-Kauf und die Update-Prüfung. Erfassen, Prüfen und Auswerten laufen ohne Verbindung. Googles ML Kit, das die Texterkennung mitbringt, kann technische Nutzungsdaten an Google senden — Foto, Zahlen und Scheine gehören nicht dazu. Ist die Android-Sicherung ins Google-Konto eingeschaltet, nimmt Android die App-Daten darin auf." },
       { frage: "Wann kommt die App in die Stores?", antwort: "ScheinBar läuft als Testfassung außerhalb der Stores und kommt über einen Update-Knopf in der App. Ein Store-Eintrag steht noch aus." }
     ],
     abschluss: { titel: "Dein Schein, nachgerechnet.", text: "Fotografieren genügt — den Rest prüft die App.", stand: "Im Test — Testfassung außerhalb der Stores, noch nichts zu kaufen." }
@@ -146,8 +146,8 @@ window.PRODUKT_DATEN = {
     fragen: [
       { frage: "Is ScheinBar gambling?", antwort: "No. The app takes no bets, neither sells nor brokers tickets, draws nothing and pays nothing out. It manages tickets that have already been played." },
       { frage: "Do the statistics predict numbers?", antwort: "No. They describe what was drawn and promise no better chances of winning." },
-      { frage: "Does ScheinBar cost anything?", antwort: "Scanning, checking wins, BINGO! live, backups, ten active tickets and the last ten draws per game are free. Premium unlocks the statistics, the twelve-month archive, unlimited tickets and the Excel import, and can be tried once for seven days free of charge; it can only be bought once the subscriptions are live in the store." },
-      { frage: "Do I need internet?", antwort: "Only to fetch draws, for a subscription purchase and the update check. Capturing, checking and analysing work offline. Google’s ML Kit, which provides the text recognition, may send technical usage data to Google — photos, numbers and tickets are not part of it." },
+      { frage: "Does ScheinBar cost anything?", antwort: "Scanning, checking wins, BINGO! live, backups, ten active tickets and the last ten draws per game are free. Premium unlocks the statistics, the twelve-month archive, unlimited tickets and the Excel import, and can be tried once for seven days free of charge; it can only be bought once the subscriptions are live in the store. Planned are €0.49 per four weeks or €4.99 per year." },
+      { frage: "Do I need internet?", antwort: "Only to fetch draws, for a subscription purchase and the update check. Capturing, checking and analysing work offline. Google’s ML Kit, which provides the text recognition, may send technical usage data to Google — photos, numbers and tickets are not part of it. If Android backup to your Google account is switched on, Android includes the app data in it." },
       { frage: "When will it be in the stores?", antwort: "ScheinBar runs as a test build outside the stores and is updated through a button inside the app. A store listing is still to come." }
     ],
     abschluss: { titel: "Your ticket, checked.", text: "A photo is enough — the app checks the rest.", stand: "In testing — test build outside the stores, nothing to buy yet." }

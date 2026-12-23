@@ -13,7 +13,7 @@ window.PRODUKT_DATEN = {
     blickSatz: "Ein Echtzeit-Strategiespiel: Du führst ein Volk von der Stammeszeit bis ins Zukunftszeitalter.",
     vorteile: [
       { symbol: "sanduhr", titel: "Acht Epochen", text: "Start- und Endepoche wählst du vor jeder Partie." },
-      { symbol: "schild", titel: "Römer und Mongolen", text: "Beide in allen Epochen spielbar; sechs weitere Völker sind noch gesperrt." },
+      { symbol: "schild", titel: "Römer und Mongolen", text: "Beide in allen Epochen spielbar; sechs weitere Völker blieben gesperrt." },
       { symbol: "gruppe", titel: "Bis zu vier Spieler", text: "Im Heimnetz oder übers Internet, ohne Anmeldung." },
       { symbol: "ziel", titel: "Computergegner", text: "Vier Stufen, voreingestellt ist Normal." }
     ],
@@ -51,7 +51,7 @@ window.PRODUKT_DATEN = {
     ],
     fragen: [
       { frage: "Kann ich PROJECT EMPIRE spielen?", antwort: "Nein. Das Projekt ist gescheitert und eingestellt; es gibt keinen Download und es kommt keiner mehr." },
-      { frage: "Welche Völker kann ich spielen?", antwort: "Römer und Mongolen, in allen acht Epochen. Sechs weitere stehen schon in der Auswahl, sind aber gesperrt." },
+      { frage: "Welche Völker waren spielbar?", antwort: "Römer und Mongolen, in allen acht Epochen. Sechs weitere standen in der Auswahl, blieben aber gesperrt." },
       { frage: "Brauche ich ein Konto oder Internet?", antwort: "Kein Konto, und allein oder im Heimnetz auch kein Internet. Übers Internet tauschen Gastgeber und Mitspieler ihre Adressen verschlüsselt über ntfy.sh und ntfy.envs.net aus, und das Spiel fragt öffentliche STUN-Server nach der eigenen Adresse." }
     ],
     abschluss: { titel: "Eine Welt. Acht Epochen.", text: "Deine Strategie.", stand: "Gescheitert — eingestellt, kein Download." }
@@ -61,7 +61,7 @@ window.PRODUKT_DATEN = {
     blickSatz: "A real-time strategy game: you lead a nation from the Tribal Age to the Future Age.",
     vorteile: [
       { symbol: "sanduhr", titel: "Eight eras", text: "You pick the starting and final era before each match." },
-      { symbol: "schild", titel: "Romans and Mongols", text: "Both playable in every era; six more nations are still locked." },
+      { symbol: "schild", titel: "Romans and Mongols", text: "Both playable in every era; six more nations remained locked." },
       { symbol: "gruppe", titel: "Up to four players", text: "On your home network or over the internet, with no sign-up." },
       { symbol: "ziel", titel: "Computer opponents", text: "Four levels, Normal by default." }
     ],
@@ -99,7 +99,7 @@ window.PRODUKT_DATEN = {
     ],
     fragen: [
       { frage: "Can I play PROJECT EMPIRE?", antwort: "No. The project failed and has been discontinued; there is no download and none is coming." },
-      { frage: "Which nations can I play?", antwort: "Romans and Mongols, in all eight eras. Six more are already in the selection but locked." },
+      { frage: "Which nations were playable?", antwort: "Romans and Mongols, in all eight eras. Six more were in the selection but remained locked." },
       { frage: "Do I need an account or internet?", antwort: "No account, and no internet for playing alone or on your home network. Over the internet, host and players exchange their addresses encrypted via ntfy.sh and ntfy.envs.net, and the game asks public STUN servers for its own address." }
     ],
     abschluss: { titel: "One world. Eight eras.", text: "Your strategy.", stand: "Failed — discontinued, no download." }

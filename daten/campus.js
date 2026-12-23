@@ -9,7 +9,7 @@ window.PRODUKT_DATEN = {
     { datei: "bilder/app/campus-schmiede.webp", b: 540, h: 1200 }
   ],
   de: {
-    fakten: ["Für Android und iOS gebaut", "Ohne Konto", "Einzelspiel offline"],
+    fakten: ["Android · iOS geplant", "Ohne Konto", "Einzelspiel offline"],
     blickSatz: "Ein endloses Aufstiegsspiel: vom Schüler über Studium oder Ausbildung bis zum eigenen Unternehmen — in echter Zeit.",
     vorteile: [
       { symbol: "uhr", titel: "Echte Zeit", text: "Lernen, Jobs und Vorräte laufen mit der Uhr weiter, auch wenn die App geschlossen ist." },
@@ -30,7 +30,7 @@ window.PRODUKT_DATEN = {
         { symbol: "hut", name: "Studium oder Ausbildung", text: "Ab Level 20 geht es weiter, danach folgen Hauptjob und eigenes Unternehmen." },
         { symbol: "ebenen", name: "Plätze je Bereich", text: "Der Werdegang hat drei Plätze, die gleichzeitig laufen, der Alltag einen mit bis zu drei Durchläufen hintereinander." },
         { symbol: "ziel", name: "Spezialisierung", text: "Wer sich festlegt, öffnet Elite-Vereine, Elite-Nebenjobs oder Elite-Jobs." },
-        { symbol: "stern", name: "Neues Schuljahr", text: "Ab Level 80 beginnt ein neues Schuljahr, danach öffnet die Sternwarte." }
+        { symbol: "stern", name: "Neues Schuljahr", text: "Ab Level 80 kannst du ein neues Schuljahr beginnen: zurück auf Level 20, dafür dauerhaft mehr Lohn und kürzeres Training. Danach öffnet die Sternwarte." }
       ] },
       { gruppe: "Alltag und Markt", symbol: "muenze", liste: [
         { symbol: "muenze", name: "Alltag", text: "Vereine, Nebenjobs, Aufträge und Jobs bringen Geld — jeder Bereich mit eigener Seite." },
@@ -73,19 +73,21 @@ window.PRODUKT_DATEN = {
       { frage: "Kostet Campus Clash etwas?", antwort: "Gespielt wird kostenlos. Ein Premium mit doppelten Plätzen, Direktnachrichten unter Freunden und weiteren App-Symbolen ist vorbereitet, aber noch nicht käuflich. Auch die Diamanten-Pakete im Shop sind noch nicht zu haben — Diamanten gibt es nur im Spiel." },
       { frage: "Ist das Pay-to-Win?", antwort: "Nein. Premium kauft Tempo und Komfort, nie Werte, die ein Gratis-Spieler nicht auch erreichen kann." },
       { frage: "Brauche ich Internet oder ein Konto?", antwort: "Ein Konto gibt es nicht. Das ganze Einzelspiel läuft offline; Netz brauchen nur Freunde, Allianz und Direktnachrichten — ohne eigenen Server — sowie die Suche nach einer neuen Fassung in den Einstellungen." },
+      { frage: "Was geht von meinem Spielstand hinaus?", antwort: "Sobald du mit Netz spielst, meldet die App Spielkennung, Spielername, Level, Fachstufen, Stärke, Punkte sowie Geschlecht und Farbe der Spielfigur an die öffentlichen Weiterleitungs-Server ntfy.sh und ntfy.envs.net — auch ohne Freunde. Allianz-Nachrichten sind zusätzlich verschlüsselt, Direktnachrichten und dein Spielerstand nicht. Nimm deshalb keinen echten Namen als Spielernamen." },
+      { frage: "Wie sichere ich meinen Spielstand?", antwort: "In den Einstellungen lässt sich der Spielstand als Text sichern und wieder laden. Eine automatische Cloud-Sicherung gibt es nicht." },
       { frage: "Ist das ein Lernspiel?", antwort: "Nein. „Mathe Level 12“ ist ein Spielwert, keine Schulnote — es werden keine echten Aufgaben gestellt." },
       { frage: "Wann kommt die App in die Stores?", antwort: "Campus Clash ist spielbar gebaut und wird geprüft; ein Store-Eintrag steht noch aus. Bis dahin kann sich am Umfang noch einiges ändern." }
     ],
     abschluss: { titel: "Deine Schulzeit läuft weiter.", text: "Auch wenn du das Handy weglegst.", stand: "In Arbeit — noch in keinem Store und nichts zu kaufen." }
   },
   en: {
-    fakten: ["Built for Android and iOS", "No account", "Single player offline"],
+    fakten: ["Android · iOS planned", "No account", "Single player offline"],
     blickSatz: "An endless progression game: from pupil to university or apprenticeship to your own company — in real time.",
     vorteile: [
       { symbol: "uhr", titel: "Real time", text: "Studying, jobs and supplies keep running on the clock, even when the app is closed." },
       { symbol: "hoch", titel: "No ceiling", text: "Levels, tiers and points are endless — every stage takes longer than the one before." },
       { symbol: "gruppe", titel: "Stronger together", text: "Friends by code, duels through mini games, alliances of up to ten members, a weekly project, a wall and a weekend tournament." },
-      { symbol: "schild", titel: "Fair and private", text: "No account, no own server, no pay-to-win: Premium buys comfort, never stats." }
+      { symbol: "schild", titel: "Fair and private", text: "No account, no server of our own, no pay-to-win: Premium buys comfort, never stats." }
     ],
     galerie: { text: "Four screenshots from version 4.13.0 in dark mode, taken from a fresh save with sample values. School and market have been rearranged since.", bilder: [
       { titel: "The start", text: "Level, diamonds, health, energy and money on top; below them tasks and the subjects that are running." },
@@ -100,7 +102,7 @@ window.PRODUKT_DATEN = {
         { symbol: "hut", name: "University or apprenticeship", text: "From level 20 it continues, followed by a main job and your own company." },
         { symbol: "ebenen", name: "Slots per area", text: "Your career has three slots that run at the same time, daily life one with up to three runs in a row." },
         { symbol: "ziel", name: "Specialisation", text: "Commit to one path to unlock elite clubs, elite side jobs or elite jobs." },
-        { symbol: "stern", name: "New school year", text: "From level 80 a new school year begins, then the observatory opens." }
+        { symbol: "stern", name: "New school year", text: "From level 80 you can start a new school year: back to level 20, in return for permanently higher pay and shorter training. Then the observatory opens." }
       ] },
       { gruppe: "Daily life and market", symbol: "muenze", liste: [
         { symbol: "muenze", name: "Daily life", text: "Clubs, side jobs, assignments and jobs earn money — each area with its own page." },
@@ -119,8 +121,8 @@ window.PRODUKT_DATEN = {
         { symbol: "kalender", name: "Daily events", text: "About every third day an event changes the game for one day." }
       ] },
       { gruppe: "Friends and alliance", symbol: "gruppe", liste: [
-        { symbol: "teilen", name: "Friend code", text: "Friends connect by code or QR code — no account and no own server." },
-        { symbol: "hoch", name: "Mentor bonus", text: "Five levels apart, mentor and mentee both train ten per cent faster." },
+        { symbol: "teilen", name: "Friend code", text: "Friends connect by code or QR code — no account and no server of our own." },
+        { symbol: "hoch", name: "Mentor bonus", text: "Five levels apart, mentor and mentee both need ten per cent less training time." },
         { symbol: "schild", name: "Alliance", text: "Up to ten members with rank, crest, permissions, shared upgrade paths and elected class and school representatives." },
         { symbol: "pokal", name: "Week and tournament", text: "Three weekly projects to choose from, a daily challenge with a round every three hours and a weekend tournament in six stages with a tournament game every half hour." },
         { symbol: "ebenen", name: "Alliance wall", text: "Every member lays bricks for the alliance’s sport and knowledge strength; each wall stage brings a wall chest." },
@@ -142,7 +144,10 @@ window.PRODUKT_DATEN = {
     fragen: [
       { frage: "Does Campus Clash cost anything?", antwort: "Playing is free. A Premium with doubled slots, direct messages between friends and extra app icons is prepared but cannot be bought yet. The diamond packs in the shop are not available yet either — diamonds only come from playing." },
       { frage: "Is it pay-to-win?", antwort: "No. Premium buys speed and comfort, never stats a free player could not reach as well." },
-      { frage: "Do I need internet or an account?", antwort: "There is no account. The whole single-player game runs offline; only friends, alliance and direct messages need a connection — without an own server — plus the search for a new version in the settings." },
+      { frage: "Do I need internet or an account?", antwort: "There is no account. The whole single-player game runs offline; only friends, alliance and direct messages need a connection — without a server of our own — plus the search for a new version in the settings." },
+      { frage: "What of my game leaves the device?", antwort: "Once you play with a connection, the app reports your game ID, player name, level, subject levels, strength, points and your character’s gender and colour to the public relay servers ntfy.sh and ntfy.envs.net — even without friends. Alliance messages are additionally encrypted, direct messages and your player status are not. So don’t use your real name as player name." },
+      { frage: "How do I back up my game?", antwort: "In the settings you can save the game as text and load it again. There is no automatic cloud backup." },
+      { frage: "Is the game available in English?", antwort: "No, so far it is in German only." },
       { frage: "Is it a learning game?", antwort: "No. “Maths level 12” is a game value, not a school grade — no real exercises are set." },
       { frage: "When will it be in the stores?", antwort: "Campus Clash is playable and being tested; a store listing is still to come. Until then the scope may still change." }
     ],

@@ -16,8 +16,9 @@ main.produktseite {
   border-radius: 24px;
   border: 1px solid color-mix(in srgb, var(--akzent) 32%, transparent);
   background:
-    radial-gradient(110% 90% at 0% 0%, color-mix(in srgb, var(--akzent) 18%, transparent), transparent 62%),
-    linear-gradient(180deg, #0D0D13, #09090D);
+    linear-gradient(to bottom right,
+      color-mix(in oklab, var(--akzent) 10%, rgba(9, 8, 12, .88)) calc(50% - .6px),
+      rgba(9, 8, 12, .9) calc(50% + .6px));
   box-shadow: 0 30px 70px -40px color-mix(in srgb, var(--akzent) 70%, transparent);
 }
 .produktkopf .app-symbol { width: clamp(96px, 11vw, 136px); margin: 0; align-self: start; }

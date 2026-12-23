@@ -4,13 +4,13 @@ window.PRODUKT_DATEN = {
   symbol: "bilder/marke/app-grow.webp",
   bilder: [],
   de: {
-    fakten: ["Android", "Ohne Konto", "Nur für Erwachsene"],
+    fakten: ["Android", "Profil nur auf dem Gerät", "Nur für Erwachsene"],
     blickSatz: "Ein Anbau-Tagebuch und eine Lernhilfe für Erwachsene, im Rahmen der geltenden Gesetze.",
     vorteile: [
       { symbol: "buch", titel: "Tagebuch", text: "Pflanzen, Durchgänge, Werte und Fotos an einem Ort." },
       { symbol: "kalender", titel: "Planen", text: "Wochenplan und Zielbereiche für jede Phase." },
       { symbol: "hut", titel: "Lernen", text: "Grundlagen in einem eigenen Lernteil." },
-      { symbol: "schloss", titel: "Auf dem Gerät", text: "Kein Konto, die Daten bleiben auf dem Handy." }
+      { symbol: "schloss", titel: "Auf dem Gerät", text: "Kein Online-Konto: Profil und Daten bleiben auf dem Handy." }
     ],
     funktionen: [
       { gruppe: "Tagebuch", symbol: "buch", liste: [
@@ -21,7 +21,7 @@ window.PRODUKT_DATEN = {
       { gruppe: "Planen", symbol: "kalender", liste: [
         { symbol: "kalender", name: "Wochenplan", text: "Was in welcher Woche ansteht." },
         { symbol: "ziel", name: "Zielbereiche", text: "Richtwerte je Phase zum Abgleichen." },
-        { symbol: "rechner", name: "Rechner", text: "Hilfen zum Nachrechnen, etwa Erde je Topf." }
+        { symbol: "rechner", name: "Rechner", text: "Hilfen zum Nachrechnen, etwa für Luftfeuchte, Licht und Abluft." }
       ] },
       { gruppe: "Lernen", symbol: "hut", liste: [
         { symbol: "hut", name: "Lernteil", text: "Grundlagen zu Licht, Klima, Erde und Ablauf." },
@@ -37,18 +37,18 @@ window.PRODUKT_DATEN = {
     fragen: [
       { frage: "Für wen ist die App?", antwort: "Nur für Erwachsene, im Rahmen der geltenden Gesetze. Sie dokumentiert und erklärt, sie wirbt für nichts." },
       { frage: "Wo bekomme ich sie?", antwort: "Grow All-In-One ist im Test und in keinem Store; auf dieser Seite gibt es keinen Download." },
-      { frage: "Brauche ich ein Konto oder Internet?", antwort: "Kein Konto, die Daten liegen auf dem Gerät. Netz braucht nur die freiwillige Bildanalyse (mit eigenem Schlüssel bei Anthropic oder auf einem eigenen Rechner) und die Update-Prüfung bei GitHub." }
+      { frage: "Brauche ich ein Konto oder Internet?", antwort: "Kein Online-Konto. Für das Tagebuch legst du ein Profil mit E-Mail und Passwort an, das nur auf dem Gerät liegt. Netz braucht nur die freiwillige Bildanalyse (mit eigenem Schlüssel bei Anthropic oder auf einem eigenen Rechner) und die Update-Prüfung bei GitHub." }
     ],
     abschluss: { titel: "Festhalten. Planen. Lernen.", text: "Nur für Erwachsene, im Rahmen der geltenden Gesetze.", stand: "Im Test — kein Store, kein Download, nichts zu kaufen." }
   },
   en: {
-    fakten: ["Android", "No account", "Adults only"],
+    fakten: ["Android", "Profile on the device only", "Adults only"],
     blickSatz: "A growing diary and learning aid for adults, within the applicable laws.",
     vorteile: [
       { symbol: "buch", titel: "Diary", text: "Plants, runs, values and photos in one place." },
       { symbol: "kalender", titel: "Planning", text: "A weekly plan and target ranges for every phase." },
       { symbol: "hut", titel: "Learning", text: "The basics in a learning section of its own." },
-      { symbol: "schloss", titel: "On the device", text: "No account, your data stays on the phone." }
+      { symbol: "schloss", titel: "On the device", text: "No online account: profile and data stay on the phone." }
     ],
     funktionen: [
       { gruppe: "Diary", symbol: "buch", liste: [
@@ -59,7 +59,7 @@ window.PRODUKT_DATEN = {
       { gruppe: "Planning", symbol: "kalender", liste: [
         { symbol: "kalender", name: "Weekly plan", text: "What is due in which week." },
         { symbol: "ziel", name: "Target ranges", text: "Reference values per phase to compare against." },
-        { symbol: "rechner", name: "Calculators", text: "Helpers for the maths, such as soil per pot." }
+        { symbol: "rechner", name: "Calculators", text: "Helpers for the maths, such as humidity, light and exhaust." }
       ] },
       { gruppe: "Learning", symbol: "hut", liste: [
         { symbol: "hut", name: "Learning section", text: "Basics on light, climate, soil and the process." },
@@ -75,7 +75,7 @@ window.PRODUKT_DATEN = {
     fragen: [
       { frage: "Who is the app for?", antwort: "Adults only, within the applicable laws. It records and explains; it promotes nothing." },
       { frage: "Where can I get it?", antwort: "Grow All-In-One is in testing and in no store; there is no download on this site." },
-      { frage: "Do I need an account or internet?", antwort: "No account, the data stays on the device. A connection is only needed for the optional image analysis (with your own key at Anthropic or on your own computer) and the update check at GitHub." }
+      { frage: "Do I need an account or internet?", antwort: "No online account. For the diary you create a profile with e-mail and password that exists only on the device. A connection is only needed for the optional image analysis (with your own key at Anthropic or on your own computer) and the update check at GitHub." }
     ],
     abschluss: { titel: "Record. Plan. Learn.", text: "Adults only, within the applicable laws.", stand: "In testing — no store, no download, nothing to buy." }
   }

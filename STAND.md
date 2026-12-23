@@ -26,8 +26,8 @@ Geprüft wird nur über einen echten lokalen Server, nie per Datei-URL.
 | Git | `origin/main` = ScoreWerk als Kapitel 14 (privat) und Schriftzug STUDIO schlicht in Rot/Schwarz mit Schein und Schatten, ohne Lauflicht, ScoreWerk-Symbol als Kurschart, PROJECT EMPIRE als gescheitert gestempelt (10.12.2026), live nachgemessen 10.12.2026 — Push nur auf Falks Wort |
 | Produkte | vierzehn Kapitel: FaNiCa Fun 01 · Instinct Scoring 02 · NeonPunkt 03 · SetUpLeiste 04 · Campus Clash 05 · YourFilm 06 · ZeitAnker 07 · Instinct Familie 08 · Tankspur 09 · ScheinBar 10 · AblesBar 11 · PROJECT EMPIRE 12 (PC-Spiel, seit 21.10.2026) · Grow All-In-One 13 (seit 21.10.2026) · ScoreWerk 14 (privates Windows-Programm, seit 10.12.2026) |
 | Store-Wege (`BEZUG` in `inhalte.js`) | FaNiCa Play + Apple `live` · Instinct Apple `live`, Play `test` · NeonPunkt Play `test`, Apple `spaeter` (ruht nach Ablehnung) · SetUpLeiste GitHub-Release 1.0.0 |
-| Store-Gegenprobe 21.10.2026 | FaNiCa Play 1.209.0 (18.10.2026), Apple 1.210.0 (20.10.2026) · Instinct Apple 1.0.1, Play 404 · NeonPunkt Play 404, Apple-Lookup `resultCount 0` · SetUpLeiste-Download 206 auf Teilabruf, einziges Release `setupleiste-v1.0.0` |
-| „Neu in der App“ (`daten/<app>.js`) | FaNiCa 1.210.0 (App Store; Play hat 1.209.0 — nach dem Play-Update den Zusatz „(App Store)“ und den funktionenSatz in daten/fanica.js anpassen) · Campus Clash 4.18.0 · ScheinBar 1.0.19 · YourFilm 2.8.0 · AblesBar 1.4.0 · Instinct 1.0.1 — `aufbau.js` zeigt höchstens fünf Punkte, DE und EN |
+| Store-Gegenprobe 23.12.2026 | FaNiCa Play und Apple 1.210.0 · Instinct Apple 1.0.1, Play 404 · NeonPunkt Play 404, Apple-Lookup `resultCount 0` · Campus Clash, YourFilm, ZeitAnker, Tankspur, ScheinBar, AblesBar in keinem Store · SetUpLeiste-Download erreichbar (2,5 MB), einziges Release `setupleiste-v1.0.0` |
+| „Neu in der App“ (`daten/<app>.js`) | FaNiCa 1.210.0 · Campus Clash 4.18.0 · ScheinBar 1.0.19 · YourFilm 2.8.0 · AblesBar 1.4.0 · Instinct 1.0.1 — `aufbau.js` zeigt höchstens fünf Punkte, DE und EN |
 | Stand je Produkt | erhältlich: FaNiCa Fun, Instinct Scoring, SetUpLeiste · im Test (nicht in den Stores): NeonPunkt (Play-Test), YourFilm, ZeitAnker, Tankspur, ScheinBar, AblesBar, Grow All-In-One · in Arbeit: Campus Clash, Instinct Familie · gescheitert (Stufe `gescheitert`, roter Stempel über Karte, Karussellkarte und Produktkopf): PROJECT EMPIRE · privat (Stufe `privat`, eigener Filter „Privat“): ScoreWerk — steht als `data-stand` an jeder Finder-Zeile in `index.html` |
 
 ## So arbeitet die Seite heute (nicht brechen)
@@ -50,9 +50,9 @@ Geprüft wird nur über einen echten lokalen Server, nie per Datei-URL.
   stehen die Logos nebeneinander über dem Schriftzug. Der Schriftzug sind eigene Schablonenbuchstaben wie
   im Logo (Schwarz-Rot-Verlauf, weiße Kontur), als Punktlisten in `studio.js` auf
   `<canvas class="studio-wort">` gezeichnet, ohne Schein und ohne Bewegung. Hintergrund `.hero-grund`:
-  Rot und Schwarz, schräg geteilt wie im Logo; Hologramm, Gitter und Körner gibt es nur noch auf den
-  Unterseiten. Canvas, weil Samsung Internet Seiten trotz `color-scheme: dark` nachdunkelt und eine
-  Bildfläche nicht umfärbt. `start.css` und `studio.js` mit Versionszusatz (`?v=…`) laden und bei jeder
+  Rot und Schwarz, schräg geteilt wie im Logo; die Unterseiten tragen
+  denselben Hintergrund in ihrer Produktfarbe (`.seiten-grund` in `gemeinsam.css`). Canvas, weil Samsung Internet Seiten trotz `color-scheme: dark` nachdunkelt und eine
+  Bildfläche nicht umfärbt. Stil-, Text- und Datendateien mit Versionszusatz (`?v=…`) laden und bei jeder
   Änderung hochzählen (GitHub Pages hält Dateien zehn Minuten). Kein Knopf und kein Satz im Kopf; der
   Leitsatz steht als Abschluss unter dem Finder (`start.leitsatz`).
 - Karussell-Radius je Breite in `start.css`: Kartenbreite ÷ (2 × tan(180° ÷ Kartenzahl)) ist das Mindestmaß,
@@ -102,12 +102,11 @@ Geprüft wird nur über einen echten lokalen Server, nie per Datei-URL.
 **Zahlen und Aussagen**
 - Tipprunden-Zahlen kommen aus `runde.js`, erzeugt von `_werkzeuge_runde_bauen.py` mit
   `ANONYM = False` (echte Profilnamen — Falks Entscheidung). `live.js` legt nächstes Rennen und
-  Countdown aus Jolpica obendrauf; ohne Netz bleibt die Kachel unsichtbar. Der Satz über dem Block
+  Countdown aus Jolpica obendrauf, nach Saisonende das letzte Rennen mit den ersten Fünf; ohne Netz
+  bleibt die Kachel unsichtbar. Der Satz über dem Block
   nennt sich „Momentaufnahme“ und setzt Rennen, Ort und Monat aus `runde.js` ein (`stand`, `zuletzt`).
 - Instinct Scoring sichert nur Runden, Schützen und Parcours (`backup_actions.dart`) — die Seite
   verspricht keine vollständige Sicherung, bis die App mehr mitnimmt.
-- Der DSB-Abschnitt auf `instinct-scoring.html` darf nur stehen, solange
-  `assets/regeln/dsb-2026.json` der Instinct-App `"geprueft": true` trägt (heute: true).
 - Alle Zahlen und Preise aus dem App-Code, nie geschätzt. Jede Preis-, Versions- oder
   Kennzahländerung einer App ist auch eine Website-Aufgabe.
   → `FaNiCa Brain\00_Regeln_System\Gebietsregeln_Web.md` Abschnitt 1
@@ -137,7 +136,7 @@ Geprüft wird nur über einen echten lokalen Server, nie per Datei-URL.
 - PROJECT EMPIRE (`project-empire.html`, `daten/empire.js`, Erlebnis `epochenlauf.js`/`.css`, Farbe
   Gold `#FFDE26`/`#E6C80B`, Knopf `b-heat`): kurz und knapp, KEIN anderes Spiel und keine Spielmarke
   nennen (Falk 21.10.2026, rechtlich) → `FaNiCa Brain\06_Projekte\Web\Entwickler_Website\DECISIONS.md`.
-  Stand „In Arbeit“, kein Download, kein Preis. Bilder nur echte Spielaufnahmen ohne private Daten
+  Eingestellt: Stempel „Gescheitert“, kein Download, kein Preis, nirgends „in Arbeit“. Bilder nur echte Spielaufnahmen ohne private Daten
   (die Internet-Lobby-Aufnahme zeigt Falks IP-Adresse und bleibt draußen). Fakten aus den
   Spieldaten (`Content\Empire\Data`, `Core\data`), nie aus der Planung.
 
@@ -165,8 +164,7 @@ Geprüft wird nur über einen echten lokalen Server, nie per Datei-URL.
    beim nächsten Produkt mit dem Suchlauf aus dem Skill mitziehen.
 5. **Grow All-In-One ergänzen:** seit 21.10.2026 Kapitel 13 (Falk: „Mache das fertig und Pushe“), ohne
    Vergleichsspalte, Erlebnis-Block und Galerie — `vergleich.text` sagt, dass Grow nicht in der Tabelle
-   steht. Bei Gelegenheit Spalte `app-12`, eine Zeile in `bildquellen.html` zum selbst gezeichneten
-   Symbol und eine Abnahme nachholen. AI-Instinct bleibt draußen, bis Falk es sagt.
+   steht. Bei Gelegenheit Spalte `app-12` nachholen. AI-Instinct bleibt draußen, bis Falk es sagt.
 6. **Tipprunden-Quelle veraltet:** `daten.json` der FaNiCa-Webversion endet nach Rennen 9
    (Silverstone, Juli 2026), ebenso `rundendaten.json` der App. Neue Zahlen erst, wenn eine
    aktuelle Quelle vorliegt; dann `_werkzeuge_runde_bauen.py` laufen lassen.

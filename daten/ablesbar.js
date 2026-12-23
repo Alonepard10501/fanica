@@ -47,7 +47,7 @@ window.PRODUKT_DATEN = {
         { symbol: "liste", name: "Kostensätze je Periode", text: "Grundsteuer, Versicherung, Müll, Zählermieten, Preise je Einheit und die Jahresabschläge." },
         { symbol: "haus", name: "Gebäude oder Wohnung", text: "Je Posten wählbar — Gebäudekosten zählen mit dem eigenen Flächenanteil." },
         { symbol: "plus", name: "Eigene Posten", text: "Zusätzliche Kosten mit Namen und Jahresbetrag frei je Periode anlegen." },
-        { symbol: "flamme", name: "Heizkosten nach Fläche und Verbrauch", text: "Mit Zustandszahl und Brennwert gerechnet; die App warnt, wenn der Verbrauchsanteil von 50–70 % abweicht." },
+        { symbol: "flamme", name: "Heizkosten nach Fläche und Verbrauch", text: "Mit Zustandszahl und Brennwert gerechnet; die App warnt, wenn der Verbrauchsanteil von 50–70 % abweicht; im selbst bewohnten Zweifamilienhaus bleibt es beim Hinweis." },
         { symbol: "euro", name: "Die Rechnung", text: "Betriebs- und Heizkosten getrennt, die Abschläge dagegen, dazu jede Monatszeile einzeln." },
         { symbol: "duell", name: "Perioden-Vergleich", text: "Die gewählte Periode neben der vorigen: Kosten, Differenz und Verbrauch je Bereich." }
       ] },
@@ -55,7 +55,7 @@ window.PRODUKT_DATEN = {
         { symbol: "kurve", name: "Drei Diagramme", text: "Monatsverbrauch je Jahr, Jahressummen und Kostenverlauf." },
         { symbol: "diagramm", name: "Bereichsseiten", text: "Gas, Wasser und Strom einzeln, mit Monatsverbrauch und Jahresvergleich." },
         { symbol: "download", name: "CSV-Einfuhr und -Ausfuhr", text: "Ablesungen, Kostensätze und Stammdaten einlesen; jede übersprungene Zeile wird mit Grund gemeldet." },
-        { symbol: "export", name: "Sicherung", text: "Alle Daten als Datei sichern und wieder einspielen." },
+        { symbol: "export", name: "Sicherung", text: "Alle Daten des gewählten Objekts als Datei sichern und wieder einspielen; bei mehreren Objekten je Objekt eine Sicherung." },
         { symbol: "palette", name: "Farben und Sprache", text: "Bereichsfarben aus gedeckten Tönen, hell oder dunkel, Deutsch oder Englisch." }
       ] }
     ],
@@ -117,7 +117,7 @@ window.PRODUKT_DATEN = {
         { symbol: "liste", name: "Cost rates per period", text: "Property tax, insurance, refuse, meter rentals, unit prices and the annual instalments." },
         { symbol: "haus", name: "Building or flat", text: "Chosen per item — building costs count with your own share of the floor area." },
         { symbol: "plus", name: "Your own items", text: "Add extra costs with a name and annual amount freely per period." },
-        { symbol: "flamme", name: "Heating by area and use", text: "Calculated with the gas correction factor and calorific value; the app warns if the usage share leaves 50–70 %." },
+        { symbol: "flamme", name: "Heating by area and use", text: "Calculated with the gas correction factor and calorific value; the app warns if the usage share leaves 50–70 %; in a two-family house you live in, it only shows a note." },
         { symbol: "euro", name: "The settlement", text: "Running and heating costs apart, the instalments against them, plus every monthly line on its own." },
         { symbol: "duell", name: "Period comparison", text: "The chosen period next to the previous one: costs, difference and consumption per area." }
       ] },
@@ -125,7 +125,7 @@ window.PRODUKT_DATEN = {
         { symbol: "kurve", name: "Three charts", text: "Monthly consumption per year, annual totals and cost history." },
         { symbol: "diagramm", name: "Area pages", text: "Gas, water and electricity on their own, with monthly consumption and year comparison." },
         { symbol: "download", name: "CSV import and export", text: "Read in readings, cost rates and base data; every skipped line is reported with its reason." },
-        { symbol: "export", name: "Backup", text: "Save all data as a file and restore it." },
+        { symbol: "export", name: "Backup", text: "Save all data of the selected property as a file and restore it; with several properties, one backup each." },
         { symbol: "palette", name: "Colours and language", text: "Area colours from muted tones, light or dark, German or English." }
       ] }
     ],

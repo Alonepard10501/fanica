@@ -10,7 +10,7 @@ window.PRODUKT_DATEN = {
     { datei: "bilder/app/yourfilm-statistik.webp", b: 540, h: 1200 }
   ],
   de: {
-    fakten: ["Android · iOS", "Ohne Konto", "Bis 40 Exemplare kostenlos"],
+    fakten: ["Android · iOS vorbereitet", "Ohne Konto", "Bis 40 Exemplare kostenlos"],
     blickSatz: "Eine Datenbank für die eigene DVD-, Blu-ray- und 4K-Sammlung: Barcode scannen, und die App ordnet Film, Ausgabe und dein Exemplar zu.",
     vorteile: [
       { symbol: "barcode", titel: "Scannen statt tippen", text: "Der Barcode auf der Hülle führt über einen Warenkatalog und Wikidata zum Film — jeder Vorschlag will bestätigt werden." },
@@ -70,7 +70,7 @@ window.PRODUKT_DATEN = {
       "UVP und damaliger Ladenpreis kommen automatisch über den Barcode"
     ] },
     fragen: [
-      { frage: "Kostet YourFilm etwas?", antwort: "Bis 40 Exemplare ist YourFilm kostenlos. Für mehr ist das Abo „YourFilm Voll“ vorbereitet, aber in noch keinem Store angelegt — zu kaufen gibt es nichts." },
+      { frage: "Kostet YourFilm etwas?", antwort: "Bis 40 Exemplare ist YourFilm kostenlos. Für mehr ist das Abo „YourFilm Voll“ geplant: 0,99 € je vier Wochen (bei Apple je Monat) oder 9,99 € im Jahr. Es ist noch in keinem Store angelegt, zu kaufen gibt es also nichts." },
       { frage: "Zählt ein Film oder eine Disc?", antwort: "Gezählt werden Exemplare, also deine Stücke. Läuft ein Abo später ab, bleiben die 40 zuerst erfassten sichtbar; Ausfuhr und Sicherung gehen immer." },
       { frage: "Brauche ich ein Konto oder einen Schlüssel?", antwort: "Nein. Die Filmdaten kommen ohne Anmeldung aus Wikidata und Wikipedia. Ein TMDb-Schlüssel ist freiwillig und wird nur auf dem Gerät gespeichert." },
       { frage: "Was, wenn der Barcode nicht gefunden wird?", antwort: "Nicht jeder Code steht im Warenkatalog. Dann führt die App durch Fotos von Vorder- und Rückseite, oder du trägst den Film von Hand ein." },
@@ -80,13 +80,13 @@ window.PRODUKT_DATEN = {
     abschluss: { titel: "Deine Sammlung, sauber geordnet.", text: "Vom Barcode bis zum Regalfach.", stand: "Im Test — noch in keinem Store und nichts zu kaufen." }
   },
   en: {
-    fakten: ["Android · iOS", "No account", "Free up to 40 copies"],
+    fakten: ["Android · iOS in preparation", "No account", "Free up to 40 copies"],
     blickSatz: "A database for your own DVD, Blu-ray and 4K collection: scan the barcode and the app sorts out film, edition and your copy.",
     vorteile: [
       { symbol: "barcode", titel: "Scan, don’t type", text: "The barcode on the case leads through a product catalogue and Wikidata to the film — every suggestion needs your confirmation." },
       { symbol: "ebenen", titel: "Three layers", text: "Film, release and copy stay separate: Blu-ray, 4K and steelbook of the same film are one entry." },
       { symbol: "euro", titel: "Four separate prices", text: "RRP and original shop price belong to the release, purchase price and current value to your copy — none is derived from another." },
-      { symbol: "schloss", titel: "No account", text: "No account, no own server: the collection lives in a database on your phone. An excerpt without prices, location or notes is kept on public relay servers for friends." }
+      { symbol: "schloss", titel: "No account", text: "No account, no server of our own: the collection lives in a database on your phone. An excerpt without prices, location or notes is kept on public relay servers for friends." }
     ],
     erlebnis: { titel: "From barcode to shelf", kurz: "Scan", text: "The app checks the check digit, then assigns film, release and copy — shown here with made-up examples." },
     galerie: { text: "Five captures of version 2.8.0 in dark mode, with the German interface. The films shown are examples; the covers show the app’s placeholder.", bilder: [
@@ -140,7 +140,7 @@ window.PRODUKT_DATEN = {
       "RRP and original shop price are filled in by barcode"
     ] },
     fragen: [
-      { frage: "Does YourFilm cost anything?", antwort: "YourFilm is free for up to 40 copies. A “YourFilm Full” subscription for more is prepared but not set up in any store yet — there is nothing to buy." },
+      { frage: "Does YourFilm cost anything?", antwort: "YourFilm is free for up to 40 copies. A “YourFilm Full” subscription for more is planned: €0.99 per four weeks (per month with Apple) or €9.99 per year. It is not set up in any store yet, so there is nothing to buy." },
       { frage: "Does it count films or discs?", antwort: "It counts copies, i.e. your items. If a subscription ends later, the first 40 copies stay visible; export and backup always work." },
       { frage: "Do I need an account or a key?", antwort: "No. Film data comes from Wikidata and Wikipedia without sign-up. A TMDb key is optional and stored only on the device." },
       { frage: "What if the barcode is not found?", antwort: "Not every code is in the product catalogue. The app then guides you through photos of front and back, or you enter the film by hand." },

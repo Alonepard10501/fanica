@@ -17,14 +17,14 @@ window.PRODUKT_DATEN = {
       { symbol: "gruppe", titel: "Private Runden", text: "Bis zu zehn Spieler je Runde, hinein kommt nur, wer einen Code vom Organisator hat." },
       { symbol: "sync", titel: "Ergebnis kommt selbst", text: "Die App holt Ergebnis und Startaufstellung aus öffentlichen Datenquellen und rechnet die Punkte aus." }
     ],
-    erlebnis: { titel: "Das nächste Rennen und eine echte Runde", kurz: "Live", text: "Der Countdown zum nächsten Lauf und die Zahlen der Tipprunde, für die FaNiCa Fun gebaut wurde." },
+    erlebnis: { titel: "Rennkalender und eine echte Runde", kurz: "Live", text: "Der Countdown zum nächsten Lauf, in der Winterpause das letzte Rennen, und die Zahlen der Tipprunde, für die FaNiCa Fun gebaut wurde." },
     galerie: { text: "Vier Aufnahmen aus Fassung 1.200.0 im Dunkelmodus, mit einem Prüfkonto ohne echte Mitspieler.", bilder: [
       { titel: "Start und Tabelle", text: "Countdown zum Tippschluss, die Führung der Runde, deine Platzierung und darunter die Rangliste mit Trefferquote und Punkten." },
       { titel: "Dein Top-5-Tipp", text: "Fünf Fahrer in der Reihenfolge wählen; darüber die Haken, mit denen die Quali-Top-5 oder die Startaufstellung automatisch eingetragen wird." },
       { titel: "Die letzten Rennen", text: "Ergebnis und Qualifying des gewählten Rennens nebeneinander, darunter die Tipps der Runde und das Wochenende als PDF." },
       { titel: "Fahrerwahl in Teamfarben", text: "Die Liste zeigt jeden Fahrer in der Farbe seines Teams; ein bereits gewählter Fahrer fällt aus der Auswahl." }
     ] },
-    funktionenSatz: "Stand 1.210 im App Store. Google Play erhält Erfolge in fünf Stufen, Triumphe, Gruppen-Erfolge, den Haken je Wochenende und die 13 Sprachen mit dem nächsten Update.",
+    funktionenSatz: "Stand 1.210 — im App Store und bei Google Play.",
     funktionen: [
       { gruppe: "Tippen", symbol: "ziel", liste: [
         { symbol: "liste", name: "Top-5-Tipp", text: "Fünf Fahrer in der Reihenfolge wählen, in der sie ins Ziel kommen." },
@@ -72,7 +72,7 @@ window.PRODUKT_DATEN = {
       { titel: "Runde gründen oder beitreten", text: "Eine eigene Runde gründen oder mit dem Beitritts-Code des Organisators dazukommen." },
       { titel: "Tippen und abwarten", text: "Bis acht Stunden vor dem Start tippen — Ergebnis, Punkte und Tabelle kommen von selbst." }
     ],
-    neu: { version: "1.210.0 (App Store)", datum: "20.10.2026", punkte: [
+    neu: { version: "1.210.0", datum: "20.10.2026 · App Store und Google Play", punkte: [
       "13 Sprachen: Neu installiert startet die App in der Sprache des Geräts, umstellbar im Profil unter „Sprache“",
       "Die Haken bei Qualifying und Startaufstellung bleiben leer, bis du selbst einen setzt, und gelten nur für das laufende Rennwochenende",
       "Erfolge in fünf Stufen von Grau bis Orange, mit Sammler-Rang und neuen Gesamt- und Fahrer-Erfolgen",
@@ -94,10 +94,10 @@ window.PRODUKT_DATEN = {
       fuss: "Ein bezahltes Jahr bleibt erhalten: Seine Historie siehst du weiter, auch wenn Premium endet. Das Abo verlängert sich automatisch und ist im Store-Konto kündbar."
     },
     fragen: [
-      { frage: "Was kostet FaNiCa Fun?", antwort: "Tippen, Punkte, Tabelle und Chat sind dauerhaft kostenlos. Premium für den Rückblick kostet 1,99 € je 4 Wochen oder 14,99 € im Jahr." },
-      { frage: "Wird um Geld gespielt?", antwort: "Nein. Getippt wird ohne Geldeinsatz und ohne Gewinne, nur um Punkte und Trophäen. Gedacht ist die App ab 18 Jahren; die Store-Freigabe hängt vom Land ab, im App Store 17+. Hilfe bei Glücksspielsucht gibt es unter check-dein-spiel.de." },
+      { frage: "Was kostet FaNiCa Fun?", antwort: "Tippen, Punkte, Tabelle und Chat sind dauerhaft kostenlos. Premium für den Rückblick kostet 1,99 € je 4 Wochen oder 14,99 € im Jahr. Wer mag, gibt ein freiwilliges Trinkgeld (1,99, 4,99 oder 9,99 €); es schaltet nichts frei." },
+      { frage: "Wird um Geld gespielt?", antwort: "Nein. Getippt wird ohne Geldeinsatz und ohne Gewinne, nur um Punkte und Trophäen. Gedacht ist die App ab 18 Jahren; die Store-Freigabe hängt vom Land ab, in Deutschland 16+ im App Store und USK ab 16 bei Google Play. Hilfe bei Glücksspielsucht gibt es unter check-dein-spiel.de." },
       { frage: "Was passiert, wenn ich einen Tipp vergesse?", antwort: "Ohne Tipp und ohne Haken gibt es für das Rennen null Punkte, Strafpunkte gibt es nicht. Zwischen Tippschluss und Rennstart kann der Organisator deinen Tipp noch nachtragen; Erinnerungen und der Haken für Quali oder Startaufstellung helfen, nichts zu verpassen." },
-      { frage: "Gibt es einen Server?", antwort: "Einen eigenen Server gibt es nicht. Die Geräte einer Runde gleichen sich über die Weiterleitungsdienste ntfy.sh und ntfy.envs.net ab — öffne die App am Rennwochenende einmal, damit alles ankommt." },
+      { frage: "Gibt es einen Server?", antwort: "Einen eigenen Server gibt es nicht. Die Geräte einer Runde gleichen sich über die Weiterleitungsdienste ntfy.sh und ntfy.envs.net ab — öffne die App am Rennwochenende einmal, damit alles ankommt. Für Bestätigungs-, Passwort- und Einladungscodes geht die E-Mail-Adresse an meinen Mail-Dienst bei Google (Apps Script)." },
       { frage: "Gehört die App zur Formel 1?", antwort: "Nein. FaNiCa Fun ist eine unabhängige Fan-App ohne Verbindung zur Formula One Group; die Rennergebnisse stammen aus öffentlichen Datenquellen." }
     ],
     abschluss: { titel: "Tippe die ersten Fünf.", text: "Die anderen siehst du erst danach." }
@@ -111,14 +111,14 @@ window.PRODUKT_DATEN = {
       { symbol: "gruppe", titel: "Private rounds", text: "Up to ten players per round; only those with a code from the organizer get in." },
       { symbol: "sync", titel: "Results arrive by themselves", text: "The app fetches the result and starting grid from public data sources and works out the points." }
     ],
-    erlebnis: { titel: "The next race and a real round", kurz: "Live", text: "The countdown to the next race and the numbers of the prediction round FaNiCa Fun was built for." },
+    erlebnis: { titel: "Race calendar and a real round", kurz: "Live", text: "The countdown to the next race, during the winter break the last race, and the numbers of the prediction round FaNiCa Fun was built for." },
     galerie: { text: "Four captures of version 1.200.0 in dark mode, from a test account without real fellow players.", bilder: [
       { titel: "Home and table", text: "Countdown to the deadline, the round’s leader, your position and below it the table with hit rate and points." },
       { titel: "Your top-five pick", text: "Choose five drivers in order; above them the ticks that fill in the qualifying top five or the starting grid automatically." },
       { titel: "The latest races", text: "Result and qualifying of the chosen race side by side, below them the round’s picks and the weekend as a PDF." },
       { titel: "Driver list in team colours", text: "The list shows every driver in his team’s colour; a driver who is already picked drops out of the choice." }
     ] },
-    funktionenSatz: "As of 1.210 on the App Store. Google Play gets achievements in five tiers, triumphs, group achievements, the per-weekend tick and the 13 languages with the next update.",
+    funktionenSatz: "As of 1.210 — on the App Store and Google Play.",
     funktionen: [
       { gruppe: "Predicting", symbol: "ziel", liste: [
         { symbol: "liste", name: "Top-five pick", text: "Choose five drivers in the order you expect them to finish." },
@@ -166,7 +166,7 @@ window.PRODUKT_DATEN = {
       { titel: "Start or join a round", text: "Start your own round or join with the organizer’s join code." },
       { titel: "Predict and wait", text: "Pick until eight hours before the start — result, points and table follow by themselves." }
     ],
-    neu: { version: "1.210.0 (App Store)", datum: "20 Oct 2026", punkte: [
+    neu: { version: "1.210.0", datum: "20 Oct 2026 · App Store and Google Play", punkte: [
       "13 languages: a fresh install starts in your device’s language, switch in Profile under “Language”",
       "The ticks for qualifying and starting grid stay empty until you set one yourself and only apply to the current race weekend",
       "Achievements in five tiers from grey to orange, with a collector rank and new overall and driver achievements",
@@ -188,10 +188,10 @@ window.PRODUKT_DATEN = {
       fuss: "A paid year stays yours: you keep seeing its history even after Premium ends. The subscription renews automatically and can be cancelled in your store account."
     },
     fragen: [
-      { frage: "What does FaNiCa Fun cost?", antwort: "Predicting, points, table and chat are free for good. Premium for the look back costs €1.99 per 4 weeks or €14.99 a year." },
-      { frage: "Is money involved?", antwort: "No. You predict without any stake and without prizes, only for points and trophies. The app is meant for ages 18 and up; the store rating depends on the country, 17+ on the App Store. Help with gambling addiction is available at check-dein-spiel.de." },
+      { frage: "What does FaNiCa Fun cost?", antwort: "Predicting, points, table and chat are free for good. Premium for the look back costs €1.99 per 4 weeks or €14.99 a year. If you like, you can leave an optional tip (€1.99, €4.99 or €9.99); it unlocks nothing." },
+      { frage: "Is money involved?", antwort: "No. You predict without any stake and without prizes, only for points and trophies. The app is meant for ages 18 and up; the store rating depends on the country; in Germany it is 16+ on the App Store and USK 16 on Google Play. Help with gambling addiction is available at check-dein-spiel.de." },
       { frage: "What if I forget a pick?", antwort: "Without a pick and without a tick the race scores zero; there are no penalty points. Between the deadline and the race start the organizer can still enter your pick; reminders and the tick for qualifying or starting grid help you not to miss one." },
-      { frage: "Is there a server?", antwort: "There is no server of my own. The devices of a round sync through the relay services ntfy.sh and ntfy.envs.net — open the app once on race weekend so everything arrives." },
+      { frage: "Is there a server?", antwort: "There is no server of my own. The devices of a round sync through the relay services ntfy.sh and ntfy.envs.net — open the app once on race weekend so everything arrives. For confirmation, password and invitation codes the e-mail address goes to my mail service at Google (Apps Script)." },
       { frage: "Is the app part of Formula 1?", antwort: "No. FaNiCa Fun is an independent fan app with no connection to the Formula One Group; race results come from public data sources." }
     ],
     abschluss: { titel: "Predict the top five.", text: "You only see the others afterwards." }
