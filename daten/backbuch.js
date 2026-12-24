@@ -28,7 +28,7 @@ window.PRODUKT_DATEN = {
       { titel: "Schwarzwälder Kirschtorte", text: "Das erste Rezept im Tortenkapitel." },
       { titel: "Schwedische Zimtschnecken", text: "Aus dem Kapitel Hefeteig, Brötchen & Brote." },
       { titel: "Butter-Croissants", text: "Zwei Tage Arbeit, Schritt für Schritt erklärt." },
-      { titel: "Die Grundteige", text: "Rührteig, Biskuit, Mürbeteig, Hefeteig und Brandteig." },
+      { titel: "Die Grundteige", text: "Mürbeteig, Hefeteig und Brandteig, mit Platz für eigene Notizen." },
       { titel: "Die Rückseite", text: "Kann ich nicht? Doch." }
     ] },
     funktionen: [
@@ -91,7 +91,7 @@ window.PRODUKT_DATEN = {
       { titel: "Black Forest cake", text: "The first recipe in the layer cake chapter." },
       { titel: "Swedish cinnamon buns", text: "From the chapter on yeast dough, rolls and breads." },
       { titel: "Butter croissants", text: "Two days of work, explained step by step." },
-      { titel: "The basic doughs", text: "Cake batter, sponge, shortcrust, yeast dough and choux." },
+      { titel: "The basic doughs", text: "Shortcrust, yeast dough and choux, with room for your own notes." },
       { titel: "The back cover", text: "“Can’t do it? You can.”" }
     ] },
     funktionen: [
