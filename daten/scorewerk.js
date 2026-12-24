@@ -4,108 +4,145 @@ window.PRODUKT_DATEN = {
   symbol: "bilder/marke/app-scorewerk.webp",
   bilder: [
     { datei: "bilder/app/scorewerk-uebersicht.webp", b: 1200, h: 712 },
-    { datei: "bilder/app/scorewerk-bewertung.webp", b: 1200, h: 712 },
     { datei: "bilder/app/scorewerk-chart.webp", b: 1200, h: 712 },
-    { datei: "bilder/app/scorewerk-favoriten.webp", b: 1200, h: 712 }
+    { datei: "bilder/app/scorewerk-signale.webp", b: 1200, h: 712 },
+    { datei: "bilder/app/scorewerk-bewertung.webp", b: 1200, h: 712 },
+    { datei: "bilder/app/scorewerk-flaggen.webp", b: 1200, h: 712 },
+    { datei: "bilder/app/scorewerk-favoriten.webp", b: 1200, h: 712 },
+    { datei: "bilder/app/scorewerk-app.webp", b: 1200, h: 712 }
   ],
   de: {
-    fakten: ["Windows · 64 Bit", "Privat", "Ohne Konto"],
-    blickSatz: "Ein Windows-Programm, das Aktien nach festen Punkteregeln bewertet und zeigt, wie sich Punkte und Kurse mit jeder Aktualisierung entwickeln.",
+    fakten: ["Windows · 64 Bit", "Android", "Ohne Konto"],
+    blickSatz: "Ein Programm für den PC und eine App für das Handy, die Aktien nach festen Regeln bewerten und das eigene Depot auf einer Seite zeigen. Nur für die private Nutzung.",
     vorteile: [
-      { symbol: "liste", titel: "Punkteregeln", text: "Bewertung nach den Checklisten von Levermann, getrennt für große, kleine und mittlere sowie Finanzwerte." },
-      { symbol: "zahnrad", titel: "Eigene Profile", text: "Grenzen, Punkte und Stufen für Kaufen, Halten und Verkaufen selbst festlegen." },
-      { symbol: "kurve", titel: "Verlauf", text: "Jede Bewertung bleibt gespeichert und lässt sich im Diagramm nachverfolgen." },
-      { symbol: "schloss", titel: "Auf dem Rechner", text: "Kein Konto, alle Daten liegen in einer Datei auf dem eigenen PC." }
+      { symbol: "liste", titel: "Drei Wertungen", text: "Levermann, Piotroski F-Score und Trend-Template stehen je Aktie nebeneinander." },
+      { symbol: "ziel", titel: "Ein Regelsignal", text: "Fünf Stimmen ergeben Kaufen, Halten oder Verkaufen, jede mit Begründung." },
+      { symbol: "diagramm", titel: "3D-Diagramme", text: "Depot und Kurse räumlich dargestellt; ein Klick spielt den Verlauf von links nach rechts ab." },
+      { symbol: "schloss", titel: "Auf dem eigenen Gerät", text: "Kein Konto und kein eigener Server. Alle Daten liegen in einer Datei auf dem PC oder dem Handy." }
     ],
-    galerie: { text: "Vier Aufnahmen aus Fassung 1.4.2. Die Aktien darin sind erfundene Testdaten.", bilder: [
-      { titel: "Das Dashboard", text: "Bewertete Aktien, Stufen und die letzten Änderungen auf einen Blick." },
-      { titel: "Die Bewertung", text: "Jedes Kriterium mit Wert, Quelle, Punkten und der Herleitung dahinter." },
-      { titel: "Der Chart", text: "Kursverlauf mit Durchschnittslinien und automatisch erkannten Unterstützungs- und Widerstandszonen." },
-      { titel: "Die Favoriten", text: "Kaufkurs, Gewinn oder Verlust seit Kauf und seit jeder Aktualisierung, dazu Punkte und Stufe." }
+    galerie: { text: "Aufnahmen aus Fassung 1.5.0. Firmen, Kurse und Kennzahlen darin sind frei erfunden.", bilder: [
+      { titel: "Die Übersicht", text: "Gruppen, Regelsignale, Wertungen, Positionen, Depotverlauf, Zonen und Flaggen auf einer Seite." },
+      { titel: "Chart und Zonen", text: "Kerzen in 3D mit Unterstützung, Widerstand und erkannter Flagge, rechts die fünf Stimmen." },
+      { titel: "Die Empfehlungen", text: "Was die Regeln sagen, mit einem Satz Begründung je Position." },
+      { titel: "Die Wertungen", text: "Drei Systeme nebeneinander; ein Klick zeigt die einzelnen Kriterien." },
+      { titel: "Die Flaggen", text: "Schalter bestimmen, welche Treffer erscheinen: Flaggen, Wimpel, Ausbrüche, Hochs und Tiefs, Zonen und Signale." },
+      { titel: "Die Favoriten", text: "Eigener Kaufkurs, Gewinn oder Verlust, Punkte und Stufe." },
+      { titel: "Die App", text: "Dieselben Bereiche im Hochformat: Übersicht, Chart und Wertungen." }
     ] },
     funktionen: [
       { gruppe: "Bewerten", symbol: "liste", liste: [
-        { symbol: "haken", name: "Klassisches Profil", text: "Die 13 Kriterien nach Levermann mit eigenen Tabellen für Large Caps, Small & Mid Caps und Finanzwerte." },
-        { symbol: "zahnrad", name: "Mein Profil", text: "Eine eigene Kopie mit anpassbaren Bändern, Punkten und Stufengrenzen." },
-        { symbol: "stift", name: "Eigene Werte", text: "Kennzahlen von Hand eintragen oder aus einer CSV-Datei einlesen, Ergebnisse als CSV oder Excel ausgeben." },
-        { symbol: "ziel", name: "Datenabdeckung", text: "Fehlende Werte geben keine Punkte. Die Detailseite zeigt, wie viel Prozent der Kriterien bewertet werden konnten." },
-        { symbol: "suche", name: "Herleitung", text: "Zeigt zu jedem Wert, wie er entsteht und was sich für die nächste Stufe ändern müsste." }
+        { symbol: "haken", name: "Levermann", text: "13 Kriterien zu Gewinn, Preis und Kursverlauf mit eigenen Tabellen für Large Caps, Small & Mid Caps und Finanzwerte." },
+        { symbol: "schild", name: "Piotroski F-Score", text: "Neun Fragen an die Bilanz: Verdient das Unternehmen Geld, sinken die Schulden, steigt die Marge? Für Finanzwerte nicht anwendbar." },
+        { symbol: "hoch", name: "Trend-Template", text: "Acht Bedingungen nach Minervini: Durchschnittslinien, Abstand zu Jahreshoch und Jahrestief, Stärke gegenüber dem Index." },
+        { symbol: "zahnrad", name: "Eigene Profile", text: "Grenzen, Punkte, Gewichte und Stufen selbst festlegen. Alte Bewertungen behalten ihre Regelfassung." },
+        { symbol: "suche", name: "Herleitung", text: "Zeigt zu jedem Wert, wie er entsteht und was sich für die nächste Stufe ändern müsste. Fehlende Werte geben keine Punkte." }
       ] },
-      { gruppe: "Beobachten", symbol: "auge", liste: [
-        { symbol: "globus", name: "Aus Index wählen", text: "Aktien aus DAX, Dow Jones, Nasdaq 100 und S&P 500 übernehmen." },
-        { symbol: "stern", name: "Favoriten", text: "Eigener Kaufkurs, Gewinn oder Verlust in Prozent und Stufe je Aktie. Nach einem Aktiensplit passt du den Kaufkurs von Hand an." },
-        { symbol: "duell", name: "Vergleich", text: "Zwei bis sechs Aktien nebeneinander: Kennzahlen, Punkte und Gesamtbewertung." },
-        { symbol: "liste", name: "Watchlists", text: "Mehrere eigene Listen zum Beobachten anlegen." },
-        { symbol: "diagramm", name: "Chart", text: "Kerzen oder Linie, Durchschnittslinien, eigene Linien per Klick." }
+      { gruppe: "Signale", symbol: "ziel", liste: [
+        { symbol: "ziel", name: "Fünf Stimmen", text: "Levermann, Piotroski, Trend, Chartmuster und Zone stimmen ab. Fehlen Daten, steht das dort." },
+        { symbol: "ebenen", name: "Zonen", text: "Unterstützung und Widerstand werden aus dem Kursverlauf erkannt, mit Abstand zum Kurs und Chance zu Risiko." },
+        { symbol: "blitz", name: "Flaggen und Wimpel", text: "Bullische und bärische Muster mit Ausbruch und einer Güte von 0 bis 100." },
+        { symbol: "wiederholen", name: "Rückblick", text: "Prüft Zonen, Muster und Trend an den gespeicherten Kursen: Was wurde nach 20 Handelstagen daraus?" }
+      ] },
+      { gruppe: "Depot", symbol: "ordner", liste: [
+        { symbol: "kalender", name: "Seit dem Stichtag", text: "Jede Position mit dem Kurs vom Stichtag, dem heutigen Kurs und der Veränderung in Prozent." },
+        { symbol: "stern", name: "Favoriten", text: "Eigener Kaufkurs mit Gewinn oder Verlust in Prozent; Aktiensplits werden umgerechnet." },
+        { symbol: "auge", name: "Watchlists", text: "Eigene Listen anlegen, Aktien suchen oder aus DAX, Dow Jones, Nasdaq 100 und S&P 500 übernehmen." },
+        { symbol: "duell", name: "Vergleich", text: "Zwei bis sechs Aktien nebeneinander: Kennzahlen, Punkte und Stufe." }
       ] },
       { gruppe: "Verlauf", symbol: "kurve", liste: [
-        { symbol: "kurve", name: "Punkteverlauf", text: "Wie sich die Punkte mit jeder Aktualisierung verändert haben." },
-        { symbol: "kalender", name: "Stichtage", text: "Zwei Zeitpunkte vergleichen und sehen, welche Kriterien die Änderung verursacht haben." },
-        { symbol: "schild", name: "Sicherung", text: "Die Datenbank wird täglich automatisch gesichert, die letzten zehn Stände bleiben erhalten." },
-        { symbol: "wiederholen", name: "Sparsame Abrufe", text: "Kurse beim Start, Kennzahlen nur für Favoriten und ausgewählte Aktien." }
+        { symbol: "diagramm", name: "Chart", text: "3D oder 2D, Durchschnittslinien, Volumen und eigene Linien." },
+        { symbol: "kurve", name: "Historie", text: "Punkte und Kennzahlen im Zeitverlauf. Zwei Stichtage zeigen, welche Kriterien die Änderung verursacht haben." },
+        { symbol: "stift", name: "Eigene Werte", text: "Kennzahlen von Hand eintragen oder aus einer CSV-Datei einlesen, Ergebnisse als CSV oder Excel ausgeben." },
+        { symbol: "sync", name: "PC und Handy", text: "Eine Sicherungsdatei bringt den Stand vom PC auf das Handy und zurück. Von selbst gleichen sich beide nicht ab." }
       ] }
     ],
     schritte: [
-      { titel: "Aufnehmen", text: "Aktie suchen oder aus einem Index wählen." },
-      { titel: "Aktualisieren", text: "Kurse und Kennzahlen holen, die Punkte entstehen von selbst." },
-      { titel: "Vergleichen", text: "Stufen, Favoriten und Verlauf ansehen." }
+      { titel: "Aufnehmen", text: "Aktie suchen, aus einem Index wählen oder eine Depot-Datei einlesen." },
+      { titel: "Abrufen", text: "„Kurse abrufen“ holt Kurse und Kennzahlen, die Wertungen entstehen von selbst." },
+      { titel: "Ansehen", text: "Übersicht, Signale, Zonen und Verlauf vergleichen." }
     ],
+    neu: { version: "1.5.0", datum: "24.12.2026", punkte: [
+      "Depot-Übersicht mit 3D-Diagrammen und Vergleich zum Stichtag",
+      "Zwei weitere Wertungen: Piotroski F-Score und Trend-Template",
+      "Regelsignal aus fünf Stimmen mit Begründung",
+      "Flaggen, Wimpel und Zonen mit eigenen Schaltern",
+      "ScoreWerk als App für Android"
+    ] },
     fragen: [
-      { frage: "Kann ich ScoreWerk bekommen?", antwort: "Nein. ScoreWerk ist ein privates Projekt, das ich nur selbst nutze; es gibt keinen Download und nichts zu kaufen." },
-      { frage: "Ist das eine Anlageberatung?", antwort: "Nein. Das Programm rechnet feste Regeln nach. Die Stufen Kaufen, Halten und Verkaufen sind das Ergebnis dieser Regeln, keine Empfehlung." },
-      { frage: "In welcher Sprache läuft das Programm?", antwort: "Nur auf Deutsch." },
-      { frage: "Woher kommen die Daten?", antwort: "Kurse und Kennzahlen aus frei zugänglichen Finanzquellen im Netz, die Index-Listen aus Wikipedia. Gespeichert wird alles nur auf dem eigenen Rechner." }
+      { frage: "Kann ich ScoreWerk bekommen?", antwort: "Nein. ScoreWerk ist nur für die private Nutzung gebaut; es gibt keinen Download und nichts zu kaufen." },
+      { frage: "Ist das eine Anlageberatung?", antwort: "Nein. Das Programm rechnet feste Regeln nach. Kaufen, Halten und Verkaufen sind das Ergebnis dieser Regeln, keine Empfehlung." },
+      { frage: "Auf welchen Geräten läuft es?", antwort: "Als Programm unter Windows und als App für Android. Eine iPhone-Fassung ist vorbereitet, aber noch nicht gebaut." },
+      { frage: "Braucht ScoreWerk Internet?", antwort: "Nur zum Abrufen von Kursen, Kennzahlen und Index-Listen. Alles Gespeicherte lässt sich ohne Netz ansehen." },
+      { frage: "Woher kommen die Daten?", antwort: "Kurse und Kennzahlen aus frei zugänglichen Finanzquellen im Netz, die Index-Listen aus Wikipedia. Gespeichert wird alles nur auf dem eigenen Gerät." },
+      { frage: "In welcher Sprache läuft es?", antwort: "Nur auf Deutsch." }
     ],
-    abschluss: { titel: "Punkte statt Bauchgefühl.", text: "Feste Regeln, nachvollziehbar bis zum einzelnen Wert.", stand: "Privates Projekt — kein Download, nichts zu kaufen." }
+    abschluss: { titel: "Punkte statt Bauchgefühl.", text: "Feste Regeln, nachvollziehbar bis zum einzelnen Wert.", stand: "Private Nutzung — kein Download, nichts zu kaufen." }
   },
   en: {
-    fakten: ["Windows · 64-bit", "Private", "No account"],
-    blickSatz: "A Windows program that rates shares by fixed point rules and shows how points and prices develop with every update.",
+    fakten: ["Windows · 64-bit", "Android", "No account"],
+    blickSatz: "A program for the PC and an app for the phone that rate shares by fixed rules and show your own portfolio on one page. For private use only.",
     vorteile: [
-      { symbol: "liste", titel: "Point rules", text: "Rating by Levermann's checklists, separate for large, small and mid-sized, and financial stocks." },
-      { symbol: "zahnrad", titel: "Own profiles", text: "Set the thresholds, points and the levels for buy, hold and sell yourself." },
-      { symbol: "kurve", titel: "History", text: "Every rating is kept and can be followed in a chart." },
-      { symbol: "schloss", titel: "On the computer", text: "No account, all data sits in one file on your own PC." }
+      { symbol: "liste", titel: "Three ratings", text: "Levermann, Piotroski F-Score and Trend Template side by side for every share." },
+      { symbol: "ziel", titel: "One rule signal", text: "Five votes add up to buy, hold or sell, each with its reason." },
+      { symbol: "diagramm", titel: "3D charts", text: "Portfolio and prices shown in depth; a click plays the history from left to right." },
+      { symbol: "schloss", titel: "On your own device", text: "No account and no server of its own. All data sits in one file on the PC or the phone." }
     ],
-    galerie: { text: "Four shots from version 1.4.2. The shares in them are made-up test data.", bilder: [
-      { titel: "The dashboard", text: "Rated shares, levels and the latest changes at a glance." },
-      { titel: "The rating", text: "Every criterion with value, source, points and how it was derived." },
-      { titel: "The chart", text: "Price history with moving averages and automatically detected support and resistance zones." },
-      { titel: "The favourites", text: "Purchase price, gain or loss since purchase and since every update, plus points and level." }
+    galerie: { text: "Shots from version 1.5.0. The companies, prices and key figures in them are made up.", bilder: [
+      { titel: "The overview", text: "Groups, rule signals, ratings, positions, portfolio history, zones and flags on one page." },
+      { titel: "Chart and zones", text: "3D candles with support, resistance and a detected flag, the five votes on the right." },
+      { titel: "The recommendations", text: "What the rules say, with one sentence of reasoning per position." },
+      { titel: "The ratings", text: "Three systems side by side; a click shows the individual criteria." },
+      { titel: "The flags", text: "Switches decide which hits appear: flags, pennants, breakouts, highs and lows, zones and signals." },
+      { titel: "The favourites", text: "Your own purchase price, gain or loss, points and level." },
+      { titel: "The app", text: "The same areas in portrait format: overview, chart and ratings." }
     ] },
     funktionen: [
       { gruppe: "Rate", symbol: "liste", liste: [
-        { symbol: "haken", name: "Classic profile", text: "Levermann's 13 criteria with separate tables for large caps, small & mid caps and financials." },
-        { symbol: "zahnrad", name: "My profile", text: "A copy of your own with adjustable bands, points and level thresholds." },
-        { symbol: "stift", name: "Your own values", text: "Enter key figures by hand or import them from a CSV file, and export results as CSV or Excel." },
-        { symbol: "ziel", name: "Data coverage", text: "Missing values score no points. The detail page shows what percentage of the criteria could be rated." },
-        { symbol: "suche", name: "Derivation", text: "Shows how each value comes about and what would have to change for the next level." }
+        { symbol: "haken", name: "Levermann", text: "13 criteria on earnings, price and price history with separate tables for large caps, small & mid caps and financials." },
+        { symbol: "schild", name: "Piotroski F-Score", text: "Nine questions to the balance sheet: does the company earn money, is debt falling, is the margin rising? Not applicable to financials." },
+        { symbol: "hoch", name: "Trend Template", text: "Eight conditions after Minervini: moving averages, distance to the 52-week high and low, strength against the index." },
+        { symbol: "zahnrad", name: "Your own profiles", text: "Set thresholds, points, weights and levels yourself. Old ratings keep the version of the rules they were made with." },
+        { symbol: "suche", name: "Derivation", text: "Shows how each value comes about and what would have to change for the next level. Missing values score no points." }
       ] },
-      { gruppe: "Watch", symbol: "auge", liste: [
-        { symbol: "globus", name: "Pick from an index", text: "Add shares from the DAX, Dow Jones, Nasdaq 100 and S&P 500." },
-        { symbol: "stern", name: "Favourites", text: "Your own purchase price, gain or loss in percent and the level per share. After a stock split you adjust the purchase price by hand." },
-        { symbol: "duell", name: "Comparison", text: "Two to six shares side by side: key figures, points and overall rating." },
-        { symbol: "liste", name: "Watchlists", text: "Create several watchlists of your own." },
-        { symbol: "diagramm", name: "Chart", text: "Candles or line, moving averages, your own lines with a click." }
+      { gruppe: "Signals", symbol: "ziel", liste: [
+        { symbol: "ziel", name: "Five votes", text: "Levermann, Piotroski, trend, chart pattern and zone cast a vote. If data is missing, it says so." },
+        { symbol: "ebenen", name: "Zones", text: "Support and resistance are detected from the price history, with distance to the price and reward to risk." },
+        { symbol: "blitz", name: "Flags and pennants", text: "Bullish and bearish patterns with breakout and a quality from 0 to 100." },
+        { symbol: "wiederholen", name: "Look back", text: "Checks zones, patterns and trend against the stored prices: what came of them after 20 trading days?" }
+      ] },
+      { gruppe: "Portfolio", symbol: "ordner", liste: [
+        { symbol: "kalender", name: "Since the key date", text: "Every position with its price on the key date, today's price and the change in percent." },
+        { symbol: "stern", name: "Favourites", text: "Your own purchase price with gain or loss in percent; stock splits are converted." },
+        { symbol: "auge", name: "Watchlists", text: "Create your own lists, search for shares or add them from the DAX, Dow Jones, Nasdaq 100 and S&P 500." },
+        { symbol: "duell", name: "Comparison", text: "Two to six shares side by side: key figures, points and level." }
       ] },
       { gruppe: "History", symbol: "kurve", liste: [
-        { symbol: "kurve", name: "Points history", text: "How the points changed with every update." },
-        { symbol: "kalender", name: "Key dates", text: "Compare two points in time and see which criteria caused the change." },
-        { symbol: "schild", name: "Backup", text: "The database is backed up automatically every day, and the last ten copies are kept." },
-        { symbol: "wiederholen", name: "Few requests", text: "Prices at start-up, key figures only for favourites and selected shares." }
+        { symbol: "diagramm", name: "Chart", text: "3D or 2D, moving averages, volume and your own lines." },
+        { symbol: "kurve", name: "Development", text: "Points and key figures over time. Two key dates show which criteria caused the change." },
+        { symbol: "stift", name: "Your own values", text: "Enter key figures by hand or import them from a CSV file, and export results as CSV or Excel." },
+        { symbol: "sync", name: "PC and phone", text: "A backup file takes the data from the PC to the phone and back. The two do not sync by themselves." }
       ] }
     ],
     schritte: [
-      { titel: "Add", text: "Search for a share or pick it from an index." },
-      { titel: "Update", text: "Fetch prices and key figures; the points follow by themselves." },
-      { titel: "Compare", text: "Look at levels, favourites and history." }
+      { titel: "Add", text: "Search for a share, pick it from an index or import a portfolio file." },
+      { titel: "Fetch", text: "One button fetches prices and key figures; the ratings follow by themselves." },
+      { titel: "Look", text: "Compare overview, signals, zones and history." }
     ],
+    neu: { version: "1.5.0", datum: "24 Dec 2026", punkte: [
+      "Portfolio overview with 3D charts and comparison to the key date",
+      "Two more ratings: Piotroski F-Score and Trend Template",
+      "Rule signal from five votes with reasons",
+      "Flags, pennants and zones with their own switches",
+      "ScoreWerk as an Android app"
+    ] },
     fragen: [
-      { frage: "Can I get ScoreWerk?", antwort: "No. ScoreWerk is a private project that only I use; there is no download and nothing to buy." },
-      { frage: "Is this investment advice?", antwort: "No. The program works through fixed rules. The levels buy, hold and sell are the result of those rules, not a recommendation." },
-      { frage: "Which language does the program use?", antwort: "German only." },
-      { frage: "Where does the data come from?", antwort: "Prices and key figures from freely available financial sources on the web, the index lists from Wikipedia. Everything is stored only on your own computer." }
+      { frage: "Can I get ScoreWerk?", antwort: "No. ScoreWerk was built for private use only; there is no download and nothing to buy." },
+      { frage: "Is this investment advice?", antwort: "No. The program works through fixed rules. Buy, hold and sell are the result of those rules, not a recommendation." },
+      { frage: "Which devices does it run on?", antwort: "As a program on Windows and as an app on Android. An iPhone version is prepared but not built yet." },
+      { frage: "Does ScoreWerk need the internet?", antwort: "Only to fetch prices, key figures and index lists. Everything stored can be viewed offline." },
+      { frage: "Where does the data come from?", antwort: "Prices and key figures from freely available financial sources on the web, the index lists from Wikipedia. Everything is stored only on your own device." },
+      { frage: "Which language does it use?", antwort: "German only." }
     ],
-    abschluss: { titel: "Points, not gut feeling.", text: "Fixed rules, traceable down to every single value.", stand: "Private project — no download, nothing to buy." }
+    abschluss: { titel: "Points, not gut feeling.", text: "Fixed rules, traceable down to every single value.", stand: "Private use — no download, nothing to buy." }
   }
 };

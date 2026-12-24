@@ -385,11 +385,12 @@ de: {
 
   scorewerk: {
     karteKurz: "Aktien nach Punkteregeln bewerten",
-    statusPille: "Privates Projekt — kein Download",
-    untertitel: "Aktienbewertung nach Punkteregeln für Windows",
+    stufe: "Private Nutzung",
+    statusPille: "Private Nutzung — kein Download",
+    untertitel: "Private Nutzung: Aktien und Depot nach festen Regeln",
     claim: "Punkte statt Bauchgefühl.",
     claimZwei: "Ein privates Werkzeug, das nur ich nutze.",
-    positionierung: "Ein Windows-Programm, das Aktien nach den Punkteregeln von Levermann bewertet, eigene Profile erlaubt und zeigt, wie sich Punkte und Kurse mit jeder Aktualisierung entwickeln. Privat, ohne Download.",
+    positionierung: "Bewertet Aktien mit drei Regelwerken, erkennt Zonen und Flaggen im Chart und zeigt das eigene Depot in 3D-Diagrammen. Am PC und als App auf dem Handy, nur für die private Nutzung.",
     mehrKnopf: "Alles über ScoreWerk"
   },
 
@@ -489,7 +490,7 @@ de: {
     kennung: "Auf einen Blick",
     titel: "Welche App ist für dich?",
     tabelleName: "Vergleich der Produkte, waagerecht scrollbar",
-    text: "Elf Produkte, elf völlig verschiedene Zwecke — drei zu haben, sechs im Test, eins noch im Bau, eins gescheitert. Was sie verbindet: Ihr Kern läuft ohne Netz, sie werten dich nicht aus, und ein Konto bei uns gibt es nicht — Profile wie bei FaNiCa Fun liegen auf dem Gerät. An mich geht nur, was du selbst auslöst: eine Rückmeldung, eine Diagnose oder bei FaNiCa Fun die E-Mail-Adressen für Codes und Einladungen. Die Instinct Familie steht hier nicht mit drin — sie ist keine einzelne App, sondern zehn, und außer Instinct Scoring ist noch keine davon zu haben. Grow All-In-One fehlt in der Tabelle ebenfalls; es ist eine Testfassung für Erwachsene, mit Profil und Daten auf dem Gerät. ScoreWerk steht auch nicht drin: Es ist ein privates Windows-Programm, das ich nur selbst nutze. Und das Back- & Konditorbuch ist keine App, sondern ein Buch.",
+    text: "Elf Produkte, elf völlig verschiedene Zwecke — drei zu haben, sechs im Test, eins noch im Bau, eins gescheitert. Was sie verbindet: Ihr Kern läuft ohne Netz, sie werten dich nicht aus, und ein Konto bei uns gibt es nicht — Profile wie bei FaNiCa Fun liegen auf dem Gerät. An mich geht nur, was du selbst auslöst: eine Rückmeldung, eine Diagnose oder bei FaNiCa Fun die E-Mail-Adressen für Codes und Einladungen. Die Instinct Familie steht hier nicht mit drin — sie ist keine einzelne App, sondern zehn, und außer Instinct Scoring ist noch keine davon zu haben. Grow All-In-One fehlt in der Tabelle ebenfalls; es ist eine Testfassung für Erwachsene, mit Profil und Daten auf dem Gerät. ScoreWerk steht auch nicht drin: Es ist nur für die private Nutzung gebaut. Und das Back- & Konditorbuch ist keine App, sondern ein Buch.",
     spalten: ["", "FaNiCa Fun", "Instinct Scoring", "NeonPunkt", "SetUp­Leiste", "Campus Clash", "YourFilm", "ZeitAnker", "Tankspur", "ScheinBar", "AblesBar", "PROJECT EMPIRE"],
     zeilen: [
       { name: "Wofür",        werte: ["Mit Freunden tippen", "Bogensport dokumentieren", "Nichts. Genau das ist der Reiz.", "Sehen, was der Rechner gerade tut", "Endlos aufsteigen im Schulspiel", "Filmsammlung ordnen und bewerten", "Eigene Arbeitszeit erfassen", "Spritkosten im Blick behalten", "Spielscheine prüfen und auswerten", "Zählerstände ablesen, Nebenkosten prüfen", "Ein Reich durch acht Epochen führen"] },
@@ -956,11 +957,12 @@ en: {
 
   scorewerk: {
     karteKurz: "Rating shares by point rules",
-    statusPille: "Private project — no download",
-    untertitel: "Share rating by point rules for Windows",
+    stufe: "Private use",
+    statusPille: "Private use — no download",
+    untertitel: "Private use: shares and portfolio by fixed rules",
     claim: "Points, not gut feeling.",
     claimZwei: "A private tool that only I use.",
-    positionierung: "A Windows program that rates shares by Levermann's point rules, allows profiles of your own and shows how points and prices develop with every update. Private, no download.",
+    positionierung: "Rates shares with three sets of rules, detects zones and flags in the chart and shows your own portfolio in 3D charts. On the PC and as an app on the phone, for private use only.",
     mehrKnopf: "All about ScoreWerk"
   },
 
@@ -1037,7 +1039,7 @@ en: {
     kennung: "At a glance",
     titel: "Which app is for you?",
     tabelleName: "Comparison of the products, scrolls sideways",
-    text: "Eleven products, eleven entirely different purposes — three available, six in testing, one still being built, one failed. What they share: their core works offline, they don’t profile you, and there is no account with us — profiles such as in FaNiCa Fun live on the device. I only receive what you trigger yourself: feedback, diagnostics or, in FaNiCa Fun, the e-mail addresses for codes and invitations. The Instinct Family is not listed here: it is not a single app but ten, and apart from Instinct Scoring none of them is available yet. Grow All-In-One is not in the table either; it is a test build for adults, with profile and data kept on the device. ScoreWerk is not listed either: it is a private Windows program that only I use. And the Back- & Konditorbuch is not an app but a book.",
+    text: "Eleven products, eleven entirely different purposes — three available, six in testing, one still being built, one failed. What they share: their core works offline, they don’t profile you, and there is no account with us — profiles such as in FaNiCa Fun live on the device. I only receive what you trigger yourself: feedback, diagnostics or, in FaNiCa Fun, the e-mail addresses for codes and invitations. The Instinct Family is not listed here: it is not a single app but ten, and apart from Instinct Scoring none of them is available yet. Grow All-In-One is not in the table either; it is a test build for adults, with profile and data kept on the device. ScoreWerk is not listed either: it was built for private use only. And the Back- & Konditorbuch is not an app but a book.",
     spalten: ["", "FaNiCa Fun", "Instinct Scoring", "NeonPunkt", "SetUp­Leiste", "Campus Clash", "YourFilm", "ZeitAnker", "Tankspur", "ScheinBar", "AblesBar", "PROJECT EMPIRE"],
     zeilen: [
       { name: "What for",       werte: ["Predicting with friends", "Recording archery", "Nothing. That's the appeal.", "Seeing what your PC is doing", "Endless school progression", "Organise and value a film collection", "Recording your own working hours", "Keeping fuel costs in view", "Checking and analysing lottery tickets", "Reading meters, checking utility bills", "Leading an empire through eight eras"] },
