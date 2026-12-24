@@ -399,7 +399,7 @@ de: {
     untertitel: "Rezeptbuch in A4 mit zehn Kapiteln",
     claim: "Links die Zutaten, rechts die Schritte.",
     claimZwei: "Ein Rezept, eine Doppelseite.",
-    positionierung: "Ein Backbuch in A4 mit 258 Rezepten und Grundzubereitungen auf rund 480 Seiten: Kuchen, Torten, Weihnachtsgebäck, Kekse, Brot und Cremes. Eine private Sammlerausgabe, nicht im Handel.",
+    positionierung: "Ein Backbuch in A4 mit 258 Rezepten und Grundzubereitungen auf 488 Seiten: Kuchen, Torten, Weihnachtsgebäck, Kekse, Brot und Cremes. Eine private Sammlerausgabe, nicht im Handel.",
     aufnahme: "{name}: Blick ins Buch",
     mehrKnopf: "Alles über das Backbuch"
   },
@@ -970,7 +970,7 @@ en: {
     untertitel: "A4 recipe book with ten chapters, in German",
     claim: "Ingredients on the left, steps on the right.",
     claimZwei: "One recipe, one double page.",
-    positionierung: "An A4 baking book with 258 recipes and basic preparations on around 480 pages: cakes, layer cakes, Christmas baking, cookies, bread and creams. A private collector’s edition, not for sale.",
+    positionierung: "An A4 baking book with 258 recipes and basic preparations on 488 pages: cakes, layer cakes, Christmas baking, cookies, bread and creams. A private collector’s edition, not for sale.",
     aufnahme: "{name}: a look inside the book",
     mehrKnopf: "All about the baking book"
   },

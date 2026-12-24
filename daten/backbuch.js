@@ -15,7 +15,7 @@ window.PRODUKT_DATEN = {
       bilder: ["Ein Blick ins Buch", "Bilder"], funktionen: ["Das steckt drin", "Inhalt"],
       schritte: ["So liest du ein Rezept", "Rezept"], abschluss: "Stand"
     },
-    fakten: ["A4 · rund 480 Seiten", "258 Rezepte & Grundzubereitungen", "Zehn Kapitel"],
+    fakten: ["A4 · 488 Seiten", "258 Rezepte & Grundzubereitungen", "Zehn Kapitel"],
     blickSatz: "Ein Backbuch für die eigene Küche: vom Rührteig bis zur Festtagstorte, mit allen Angaben zu einem Rezept auf einen Blick.",
     vorteile: [
       { symbol: "buch", titel: "Eine Doppelseite", text: "Du blätterst beim Backen nicht um: Zutaten und Schritte liegen nebeneinander." },
@@ -78,7 +78,7 @@ window.PRODUKT_DATEN = {
       bilder: ["A look inside", "Pages"], funktionen: ["What’s inside", "Contents"],
       schritte: ["How to read a recipe", "Recipe"], abschluss: "Status"
     },
-    fakten: ["A4 · around 480 pages", "258 recipes & basic preparations", "Ten chapters"],
+    fakten: ["A4 · 488 pages", "258 recipes & basic preparations", "Ten chapters"],
     blickSatz: "A baking book for your own kitchen: from simple sponge to festive layer cake, with everything about a recipe in view at once.",
     vorteile: [
       { symbol: "buch", titel: "One double page", text: "No page turning while you bake: ingredients and steps sit side by side." },
