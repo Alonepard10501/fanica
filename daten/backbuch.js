@@ -1,7 +1,7 @@
 /// Inhalte der Produktseite Das große Back- & Konditorbuch.
 window.PRODUKT_DATEN = {
   app: "backbuch", seite: "backbuch", stil: "b-heat", quer: true,
-  symbol: "bilder/marke/app-backbuch.webp",
+  symbol: "bilder/marke/app-backbuch.webp?v=2",
   bilder: [
     { datei: "bilder/app/backbuch-umschlag.webp", b: 1240, h: 877 },
     { datei: "bilder/app/backbuch-schwarzwaelder.webp", b: 1600, h: 1132 },
