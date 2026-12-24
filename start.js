@@ -2,7 +2,7 @@
 (function () {
   "use strict";
 
-  const GRUPPEN = ["alle", "freunde", "sport", "spielen", "alltag", "windows"];
+  const GRUPPEN = ["alle", "freunde", "sport", "spielen", "alltag", "backen", "windows"];
 
   const PRODUKTE = {
     fanica:      { stil: "b-ripple",  bilder: ["app/fanica-tippen-1210", "app/fanica-start-1210", "app/fanica-ergebnisse-1210"] },
@@ -18,6 +18,7 @@
     campus:      { stil: "b-heat",    bilder: ["app/campus-start", "app/campus-lernplan", "app/campus-schmiede"] },
     familie:     { stil: "b-grass",   bilder: ["app/familie-start", "app/familie-module", "app/familie-analyse"] },
     scorewerk:   { stil: "b-lantern", quer: [1200, 712], bilder: ["app/scorewerk-uebersicht", "app/scorewerk-chart"] },
+    backbuch:    { stil: "b-heat",    quer: [1600, 1132], aufnahme: "backbuch.aufnahme", bilder: ["app/backbuch-umschlag", "app/backbuch-schwarzwaelder", "app/backbuch-croissants"] },
     empire:      { stil: "b-heat",    quer: [1600, 900], bilder: ["empire/empire-stammeszeit", "empire/empire-industriezeitalter"] }
   };
 
@@ -62,7 +63,7 @@
           aria-label="${sicher(T("start.bildZeigen").replace("{nr}", i + 1))}"></button>`).join("")}</div>`;
       return `<div class="finder-rahmen">
           <img src="bilder/${p.bilder[bild]}.webp" width="${b}" height="${h}"
-            alt="${sicher(T("start.aufnahme").replace("{name}", name(id)))}">${stempel}</div>${punkte}`;
+            alt="${sicher(T(p.aufnahme || "start.aufnahme").replace("{name}", name(id)))}">${stempel}</div>${punkte}`;
     };
 
     const werte = (id) => {

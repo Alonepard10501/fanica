@@ -5,7 +5,7 @@
 **https://alonepard10501.github.io/fanica/**
 
 Deine Seite als Entwickler: Wer du bist, was du gebaut hast, wo man es bekommt.
-Vierzehn Produkte — Startseite mit Karussell und Finder, je Produkt eine eigene
+Fünfzehn Produkte — Startseite mit Karussell und Finder, je Produkt eine eigene
 Unterseite — plus Vergleich, „Über mich" und Kontakt. Vollständig auf Deutsch und
 Englisch (Knopf oben rechts).
 
