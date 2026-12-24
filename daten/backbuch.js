@@ -65,13 +65,13 @@ window.PRODUKT_DATEN = {
       { titel: "Backen", text: "Rechts folgst du den nummerierten Schritten." }
     ],
     fragen: [
-      { frage: "Kann ich das Buch kaufen?", antwort: "Nein. Es ist eine private Sammlerausgabe, die es nicht im Handel gibt. Auch einen Download gibt es nicht." },
+      { frage: "Kann ich das Buch kaufen?", antwort: "Nein. Das Buch ist nur für den privaten Gebrauch gedacht und nicht im Handel. Auch einen Download gibt es nicht." },
       { frage: "Für welche Geräte sind die Rezepte?", antwort: "Für den Backofen, dazu kommen Angaben für Airfryer und Thermomix, wo es passt. Manches aus dem Kühlschrank-Kapitel wird gar nicht gebacken." },
       { frage: "Steht jedes Rezept auf einer Doppelseite?", antwort: "Ja, bis auf Cremes, Füllungen und Glasuren. Die sind kürzer und stehen als Karten zu mehreren auf einer Seite." },
       { frage: "Wie genau sind die Nährwerte?", antwort: "Es sind Schätzwerte. Wie viel es wirklich ist, hängt von deinen Zutaten und der Stückgröße ab." },
       { frage: "In welcher Sprache ist das Buch?", antwort: "Auf Deutsch." }
     ],
-    abschluss: { titel: "Kann ich nicht? Doch.", text: "258 Rezepte und Grundzubereitungen, Schritt für Schritt.", stand: "Private Sammlerausgabe — nicht im Handel, kein Download." }
+    abschluss: { titel: "Kann ich nicht? Doch.", text: "258 Rezepte und Grundzubereitungen, Schritt für Schritt.", stand: "Nur für den privaten Gebrauch — nicht im Handel, kein Download." }
   },
   en: {
     worte: {
@@ -128,12 +128,12 @@ window.PRODUKT_DATEN = {
       { titel: "Bake", text: "Follow the numbered steps on the right." }
     ],
     fragen: [
-      { frage: "Can I buy the book?", antwort: "No. It is a private collector’s edition that is not sold anywhere. There is no download either." },
+      { frage: "Can I buy the book?", antwort: "No. The book is for private use only and is not sold anywhere. There is no download either." },
       { frage: "Which appliances are the recipes for?", antwort: "For the oven, with settings for air fryer and Thermomix where they make sense. Some of the fridge cakes aren’t baked at all." },
       { frage: "Is every recipe on a double page?", antwort: "Yes, except for creams, fillings and glazes. They are shorter and appear as cards, several to a page." },
       { frage: "How exact are the nutrition figures?", antwort: "They are estimates. The real values depend on your ingredients and portion size." },
       { frage: "Which language is the book in?", antwort: "German." }
     ],
-    abschluss: { titel: "Can’t do it? You can.", text: "258 recipes and basic preparations, step by step.", stand: "Private collector’s edition — not for sale, no download." }
+    abschluss: { titel: "Can’t do it? You can.", text: "258 recipes and basic preparations, step by step.", stand: "For private use only — not for sale, no download." }
   }
 };
