@@ -55,6 +55,9 @@ Geprüft wird nur über einen echten lokalen Server, nie per Datei-URL.
   Bildfläche nicht umfärbt. Stil-, Text- und Datendateien mit Versionszusatz (`?v=…`) laden und bei jeder
   Änderung hochzählen (GitHub Pages hält Dateien zehn Minuten). Kein Knopf und kein Satz im Kopf; der
   Leitsatz steht als Abschluss unter dem Finder (`start.leitsatz`).
+- Private Produkte (ScoreWerk, Back- & Konditorbuch, Kochbuch) tragen den goldenen Stempel „Privat“
+  (`.stempel.privat` in `gemeinsam.css`): Karussellkarte, Kopfkarte und Finder-Bild. Rot bleibt „Gescheitert“ vorbehalten.
+  Im Finder kommt er von selbst aus `data-stand="privat"`.
 - Karussell-Radius je Breite in `start.css`: Kartenbreite ÷ (2 × tan(180° ÷ Kartenzahl)) ist das Mindestmaß,
   darunter überdecken die Nachbarkarten die vordere.
 - Produktseiten (alle sechzehn) auf einem Gerüst: Kopfkarte (`produkt.css`, `wege.js`) und darunter

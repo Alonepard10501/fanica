@@ -177,6 +177,7 @@ body.start {
 .finder-zeile[aria-expanded="true"] i { color: var(--creme); }
 [data-stand="live"] > .finder-zeile i { color: var(--creme); font-weight: 700; }
 [data-stand="gescheitert"] > .finder-zeile i { color: #FF6A70; }
+[data-stand="privat"] > .finder-zeile i { color: #FFC44D; }
 .finder :is(button, select):focus-visible { outline: 3px solid var(--creme); outline-offset: 2px; }
 
 .finder-tafel {
@@ -198,7 +199,11 @@ body.start {
 }
 .breit .finder-rahmen { border-radius: 14px; }
 .finder-rahmen img { display: block; width: 100%; height: auto; }
-.finder-rahmen:has(.stempel) img { filter: grayscale(.7) brightness(.5); }
+.finder-rahmen:has(.stempel:not(.privat)) img { filter: grayscale(.7) brightness(.5); }
+.finder-rahmen .stempel.privat {
+  top: auto; left: auto; right: 5%; bottom: 8%; transform: rotate(-9deg);
+  font-size: clamp(1.4rem, 2.6vw, 2.1rem);
+}
 .finder-punkte { display: flex; justify-content: center; gap: var(--s2); margin-top: var(--s3); }
 .finder-punkte button {
   display: grid; place-items: center; width: 44px; height: 44px; padding: 0;

@@ -49,8 +49,9 @@
 
     const bildteil = (id) => {
       const p = PRODUKTE[id];
-      const stempel = eintrag(id).dataset.stand === "gescheitert"
-        ? `<span class="stempel" aria-hidden="true">${sicher(T("start.stempel"))}</span>` : "";
+      const stand = eintrag(id).dataset.stand;
+      const stempel = stand === "gescheitert" ? `<span class="stempel" aria-hidden="true">${sicher(T("start.stempel"))}</span>`
+        : stand === "privat" ? `<span class="stempel privat" aria-hidden="true">${sicher(T("start.filterPrivat"))}</span>` : "";
       if (id === "setupleiste") {
         return `<div class="leisten-vorschau">${T("setupleiste.vorschauFelder").map(f => `
           <span class="leisten-feld"><b>${sicher(f.name)}</b><em>${sicher(f.wert)}</em></span>`).join("")}</div>`;

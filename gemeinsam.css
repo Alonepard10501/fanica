@@ -143,9 +143,19 @@ main.unterseite .app-symbol .symbol-bild { view-transition-name: app-symbol; }
     repeating-linear-gradient(-14deg, #000 0 6px, rgba(0,0,0,.72) 6px 7px);
   mask-composite: intersect;
 }
+.stempel.privat {
+  color: #FFC44D; background: rgba(22, 14, 2, .62);
+  text-shadow: 0 0 14px rgba(255, 190, 70, .4);
+  box-shadow: 0 0 24px -6px rgba(255, 190, 70, .5), inset 0 0 18px -8px rgba(255, 190, 70, .55);
+}
 .app-karte .stempel { font-size: 1.05rem; border-width: 3px; outline-width: 1.5px; outline-offset: 3px; }
 .produktkopf .stempel { left: 62%; font-size: clamp(2rem, 5vw, 3.6rem); }
-@media (max-width: 700px) { .produktkopf .stempel { left: 50%; top: 66%; } }
+.app-karte .stempel.privat { top: 2.6em; left: 74%; font-size: .92rem; }
+.produktkopf .stempel.privat { top: auto; bottom: .75em; left: auto; right: .8em; transform: rotate(-9deg); font-size: clamp(1.7rem, 3vw, 2.3rem); }
+@media (max-width: 700px) {
+  .produktkopf .stempel { left: 50%; top: 66%; }
+  .produktkopf .stempel.privat { top: 1.5em; bottom: auto; right: .8em; font-size: 1.9rem; }
+}
 
 .produkt-wege { display: flex; flex-wrap: wrap; gap: 8px; }
 .produkt-wege:empty { display: none; }
