@@ -46,7 +46,8 @@ main.produktseite {
   color: var(--akzent-hell);
 }
 .produktkopf-stand { margin: 14px 0 0; font-size: .86rem; color: var(--grau); }
-[data-kapitel="backbuch"] .produktkopf-stand { display: inline-block; margin-top: 18px; padding: 8px 14px; border: 1px solid #F2D29B; border-radius: 12px; font-size: 1rem; font-weight: 600; color: #F2D29B; }
+[data-kapitel="backbuch"] .produktkopf-stand,
+[data-kapitel="kochbuch"] .produktkopf-stand { display: inline-block; margin-top: 18px; padding: 8px 14px; border: 1px solid var(--akzent-hell); border-radius: 12px; font-size: 1rem; font-weight: 600; color: var(--akzent-hell); }
 .produktkopf .produkt-wege { margin-top: 16px; }
 
 /* ------------------------------------------------- Abschnittsleiste */

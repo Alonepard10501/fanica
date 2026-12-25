@@ -21,7 +21,7 @@
       fragen: ["Häufige Fragen", "Fragen"], erlebnis: "Erlebnis", abschluss: "Holen",
       version: "Version", schritt: "Schritt", zurueck: "Vorheriges Bild", weiter: "Nächstes Bild",
       gross: "Großansicht öffnen", schliessen: "Schließen", bild: "Bild", von: "von",
-      alleApps: "Alle Apps ansehen", vorige: "Vorige App", naechste: "Nächste App",
+      alleApps: "Alle Produkte ansehen", vorige: "Voriges Produkt", naechste: "Nächstes Produkt",
       familie: ["Die Apps der Familie", "Apps"]
     },
     en: {
@@ -31,7 +31,7 @@
       fragen: ["Frequently asked questions", "FAQ"], erlebnis: "Try it", abschluss: "Get it",
       version: "Version", schritt: "Step", zurueck: "Previous image", weiter: "Next image",
       gross: "Open large view", schliessen: "Close", bild: "Image", von: "of",
-      alleApps: "See all apps", vorige: "Previous app", naechste: "Next app",
+      alleApps: "See all products", vorige: "Previous product", naechste: "Next product",
       familie: ["The apps in the family", "Apps"]
     }
   }[sp];
@@ -42,7 +42,7 @@
     ["setupleiste", "SetUpLeiste"], ["campus-clash", "Campus Clash"], ["yourfilm", "YourFilm"],
     ["zeitwissen", "ZeitAnker"], ["instinct-familie", "Instinct Familie"], ["tankspur", "Tankspur"],
     ["scheinbar", "ScheinBar"], ["ablesbar", "AblesBar"], ["project-empire", "PROJECT EMPIRE"], ["grow-all-in-one", "Grow All-In-One"],
-    ["scorewerk", "ScoreWerk"], ["backbuch", "Back- &amp; Konditorbuch"]
+    ["scorewerk", "ScoreWerk"], ["backbuch", "Back- &amp; Konditorbuch"], ["kochbuch", "Das große Kochbuch"]
   ];
 
   const sym = (name) => {

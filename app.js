@@ -137,6 +137,10 @@
       grund: "linear-gradient(180deg, #0B0403, #1A0807 52%, #0C0504)",
       akzent: "#B5342A", akzentHell: "#F2D29B"
     },
+    kochbuch: {
+      grund: "linear-gradient(180deg, #0B0502, #1E0D04 52%, #0D0602)",
+      akzent: "#D84C0C", akzentHell: "#FF9A3C"
+    },
     // „Auf einen Blick" vergleicht alle drei Apps — bewusst NEUTRAL,
     // damit die Tabelle nicht nach einer einzelnen App aussieht.
     // (Falk 31.07.: „hat noch die falschen Farben in der Überschrift".)
