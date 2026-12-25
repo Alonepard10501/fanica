@@ -23,7 +23,7 @@ Geprüft wird nur über einen echten lokalen Server, nie per Datei-URL.
 |---|---|
 | Adresse | https://alonepard10501.github.io/fanica/ |
 | Repo | `Alonepard10501/fanica`, Zweig `main`, Pages aus der Wurzel |
-| Git | `origin/main` zeigt die Fassung mit vierzehn Projekten und „Topf & Teig“ als Hauptseite der beiden Bücher (`d3e5780`, veröffentlicht 25.12.2026). Lokal darüber: neues 3D-Symbol für „Topf & Teig“, noch nicht gepusht |
+| Git | `origin/main` zeigt die Fassung mit vierzehn Projekten und „Topf & Teig“ als Hauptseite der beiden Bücher (mit neuem 3D-Symbol, veröffentlicht 25.12.2026) |
 | Projekte | **vierzehn** Kapitel: FaNiCa Fun 01 · Instinct Scoring 02 · NeonPunkt 03 · SetUpLeiste 04 · Campus Clash 05 · YourFilm 06 · ZeitAnker 07 · Instinct Familie 08 · Tankspur 09 · ScheinBar 10 · AblesBar 11 · Grow All-In-One 12 · ScoreWerk 13 (Windows-Programm und Android-App 1.5.0, betitelt „Private Nutzung“) · Topf & Teig 14 (zwei Rezeptbücher und eine Android-App, mit den Unterseiten Backbuch und Kochbuch). Dazu **ungezählt** PROJECT EMPIRE: kein Projekt mehr, bleibt mit Seite und Stempel „Gescheitert“ sichtbar, steht überall als Letztes |
 | Store-Wege (`BEZUG` in `inhalte.js`) | FaNiCa Play + Apple `live` · Instinct Apple `live`, Play `test` · NeonPunkt Play `test`, Apple `spaeter` (ruht nach Ablehnung) · SetUpLeiste GitHub-Release 1.0.0 |
 | Store-Gegenprobe 23.12.2026 | FaNiCa Play und Apple 1.210.0 · Instinct Apple 1.0.1, Play 404 · NeonPunkt Play 404, Apple-Lookup `resultCount 0` · Campus Clash, YourFilm, ZeitAnker, Tankspur, ScheinBar, AblesBar in keinem Store · SetUpLeiste-Download erreichbar (2,5 MB), einziges Release `setupleiste-v1.0.0` |
