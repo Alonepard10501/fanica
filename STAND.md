@@ -57,8 +57,14 @@ Geprüft wird nur über einen echten lokalen Server, nie per Datei-URL.
   Änderung hochzählen (GitHub Pages hält Dateien zehn Minuten). Kein Knopf und kein Satz im Kopf; der
   Leitsatz steht als Abschluss unter dem Finder (`start.leitsatz`).
 - Private Produkte (ScoreWerk, Topf & Teig und seine beiden Buchseiten) tragen den goldenen Stempel „Privat“
-  (`.stempel.privat` in `gemeinsam.css`): Karussellkarte, Kopfkarte und Finder. Rot bleibt „Gescheitert“ vorbehalten.
+  (`.stempel.privat` in `gemeinsam.css`): Karussellkarte (oben mittig über dem Symbol, die Karte hält dafür Platz frei),
+  Kopfkarte und Finder. Rot bleibt „Gescheitert“ vorbehalten.
   Im Finder kommt er von selbst aus `data-stand="privat"`: bei Querbildern auf dem Bild, bei Telefonbildern unter dem Text.
+- Große Schrift bis 200 % läuft auf den drei Seiten von Topf & Teig ab 320 px nicht aus dem Bild: `produkt.js` passt den
+  Produktnamen (`--passend`) und den Stempel (`--stempel`) ein und zieht `--kopf-hoehe` mit, wenn die Kopfzeile umbricht.
+  Der Umschalter bricht in ganze Einträge um. Kartennamen im Karussell passt `start.js` ein.
+- Die Tabelle in `bildquellen.html` (`.quellen`) passt in die Textspalte und stapelt sich bis 640 px. Dateinamen tragen
+  `<wbr>` nach jedem Schrägstrich.
 - Karussell-Radius je Breite in `start.css`: Kartenbreite ÷ (2 × tan(180° ÷ Kartenzahl)) ist das Mindestmaß,
   darunter überdecken die Nachbarkarten die vordere. Es sind 15 Karten: 14 Projekte und PROJECT EMPIRE mit
   `data-ungezaehlt`; diese Karte zählt in der Ansage „vorn — 3 von 14“ nicht mit.
@@ -166,6 +172,7 @@ Geprüft wird nur über einen echten lokalen Server, nie per Datei-URL.
     Rezepte mit Fotos von Pexels, die Wikimedia-Fotos brauchen eine Namensnennung. Fotografen stehen in `bildquellen.html`.
   - Bewusst ohne Vergleichsspalte, `vergleich.text` nennt den Grund.
   - Beim Backbuch keine Kapitelzahl nennen.
+  - Geräte neutral benennen: „Küchenmaschine mit Kochfunktion“, „Kontaktgrill“, keine Gerätemarke.
 
 - App-Name „AblesBar“ (Falks Entscheidung 01.10.2026); Datei `ablesbar.html`; `ablesebar.html` ist nur noch eine Weiterleitung für alte Links.
 

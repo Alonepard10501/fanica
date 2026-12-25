@@ -81,6 +81,11 @@ main.unterseite .app-symbol .symbol-bild { view-transition-name: app-symbol; }
   .produktwahl > summary { padding: 0 10px; font-size: .74rem; }
   .produktwahl ul { right: -6px; min-width: 210px; }
 }
+@media (max-width: 640px) {
+  .kopf-innen:has(.produktwahl), .kopf-innen:has(.produktwahl) .kopf-nav { flex-wrap: wrap; }
+  .kopf-innen:has(.produktwahl) .kopf-nav, .produktwahl { margin-left: auto; }
+  .produktwahl > summary { white-space: nowrap; }
+}
 
 
 .produkt-stufe {
@@ -150,11 +155,17 @@ main.unterseite .app-symbol .symbol-bild { view-transition-name: app-symbol; }
 }
 .app-karte .stempel { font-size: 1.05rem; border-width: 3px; outline-width: 1.5px; outline-offset: 3px; }
 .produktkopf .stempel { left: 62%; font-size: clamp(2rem, 5vw, 3.6rem); }
-.app-karte .stempel.privat { top: 2.6em; left: 74%; font-size: .92rem; }
+.app-karte .stempel.privat { top: 2.3em; left: 50%; font-size: .92rem; transform: translate(-50%, -50%) rotate(-8deg); }
+.app-karte:has(.stempel.privat) { padding-top: min(3.9rem, 45%); }
+@media (min-width: 561px) and (max-width: 700px) { .app-karte:has(.stempel.privat) .karte-kurz { display: none; } }
 .produktkopf .stempel.privat { top: auto; bottom: .75em; left: auto; right: .8em; transform: rotate(-9deg); font-size: clamp(1.7rem, 3vw, 2.3rem); }
 @media (max-width: 700px) {
   .produktkopf .stempel { left: 50%; top: 66%; }
-  .produktkopf .stempel.privat { top: 1.5em; bottom: auto; right: .8em; font-size: min(1.9rem, 7.2vw); }
+  .produktkopf .stempel.privat {
+    top: 1.5em; bottom: auto; right: .8em; font-size: min(1.9rem, 7.2vw);
+    --kleiner: calc(1 - var(--stempel, 1));
+    transform: translate(calc(var(--kleiner) * 50%), calc(var(--kleiner) * -50%)) rotate(-9deg) scale(var(--stempel, 1));
+  }
 }
 
 .produkt-wege { display: flex; flex-wrap: wrap; gap: 8px; }
@@ -181,3 +192,19 @@ a.weg:focus-visible { outline: 2px solid var(--akzent-hell); outline-offset: 2px
 .live-fuenf { margin: 18px 0 0; font-size: .95rem; line-height: 1.7; color: var(--grau-hell); }
 .erlebnis .live-feld.live-da { margin-bottom: 20px; }
 .erlebnis .live-rennen { max-width: none; }
+
+/* ---- BILDQUELLEN ---- */
+.tabelle.quellen { table-layout: fixed; }
+.tabelle.quellen th:first-child { width: 33%; }
+.tabelle.quellen th:last-child { width: 25%; }
+.tabelle.quellen td { overflow-wrap: anywhere; }
+.tabelle.quellen td:first-child { white-space: normal; }
+.tabelle-huelle:has(.quellen)::after { display: none; }
+@media (max-width: 640px) {
+  .tabelle.quellen, .quellen tbody, .quellen tr, .quellen td { display: block; }
+  .quellen thead { display: none; }
+  .quellen tr { padding: 14px 0; border-bottom: 1px solid rgba(255, 255, 255, .12); }
+  .tabelle.quellen td { padding: 3px 0; border: 0; font-size: .92rem; }
+  .tabelle.quellen td:first-child { font-size: .86rem; }
+  .tabelle.quellen td:last-child { color: var(--grau); }
+}

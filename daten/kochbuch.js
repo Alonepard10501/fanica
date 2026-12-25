@@ -57,7 +57,7 @@ window.PRODUKT_DATEN = {
         { symbol: "uhr", name: "Zeiten", text: "Vorbereitung, Garzeit und Gesamtzeit stehen direkt unter dem Foto." },
         { symbol: "liste", name: "Zutaten & Einkaufsliste", text: "Einmal zum Abwiegen, einmal zum Mitnehmen." },
         { symbol: "werkzeug", name: "Utensilien & Vorbereitung", text: "Was bereitliegen muss und was du vorher erledigst." },
-        { symbol: "haken", name: "Nummerierte Schritte", text: "Mit Temperatur und Zeit, dazu Hinweise für Airfryer und Thermomix, wo es passt." },
+        { symbol: "haken", name: "Nummerierte Schritte", text: "Mit Temperatur und Zeit, dazu Hinweise für Airfryer und Küchenmaschine mit Kochfunktion, wo es passt." },
         { symbol: "palette", name: "Tipps & Varianten", text: "Typische Fehler und Ideen zum Abwandeln." },
         { symbol: "schild", name: "Nährwerte & Allergene", text: "Nährwerte sind Schätzwerte, Allergene sind markiert." },
         { symbol: "stift", name: "Notizen", text: "Platz für eigene Notizen bei jedem Rezept." }
@@ -80,7 +80,7 @@ window.PRODUKT_DATEN = {
       { frage: "Für wie viele Personen sind die Rezepte?", antwort: "Für vier, wenn nichts anderes dabeisteht. Eine Tabelle vorne im Buch hilft beim Umrechnen." },
       { frage: "Steht jedes Rezept auf einer Doppelseite?", antwort: "Ja, bis auf Saucen, Dips und Marinaden. Die sind kürzer, kommen ohne Foto, Einkaufsliste und Utensilien aus und stehen zu zweit auf einer Seite." },
       { frage: "Gibt es Rezepte ohne Fleisch?", antwort: "Ja. Ein eigenes Kapitel mit {kochbuch.gemuese} Rezepten dreht sich um Gemüse und Vegetarisches, weitere stehen bei Suppen, Salaten und Nudeln." },
-      { frage: "Brauche ich besondere Geräte?", antwort: "Für die meisten Rezepte reichen Herd und Backofen. Ein eigenes Kapitel ist für Kontaktgrill und Waffeleisen gedacht. Angaben für Airfryer und Thermomix stehen dabei, wo es passt." },
+      { frage: "Brauche ich besondere Geräte?", antwort: "Für die meisten Rezepte reichen Herd und Backofen. Ein eigenes Kapitel ist für Kontaktgrill und Waffeleisen gedacht. Angaben für Airfryer und Küchenmaschine mit Kochfunktion stehen dabei, wo es passt." },
       { frage: "Wie genau sind die Nährwerte?", antwort: "Es sind Schätzwerte. Wie viel es wirklich ist, hängt von deinen Zutaten und der Portionsgröße ab." },
       { frage: "Gibt es die Rezepte auch als App?", antwort: "Ja. Die App Topf\u00a0&\u00a0Teig enthält dieses Buch und das Backbuch zusammen. Auch sie ist nur für den privaten Gebrauch." },
       { frage: "In welcher Sprache ist das Buch?", antwort: "Auf Deutsch." }
@@ -130,7 +130,7 @@ window.PRODUKT_DATEN = {
         { symbol: "uhr", name: "Times", text: "Preparation, cooking and total time are right below the photo." },
         { symbol: "liste", name: "Ingredients & shopping list", text: "One for weighing, one to take along." },
         { symbol: "werkzeug", name: "Utensils & preparation", text: "What to have ready and what to do beforehand." },
-        { symbol: "haken", name: "Numbered steps", text: "With temperature and time, plus air fryer and Thermomix notes where they make sense." },
+        { symbol: "haken", name: "Numbered steps", text: "With temperature and time, plus notes for air fryer and food processor with cooking function where they make sense." },
         { symbol: "palette", name: "Tips & variations", text: "Common mistakes and ideas for changing things up." },
         { symbol: "schild", name: "Nutrition & allergens", text: "Nutrition figures are estimates, allergens are marked." },
         { symbol: "stift", name: "Notes", text: "Room for your own notes with every recipe." }
@@ -153,7 +153,7 @@ window.PRODUKT_DATEN = {
       { frage: "How many people are the recipes for?", antwort: "Four, unless stated otherwise. A table at the front of the book helps you convert the amounts." },
       { frage: "Is every recipe on a double page?", antwort: "Yes, except for sauces, dips and marinades. They are shorter, have no photo, shopping list or utensils and appear two to a page." },
       { frage: "Are there recipes without meat?", antwort: "Yes. One chapter with {kochbuch.gemuese} recipes is all about vegetables and vegetarian dishes, and there are more among the soups, salads and pasta." },
-      { frage: "Do I need special appliances?", antwort: "A hob and an oven are enough for most recipes. One chapter is written for contact grill and waffle iron. Settings for air fryer and Thermomix are given where they make sense." },
+      { frage: "Do I need special appliances?", antwort: "A hob and an oven are enough for most recipes. One chapter is written for contact grill and waffle iron. Settings for air fryer and food processor with cooking function are given where they make sense." },
       { frage: "How exact are the nutrition figures?", antwort: "They are estimates. The real values depend on your ingredients and portion size." },
       { frage: "Is there an app with the recipes?", antwort: "Yes. The Topf\u00a0&\u00a0Teig app holds this book and the baking book together. It is for private use only as well." },
       { frage: "Which language is the book in?", antwort: "German." }

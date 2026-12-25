@@ -4,6 +4,8 @@
   --email: #0F5A48; --butter: #FFD166; --tomate: #FF7557; --papier: #F6F1E3; --tinte: #1B221F;
 }
 
+.produktkopf, .aufbau { overflow-wrap: anywhere; }
+.produktkopf h1 { overflow-wrap: normal; }
 .kopf-nav a.kopf-rueckweg { display: inline-block; white-space: nowrap; }
 
 .buchwechsel {
@@ -58,13 +60,18 @@
 .buch-bon:hover .buch-knopf { background: #0B4537; }
 
 @media (max-width: 640px) {
-  .buchwechsel { width: 100%; grid-template-columns: 1.25fr 1fr 1fr; gap: 4px; padding: 4px; }
-  .buchwechsel a, .buchwechsel span[aria-current] { padding: 0 6px; gap: 6px; font-size: .92rem; }
+  .buchwechsel { display: flex; flex-wrap: wrap; width: 100%; gap: 4px; padding: 4px; }
+  .buchwechsel a, .buchwechsel span[aria-current] { flex: 1 1 auto; padding: 0 6px; gap: 6px; font-size: .92rem; }
   .buchwechsel img { width: 22px; height: 22px; }
   .buecher { grid-template-columns: 1fr; gap: 24px; padding: 0; }
   .buecher::before { display: none; }
   .buecher li { position: relative; padding: 6px 10px 0; }
   .buecher li::before { display: block; height: 12px; }
+}
+@media (max-width: 400px) {
+  .produktkopf, .aufbau { hyphens: auto; hyphenate-limit-chars: 14 5 5; }
+  .produktkopf h1 { hyphens: manual; }
+  .aufbau .reiter { grid-template-columns: repeat(auto-fit, minmax(min(100%, 7em), 1fr)); overflow-wrap: normal; }
 }
 @media (max-width: 360px) { .buchwechsel img { display: none; } }
 @media (prefers-reduced-motion: reduce) {

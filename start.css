@@ -70,6 +70,11 @@ body.start {
 }
 
 /* ----------------------------------------------------------- Karussell */
+.start .app-karte { container-type: inline-size; }
+.start .app-karte b { font-size: calc(min(.95rem, 14.5cqi) * var(--passend, 1)); }
+.start .karte-kurz { font-size: min(.74rem, 11cqi); }
+.start .karte-status { font-size: min(.64rem, 10cqi); }
+.start .app-karte .stempel.privat { font-size: min(.92rem, 14cqi); }
 .start .karussell { margin: 52px auto 0; }
 @media (min-width: 701px) and (max-width: 900px) {
   .start .karussell-ring { width: 160px; height: 226px; }

@@ -59,9 +59,51 @@
     });
   }
 
+  /// Verkleinert den Produktnamen, bis sein längstes Wort in die Kopfkarte passt.
+  function titelEinpassen() {
+    const titel = document.querySelector(".produktkopf h1");
+    if (!titel) return;
+    let faktor = 1;
+    titel.style.setProperty("--passend", "1");
+    for (let i = 0; i < 4 && titel.scrollWidth > titel.clientWidth; i++) {
+      faktor *= titel.clientWidth / titel.scrollWidth * .99;
+      titel.style.setProperty("--passend", faktor.toFixed(4));
+    }
+  }
+
+  /// Verkleinert den Stempel „Privat“ auf den freien Platz neben dem Symbol.
+  function stempelEinpassen() {
+    const stempel = document.querySelector(".produktkopf .stempel.privat");
+    const symbol = document.querySelector(".produktkopf .app-symbol");
+    if (!stempel || !symbol) return;
+    const platz = stempel.offsetLeft + stempel.offsetWidth - symbol.offsetLeft - symbol.offsetWidth - 14;
+    stempel.style.setProperty("--stempel", Math.min(1, platz / stempel.offsetWidth).toFixed(3));
+  }
+
+  function kopfkarteEinpassen() {
+    titelEinpassen();
+    stempelEinpassen();
+  }
+
+  /// Schiebt den Inhalt nach unten, wenn die Kopfzeile höher ausfällt als vorgesehen.
+  function kopfHoeheAbgleichen() {
+    const kopf = document.querySelector(".kopf");
+    const haupt = document.querySelector("main.produktseite");
+    if (!kopf || !haupt || !("ResizeObserver" in window)) return;
+    new ResizeObserver(() => {
+      haupt.style.removeProperty("--kopf-hoehe");
+      const vorgesehen = parseFloat(getComputedStyle(haupt).getPropertyValue("--kopf-hoehe"));
+      if (kopf.offsetHeight > vorgesehen + 8) haupt.style.setProperty("--kopf-hoehe", kopf.offsetHeight + "px");
+    }).observe(kopf);
+  }
+
   function start() {
     abschnitteEinrichten();
     listenKuerzen();
+    kopfkarteEinpassen();
+    kopfHoeheAbgleichen();
+    addEventListener("resize", kopfkarteEinpassen, { passive: true });
+    document.fonts?.ready.then(kopfkarteEinpassen);
   }
 
   if (document.readyState === "loading") document.addEventListener("DOMContentLoaded", start);

@@ -32,7 +32,8 @@ main.produktseite {
   font: 700 .76rem/1 var(--schrift-kopf); letter-spacing: .22em; text-transform: uppercase;
   color: color-mix(in srgb, var(--akzent-hell) 70%, var(--grau));
 }
-.produktkopf h1 { font-size: clamp(2.1rem, 4.6vw, 3.6rem); margin: 0 0 4px; }
+.produktkopf-text { min-width: 0; }
+.produktkopf h1 { font-size: calc(clamp(2.1rem, 4.6vw, 3.6rem) * var(--passend, 1)); margin: 0 0 4px; }
 .produktkopf-art { margin: 0 0 16px; font-size: 1.02rem; color: var(--grau-hell); }
 .produktkopf-partner {
   display: flex; align-items: center; gap: 10px;

@@ -184,9 +184,21 @@
     menue?.addEventListener("click", (e) => { if (e.target.closest("a")) menue.open = false; });
   }
 
+  /// Verkleinert Produktnamen, die breiter als ihre Karussellkarte sind.
+  function kartennamenEinpassen() {
+    document.querySelectorAll(".app-karte").forEach((karte) => {
+      const name = karte.querySelector("b");
+      const platz = karte.clientWidth - 16;
+      name.style.setProperty("--passend", "1");
+      if (name.offsetWidth > platz) name.style.setProperty("--passend", (platz / name.offsetWidth).toFixed(3));
+    });
+  }
+
   function start() {
     finderEinrichten();
     menueEinrichten();
+    kartennamenEinpassen();
+    addEventListener("resize", kartennamenEinpassen, { passive: true });
   }
 
   if (document.readyState === "loading") document.addEventListener("DOMContentLoaded", start);

@@ -22,7 +22,7 @@ window.PRODUKT_DATEN = {
     vorteile: [
       { symbol: "buch", titel: "Eine Doppelseite", text: "Du blätterst beim Backen nicht um: Zutaten und Schritte liegen nebeneinander." },
       { symbol: "liste", titel: "Einkaufsliste dabei", text: "Zu jedem Rezept stehen Einkaufsliste und Utensilien schon fertig da." },
-      { symbol: "thermometer", titel: "Drei Geräte", text: "Angaben für Backofen, Airfryer und Thermomix, wo es passt." },
+      { symbol: "thermometer", titel: "Drei Geräte", text: "Angaben für Backofen, Airfryer und Küchenmaschine mit Kochfunktion, wo es passt." },
       { symbol: "werkzeug", titel: "Typische Fehler", text: "Was schiefgehen kann, steht beim Rezept, zusammen mit Tipps und Varianten." }
     ],
     galerie: { text: "Umschlag und sechs Doppelseiten. Tippe ein Bild an, um es groß zu sehen.", bilder: [
@@ -70,7 +70,7 @@ window.PRODUKT_DATEN = {
     ],
     fragen: [
       { frage: "Kann ich das Buch bekommen?", antwort: "Nein. Es ist nur für den privaten Gebrauch gedacht und nicht im Handel. Auch einen Download gibt es nicht." },
-      { frage: "Für welche Geräte sind die Rezepte?", antwort: "Die meisten für den Backofen, dazu kommen Angaben für Airfryer und Thermomix, wo es passt. Für Waffeln brauchst du ein Waffeleisen, für Pfannkuchen eine Pfanne. Manches aus dem Kühlschrank-Kapitel wird gar nicht gebacken." },
+      { frage: "Für welche Geräte sind die Rezepte?", antwort: "Die meisten für den Backofen, dazu kommen Angaben für Airfryer und Küchenmaschine mit Kochfunktion, wo es passt. Für Waffeln brauchst du ein Waffeleisen, für Pfannkuchen eine Pfanne. Manches aus dem Kühlschrank-Kapitel wird gar nicht gebacken." },
       { frage: "Steht jedes Rezept auf einer Doppelseite?", antwort: "Ja, bis auf Cremes, Füllungen und Glasuren. Die sind kürzer und stehen als Karten zu mehreren auf einer Seite." },
       { frage: "Wie genau sind die Nährwerte?", antwort: "Es sind Schätzwerte. Wie viel es wirklich ist, hängt von deinen Zutaten und der Stückgröße ab." },
       { frage: "Gibt es die Rezepte auch als App?", antwort: "Ja. Die App Topf\u00a0&\u00a0Teig enthält dieses Buch und das Kochbuch zusammen. Auch sie ist nur für den privaten Gebrauch." },
@@ -88,7 +88,7 @@ window.PRODUKT_DATEN = {
     vorteile: [
       { symbol: "buch", titel: "One double page", text: "No page turning while you bake: ingredients and steps sit side by side." },
       { symbol: "liste", titel: "Shopping list included", text: "Every recipe comes with its shopping list and the utensils you need." },
-      { symbol: "thermometer", titel: "Three appliances", text: "Settings for oven, air fryer and Thermomix where they make sense." },
+      { symbol: "thermometer", titel: "Three appliances", text: "Settings for oven, air fryer and food processor with cooking function where they make sense." },
       { symbol: "werkzeug", titel: "Common mistakes", text: "What can go wrong is noted with the recipe, along with tips and variations." }
     ],
     galerie: { text: "The cover and six double pages. Tap an image to see it large.", bilder: [
@@ -136,7 +136,7 @@ window.PRODUKT_DATEN = {
     ],
     fragen: [
       { frage: "Can I get the book?", antwort: "No. It is for private use only and not sold anywhere. There is no download either." },
-      { frage: "Which appliances are the recipes for?", antwort: "Mostly for the oven, with settings for air fryer and Thermomix where they make sense. Waffles need a waffle iron, pancakes a pan. Some of the fridge cakes aren’t baked at all." },
+      { frage: "Which appliances are the recipes for?", antwort: "Mostly for the oven, with settings for air fryer and food processor with cooking function where they make sense. Waffles need a waffle iron, pancakes a pan. Some of the fridge cakes aren’t baked at all." },
       { frage: "Is every recipe on a double page?", antwort: "Yes, except for creams, fillings and glazes. They are shorter and appear as cards, several to a page." },
       { frage: "How exact are the nutrition figures?", antwort: "They are estimates. The real values depend on your ingredients and portion size." },
       { frage: "Is there an app with the recipes?", antwort: "Yes. The Topf\u00a0&\u00a0Teig app holds this book and the cookbook together. It is for private use only as well." },
