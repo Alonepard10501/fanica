@@ -19,6 +19,7 @@
     familie:     { stil: "b-grass",   bilder: ["app/familie-start", "app/familie-module", "app/familie-analyse"] },
     scorewerk:   { stil: "b-lantern", quer: [1200, 712], bilder: ["app/scorewerk-uebersicht", "app/scorewerk-chart"] },
     backbuch:    { stil: "b-heat",    quer: [1600, 1132], aufnahme: "backbuch.aufnahme", bilder: ["app/backbuch-umschlag", "app/backbuch-app-rezepte", "app/backbuch-schwarzwaelder", "app/backbuch-app-backen"] },
+    kochbuch:    { stil: "b-heat",    quer: [1600, 1132], aufnahme: "kochbuch.aufnahme", bilder: ["app/kochbuch-umschlag", "app/kochbuch-bolognese", "app/kochbuch-burger", "app/kochbuch-garmethoden"] },
     empire:      { stil: "b-heat",    quer: [1600, 900], bilder: ["empire/empire-stammeszeit", "empire/empire-industriezeitalter"] }
   };
 

@@ -2,7 +2,7 @@
 name: stand-entwickler-website
 description: "Die eine Stand-Datei für die Entwickler-Website: aktueller Stand, geltende Regeln der Seite, echte offene Punkte."
 tags: [projekt, webseite, stand]
-stand: 2026-12-24
+stand: 2026-12-25
 ---
 
 # STAND — Entwickler-Website
@@ -23,12 +23,12 @@ Geprüft wird nur über einen echten lokalen Server, nie per Datei-URL.
 |---|---|
 | Adresse | https://alonepard10501.github.io/fanica/ |
 | Repo | `Alonepard10501/fanica`, Zweig `main`, Pages aus der Wurzel |
-| Git | `origin/main` = Finder, neuer Kopf, Unterseiten mit abgeglichenen Inhalten und Back- & Konditorbuch mit App als fünfzehntes Produkt (veröffentlicht 24.12.2026) — Push nur auf Falks Wort |
-| Produkte | fünfzehn Kapitel: FaNiCa Fun 01 · Instinct Scoring 02 · NeonPunkt 03 · SetUpLeiste 04 · Campus Clash 05 · YourFilm 06 · ZeitAnker 07 · Instinct Familie 08 · Tankspur 09 · ScheinBar 10 · AblesBar 11 · PROJECT EMPIRE 12 (PC-Spiel, seit 21.10.2026) · Grow All-In-One 13 (seit 21.10.2026) · ScoreWerk 14 (Windows-Programm und Android-App 1.5.0, betitelt „Private Nutzung“, seit 10.12.2026) · Das große Back- & Konditorbuch 15 (Rezeptbuch und Android-App Backbuch 1.0.0, seit 24.12.2026) |
+| Git | `origin/main` = Finder, neuer Kopf, Unterseiten mit abgeglichenen Inhalten Back- & Konditorbuch mit App und das große Kochbuch als sechzehntes Produkt (veröffentlicht 25.12.2026) — Push nur auf Falks Wort |
+| Produkte | sechzehn Kapitel: FaNiCa Fun 01 · Instinct Scoring 02 · NeonPunkt 03 · SetUpLeiste 04 · Campus Clash 05 · YourFilm 06 · ZeitAnker 07 · Instinct Familie 08 · Tankspur 09 · ScheinBar 10 · AblesBar 11 · PROJECT EMPIRE 12 (PC-Spiel, seit 21.10.2026) · Grow All-In-One 13 (seit 21.10.2026) · ScoreWerk 14 (Windows-Programm und Android-App 1.5.0, betitelt „Private Nutzung“, seit 10.12.2026) · Das große Back- & Konditorbuch 15 (Rezeptbuch und Android-App Backbuch 1.0.0, seit 24.12.2026) · Das große Kochbuch 16 (Rezeptbuch ohne App, seit 25.12.2026) |
 | Store-Wege (`BEZUG` in `inhalte.js`) | FaNiCa Play + Apple `live` · Instinct Apple `live`, Play `test` · NeonPunkt Play `test`, Apple `spaeter` (ruht nach Ablehnung) · SetUpLeiste GitHub-Release 1.0.0 |
 | Store-Gegenprobe 23.12.2026 | FaNiCa Play und Apple 1.210.0 · Instinct Apple 1.0.1, Play 404 · NeonPunkt Play 404, Apple-Lookup `resultCount 0` · Campus Clash, YourFilm, ZeitAnker, Tankspur, ScheinBar, AblesBar in keinem Store · SetUpLeiste-Download erreichbar (2,5 MB), einziges Release `setupleiste-v1.0.0` |
 | „Neu in der App“ (`daten/<app>.js`) | FaNiCa 1.210.0 · Campus Clash 4.18.0 · ScheinBar 1.0.19 · YourFilm 2.8.0 · AblesBar 1.4.0 · Instinct 1.0.1 · ScoreWerk 1.5.0 · Backbuch 1.0.0 — `aufbau.js` zeigt höchstens fünf Punkte, DE und EN |
-| Stand je Produkt | erhältlich: FaNiCa Fun, Instinct Scoring, SetUpLeiste · im Test (nicht in den Stores): NeonPunkt (Play-Test), YourFilm, ZeitAnker, Tankspur, ScheinBar, AblesBar, Grow All-In-One · in Arbeit: Campus Clash, Instinct Familie · gescheitert (Stufe `gescheitert`, roter Stempel über Karte, Karussellkarte und Produktkopf): PROJECT EMPIRE · privat (Stufe `privat`): ScoreWerk (eigene Beschriftung `scorewerk.stufe`), Back- & Konditorbuch — steht als `data-stand` an jeder Finder-Zeile in `index.html` |
+| Stand je Produkt | erhältlich: FaNiCa Fun, Instinct Scoring, SetUpLeiste · im Test (nicht in den Stores): NeonPunkt (Play-Test), YourFilm, ZeitAnker, Tankspur, ScheinBar, AblesBar, Grow All-In-One · in Arbeit: Campus Clash, Instinct Familie · gescheitert (Stufe `gescheitert`, roter Stempel über Karte, Karussellkarte und Produktkopf): PROJECT EMPIRE · privat (Stufe `privat`): ScoreWerk (eigene Beschriftung `scorewerk.stufe`), Back- & Konditorbuch, Das große Kochbuch — steht als `data-stand` an jeder Finder-Zeile in `index.html` |
 
 ## So arbeitet die Seite heute (nicht brechen)
 
@@ -36,7 +36,7 @@ Geprüft wird nur über einen echten lokalen Server, nie per Datei-URL.
 - Alle Texte DE + EN stehen in `texte.js` — nur dort Inhalte ändern, neuer Text immer in
   beiden Sprachblöcken.
 - Startseite seit 23.12.2026: Hero mit Karussell → Finder „Was möchtest du machen?“ → Vergleich →
-  Über mich → Fragen → Kontakt. Der Finder (`#produkte`) zeigt links alle fünfzehn Produkte, nach
+  Über mich → Fragen → Kontakt. Der Finder (`#produkte`) zeigt links alle sechzehn Produkte, nach
   Stand sortiert und nach Zweck filterbar, rechts die Tafel des gewählten Produkts: Aufnahmen,
   Kernsatz, Bezugswege aus `BEZUG`, Knopf mit Hover-Effekt, Werte und Vergleich mit einem zweiten
   Produkt. Bis 860 px klappt die Tafel in der Liste auf. Liste, Stand, Zweck und Tafelfarbe stehen
@@ -57,7 +57,7 @@ Geprüft wird nur über einen echten lokalen Server, nie per Datei-URL.
   Leitsatz steht als Abschluss unter dem Finder (`start.leitsatz`).
 - Karussell-Radius je Breite in `start.css`: Kartenbreite ÷ (2 × tan(180° ÷ Kartenzahl)) ist das Mindestmaß,
   darunter überdecken die Nachbarkarten die vordere.
-- Produktseiten (alle fünfzehn) auf einem Gerüst: Kopfkarte (`produkt.css`, `wege.js`) und darunter
+- Produktseiten (alle sechzehn) auf einem Gerüst: Kopfkarte (`produkt.css`, `wege.js`) und darunter
   alles aus EINER Vorlage `aufbau.js` + `aufbau.css`, befüllt aus `daten/<app>.js` (DE + EN,
   Symbole aus `symbole.js`). Reihenfolge: Auf einen Blick → Erlebnis (der app-eigene Block, steht
   als `<section class="erlebnis">` im HTML) → So sieht es aus (Galerie im Telefonrahmen, Pfeile,
@@ -145,9 +145,13 @@ Geprüft wird nur über einen echten lokalen Server, nie per Datei-URL.
   Spieldaten (`Content\Empire\Data`, `Core\data`), nie aus der Planung.
 
 - Back- & Konditorbuch (`backbuch.html`, `daten/backbuch.js`, Dunkelrot `#B5342A`, Creme `#F2D29B`, Knopf
-  `b-heat`, eigener Filter „Backen“): Hinweis „Nur für den privaten Gebrauch“ im Kopf, kein Kauf, kein Preis, kein Download, kein PDF.
+  `b-heat`, Filter „Kochen & Backen“): Hinweis „Nur für den privaten Gebrauch“ im Kopf, kein Kauf, kein Preis, kein Download, kein PDF.
   Bilder nur aus dem Buch selbst; vom Umschlag nur der Ausschnitt mit dem Titelband. Bewusst ohne
   Vergleichsspalte, `vergleich.text` nennt den Grund.
+
+- Das große Kochbuch (`kochbuch.html`, `daten/kochbuch.js`, Orange `#D84C0C`/`#FF9A3C`, Knopf `b-heat`,
+  Filter „Kochen & Backen“): gleiche Regeln wie beim Backbuch, aber ohne App. Als Bilder nur Doppelseiten,
+  deren Fotos von Pexels stammen; die Wikimedia-Fotos im Buch brauchen eine Namensnennung.
 
 - App-Name „AblesBar“ (Falks Entscheidung 01.10.2026); Datei `ablesbar.html`; `ablesebar.html` ist nur noch eine Weiterleitung für alte Links.
 
@@ -169,7 +173,7 @@ Geprüft wird nur über einen echten lokalen Server, nie per Datei-URL.
    (Schule und Markt seit 4.16/4.18 neu geordnet), ScheinBar 1.0.16 (Schein-Detail vor 1.0.17) und
    eine Statistik aus einer früheren Testfassung, PROJECT EMPIRE die Testfassung vom
    11.10.2026. Neue Dunkelmodus-Aufnahmen brauchen Falks Gerät bzw. das laufende Spiel.
-4. **Zahlwörter** („Fünfzehn“, „Elf Produkte“) stehen in `index.html` und `texte.js` (DE + EN) —
+4. **Zahlwörter** („Sechzehn“, „Elf Produkte“) stehen in `index.html` und `texte.js` (DE + EN) —
    beim nächsten Produkt mit dem Suchlauf aus dem Skill mitziehen.
 5. **Grow All-In-One ergänzen:** seit 21.10.2026 Kapitel 13 (Falk: „Mache das fertig und Pushe“), ohne
    Vergleichsspalte, Erlebnis-Block und Galerie — `vergleich.text` sagt, dass Grow nicht in der Tabelle
