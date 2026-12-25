@@ -154,7 +154,7 @@ main.unterseite .app-symbol .symbol-bild { view-transition-name: app-symbol; }
 .produktkopf .stempel.privat { top: auto; bottom: .75em; left: auto; right: .8em; transform: rotate(-9deg); font-size: clamp(1.7rem, 3vw, 2.3rem); }
 @media (max-width: 700px) {
   .produktkopf .stempel { left: 50%; top: 66%; }
-  .produktkopf .stempel.privat { top: 1.5em; bottom: auto; right: .8em; font-size: 1.9rem; }
+  .produktkopf .stempel.privat { top: 1.5em; bottom: auto; right: .8em; font-size: min(1.9rem, 7.2vw); }
 }
 
 .produkt-wege { display: flex; flex-wrap: wrap; gap: 8px; }

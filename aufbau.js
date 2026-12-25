@@ -2,7 +2,7 @@
 (function () {
   "use strict";
 
-  const D = window.PRODUKT_DATEN;
+  const D = window.zahlenEinsetzen ? window.zahlenEinsetzen(window.PRODUKT_DATEN) : window.PRODUKT_DATEN;
   const ort = document.getElementById("aufbau");
   if (!D || !ort) return;
 
@@ -22,7 +22,8 @@
       version: "Version", schritt: "Schritt", zurueck: "Vorheriges Bild", weiter: "Nächstes Bild",
       gross: "Großansicht öffnen", schliessen: "Schließen", bild: "Bild", von: "von",
       alleApps: "Alle Produkte ansehen", vorige: "Voriges Produkt", naechste: "Nächstes Produkt",
-      familie: ["Die Apps der Familie", "Apps"]
+      familie: ["Die Apps der Familie", "Apps"], buecher: ["Die beiden Bücher", "Bücher"],
+      uebersicht: "Zur Übersicht", anderesBuch: "Das andere Buch", zurHauptseite: "Zurück zu {name}"
     },
     en: {
       blick: ["At a glance", "Overview"], bilder: ["What it looks like", "Screens"],
@@ -32,7 +33,8 @@
       version: "Version", schritt: "Step", zurueck: "Previous image", weiter: "Next image",
       gross: "Open large view", schliessen: "Close", bild: "Image", von: "of",
       alleApps: "See all products", vorige: "Previous product", naechste: "Next product",
-      familie: ["The apps in the family", "Apps"]
+      familie: ["The apps in the family", "Apps"], buecher: ["The two books", "Books"],
+      uebersicht: "Overview", anderesBuch: "The other book", zurHauptseite: "Back to {name}"
     }
   }[sp];
   Object.assign(WORTE, d.worte);
@@ -41,8 +43,8 @@
     ["fanica-fun", "FaNiCa Fun"], ["instinct-scoring", "Instinct Scoring"], ["neonpunkt", "NeonPunkt"],
     ["setupleiste", "SetUpLeiste"], ["campus-clash", "Campus Clash"], ["yourfilm", "YourFilm"],
     ["zeitwissen", "ZeitAnker"], ["instinct-familie", "Instinct Familie"], ["tankspur", "Tankspur"],
-    ["scheinbar", "ScheinBar"], ["ablesbar", "AblesBar"], ["project-empire", "PROJECT EMPIRE"], ["grow-all-in-one", "Grow All-In-One"],
-    ["scorewerk", "ScoreWerk"], ["backbuch", "Back- &amp; Konditorbuch"], ["kochbuch", "Das große Kochbuch"]
+    ["scheinbar", "ScheinBar"], ["ablesbar", "AblesBar"], ["grow-all-in-one", "Grow All-In-One"],
+    ["scorewerk", "ScoreWerk"], ["topf-und-teig", "Topf&nbsp;&amp;&nbsp;Teig"], ["project-empire", "PROJECT EMPIRE"]
   ];
 
   const sym = (name) => {
@@ -57,6 +59,17 @@
     s.dataset.kurztext = wort[1];
     s.innerHTML = `<h2>${sicher(wort[0])}</h2>${satz ? `<p class="teil-satz">${sicher(satz)}</p>` : ""}${inhalt}`;
     return s;
+  }
+
+  function buecher() {
+    const texte = hol("buecher") || [];
+    if (!D.buecher || !texte.length) return null;
+    return abschnitt("buecher", WORTE.buecher, `<ul class="buecher">${D.buecher.map((b, i) => `
+      <li><a class="buch-bon" href="${sicher(b.seite)}.html">
+        <img src="${sicher(b.bild)}" width="${b.b}" height="${b.h}" alt="">
+        <h3>${sicher(texte[i].titel)}</h3><p>${sicher(texte[i].text)}</p>
+        <span class="buch-fakten">${sicher(texte[i].fakten)}</span>
+        <span class="buch-knopf">${sicher(texte[i].knopf)}${sym("rechts")}</span></a></li>`).join("")}</ul>`, hol("buecherSatz"));
   }
 
   function blick() {
@@ -264,9 +277,10 @@
 
   function abschluss() {
     const a = hol("abschluss") || {};
-    const i = REIHE.findIndex(r => r[0] === D.seite);
-    const vor = REIHE[(i - 1 + REIHE.length) % REIHE.length];
-    const nach = REIHE[(i + 1) % REIHE.length];
+    const i = REIHE.findIndex(r => r[0] === (D.teilVon || D.seite));
+    const vor = D.teilVon ? REIHE[i] : REIHE[(i - 1 + REIHE.length) % REIHE.length];
+    const nach = D.teilVon ? D.anderesBuch : REIHE[(i + 1) % REIHE.length];
+    const ziel = D.teilVon ? vor[0] + ".html" : "index.html#produkte";
     const s = document.createElement("section");
     s.className = "unter-block teil teil-abschluss";
     s.id = "holen";
@@ -279,12 +293,12 @@
         <div class="produkt-wege abschluss-wege" data-wege="${sicher(D.app)}" data-webseite></div>
         ${a.stand ? `<p class="abschluss-stand">${sicher(a.stand)}</p>` : ""}
         <div class="abschluss-knoepfe">
-          <a class="nbtn ${sicher(D.stil || "b-scratch")}" href="index.html#produkte"><span>${WORTE.alleApps}</span></a>
+          <a class="nbtn ${sicher(D.stil || "b-scratch")}" href="${ziel}"><span>${D.teilVon ? WORTE.zurHauptseite.replace("{name}", vor[1]) : WORTE.alleApps}</span></a>
         </div>
       </div>
       <nav class="nachbarn" aria-label="${WORTE.alleApps}">
-        <a href="${vor[0]}.html"><small>← ${WORTE.vorige}</small><b>${vor[1]}</b></a>
-        <a href="${nach[0]}.html"><small>${WORTE.naechste} →</small><b>${nach[1]}</b></a>
+        <a href="${vor[0]}.html"><small>← ${D.teilVon ? WORTE.uebersicht : WORTE.vorige}</small><b>${vor[1]}</b></a>
+        <a href="${nach[0]}.html"><small>${D.teilVon ? WORTE.anderesBuch : WORTE.naechste} →</small><b>${nach[1]}</b></a>
       </nav>`;
     return s;
   }
@@ -301,7 +315,7 @@
     kopfFakten();
     const erlebnisKnoten = ort.querySelector(":scope > .erlebnis");
     if (erlebnisKnoten) erlebnisKnoten.remove();
-    const teile = [blick(), erlebnis(erlebnisKnoten), galerie(), D.familie ? familie() : null,
+    const teile = [buecher(), blick(), erlebnis(erlebnisKnoten), galerie(), D.familie ? familie() : null,
       funktionen(), schritte(), neu(), preise(), fragen(), abschluss()].filter(Boolean);
     ort.replaceChildren(...teile);
     const gal = ort.querySelector(".teil-bilder");

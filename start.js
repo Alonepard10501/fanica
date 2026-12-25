@@ -18,10 +18,12 @@
     campus:      { stil: "b-heat",    bilder: ["app/campus-start", "app/campus-lernplan", "app/campus-schmiede"] },
     familie:     { stil: "b-grass",   bilder: ["app/familie-start", "app/familie-module", "app/familie-analyse"] },
     scorewerk:   { stil: "b-lantern", quer: [1200, 712], bilder: ["app/scorewerk-uebersicht", "app/scorewerk-chart"] },
-    backbuch:    { stil: "b-heat",    quer: [1600, 1132], aufnahme: "backbuch.aufnahme", bilder: ["app/backbuch-umschlag", "app/backbuch-app-rezepte", "app/backbuch-schwarzwaelder", "app/backbuch-app-backen"] },
-    kochbuch:    { stil: "b-heat",    quer: [1600, 1132], aufnahme: "kochbuch.aufnahme", bilder: ["app/kochbuch-umschlag", "app/kochbuch-bolognese", "app/kochbuch-burger", "app/kochbuch-garmethoden"] },
+    topfteig:    { stil: "b-lantern", quer: [1600, 1132], aufnahme: "topfteig.aufnahme", teile: "topfteig.teile",
+                   bilder: ["app/backbuch-umschlag", "app/kochbuch-umschlag", "app/backbuch-schwarzwaelder", "app/kochbuch-bolognese"] },
     empire:      { stil: "b-heat",    quer: [1600, 900], bilder: ["empire/empire-stammeszeit", "empire/empire-industriezeitalter"] }
   };
+
+  const ALTE_ANKER = { backbuch: "topfteig", kochbuch: "topfteig", "topf-und-teig": "topfteig" };
 
   const sicher = (s) => String(s == null ? "" : s)
     .replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;")
@@ -94,7 +96,9 @@
           <h3>${sicher(name(id))}</h3>
           <p class="finder-claim">${sicher(T(id + ".claim") || "Track. Score. Improve.")}
             ${sicher(T(id + ".claimZwei") || T(id + ".claimDeutsch"))}</p>
-          <p class="finder-lang">${sicher(T(id + ".positionierung"))}</p>
+          <p class="finder-lang">${sicher(T(id + ".positionierung"))}</p>${p.teile ? `
+          <ul class="finder-teile">${T(p.teile).map(x => `
+            <li><a href="${sicher(x.seite)}"><span>${sicher(x.name)}</span></a></li>`).join("")}</ul>` : ""}
           <div class="finder-knoepfe">
             <div class="produkt-wege" data-wege="${id}" data-webseite></div>
             <a class="nbtn ${p.stil}" href="${z.dataset.seite}"><span>${sicher(T(id + ".mehrKnopf"))}</span></a>
@@ -156,7 +160,8 @@
     }, { passive: true });
 
     const ausAdresse = () => {
-      const id = location.hash.slice(1);
+      const anker = location.hash.slice(1);
+      const id = ALTE_ANKER[anker] || anker;
       if (!PRODUKTE[id]) return;
       gruppe = "alle";
       zeigen(id);

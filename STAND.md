@@ -23,12 +23,12 @@ Geprüft wird nur über einen echten lokalen Server, nie per Datei-URL.
 |---|---|
 | Adresse | https://alonepard10501.github.io/fanica/ |
 | Repo | `Alonepard10501/fanica`, Zweig `main`, Pages aus der Wurzel |
-| Git | `origin/main` = Finder, neuer Kopf, Unterseiten mit abgeglichenen Inhalten Back- & Konditorbuch mit App und das große Kochbuch als sechzehntes Produkt (veröffentlicht 25.12.2026) — Push nur auf Falks Wort |
-| Produkte | sechzehn Kapitel: FaNiCa Fun 01 · Instinct Scoring 02 · NeonPunkt 03 · SetUpLeiste 04 · Campus Clash 05 · YourFilm 06 · ZeitAnker 07 · Instinct Familie 08 · Tankspur 09 · ScheinBar 10 · AblesBar 11 · PROJECT EMPIRE 12 (PC-Spiel, seit 21.10.2026) · Grow All-In-One 13 (seit 21.10.2026) · ScoreWerk 14 (Windows-Programm und Android-App 1.5.0, betitelt „Private Nutzung“, seit 10.12.2026) · Das große Back- & Konditorbuch 15 (Rezeptbuch und Android-App Backbuch 1.0.0, seit 24.12.2026) · Das große Kochbuch 16 (Rezeptbuch ohne App, seit 25.12.2026) |
+| Git | `origin/main` zeigt noch die Fassung mit sechzehn Produkten und zwei einzelnen Büchern (veröffentlicht 25.12.2026). Lokal darüber: vierzehn Projekte und „Topf & Teig“, noch nicht gepusht — Push nur auf Falks Wort |
+| Projekte | **vierzehn** Kapitel: FaNiCa Fun 01 · Instinct Scoring 02 · NeonPunkt 03 · SetUpLeiste 04 · Campus Clash 05 · YourFilm 06 · ZeitAnker 07 · Instinct Familie 08 · Tankspur 09 · ScheinBar 10 · AblesBar 11 · Grow All-In-One 12 · ScoreWerk 13 (Windows-Programm und Android-App 1.5.0, betitelt „Private Nutzung“) · Topf & Teig 14 (zwei Rezeptbücher und eine Android-App, mit den Unterseiten Backbuch und Kochbuch). Dazu **ungezählt** PROJECT EMPIRE: kein Projekt mehr, bleibt mit Seite und Stempel „Gescheitert“ sichtbar, steht überall als Letztes |
 | Store-Wege (`BEZUG` in `inhalte.js`) | FaNiCa Play + Apple `live` · Instinct Apple `live`, Play `test` · NeonPunkt Play `test`, Apple `spaeter` (ruht nach Ablehnung) · SetUpLeiste GitHub-Release 1.0.0 |
 | Store-Gegenprobe 23.12.2026 | FaNiCa Play und Apple 1.210.0 · Instinct Apple 1.0.1, Play 404 · NeonPunkt Play 404, Apple-Lookup `resultCount 0` · Campus Clash, YourFilm, ZeitAnker, Tankspur, ScheinBar, AblesBar in keinem Store · SetUpLeiste-Download erreichbar (2,5 MB), einziges Release `setupleiste-v1.0.0` |
-| „Neu in der App“ (`daten/<app>.js`) | FaNiCa 1.210.0 · Campus Clash 4.18.0 · ScheinBar 1.0.19 · YourFilm 2.8.0 · AblesBar 1.4.0 · Instinct 1.0.1 · ScoreWerk 1.5.0 · Backbuch 1.0.0 — `aufbau.js` zeigt höchstens fünf Punkte, DE und EN |
-| Stand je Produkt | erhältlich: FaNiCa Fun, Instinct Scoring, SetUpLeiste · im Test (nicht in den Stores): NeonPunkt (Play-Test), YourFilm, ZeitAnker, Tankspur, ScheinBar, AblesBar, Grow All-In-One · in Arbeit: Campus Clash, Instinct Familie · gescheitert (Stufe `gescheitert`, roter Stempel über Karte, Karussellkarte und Produktkopf): PROJECT EMPIRE · privat (Stufe `privat`): ScoreWerk (eigene Beschriftung `scorewerk.stufe`), Back- & Konditorbuch, Das große Kochbuch — steht als `data-stand` an jeder Finder-Zeile in `index.html` |
+| „Neu in der App“ (`daten/<app>.js`) | FaNiCa 1.210.0 · Campus Clash 4.18.0 · ScheinBar 1.0.19 · YourFilm 2.8.0 · AblesBar 1.4.0 · Instinct 1.0.1 · ScoreWerk 1.5.0 · Topf & Teig noch ohne diesen Abschnitt — `aufbau.js` zeigt höchstens fünf Punkte, DE und EN |
+| Stand je Produkt | erhältlich: FaNiCa Fun, Instinct Scoring, SetUpLeiste · im Test (nicht in den Stores): NeonPunkt (Play-Test), YourFilm, ZeitAnker, Tankspur, ScheinBar, AblesBar, Grow All-In-One · in Arbeit: Campus Clash, Instinct Familie · gescheitert (Stufe `gescheitert`, roter Stempel über Karte, Karussellkarte und Produktkopf): PROJECT EMPIRE · privat (Stufe `privat`): ScoreWerk (eigene Beschriftung `scorewerk.stufe`), Topf & Teig — steht als `data-stand` an jeder Finder-Zeile in `index.html` |
 
 ## So arbeitet die Seite heute (nicht brechen)
 
@@ -36,13 +36,14 @@ Geprüft wird nur über einen echten lokalen Server, nie per Datei-URL.
 - Alle Texte DE + EN stehen in `texte.js` — nur dort Inhalte ändern, neuer Text immer in
   beiden Sprachblöcken.
 - Startseite seit 23.12.2026: Hero mit Karussell → Finder „Was möchtest du machen?“ → Vergleich →
-  Über mich → Fragen → Kontakt. Der Finder (`#produkte`) zeigt links alle sechzehn Produkte, nach
+  Über mich → Fragen → Kontakt. Der Finder (`#produkte`) zeigt links die vierzehn Projekte und
+  zuletzt PROJECT EMPIRE, nach
   Stand sortiert und nach Zweck filterbar, rechts die Tafel des gewählten Produkts: Aufnahmen,
   Kernsatz, Bezugswege aus `BEZUG`, Knopf mit Hover-Effekt, Werte und Vergleich mit einem zweiten
   Produkt. Bis 860 px klappt die Tafel in der Liste auf. Liste, Stand, Zweck und Tafelfarbe stehen
   in `index.html` (`data-stand`, `data-gruppen`, `--tief`), Aufnahmen und Knopf-Effekt in
   `PRODUKTE` in `start.js`, die Werte kommen aus `vergleich` in `texte.js`. Die alten Anker
-  (`#fanica` …) wählen das Produkt aus.
+  (`#fanica` …) wählen das Produkt aus; `#backbuch` und `#kochbuch` öffnen Topf & Teig (`ALTE_ANKER`).
 - Bis 640 px ersetzt ein Menü-Knopf (`.kopf-menue`) die Sprungmarken im Kopf der Startseite.
 - Neue Startseiten-Teile liegen in `start.css`/`start.js`, nicht in `style.css`/`app.js`.
 - Kopf der Startseite seit 23.12.2026: eine Reihe aus FaNiCa-Logo, Schriftzug „STUDIO“ mit Unterzeile
@@ -55,12 +56,13 @@ Geprüft wird nur über einen echten lokalen Server, nie per Datei-URL.
   Bildfläche nicht umfärbt. Stil-, Text- und Datendateien mit Versionszusatz (`?v=…`) laden und bei jeder
   Änderung hochzählen (GitHub Pages hält Dateien zehn Minuten). Kein Knopf und kein Satz im Kopf; der
   Leitsatz steht als Abschluss unter dem Finder (`start.leitsatz`).
-- Private Produkte (ScoreWerk, Back- & Konditorbuch, Kochbuch) tragen den goldenen Stempel „Privat“
+- Private Produkte (ScoreWerk, Topf & Teig und seine beiden Buchseiten) tragen den goldenen Stempel „Privat“
   (`.stempel.privat` in `gemeinsam.css`): Karussellkarte, Kopfkarte und Finder-Bild. Rot bleibt „Gescheitert“ vorbehalten.
   Im Finder kommt er von selbst aus `data-stand="privat"`.
 - Karussell-Radius je Breite in `start.css`: Kartenbreite ÷ (2 × tan(180° ÷ Kartenzahl)) ist das Mindestmaß,
-  darunter überdecken die Nachbarkarten die vordere.
-- Produktseiten (alle sechzehn) auf einem Gerüst: Kopfkarte (`produkt.css`, `wege.js`) und darunter
+  darunter überdecken die Nachbarkarten die vordere. Es sind 15 Karten: 14 Projekte und PROJECT EMPIRE mit
+  `data-ungezaehlt`; diese Karte zählt in der Ansage „vorn — 3 von 14“ nicht mit.
+- Produktseiten (alle, auch die beiden Buchseiten) auf einem Gerüst: Kopfkarte (`produkt.css`, `wege.js`) und darunter
   alles aus EINER Vorlage `aufbau.js` + `aufbau.css`, befüllt aus `daten/<app>.js` (DE + EN,
   Symbole aus `symbole.js`). Reihenfolge: Auf einen Blick → Erlebnis (der app-eigene Block, steht
   als `<section class="erlebnis">` im HTML) → So sieht es aus (Galerie im Telefonrahmen, Pfeile,
@@ -77,7 +79,7 @@ Geprüft wird nur über einen echten lokalen Server, nie per Datei-URL.
   bei reduzierter Bewegung aus.
 - Jede Unterseite hat ein eigenes Kapitel-Erlebnis im ersten Bildschirm.
   → `FaNiCa Brain\03_Design\Layouts\Layouts_Kapitelkopf_App_Seiten.md`
-- Vergleichstabelle „Welche App ist für dich?“ führt elf Produkte (`app-1` … `app-11`, PROJECT EMPIRE ist `app-11`) in voller Länge; die
+- Vergleichstabelle „Welche App ist für dich?“ führt zehn Projekte und das gescheiterte PROJECT EMPIRE (`app-1` … `app-11`, PROJECT EMPIRE ist `app-11`) in voller Länge; die
   Instinct Familie steht bewusst nicht drin (keine einzelne App). Farbe und Breite hängen an
   der Spaltennummer `app-N`, nicht am Namen.
 - Ein neues Produkt braucht die volle Checkliste im Skill.
@@ -147,14 +149,22 @@ Geprüft wird nur über einen echten lokalen Server, nie per Datei-URL.
   (die Internet-Lobby-Aufnahme zeigt Falks IP-Adresse und bleibt draußen). Fakten aus den
   Spieldaten (`Content\Empire\Data`, `Core\data`), nie aus der Planung.
 
-- Back- & Konditorbuch (`backbuch.html`, `daten/backbuch.js`, Dunkelrot `#B5342A`, Creme `#F2D29B`, Knopf
-  `b-heat`, Filter „Kochen & Backen“): Hinweis „Nur für den privaten Gebrauch“ im Kopf, kein Kauf, kein Preis, kein Download, kein PDF.
-  Bilder nur aus dem Buch selbst; vom Umschlag nur der Ausschnitt mit dem Titelband. Bewusst ohne
-  Vergleichsspalte, `vergleich.text` nennt den Grund.
-
-- Das große Kochbuch (`kochbuch.html`, `daten/kochbuch.js`, Orange `#D84C0C`/`#FF9A3C`, Knopf `b-heat`,
-  Filter „Kochen & Backen“): gleiche Regeln wie beim Backbuch, aber ohne App. Als Bilder nur Doppelseiten,
-  deren Fotos von Pexels stammen; die Wikimedia-Fotos im Buch brauchen eine Namensnennung.
+- Topf & Teig (`topf-und-teig.html`, `daten/topf-und-teig.js`, Schlüssel `topfteig`, Emailgrün `#0F5A48`,
+  Buttergelb `#FFD166`, Knopf `b-lantern`, Filter „Kochen & Backen“): die EINE Hauptseite für beide Bücher und
+  die App. Nur sie steht auf der Startseite, im Finder, im Karussell und in den Produktlisten.
+  - Der Name steht immer auf einer Zeile: geschützte Leerzeichen (`&nbsp;` im HTML, `\u00a0` im JS).
+  - `backbuch.html` (Dunkelrot `#B5342A`) und `kochbuch.html` (Orange `#D84C0C`) sind Unterseiten: Rückweg
+    „← Topf & Teig“ im Kopf, Umschalter `.buchwechsel` in `topf-und-teig.css`, `teilVon` und `anderesBuch` in
+    den Datendateien. Der Finder nennt beide Titel und verlinkt sie (`teile` in `start.js`).
+  - Seiten-, Rezept- und Kapitelzahlen beider Bücher stehen nur in `daten/buecher.js`. Texte setzen sie über
+    Platzhalter ein (`{backbuch.rezepte}`, `{kochbuch.seiten}`, `{beide.rezepte}`). Auch die Rezeptzahl
+    je Kapitel steht dort.
+  - Alles zur App steht nur auf der Hauptseite. Die App kennt keine Buchwahl, das sagt die Seite auch so.
+  - Hinweis „Nur für den privaten Gebrauch — nicht im Handel“, kein Kauf, kein Preis, kein Download, kein PDF.
+  - Bilder nur aus den Büchern selbst; vom Umschlag nur der Ausschnitt mit dem Titelband. Beim Kochbuch nur
+    Doppelseiten mit Fotos von Pexels, die Wikimedia-Fotos brauchen eine Namensnennung.
+  - Bewusst ohne Vergleichsspalte, `vergleich.text` nennt den Grund.
+  - Beim Backbuch keine Kapitelzahl nennen.
 
 - App-Name „AblesBar“ (Falks Entscheidung 01.10.2026); Datei `ablesbar.html`; `ablesebar.html` ist nur noch eine Weiterleitung für alte Links.
 
@@ -176,13 +186,17 @@ Geprüft wird nur über einen echten lokalen Server, nie per Datei-URL.
    (Schule und Markt seit 4.16/4.18 neu geordnet), ScheinBar 1.0.16 (Schein-Detail vor 1.0.17) und
    eine Statistik aus einer früheren Testfassung, PROJECT EMPIRE die Testfassung vom
    11.10.2026. Neue Dunkelmodus-Aufnahmen brauchen Falks Gerät bzw. das laufende Spiel.
-4. **Zahlwörter** („Sechzehn“, „Elf Produkte“) stehen in `index.html` und `texte.js` (DE + EN) —
-   beim nächsten Produkt mit dem Suchlauf aus dem Skill mitziehen.
-5. **Grow All-In-One ergänzen:** seit 21.10.2026 Kapitel 13 (Falk: „Mache das fertig und Pushe“), ohne
+4. **Zahlwörter** („Vierzehn Projekte“, „Zehn Projekte“ im Vergleich, „14“ bei „Über mich“, Vorschaubild
+   `og-bild.png`) stehen in `index.html` und `texte.js` (DE + EN) — beim nächsten Projekt mitziehen.
+5. **Grow All-In-One ergänzen:** jetzt Kapitel 12 (Falk: „Mache das fertig und Pushe“), ohne
    Vergleichsspalte, Erlebnis-Block und Galerie — `vergleich.text` sagt, dass Grow nicht in der Tabelle
    steht. Bei Gelegenheit Spalte `app-12` nachholen. AI-Instinct bleibt draußen, bis Falk es sagt.
 6. **Tipprunden-Quelle veraltet:** `daten.json` der FaNiCa-Webversion endet nach Rennen 9
    (Silverstone, Juli 2026), ebenso `rundendaten.json` der App. Neue Zahlen erst, wenn eine
    aktuelle Quelle vorliegt; dann `_werkzeuge_runde_bauen.py` laufen lassen.
+7. **Topf & Teig ergänzen:** echte Aufnahmen der gemeinsamen App (bis dahin zeigt die Galerie Doppelseiten aus
+   beiden Büchern), danach „Neu in der App“ mit der Versionsnummer. Vor dem Veröffentlichen jede App-Aussage der
+   Hauptseite an der fertigen App prüfen. Kommt der neue Buchteil dazu: Zahlen in `daten/buecher.js` und die
+   Kapitelliste in `daten/backbuch.js` und `daten/kochbuch.js` nachziehen.
 
 **Wissen:** Skill `entwickler-website` · `FaNiCa Brain\04_Wissen\Web\Web_Statische_Website_Bauen_Veroeffentlichen.md`

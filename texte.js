@@ -12,7 +12,7 @@ de: {
   meta: {
     kapitelWort: "Kapitel",
     titel: "FaNiCa — Falk Carstensen · Apps aus einem Ein-Mann-Studio",
-    beschreibung: "Sechzehn Produkte aus einem Ein-Mann-Medienstudio: FaNiCa Fun, Instinct Scoring, NeonPunkt, die SetUpLeiste für Windows sowie Campus Clash, YourFilm, ZeitAnker, Tankspur, ScheinBar, AblesBar, die Instinct Familie, das PC-Strategiespiel PROJECT EMPIRE, Grow All-In-One, das private Aktienprogramm ScoreWerk, das große Back- & Konditorbuch mit eigener App und das große Kochbuch.",
+    beschreibung: "Vierzehn Projekte aus einem Ein-Mann-Medienstudio, dazu ein gescheitertes: FaNiCa Fun, Instinct Scoring, NeonPunkt, die SetUpLeiste für Windows sowie Campus Clash, YourFilm, ZeitAnker, Tankspur, ScheinBar, AblesBar, die Instinct Familie, Grow All-In-One, das private Aktienprogramm ScoreWerk und Topf & Teig mit Backbuch, Kochbuch und App. Eingestellt ist das PC-Strategiespiel PROJECT EMPIRE.",
     sprachknopf: "EN",
     sprachtitel: "Switch to English"
   },
@@ -347,6 +347,7 @@ de: {
   },
 
   empire: {
+    zaehlung: "Eingestelltes Projekt",
     laufEpoche: "Epoche {n} von {von}",
     laufTruppen: "Neu ausgebildet",
     laufRohstoffe: "Rohstoffe",
@@ -394,26 +395,41 @@ de: {
     mehrKnopf: "Alles über ScoreWerk"
   },
 
-  backbuch: {
-    karteKurz: "258 Rezepte vom Grundteig bis zur Torte",
+  topfteig: {
+    karteKurz: "Backbuch, Kochbuch und eine App für beide",
+    finderKurz: "Das große Back- & Konditorbuch, Das große Kochbuch und die App",
     statusPille: "Nur für den privaten Gebrauch — nicht im Handel",
-    untertitel: "Rezeptbuch in A4 mit zehn Kapiteln und App für Android",
+    untertitel: "Zwei Rezeptbücher und eine App für Android",
+    claim: "Was kommt heute auf den Tisch?",
+    claimZwei: "Gebacken oder gekocht: In der App steht alles zusammen.",
+    positionierung: "Zu Topf\u00a0&\u00a0Teig gehören zwei Rezeptbücher in A4 und eine App. Die App enthält beide Bücher zusammen: {beide.rezepte} Rezepte und Grundrezepte mit einer Suche und einer Einkaufsliste. Nur für den privaten Gebrauch, nicht im Handel.",
+    aufnahme: "{name}: Blick in die beiden Bücher",
+    mehrKnopf: "Alles über Topf\u00a0&\u00a0Teig",
+    wechselName: "Topf & Teig und seine Bücher",
+    kurzBack: "Backbuch",
+    kurzKoch: "Kochbuch",
+    buch1: "Buch 1",
+    buch2: "Buch 2",
+    teile: [
+      { seite: "backbuch.html", name: "Das große Back- & Konditorbuch" },
+      { seite: "kochbuch.html", name: "Das große Kochbuch" }
+    ]
+  },
+
+  backbuch: {
+    statusPille: "Nur für den privaten Gebrauch — nicht im Handel",
+    untertitel: "Rezeptbuch in A4 für Kuchen, Torten, Gebäck und Brot",
     claim: "Links die Zutaten, rechts die Schritte.",
     claimZwei: "Ein Rezept, eine Doppelseite.",
-    positionierung: "Ein Backbuch in A4 mit 258 Rezepten und Grundzubereitungen auf 488 Seiten: Kuchen, Torten, Weihnachtsgebäck, Kekse, Brot und Cremes. Dazu gibt es die Backbuch-App mit Backmodus, Timer und Einkaufsliste. Nur für den privaten Gebrauch, nicht im Handel.",
-    aufnahme: "{name}: Blick in Buch und App",
-    mehrKnopf: "Alles über Backbuch und App"
+    positionierung: "Ein Backbuch in A4 mit {backbuch.rezepte} Rezepten und Grundzubereitungen auf {backbuch.seiten} Seiten: Kuchen, Torten, Weihnachtsgebäck, Kekse, Brot und Cremes. Nur für den privaten Gebrauch, nicht im Handel."
   },
 
   kochbuch: {
-    karteKurz: "258 Rezepte von der Brühe bis zum Festtagsbraten",
     statusPille: "Nur für den privaten Gebrauch — nicht im Handel",
-    untertitel: "Rezeptbuch in A4 mit zehn Kapiteln",
+    untertitel: "Rezeptbuch in A4 mit {kochbuch.kapitel} Kapiteln",
     claim: "Was koche ich heute?",
-    claimZwei: "Hier stehen 258 Antworten.",
-    positionierung: "Ein Kochbuch in A4 mit 258 Rezepten und Grundrezepten auf 496 Seiten: Suppen, Salate, Fleisch, Geflügel, Fisch, Nudeln, Gemüse, Saucen und Festessen. Gerechnet für vier Personen, die Einkaufsliste steht beim Rezept. Nur für den privaten Gebrauch, nicht im Handel.",
-    aufnahme: "{name}: Blick ins Buch",
-    mehrKnopf: "Alles über das Kochbuch"
+    claimZwei: "Hier stehen {kochbuch.rezepte} Antworten.",
+    positionierung: "Ein Kochbuch in A4 mit {kochbuch.rezepte} Rezepten und Grundrezepten auf {kochbuch.seiten} Seiten: Suppen, Salate, Fleisch, Geflügel, Fisch, Nudeln, Gemüse, Saucen und Festessen. Gerechnet für vier Personen, die Einkaufsliste steht beim Rezept. Nur für den privaten Gebrauch, nicht im Handel."
   },
 
   /* ============ LIVE — automatisch geladene Renndaten ============ */
@@ -430,6 +446,7 @@ de: {
     karussellRechts: "Nach rechts drehen",
     karussellWahl: "Produkt nach vorn holen",
     karussellStand: "{name} vorn — {nr} von {anzahl}",
+    karussellOhneZahl: "{name} vorn — gescheitert, nicht mitgezählt",
     finderTitel: "Was möchtest du machen?",
     finderName: "Produkte nach Zweck filtern",
     gruppen: { alle: "Alles zeigen", freunde: "Mit Freunden", sport: "Sport", spielen: "Spielen", alltag: "Alltag ordnen", backen: "Kochen & Backen", windows: "Windows" },
@@ -490,7 +507,7 @@ de: {
     ],
 
     zahlen: [
-      { zahl: "16", text: "Produkte" },
+      { zahl: "14", text: "Projekte" },
       { zahl: "2", text: "Stores" },
       { zahl: "16", text: "Sprachen" }
     ]
@@ -501,7 +518,7 @@ de: {
     kennung: "Auf einen Blick",
     titel: "Welche App ist für dich?",
     tabelleName: "Vergleich der Produkte, waagerecht scrollbar",
-    text: "Elf Produkte, elf völlig verschiedene Zwecke — drei zu haben, sechs im Test, eins noch im Bau, eins gescheitert. Was sie verbindet: Ihr Kern läuft ohne Netz, sie werten dich nicht aus, und ein Konto bei uns gibt es nicht — Profile wie bei FaNiCa Fun liegen auf dem Gerät. An mich geht nur, was du selbst auslöst: eine Rückmeldung, eine Diagnose oder bei FaNiCa Fun die E-Mail-Adressen für Codes und Einladungen. Die Instinct Familie steht hier nicht mit drin — sie ist keine einzelne App, sondern zehn, und außer Instinct Scoring ist noch keine davon zu haben. Grow All-In-One fehlt in der Tabelle ebenfalls; es ist eine Testfassung für Erwachsene, mit Profil und Daten auf dem Gerät. ScoreWerk steht auch nicht drin: Es ist nur für die private Nutzung gebaut. Auch das Back- & Konditorbuch mit seiner App und das große Kochbuch sind nur für den privaten Gebrauch und fehlen deshalb hier.",
+    text: "Zehn Projekte, zehn völlig verschiedene Zwecke — drei zu haben, sechs im Test, eins noch im Bau. Dazu steht das gescheiterte PROJECT EMPIRE in der Tabelle. Was sie verbindet: Ihr Kern läuft ohne Netz, sie werten dich nicht aus, und ein Konto bei uns gibt es nicht — Profile wie bei FaNiCa Fun liegen auf dem Gerät. An mich geht nur, was du selbst auslöst: eine Rückmeldung, eine Diagnose oder bei FaNiCa Fun die E-Mail-Adressen für Codes und Einladungen. Die Instinct Familie steht hier nicht mit drin — sie ist keine einzelne App, sondern zehn, und außer Instinct Scoring ist noch keine davon zu haben. Grow All-In-One fehlt in der Tabelle ebenfalls; es ist eine Testfassung für Erwachsene, mit Profil und Daten auf dem Gerät. ScoreWerk steht auch nicht drin: Es ist nur für die private Nutzung gebaut. Auch Topf\u00a0&\u00a0Teig mit Backbuch, Kochbuch und App ist nur für den privaten Gebrauch und fehlt deshalb hier.",
     spalten: ["", "FaNiCa Fun", "Instinct Scoring", "NeonPunkt", "SetUp­Leiste", "Campus Clash", "YourFilm", "ZeitAnker", "Tankspur", "ScheinBar", "AblesBar", "PROJECT EMPIRE"],
     zeilen: [
       { name: "Wofür",        werte: ["Mit Freunden tippen", "Bogensport dokumentieren", "Nichts. Genau das ist der Reiz.", "Sehen, was der Rechner gerade tut", "Endlos aufsteigen im Schulspiel", "Filmsammlung ordnen und bewerten", "Eigene Arbeitszeit erfassen", "Spritkosten im Blick behalten", "Spielscheine prüfen und auswerten", "Zählerstände ablesen, Nebenkosten prüfen", "Ein Reich durch acht Epochen führen"] },
@@ -602,7 +619,7 @@ en: {
   meta: {
     kapitelWort: "Chapter",
     titel: "FaNiCa — Falk Carstensen · Apps from a one-man studio",
-    beschreibung: "Sixteen products from a one-man media studio: FaNiCa Fun, Instinct Scoring, NeonPunkt, the SetUpLeiste for Windows, plus Campus Clash, YourFilm, ZeitAnker, Tankspur, ScheinBar, AblesBar, the Instinct family, the PC strategy game PROJECT EMPIRE, Grow All-In-One, the private share program ScoreWerk, FaNiCa’s big baking book with its own app and the big cookbook.",
+    beschreibung: "Fourteen projects from a one-man media studio, plus one that failed: FaNiCa Fun, Instinct Scoring, NeonPunkt, the SetUpLeiste for Windows, plus Campus Clash, YourFilm, ZeitAnker, Tankspur, ScheinBar, AblesBar, the Instinct family, Grow All-In-One, the private share program ScoreWerk and Topf & Teig with a baking book, a cookbook and an app. The PC strategy game PROJECT EMPIRE has been discontinued.",
     sprachknopf: "DE",
     sprachtitel: "Auf Deutsch umschalten"
   },
@@ -930,6 +947,7 @@ en: {
   },
 
   empire: {
+    zaehlung: "Discontinued project",
     laufEpoche: "Era {n} of {von}",
     laufTruppen: "Newly trained",
     laufRohstoffe: "Resources",
@@ -977,26 +995,37 @@ en: {
     mehrKnopf: "All about ScoreWerk"
   },
 
-  backbuch: {
-    karteKurz: "258 recipes from basic dough to layer cake",
+  topfteig: {
+    karteKurz: "Baking book, cookbook and one app for both",
+    finderKurz: "Das große Back- & Konditorbuch, Das große Kochbuch and the app",
     statusPille: "For private use only — not for sale",
-    untertitel: "A4 recipe book with ten chapters and an Android app, in German",
+    untertitel: "Two recipe books and an Android app, in German",
+    claim: "What’s on the table today?",
+    claimZwei: "Baked or cooked: the app keeps it all together.",
+    positionierung: "Topf\u00a0&\u00a0Teig (“pot and dough”) is two A4 recipe books and one app. The app holds both books together: {beide.rezepte} recipes and basics with one search and one shopping list. For private use only, not for sale.",
+    aufnahme: "{name}: a look inside both books",
+    mehrKnopf: "All about Topf\u00a0&\u00a0Teig",
+    wechselName: "Topf & Teig and its books",
+    kurzBack: "Baking",
+    kurzKoch: "Cooking",
+    buch1: "Book 1",
+    buch2: "Book 2"
+  },
+
+  backbuch: {
+    statusPille: "For private use only — not for sale",
+    untertitel: "A4 recipe book for cakes, pastry and bread, in German",
     claim: "Ingredients on the left, steps on the right.",
     claimZwei: "One recipe, one double page.",
-    positionierung: "An A4 baking book with 258 recipes and basic preparations on 488 pages: cakes, layer cakes, Christmas baking, cookies, bread and creams. There is also the Backbuch app with baking mode, timer and shopping list. For private use only, not for sale.",
-    aufnahme: "{name}: a look at the book and the app",
-    mehrKnopf: "All about the book and app"
+    positionierung: "An A4 baking book with {backbuch.rezepte} recipes and basic preparations on {backbuch.seiten} pages: cakes, layer cakes, Christmas baking, cookies, bread and creams. For private use only, not for sale."
   },
 
   kochbuch: {
-    karteKurz: "258 recipes from basic stock to festive roast",
     statusPille: "For private use only — not for sale",
-    untertitel: "A4 recipe book with ten chapters, in German",
+    untertitel: "A4 recipe book with {kochbuch.kapitel} chapters, in German",
     claim: "What shall I cook today?",
-    claimZwei: "Here are 258 answers.",
-    positionierung: "An A4 cookbook with 258 recipes and basics on 496 pages: soups, salads, meat, poultry, fish, pasta, vegetables, sauces and festive meals. Written for four people, with a shopping list next to the recipe. For private use only, not for sale.",
-    aufnahme: "{name}: a look inside the book",
-    mehrKnopf: "All about the cookbook"
+    claimZwei: "Here are {kochbuch.rezepte} answers.",
+    positionierung: "An A4 cookbook with {kochbuch.rezepte} recipes and basics on {kochbuch.seiten} pages: soups, salads, meat, poultry, fish, pasta, vegetables, sauces and festive meals. Written for four people, with a shopping list next to the recipe. For private use only, not for sale."
   },
 
   /* ============ LIVE — automatically loaded race data ============ */
@@ -1013,6 +1042,7 @@ en: {
     karussellRechts: "Turn right",
     karussellWahl: "Bring a product to the front",
     karussellStand: "{name} in front — {nr} of {anzahl}",
+    karussellOhneZahl: "{name} in front — failed, not counted",
     finderTitel: "What would you like to do?",
     finderName: "Filter products by purpose",
     gruppen: { alle: "Show all", freunde: "With friends", sport: "Sports", spielen: "Play", alltag: "Everyday life", backen: "Cooking & baking", windows: "Windows" },
@@ -1061,7 +1091,7 @@ en: {
     kennung: "At a glance",
     titel: "Which app is for you?",
     tabelleName: "Comparison of the products, scrolls sideways",
-    text: "Eleven products, eleven entirely different purposes — three available, six in testing, one still being built, one failed. What they share: their core works offline, they don’t profile you, and there is no account with us — profiles such as in FaNiCa Fun live on the device. I only receive what you trigger yourself: feedback, diagnostics or, in FaNiCa Fun, the e-mail addresses for codes and invitations. The Instinct Family is not listed here: it is not a single app but ten, and apart from Instinct Scoring none of them is available yet. Grow All-In-One is not in the table either; it is a test build for adults, with profile and data kept on the device. ScoreWerk is not listed either: it was built for private use only. The Back- & Konditorbuch with its app and the big cookbook are for private use only as well, so they aren’t listed here either.",
+    text: "Ten projects, ten entirely different purposes — three available, six in testing, one still being built. The table also lists PROJECT EMPIRE, which failed. What they share: their core works offline, they don’t profile you, and there is no account with us — profiles such as in FaNiCa Fun live on the device. I only receive what you trigger yourself: feedback, diagnostics or, in FaNiCa Fun, the e-mail addresses for codes and invitations. The Instinct Family is not listed here: it is not a single app but ten, and apart from Instinct Scoring none of them is available yet. Grow All-In-One is not in the table either; it is a test build for adults, with profile and data kept on the device. ScoreWerk is not listed either: it was built for private use only. Topf\u00a0&\u00a0Teig with its baking book, cookbook and app is for private use only as well, so it isn’t listed here either.",
     spalten: ["", "FaNiCa Fun", "Instinct Scoring", "NeonPunkt", "SetUp­Leiste", "Campus Clash", "YourFilm", "ZeitAnker", "Tankspur", "ScheinBar", "AblesBar", "PROJECT EMPIRE"],
     zeilen: [
       { name: "What for",       werte: ["Predicting with friends", "Recording archery", "Nothing. That's the appeal.", "Seeing what your PC is doing", "Endless school progression", "Organise and value a film collection", "Recording your own working hours", "Keeping fuel costs in view", "Checking and analysing lottery tickets", "Reading meters, checking utility bills", "Leading an empire through eight eras"] },
@@ -1118,7 +1148,7 @@ en: {
     ],
 
     zahlen: [
-      { zahl: "16", text: "products" },
+      { zahl: "14", text: "projects" },
       { zahl: "2", text: "stores" },
       { zahl: "16", text: "languages" }
     ]
@@ -1174,6 +1204,8 @@ en: {
   startseiteFuss: "Home"
 }
 };
+
+window.zahlenEinsetzen?.(TEXTE);
 
 /* Sprache bestimmen und Rückfall auf Deutsch, wenn eine Übersetzung fehlt. */
 window.SPRACHE = (function () {

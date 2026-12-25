@@ -1,6 +1,6 @@
 /// Inhalte der Produktseite Das große Kochbuch.
 window.PRODUKT_DATEN = {
-  app: "kochbuch", seite: "kochbuch", stil: "b-heat", quer: true,
+  app: "kochbuch", seite: "kochbuch", teilVon: "topf-und-teig", anderesBuch: ["backbuch", "Das große Back- &amp; Konditorbuch"], stil: "b-heat", quer: true,
   symbol: "bilder/marke/app-kochbuch.webp",
   bilder: [
     { datei: "bilder/app/kochbuch-umschlag.webp", b: 1240, h: 877 },
@@ -17,7 +17,7 @@ window.PRODUKT_DATEN = {
       bilder: ["Ein Blick ins Buch", "Bilder"], funktionen: ["Das steckt drin", "Inhalt"],
       schritte: ["So liest du ein Rezept", "Rezept"], abschluss: "Stand"
     },
-    fakten: ["A4 · 496 Seiten", "258 Rezepte & Grundrezepte", "Zehn Kapitel", "Für vier Personen gerechnet"],
+    fakten: ["A4 · {kochbuch.seiten} Seiten", "{kochbuch.rezepte} Rezepte & Grundrezepte", "{kochbuch.kapitel} Kapitel", "Für vier Personen gerechnet"],
     blickSatz: "Ein Kochbuch für jeden Tag: von der Gemüsebrühe bis zur Weihnachtsgans, mit allen Angaben zu einem Rezept auf einen Blick.",
     vorteile: [
       { symbol: "buch", titel: "Eine Doppelseite", text: "Du blätterst beim Kochen nicht um: Zutaten und Schritte liegen nebeneinander." },
@@ -37,16 +37,16 @@ window.PRODUKT_DATEN = {
     ] },
     funktionen: [
       { gruppe: "Kapitel", symbol: "buch", liste: [
-        { symbol: "ebenen", name: "Grundlagen & Grundrezepte", text: "5 Rezepte für Brühe, Fond, Nudelteig und Reis, dazu Tabellen zum Nachschlagen." },
-        { symbol: "tropfen", name: "Suppen & Eintöpfe", text: "28 Rezepte." },
-        { symbol: "haken", name: "Salate, Vorspeisen & Snacks", text: "26 Rezepte." },
-        { symbol: "werkzeug", name: "Rind, Schwein & Hackfleisch", text: "34 Rezepte." },
-        { symbol: "stern", name: "Geflügel", text: "24 Rezepte." },
-        { symbol: "ort", name: "Fisch & Meeresfrüchte", text: "24 Rezepte." },
-        { symbol: "disc", name: "Nudeln, Reis & Kartoffeln", text: "34 Rezepte." },
-        { symbol: "herz", name: "Gemüse & Vegetarisches", text: "30 Rezepte." },
-        { symbol: "palette", name: "Saucen, Dips & Marinaden", text: "28 Rezepte, zwei je Seite als Karten." },
-        { symbol: "flamme", name: "Grillen, Party & Festtage", text: "25 Rezepte." }
+        { symbol: "ebenen", name: "Grundlagen & Grundrezepte", text: "{kochbuch.grundlagen} Rezepte für Brühe, Fond, Nudelteig und Reis, dazu Tabellen zum Nachschlagen." },
+        { symbol: "tropfen", name: "Suppen & Eintöpfe", text: "{kochbuch.suppen} Rezepte." },
+        { symbol: "haken", name: "Salate, Vorspeisen & Snacks", text: "{kochbuch.salate} Rezepte." },
+        { symbol: "werkzeug", name: "Rind, Schwein & Hackfleisch", text: "{kochbuch.fleisch} Rezepte." },
+        { symbol: "stern", name: "Geflügel", text: "{kochbuch.gefluegel} Rezepte." },
+        { symbol: "ort", name: "Fisch & Meeresfrüchte", text: "{kochbuch.fisch} Rezepte." },
+        { symbol: "disc", name: "Nudeln, Reis & Kartoffeln", text: "{kochbuch.nudeln} Rezepte." },
+        { symbol: "herz", name: "Gemüse & Vegetarisches", text: "{kochbuch.gemuese} Rezepte." },
+        { symbol: "palette", name: "Saucen, Dips & Marinaden", text: "{kochbuch.saucen} Rezepte, zwei je Seite als Karten." },
+        { symbol: "flamme", name: "Grillen, Party & Festtage", text: "{kochbuch.grillen} Rezepte." }
       ] },
       { gruppe: "Beim Rezept", symbol: "liste", liste: [
         { symbol: "uhr", name: "Zeiten", text: "Vorbereitung, Garzeit und Gesamtzeit stehen direkt unter dem Foto." },
@@ -74,19 +74,20 @@ window.PRODUKT_DATEN = {
       { frage: "Kann ich das Buch bekommen?", antwort: "Nein. Es ist nur für den privaten Gebrauch gedacht und nicht im Handel. Auch einen Download gibt es nicht." },
       { frage: "Für wie viele Personen sind die Rezepte?", antwort: "Für vier, wenn nichts anderes dabeisteht. Eine Tabelle vorne im Buch hilft beim Umrechnen." },
       { frage: "Steht jedes Rezept auf einer Doppelseite?", antwort: "Ja, bis auf Saucen, Dips und Marinaden. Die sind kürzer, kommen ohne Foto, Einkaufsliste und Utensilien aus und stehen zu zweit auf einer Seite." },
-      { frage: "Gibt es Rezepte ohne Fleisch?", antwort: "Ja. Ein eigenes Kapitel mit 30 Rezepten dreht sich um Gemüse und Vegetarisches, weitere stehen bei Suppen, Salaten und Nudeln." },
+      { frage: "Gibt es Rezepte ohne Fleisch?", antwort: "Ja. Ein eigenes Kapitel mit {kochbuch.gemuese} Rezepten dreht sich um Gemüse und Vegetarisches, weitere stehen bei Suppen, Salaten und Nudeln." },
       { frage: "Brauche ich besondere Geräte?", antwort: "Für die meisten Rezepte reichen Herd und Backofen. Angaben für Airfryer und Thermomix stehen dabei, wo es passt." },
       { frage: "Wie genau sind die Nährwerte?", antwort: "Es sind Schätzwerte. Wie viel es wirklich ist, hängt von deinen Zutaten und der Portionsgröße ab." },
+      { frage: "Gibt es die Rezepte auch als App?", antwort: "Ja. Die App Topf\u00a0&\u00a0Teig enthält dieses Buch und das Backbuch zusammen. Auch sie ist nur für den privaten Gebrauch." },
       { frage: "In welcher Sprache ist das Buch?", antwort: "Auf Deutsch." }
     ],
-    abschluss: { titel: "Was koche ich heute?", text: "258 Rezepte und Grundrezepte, Schritt für Schritt.", stand: "Nur für den privaten Gebrauch — nicht im Handel, kein Download." }
+    abschluss: { titel: "Was koche ich heute?", text: "{kochbuch.rezepte} Rezepte und Grundrezepte, Schritt für Schritt.", stand: "Nur für den privaten Gebrauch — nicht im Handel, kein Download." }
   },
   en: {
     worte: {
       bilder: ["A look inside the book", "Images"], funktionen: ["What’s inside", "Contents"],
       schritte: ["How to read a recipe", "Recipe"], abschluss: "Status"
     },
-    fakten: ["A4 · 496 pages", "258 recipes & basics", "Ten chapters", "Written for four people"],
+    fakten: ["A4 · {kochbuch.seiten} pages", "{kochbuch.rezepte} recipes & basics", "{kochbuch.kapitel} chapters", "Written for four people"],
     blickSatz: "A cookbook for every day: from vegetable stock to Christmas goose, with everything about a recipe in view at once.",
     vorteile: [
       { symbol: "buch", titel: "One double page", text: "No page turning while you cook: ingredients and steps sit side by side." },
@@ -106,16 +107,16 @@ window.PRODUKT_DATEN = {
     ] },
     funktionen: [
       { gruppe: "Chapters", symbol: "buch", liste: [
-        { symbol: "ebenen", name: "Basics", text: "5 recipes for stock, pasta dough and rice, plus tables to look things up." },
-        { symbol: "tropfen", name: "Soups & stews", text: "28 recipes." },
-        { symbol: "haken", name: "Salads, starters & snacks", text: "26 recipes." },
-        { symbol: "werkzeug", name: "Beef, pork & mince", text: "34 recipes." },
-        { symbol: "stern", name: "Poultry", text: "24 recipes." },
-        { symbol: "ort", name: "Fish & seafood", text: "24 recipes." },
-        { symbol: "disc", name: "Pasta, rice & potatoes", text: "34 recipes." },
-        { symbol: "herz", name: "Vegetables & vegetarian", text: "30 recipes." },
-        { symbol: "palette", name: "Sauces, dips & marinades", text: "28 recipes, two to a page as cards." },
-        { symbol: "flamme", name: "Barbecue, parties & holidays", text: "25 recipes." }
+        { symbol: "ebenen", name: "Basics", text: "{kochbuch.grundlagen} recipes for stock, pasta dough and rice, plus tables to look things up." },
+        { symbol: "tropfen", name: "Soups & stews", text: "{kochbuch.suppen} recipes." },
+        { symbol: "haken", name: "Salads, starters & snacks", text: "{kochbuch.salate} recipes." },
+        { symbol: "werkzeug", name: "Beef, pork & mince", text: "{kochbuch.fleisch} recipes." },
+        { symbol: "stern", name: "Poultry", text: "{kochbuch.gefluegel} recipes." },
+        { symbol: "ort", name: "Fish & seafood", text: "{kochbuch.fisch} recipes." },
+        { symbol: "disc", name: "Pasta, rice & potatoes", text: "{kochbuch.nudeln} recipes." },
+        { symbol: "herz", name: "Vegetables & vegetarian", text: "{kochbuch.gemuese} recipes." },
+        { symbol: "palette", name: "Sauces, dips & marinades", text: "{kochbuch.saucen} recipes, two to a page as cards." },
+        { symbol: "flamme", name: "Barbecue, parties & holidays", text: "{kochbuch.grillen} recipes." }
       ] },
       { gruppe: "In each recipe", symbol: "liste", liste: [
         { symbol: "uhr", name: "Times", text: "Preparation, cooking and total time are right below the photo." },
@@ -143,11 +144,12 @@ window.PRODUKT_DATEN = {
       { frage: "Can I get the book?", antwort: "No. It is for private use only and not sold anywhere. There is no download either." },
       { frage: "How many people are the recipes for?", antwort: "Four, unless stated otherwise. A table at the front of the book helps you convert the amounts." },
       { frage: "Is every recipe on a double page?", antwort: "Yes, except for sauces, dips and marinades. They are shorter, have no photo, shopping list or utensils and appear two to a page." },
-      { frage: "Are there recipes without meat?", antwort: "Yes. One chapter with 30 recipes is all about vegetables and vegetarian dishes, and there are more among the soups, salads and pasta." },
+      { frage: "Are there recipes without meat?", antwort: "Yes. One chapter with {kochbuch.gemuese} recipes is all about vegetables and vegetarian dishes, and there are more among the soups, salads and pasta." },
       { frage: "Do I need special appliances?", antwort: "A hob and an oven are enough for most recipes. Settings for air fryer and Thermomix are given where they make sense." },
       { frage: "How exact are the nutrition figures?", antwort: "They are estimates. The real values depend on your ingredients and portion size." },
+      { frage: "Is there an app with the recipes?", antwort: "Yes. The Topf\u00a0&\u00a0Teig app holds this book and the baking book together. It is for private use only as well." },
       { frage: "Which language is the book in?", antwort: "German." }
     ],
-    abschluss: { titel: "What shall I cook today?", text: "258 recipes and basics, step by step.", stand: "For private use only — not for sale, no download." }
+    abschluss: { titel: "What shall I cook today?", text: "{kochbuch.rezepte} recipes and basics, step by step.", stand: "For private use only — not for sale, no download." }
   }
 };

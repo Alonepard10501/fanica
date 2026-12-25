@@ -133,6 +133,10 @@
       grund: "linear-gradient(180deg, #03080B, #071820 52%, #04090C)",
       akzent: "#0E9FBF", akzentHell: "#22D3EE"
     },
+    topfteig: {
+      grund: "linear-gradient(180deg, #0B1513, #13221E 52%, #0B1513)",
+      akzent: "#0F5A48", akzentHell: "#FFD166"
+    },
     backbuch: {
       grund: "linear-gradient(180deg, #0B0403, #1A0807 52%, #0C0504)",
       akzent: "#B5342A", akzentHell: "#F2D29B"
@@ -264,6 +268,7 @@
 
     const schritt = 360 / karten.length;
     const anzahl = karten.length;
+    const gezaehlt = [...karten].filter(k => k.dataset.ungezaehlt === undefined).length;
     let dreh = 0;
     const punkte = document.getElementById("karussell-punkte");
     const stand = document.getElementById("karussell-stand");
@@ -280,9 +285,10 @@
       punkte?.querySelectorAll("button").forEach((p, i) =>
         p.setAttribute("aria-current", i === v ? "true" : "false"));
       if (stand) {
-        stand.textContent = (T("start.karussellStand") || "")
+        const ohne = karten[v].dataset.ungezaehlt !== undefined;
+        stand.textContent = T(ohne ? "start.karussellOhneZahl" : "start.karussellStand")
           .replace("{name}", karten[v].querySelector("b")?.textContent || "")
-          .replace("{nr}", v + 1).replace("{anzahl}", anzahl);
+          .replace("{nr}", v + 1).replace("{anzahl}", gezaehlt);
       }
     };
 

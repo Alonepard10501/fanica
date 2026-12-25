@@ -1,0 +1,73 @@
+/* Topf & Teig: Umschalter zwischen Übersicht und Büchern, Buchkarten als Küchenbons. */
+
+[data-kapitel="topfteig"], .buchwechsel, .buecher {
+  --email: #0F5A48; --butter: #FFD166; --tomate: #FF7557; --papier: #F6F1E3; --tinte: #1B221F;
+}
+
+.kopf-nav a.kopf-rueckweg { display: inline-block; white-space: nowrap; }
+
+.buchwechsel {
+  display: grid; grid-template-columns: repeat(3, auto); justify-content: start; gap: 6px;
+  width: fit-content; max-width: 100%; margin: 0 0 16px; padding: 6px;
+  border: 1px solid #2A473F; border-radius: 16px; background: #0B1513;
+}
+.buchwechsel a, .buchwechsel span[aria-current] {
+  display: flex; align-items: center; justify-content: center; gap: 8px;
+  min-height: 44px; padding: 0 16px; border-radius: 11px;
+  font: 700 1rem/1 var(--schrift-kopf); white-space: nowrap; text-decoration: none; color: #EEF3EC;
+}
+.buchwechsel img { width: 26px; height: 26px; border-radius: 7px; }
+.buchwechsel a { transition: background .25s var(--weich); }
+.buchwechsel a:hover { background: #1B302A; }
+.buchwechsel a:focus-visible { outline: 2px solid var(--butter); outline-offset: 2px; }
+.buchwechsel span[aria-current] { background: var(--butter); color: #1D1702; }
+
+.produktseite .teil-buecher { padding-top: clamp(28px, 4vw, 48px); }
+.buecher {
+  position: relative; display: grid; gap: clamp(16px, 3vw, 36px);
+  grid-template-columns: 1fr 1fr; margin: 0; padding: 7px clamp(10px, 2.4vw, 32px) 0; list-style: none;
+}
+.buecher::before, .buecher li::before {
+  content: ""; position: absolute; z-index: 1; inset: 0 0 auto; height: 14px; border-radius: 3px;
+  background: linear-gradient(#93A59D, #D9E2DC 35%, #6D8078); box-shadow: 0 4px 8px #0008;
+}
+.buecher li::before { display: none; }
+.buch-bon {
+  --zacken: 9px;
+  display: flex; flex-direction: column; height: 100%; padding: 24px clamp(14px, 1.8vw, 24px) 32px;
+  color: var(--tinte); background: var(--papier); text-decoration: none;
+  -webkit-mask: linear-gradient(#000 0 0) top / 100% calc(100% - var(--zacken) + 1px) no-repeat,
+    conic-gradient(from -45deg at bottom, #0000, #000 1deg 89deg, #0000 90deg) bottom / 18px var(--zacken) repeat-x;
+  mask: linear-gradient(#000 0 0) top / 100% calc(100% - var(--zacken) + 1px) no-repeat,
+    conic-gradient(from -45deg at bottom, #0000, #000 1deg 89deg, #0000 90deg) bottom / 18px var(--zacken) repeat-x;
+  transform-origin: top; transition: transform .35s var(--weich);
+}
+.buecher li:first-child .buch-bon:hover { transform: rotate(-.7deg); }
+.buecher li:last-child .buch-bon:hover { transform: rotate(.7deg); }
+.buch-bon:focus-visible { outline: 3px solid var(--email); outline-offset: -8px; }
+.buch-bon img { display: block; width: 100%; height: auto; border-radius: 10px; }
+.buch-bon h3 { margin: 18px 0 8px; font-size: clamp(1.25rem, 2.2vw, 1.75rem); line-height: 1.15; color: var(--tinte); text-wrap: balance; }
+.buch-bon p { margin: 0 0 14px; line-height: 1.55; color: #3A4541; }
+.buch-fakten { margin-top: auto; padding-top: 12px; border-top: 2px dashed #B9B19B; font-weight: 600; font-size: .95rem; color: #8A3420; }
+.buch-knopf {
+  display: inline-flex; align-items: center; justify-content: center; gap: 8px; min-height: 48px; margin-top: 16px; padding: 0 20px;
+  border-radius: 13px; font: 700 1.08rem/1 var(--schrift-kopf); color: #FFF; background: var(--email);
+  transition: background .25s var(--weich);
+}
+.buch-knopf .sym { width: 18px; height: 18px; stroke-width: 2.4; }
+.buch-bon:hover .buch-knopf { background: #0B4537; }
+
+@media (max-width: 640px) {
+  .buchwechsel { width: 100%; grid-template-columns: 1.25fr 1fr 1fr; gap: 4px; padding: 4px; }
+  .buchwechsel a, .buchwechsel span[aria-current] { padding: 0 6px; gap: 6px; font-size: .92rem; }
+  .buchwechsel img { width: 22px; height: 22px; }
+  .buecher { grid-template-columns: 1fr; gap: 24px; padding: 0; }
+  .buecher::before { display: none; }
+  .buecher li { position: relative; padding: 6px 10px 0; }
+  .buecher li::before { display: block; height: 12px; }
+}
+@media (max-width: 360px) { .buchwechsel img { display: none; } }
+@media (prefers-reduced-motion: reduce) {
+  .buch-bon, .buch-knopf, .buchwechsel a { transition: none; }
+  .buecher li .buch-bon:hover { transform: none; }
+}

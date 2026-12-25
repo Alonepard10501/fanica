@@ -5,8 +5,8 @@
 **https://alonepard10501.github.io/fanica/**
 
 Deine Seite als Entwickler: Wer du bist, was du gebaut hast, wo man es bekommt.
-Sechzehn Produkte — Startseite mit Karussell und Finder, je Produkt eine eigene
-Unterseite — plus Vergleich, „Über mich" und Kontakt. Vollständig auf Deutsch und
+Vierzehn Projekte, dazu ein gescheitertes — Startseite mit Karussell und Finder, je
+Projekt eine eigene Unterseite — plus Vergleich, „Über mich" und Kontakt. Vollständig auf Deutsch und
 Englisch (Knopf oben rechts).
 
 ---
@@ -39,6 +39,8 @@ automatisch ausgelassen.
 | `start.css` · `start.js` | Nur die Startseite: Finder mit Filter nach Zweck, Produkttafel, Vergleich zweier Produkte |
 | `produkt.css` · `produkt.js` | Gerüst aller Produktseiten: Kopf mit Symbol, Stand und Store-Knöpfen, Abschnittsleiste, gekürzte Funktionslisten |
 | `aufbau.js` · `aufbau.css` · `daten/<app>.js` | Der Inhalt jeder Produktseite: eine Vorlage, befüllt aus einer Datendatei je App (DE + EN) |
+| `topf-und-teig.html` · `topf-und-teig.css` | Hauptseite für beide Rezeptbücher und die App; `backbuch.html` und `kochbuch.html` sind ihre Unterseiten |
+| `daten/buecher.js` | Seiten-, Rezept- und Kapitelzahlen beider Bücher, nur hier ändern |
 | `runde.js` | Zahlen der echten Tipprunde, erzeugt mit `python _werkzeuge_runde_bauen.py` aus `Projekte\Apps\FaNiCa Fun\Google Play Webseite und Webversion\daten.json` |
 | `live.js` | Nächstes Rennen und Countdown, bei jedem Aufruf frisch aus einer öffentlichen Quelle |
 | `wege.js` | Store- und Download-Knöpfe aus `BEZUG` für Startseite und Produktseiten |
