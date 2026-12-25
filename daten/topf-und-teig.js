@@ -1,7 +1,7 @@
 /// Inhalte der Produktseite Topf & Teig: beide Bücher und die gemeinsame App.
 window.PRODUKT_DATEN = {
   app: "topfteig", seite: "topf-und-teig", stil: "b-lantern",
-  symbol: "bilder/marke/app-topfteig.svg",
+  symbol: "bilder/marke/app-topfteig.webp",
   buecher: [
     { seite: "backbuch", bild: "bilder/app/backbuch-umschlag.webp", b: 1240, h: 877 },
     { seite: "kochbuch", bild: "bilder/app/kochbuch-umschlag.webp", b: 1240, h: 877 }
