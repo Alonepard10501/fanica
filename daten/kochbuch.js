@@ -8,6 +8,8 @@ window.PRODUKT_DATEN = {
     { datei: "bilder/app/kochbuch-paella.webp", b: 1600, h: 1132 },
     { datei: "bilder/app/kochbuch-burger.webp", b: 1600, h: 1132 },
     { datei: "bilder/app/kochbuch-shakshuka.webp", b: 1600, h: 1132 },
+    { datei: "bilder/app/kochbuch-toast.webp", b: 1600, h: 1132 },
+    { datei: "bilder/app/kochbuch-lachsfilet.webp", b: 1600, h: 1132 },
     { datei: "bilder/app/kochbuch-garmethoden.webp", b: 1600, h: 1132 },
     { datei: "bilder/app/kochbuch-saucen.webp", b: 1600, h: 1132 },
     { datei: "bilder/app/kochbuch-rueckseite.webp", b: 1240, h: 877 }
@@ -25,12 +27,14 @@ window.PRODUKT_DATEN = {
       { symbol: "thermometer", titel: "Kerntemperaturen", text: "Bei den meisten Rezepten mit Fleisch, Geflügel und Fisch steht dabei, wann es gar ist." },
       { symbol: "werkzeug", titel: "Typische Fehler", text: "Angebrannt, versalzen, zu dünn? Bei den meisten Rezepten steht, wie du es rettest." }
     ],
-    galerie: { text: "Umschlag und sechs Doppelseiten. Tippe ein Bild an, um es groß zu sehen.", bilder: [
+    galerie: { text: "Umschlag und acht Doppelseiten. Tippe ein Bild an, um es groß zu sehen.", bilder: [
       { titel: "Der Umschlag", text: "Ausschnitt der Vorderseite." },
       { titel: "Spaghetti Bolognese", text: "Das erste Rezept im Nudelkapitel." },
       { titel: "Paella", text: "Aus dem Kapitel Fisch & Meeresfrüchte." },
       { titel: "Burger klassisch", text: "Vom Grill oder aus der Pfanne." },
       { titel: "Shakshuka", text: "Eier in Tomaten-Paprika-Sauce, ohne Fleisch." },
+      { titel: "Schinken-Käse-Toast", text: "Aus dem neuen Kapitel Kontaktgrill & herzhafte Waffeln." },
+      { titel: "Lachsfilet vom Kontaktgrill", text: "Mit einem Dip aus Gurke, Dill und Joghurt." },
       { titel: "Maße & Garmethoden", text: "Tabellen zum Nachschlagen, mit Platz für eigene Notizen." },
       { titel: "Saucen", text: "Zwei Rezepte je Seite, als Karten." },
       { titel: "Die Rückseite", text: "Was koche ich heute?" }
@@ -46,7 +50,8 @@ window.PRODUKT_DATEN = {
         { symbol: "disc", name: "Nudeln, Reis & Kartoffeln", text: "{kochbuch.nudeln} Rezepte." },
         { symbol: "herz", name: "Gemüse & Vegetarisches", text: "{kochbuch.gemuese} Rezepte." },
         { symbol: "palette", name: "Saucen, Dips & Marinaden", text: "{kochbuch.saucen} Rezepte, zwei je Seite als Karten." },
-        { symbol: "flamme", name: "Grillen, Party & Festtage", text: "{kochbuch.grillen} Rezepte." }
+        { symbol: "flamme", name: "Grillen, Party & Festtage", text: "{kochbuch.grillen} Rezepte." },
+        { symbol: "stapel", name: "Kontaktgrill & herzhafte Waffeln", text: "{kochbuch.kontaktgrill} Rezepte, neu dazugekommen." }
       ] },
       { gruppe: "Beim Rezept", symbol: "liste", liste: [
         { symbol: "uhr", name: "Zeiten", text: "Vorbereitung, Garzeit und Gesamtzeit stehen direkt unter dem Foto." },
@@ -75,7 +80,7 @@ window.PRODUKT_DATEN = {
       { frage: "Für wie viele Personen sind die Rezepte?", antwort: "Für vier, wenn nichts anderes dabeisteht. Eine Tabelle vorne im Buch hilft beim Umrechnen." },
       { frage: "Steht jedes Rezept auf einer Doppelseite?", antwort: "Ja, bis auf Saucen, Dips und Marinaden. Die sind kürzer, kommen ohne Foto, Einkaufsliste und Utensilien aus und stehen zu zweit auf einer Seite." },
       { frage: "Gibt es Rezepte ohne Fleisch?", antwort: "Ja. Ein eigenes Kapitel mit {kochbuch.gemuese} Rezepten dreht sich um Gemüse und Vegetarisches, weitere stehen bei Suppen, Salaten und Nudeln." },
-      { frage: "Brauche ich besondere Geräte?", antwort: "Für die meisten Rezepte reichen Herd und Backofen. Angaben für Airfryer und Thermomix stehen dabei, wo es passt." },
+      { frage: "Brauche ich besondere Geräte?", antwort: "Für die meisten Rezepte reichen Herd und Backofen. Ein eigenes Kapitel ist für Kontaktgrill und Waffeleisen gedacht. Angaben für Airfryer und Thermomix stehen dabei, wo es passt." },
       { frage: "Wie genau sind die Nährwerte?", antwort: "Es sind Schätzwerte. Wie viel es wirklich ist, hängt von deinen Zutaten und der Portionsgröße ab." },
       { frage: "Gibt es die Rezepte auch als App?", antwort: "Ja. Die App Topf\u00a0&\u00a0Teig enthält dieses Buch und das Backbuch zusammen. Auch sie ist nur für den privaten Gebrauch." },
       { frage: "In welcher Sprache ist das Buch?", antwort: "Auf Deutsch." }
@@ -95,12 +100,14 @@ window.PRODUKT_DATEN = {
       { symbol: "thermometer", titel: "Core temperatures", text: "Most meat, poultry and fish recipes tell you when it is done." },
       { symbol: "werkzeug", titel: "Common mistakes", text: "Burnt, too salty, too thin? Most recipes tell you how to save the dish." }
     ],
-    galerie: { text: "The cover and six double pages. Tap an image to see it large.", bilder: [
+    galerie: { text: "The cover and eight double pages. Tap an image to see it large.", bilder: [
       { titel: "The cover", text: "Part of the front." },
       { titel: "Spaghetti Bolognese", text: "The first recipe in the pasta chapter." },
       { titel: "Paella", text: "From the chapter on fish and seafood." },
       { titel: "Classic burger", text: "From the grill or the pan." },
       { titel: "Shakshuka", text: "Eggs in tomato and pepper sauce, no meat." },
+      { titel: "Ham and cheese toast", text: "From the new chapter on the contact grill and savoury waffles." },
+      { titel: "Salmon fillet from the contact grill", text: "With a cucumber, dill and yoghurt dip." },
       { titel: "Measures & cooking methods", text: "Tables to look things up, with room for your own notes." },
       { titel: "Sauces", text: "Two recipes to a page, as cards." },
       { titel: "The back cover", text: "“What shall I cook today?”" }
@@ -116,7 +123,8 @@ window.PRODUKT_DATEN = {
         { symbol: "disc", name: "Pasta, rice & potatoes", text: "{kochbuch.nudeln} recipes." },
         { symbol: "herz", name: "Vegetables & vegetarian", text: "{kochbuch.gemuese} recipes." },
         { symbol: "palette", name: "Sauces, dips & marinades", text: "{kochbuch.saucen} recipes, two to a page as cards." },
-        { symbol: "flamme", name: "Barbecue, parties & holidays", text: "{kochbuch.grillen} recipes." }
+        { symbol: "flamme", name: "Barbecue, parties & holidays", text: "{kochbuch.grillen} recipes." },
+        { symbol: "stapel", name: "Contact grill & savoury waffles", text: "{kochbuch.kontaktgrill} recipes, newly added." }
       ] },
       { gruppe: "In each recipe", symbol: "liste", liste: [
         { symbol: "uhr", name: "Times", text: "Preparation, cooking and total time are right below the photo." },
@@ -145,7 +153,7 @@ window.PRODUKT_DATEN = {
       { frage: "How many people are the recipes for?", antwort: "Four, unless stated otherwise. A table at the front of the book helps you convert the amounts." },
       { frage: "Is every recipe on a double page?", antwort: "Yes, except for sauces, dips and marinades. They are shorter, have no photo, shopping list or utensils and appear two to a page." },
       { frage: "Are there recipes without meat?", antwort: "Yes. One chapter with {kochbuch.gemuese} recipes is all about vegetables and vegetarian dishes, and there are more among the soups, salads and pasta." },
-      { frage: "Do I need special appliances?", antwort: "A hob and an oven are enough for most recipes. Settings for air fryer and Thermomix are given where they make sense." },
+      { frage: "Do I need special appliances?", antwort: "A hob and an oven are enough for most recipes. One chapter is written for contact grill and waffle iron. Settings for air fryer and Thermomix are given where they make sense." },
       { frage: "How exact are the nutrition figures?", antwort: "They are estimates. The real values depend on your ingredients and portion size." },
       { frage: "Is there an app with the recipes?", antwort: "Yes. The Topf\u00a0&\u00a0Teig app holds this book and the baking book together. It is for private use only as well." },
       { frage: "Which language is the book in?", antwort: "German." }

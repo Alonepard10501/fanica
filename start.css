@@ -204,6 +204,10 @@ body.start {
   top: auto; left: auto; right: 5%; bottom: 8%; transform: rotate(-9deg);
   font-size: clamp(1.4rem, 2.6vw, 2.1rem);
 }
+.finder-daten .stempel.privat {
+  position: static; display: inline-block; margin: 34px 0 14px 8px; transform: rotate(-9deg);
+  font-size: clamp(1.6rem, 2.6vw, 2.1rem);
+}
 .finder-punkte { display: flex; justify-content: center; gap: var(--s2); margin-top: var(--s3); }
 .finder-punkte button {
   display: grid; place-items: center; width: 44px; height: 44px; padding: 0;

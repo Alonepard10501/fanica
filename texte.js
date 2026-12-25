@@ -403,7 +403,6 @@ de: {
     claim: "Was kommt heute auf den Tisch?",
     claimZwei: "Gebacken oder gekocht: In der App steht alles zusammen.",
     positionierung: "Zu Topf\u00a0&\u00a0Teig gehören zwei Rezeptbücher in A4 und eine App. Die App enthält beide Bücher zusammen: {beide.rezepte} Rezepte und Grundrezepte mit einer Suche und einer Einkaufsliste. Nur für den privaten Gebrauch, nicht im Handel.",
-    aufnahme: "{name}: Blick in die beiden Bücher",
     mehrKnopf: "Alles über Topf\u00a0&\u00a0Teig",
     wechselName: "Topf & Teig und seine Bücher",
     kurzBack: "Backbuch",
@@ -421,7 +420,7 @@ de: {
     untertitel: "Rezeptbuch in A4 für Kuchen, Torten, Gebäck und Brot",
     claim: "Links die Zutaten, rechts die Schritte.",
     claimZwei: "Ein Rezept, eine Doppelseite.",
-    positionierung: "Ein Backbuch in A4 mit {backbuch.rezepte} Rezepten und Grundzubereitungen auf {backbuch.seiten} Seiten: Kuchen, Torten, Weihnachtsgebäck, Kekse, Brot und Cremes. Nur für den privaten Gebrauch, nicht im Handel."
+    positionierung: "Ein Backbuch in A4 mit {backbuch.rezepte} Rezepten und Grundzubereitungen auf {backbuch.seiten} Seiten: Kuchen, Torten, Weihnachtsgebäck, Kekse, Brot, Cremes und Waffeln. Nur für den privaten Gebrauch, nicht im Handel."
   },
 
   kochbuch: {
@@ -429,7 +428,7 @@ de: {
     untertitel: "Rezeptbuch in A4 mit {kochbuch.kapitel} Kapiteln",
     claim: "Was koche ich heute?",
     claimZwei: "Hier stehen {kochbuch.rezepte} Antworten.",
-    positionierung: "Ein Kochbuch in A4 mit {kochbuch.rezepte} Rezepten und Grundrezepten auf {kochbuch.seiten} Seiten: Suppen, Salate, Fleisch, Geflügel, Fisch, Nudeln, Gemüse, Saucen und Festessen. Gerechnet für vier Personen, die Einkaufsliste steht beim Rezept. Nur für den privaten Gebrauch, nicht im Handel."
+    positionierung: "Ein Kochbuch in A4 mit {kochbuch.rezepte} Rezepten und Grundrezepten auf {kochbuch.seiten} Seiten: Suppen, Salate, Fleisch, Geflügel, Fisch, Nudeln, Gemüse, Saucen, Festessen und Rezepte für den Kontaktgrill. Gerechnet für vier Personen, die Einkaufsliste steht beim Rezept. Nur für den privaten Gebrauch, nicht im Handel."
   },
 
   /* ============ LIVE — automatisch geladene Renndaten ============ */
@@ -1003,7 +1002,6 @@ en: {
     claim: "What’s on the table today?",
     claimZwei: "Baked or cooked: the app keeps it all together.",
     positionierung: "Topf\u00a0&\u00a0Teig (“pot and dough”) is two A4 recipe books and one app. The app holds both books together: {beide.rezepte} recipes and basics with one search and one shopping list. For private use only, not for sale.",
-    aufnahme: "{name}: a look inside both books",
     mehrKnopf: "All about Topf\u00a0&\u00a0Teig",
     wechselName: "Topf & Teig and its books",
     kurzBack: "Baking",
@@ -1017,7 +1015,7 @@ en: {
     untertitel: "A4 recipe book for cakes, pastry and bread, in German",
     claim: "Ingredients on the left, steps on the right.",
     claimZwei: "One recipe, one double page.",
-    positionierung: "An A4 baking book with {backbuch.rezepte} recipes and basic preparations on {backbuch.seiten} pages: cakes, layer cakes, Christmas baking, cookies, bread and creams. For private use only, not for sale."
+    positionierung: "An A4 baking book with {backbuch.rezepte} recipes and basic preparations on {backbuch.seiten} pages: cakes, layer cakes, Christmas baking, cookies, bread, creams and waffles. For private use only, not for sale."
   },
 
   kochbuch: {
@@ -1025,7 +1023,7 @@ en: {
     untertitel: "A4 recipe book with {kochbuch.kapitel} chapters, in German",
     claim: "What shall I cook today?",
     claimZwei: "Here are {kochbuch.rezepte} answers.",
-    positionierung: "An A4 cookbook with {kochbuch.rezepte} recipes and basics on {kochbuch.seiten} pages: soups, salads, meat, poultry, fish, pasta, vegetables, sauces and festive meals. Written for four people, with a shopping list next to the recipe. For private use only, not for sale."
+    positionierung: "An A4 cookbook with {kochbuch.rezepte} recipes and basics on {kochbuch.seiten} pages: soups, salads, meat, poultry, fish, pasta, vegetables, sauces, festive meals and recipes for the contact grill. Written for four people, with a shopping list next to the recipe. For private use only, not for sale."
   },
 
   /* ============ LIVE — automatically loaded race data ============ */

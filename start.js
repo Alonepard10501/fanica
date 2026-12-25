@@ -18,8 +18,8 @@
     campus:      { stil: "b-heat",    bilder: ["app/campus-start", "app/campus-lernplan", "app/campus-schmiede"] },
     familie:     { stil: "b-grass",   bilder: ["app/familie-start", "app/familie-module", "app/familie-analyse"] },
     scorewerk:   { stil: "b-lantern", quer: [1200, 712], bilder: ["app/scorewerk-uebersicht", "app/scorewerk-chart"] },
-    topfteig:    { stil: "b-lantern", quer: [1600, 1132], aufnahme: "topfteig.aufnahme", teile: "topfteig.teile",
-                   bilder: ["app/backbuch-umschlag", "app/kochbuch-umschlag", "app/backbuch-schwarzwaelder", "app/kochbuch-bolognese"] },
+    topfteig:    { stil: "b-lantern", teile: "topfteig.teile",
+                   bilder: ["app/topfteig-start", "app/topfteig-rezept", "app/topfteig-rezepte", "app/topfteig-schritt"] },
     empire:      { stil: "b-heat",    quer: [1600, 900], bilder: ["empire/empire-stammeszeit", "empire/empire-industriezeitalter"] }
   };
 
@@ -49,11 +49,16 @@
     wahlreihe.innerHTML = GRUPPEN.map(g => `
       <button type="button" data-gruppe="${g}">${sicher(T("start.gruppen." + g))}</button>`).join("");
 
+    const stempelVon = (id, imText) => {
+      const stand = eintrag(id).dataset.stand;
+      if (stand === "gescheitert") return imText ? "" : `<span class="stempel" aria-hidden="true">${sicher(T("start.stempel"))}</span>`;
+      return stand === "privat" && imText === !PRODUKTE[id].quer
+        ? `<span class="stempel privat" aria-hidden="true">${sicher(T("start.filterPrivat"))}</span>` : "";
+    };
+
     const bildteil = (id) => {
       const p = PRODUKTE[id];
-      const stand = eintrag(id).dataset.stand;
-      const stempel = stand === "gescheitert" ? `<span class="stempel" aria-hidden="true">${sicher(T("start.stempel"))}</span>`
-        : stand === "privat" ? `<span class="stempel privat" aria-hidden="true">${sicher(T("start.filterPrivat"))}</span>` : "";
+      const stempel = stempelVon(id, false);
       if (id === "setupleiste") {
         return `<div class="leisten-vorschau">${T("setupleiste.vorschauFelder").map(f => `
           <span class="leisten-feld"><b>${sicher(f.name)}</b><em>${sicher(f.wert)}</em></span>`).join("")}</div>`;
@@ -67,12 +72,12 @@
           aria-label="${sicher(T("start.bildZeigen").replace("{nr}", i + 1))}"></button>`).join("")}</div>`;
       return `<div class="finder-rahmen">
           <img src="bilder/${p.bilder[bild]}.webp" width="${b}" height="${h}"
-            alt="${sicher(T(p.aufnahme || "start.aufnahme").replace("{name}", name(id)))}">${stempel}</div>${punkte}`;
+            alt="${sicher(T("start.aufnahme").replace("{name}", name(id)))}">${stempel}</div>${punkte}`;
     };
 
     const werte = (id) => {
       const nr = spalte(id);
-      if (nr < 0) return `<p class="finder-stand">${sicher(T(id + ".statusPille"))}</p>`;
+      if (nr < 0) return `<p class="finder-stand">${sicher(T(id + ".statusPille"))}</p>${stempelVon(id, true)}`;
       const zweite = gegen && gegen !== id ? gegen : "";
       return `
         <label class="finder-gegen"><span>${sicher(T("start.vergleichenMit"))}</span>

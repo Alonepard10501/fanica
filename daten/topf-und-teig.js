@@ -1,31 +1,31 @@
 /// Inhalte der Produktseite Topf & Teig: beide Bücher und die gemeinsame App.
 window.PRODUKT_DATEN = {
-  app: "topfteig", seite: "topf-und-teig", stil: "b-lantern", quer: true,
+  app: "topfteig", seite: "topf-und-teig", stil: "b-lantern",
   symbol: "bilder/marke/app-topfteig.svg",
   buecher: [
     { seite: "backbuch", bild: "bilder/app/backbuch-umschlag.webp", b: 1240, h: 877 },
     { seite: "kochbuch", bild: "bilder/app/kochbuch-umschlag.webp", b: 1240, h: 877 }
   ],
   bilder: [
-    { datei: "bilder/app/backbuch-schwarzwaelder.webp", b: 1600, h: 1132 },
-    { datei: "bilder/app/kochbuch-bolognese.webp", b: 1600, h: 1132 },
-    { datei: "bilder/app/backbuch-zimtschnecken.webp", b: 1600, h: 1132 },
-    { datei: "bilder/app/kochbuch-paella.webp", b: 1600, h: 1132 },
-    { datei: "bilder/app/backbuch-croissants.webp", b: 1600, h: 1132 },
-    { datei: "bilder/app/kochbuch-burger.webp", b: 1600, h: 1132 }
+    { datei: "bilder/app/topfteig-start.webp", b: 540, h: 1200 },
+    { datei: "bilder/app/topfteig-rezepte.webp", b: 540, h: 1200 },
+    { datei: "bilder/app/topfteig-rezept.webp", b: 540, h: 1200 },
+    { datei: "bilder/app/topfteig-schritt.webp", b: 540, h: 1200 },
+    { datei: "bilder/app/topfteig-vorrat.webp", b: 540, h: 1200 },
+    { datei: "bilder/app/topfteig-einkauf.webp", b: 540, h: 1200 }
   ],
   de: {
     worte: {
       buecher: ["Die beiden Bücher", "Bücher"], blick: ["Beide Bücher in einer App", "App"],
-      bilder: ["Rezepte aus beiden Büchern", "Bilder"], funktionen: ["Das kann die App", "Funktionen"],
+      bilder: ["So sieht die App aus", "Bilder"], funktionen: ["Das kann die App", "Funktionen"],
       schritte: ["So kommst du zum Essen", "Ablauf"], abschluss: "Stand"
     },
     fakten: ["Zwei Bücher in A4", "{beide.rezepte} Rezepte & Grundrezepte", "Eine App für Android", "Ohne Internet und Konto"],
     buecherSatz: "Jedes Buch steht für sich und hat seine eigene Seite. In der App sind sie zusammen.",
     buecher: [
-      { titel: "Das große Back- & Konditorbuch", text: "Vom Rührteig bis zur Festtagstorte, dazu Weihnachtsgebäck, Kekse, Brot und Cremes.",
+      { titel: "Das große Back- & Konditorbuch", text: "Vom Rührteig bis zur Festtagstorte, dazu Weihnachtsgebäck, Kekse, Brot, Cremes und Waffeln.",
         fakten: "{backbuch.rezepte} Rezepte · {backbuch.seiten} Seiten", knopf: "Zum Backbuch" },
-      { titel: "Das große Kochbuch", text: "Von der Gemüsebrühe bis zum Festtagsbraten, mit Fisch, Nudeln, Gemüse und Saucen.",
+      { titel: "Das große Kochbuch", text: "Von der Gemüsebrühe bis zum Festtagsbraten, mit Fisch, Nudeln, Gemüse, Saucen und Rezepten für den Kontaktgrill.",
         fakten: "{kochbuch.rezepte} Rezepte · {kochbuch.seiten} Seiten", knopf: "Zum Kochbuch" }
     ],
     blickSatz: "Kuchen oder Suppe? Du suchst einfach los. Die App findet das Rezept, egal in welchem Buch es steht.",
@@ -35,19 +35,19 @@ window.PRODUKT_DATEN = {
       { symbol: "haken", titel: "Schritt für Schritt", text: "Ein Schritt je Seite in großer Schrift. Der Bildschirm bleibt dabei an." },
       { symbol: "offline", titel: "Alles auf dem Gerät", text: "Läuft ohne Internet, ohne Konto und ohne Werbung." }
     ],
-    galerie: { text: "Sechs Doppelseiten, abwechselnd gebacken und gekocht. Tippe ein Bild an, um es groß zu sehen.", bilder: [
-      { titel: "Schwarzwälder Kirschtorte", text: "Aus dem Back- & Konditorbuch." },
-      { titel: "Spaghetti Bolognese", text: "Aus dem Kochbuch." },
-      { titel: "Schwedische Zimtschnecken", text: "Aus dem Back- & Konditorbuch." },
-      { titel: "Paella", text: "Aus dem Kochbuch." },
-      { titel: "Butter-Croissants", text: "Aus dem Back- & Konditorbuch." },
-      { titel: "Burger klassisch", text: "Aus dem Kochbuch." }
+    galerie: { text: "Aufnahmen aus der App. Tippe ein Bild an, um es groß zu sehen.", bilder: [
+      { titel: "Start", text: "Vorschläge zum Kochen und Backen, jeden Tag andere." },
+      { titel: "Rezepte mit Filter", text: "Eine Liste für beide Bücher, hier leichte Rezepte bis eine Stunde." },
+      { titel: "Rezept mit Küchenbon", text: "Portionen anpassen und Zutaten abhaken." },
+      { titel: "Schritt für Schritt", text: "Große Schrift und der Wecker gleich darunter." },
+      { titel: "Mit dem, was da ist", text: "Vorhandene Zutaten antippen, passende Rezepte ansehen." },
+      { titel: "Einkaufsliste", text: "Für jedes Rezept ein eigener Bon." }
     ] },
     funktionen: [
       { gruppe: "Rezept finden", symbol: "suche", liste: [
         { symbol: "suche", name: "Suche & Filter", text: "Nach Gericht, Zutat oder Gerät, dazu nach Art, Zeit, Schwierigkeit und Allergenen." },
-        { symbol: "uhr", name: "Schnell fertig", text: "Zeigt Rezepte, für die wenig Zeit reicht." },
-        { symbol: "regal", name: "Mit dem, was da ist", text: "Vorhandene Zutaten antippen und passende Rezepte sehen." },
+        { symbol: "uhr", name: "Schnell fertig", text: "Zeigt Rezepte, die in höchstens 30 Minuten auf dem Tisch stehen." },
+        { symbol: "regal", name: "Mit dem, was da ist", text: "Vorhandene Zutaten antippen. Rezepte, für die am wenigsten fehlt, stehen vorn." },
         { symbol: "stern", name: "Für heute", text: "Vorschläge auf der Startseite, auf Wunsch immer wieder andere." }
       ] },
       { gruppe: "Kochen & Backen", symbol: "flamme", liste: [
@@ -62,7 +62,7 @@ window.PRODUKT_DATEN = {
         { symbol: "kamera", name: "Eigene Rezepte", text: "Selbst anlegen, auch mit Foto." },
         { symbol: "buch", name: "Küchenwissen", text: "Tabellen und Tipps aus beiden Büchern, dazu ein Umrechner." },
         { symbol: "export", name: "Sicherung", text: "Favoriten, Notizen und eigene Rezepte in eine Datei sichern und wieder einlesen." },
-        { symbol: "palette", name: "Hell oder dunkel", text: "Umschaltbar, oder so, wie dein Gerät eingestellt ist." }
+        { symbol: "palette", name: "Hell oder dunkel", text: "Umschaltbar oder wie auf deinem Gerät, dazu drei Schriftgrößen." }
       ] }
     ],
     schritte: [
@@ -70,6 +70,13 @@ window.PRODUKT_DATEN = {
       { titel: "Bereitlegen", text: "Menge einstellen und Zutaten abhaken. Was fehlt, kommt auf die Einkaufsliste." },
       { titel: "Loslegen", text: "Einen Schritt nach dem anderen, mit Wecker." }
     ],
+    neu: { version: "2.0.0", datum: "25.12.2026", punkte: [
+      "Back- und Kochbuch stecken zusammen in einer App",
+      "Neues Aussehen mit Zutaten auf dem Küchenbon",
+      "„Mit dem, was da ist“ findet Rezepte zu deinen Zutaten",
+      "Jeden Tag Vorschläge zum Kochen und Backen",
+      "32 neue Rezepte für Waffeleisen, Pfanne und Kontaktgrill"
+    ] },
     fragen: [
       { frage: "Muss ich in der App ein Buch auswählen?", antwort: "Nein. Beide Bücher sind von Anfang an drin. Suche, Filter und Einkaufsliste gelten immer für alles." },
       { frage: "Kann ich Bücher oder App bekommen?", antwort: "Nein. Alles ist nur für den privaten Gebrauch gedacht: Die Bücher sind nicht im Handel, die App ist in keinem Store. Auch einen Download gibt es nicht." },
@@ -83,15 +90,15 @@ window.PRODUKT_DATEN = {
   en: {
     worte: {
       buecher: ["The two books", "Books"], blick: ["Both books in one app", "App"],
-      bilder: ["Recipes from both books", "Images"], funktionen: ["What the app can do", "Features"],
+      bilder: ["What the app looks like", "Images"], funktionen: ["What the app can do", "Features"],
       schritte: ["From idea to table", "How it works"], abschluss: "Status"
     },
     fakten: ["Two A4 books", "{beide.rezepte} recipes & basics", "One Android app", "No internet, no account"],
     buecherSatz: "Each book stands on its own and has its own page. In the app they are together.",
     buecher: [
-      { titel: "Das große Back- & Konditorbuch", text: "The big baking book: from simple sponge to festive layer cake, plus Christmas baking, cookies, bread and creams.",
+      { titel: "Das große Back- & Konditorbuch", text: "The big baking book: from simple sponge to festive layer cake, plus Christmas baking, cookies, bread, creams and waffles.",
         fakten: "{backbuch.rezepte} recipes · {backbuch.seiten} pages", knopf: "To the baking book" },
-      { titel: "Das große Kochbuch", text: "The big cookbook: from vegetable stock to festive roast, with fish, pasta, vegetables and sauces.",
+      { titel: "Das große Kochbuch", text: "The big cookbook: from vegetable stock to festive roast, with fish, pasta, vegetables, sauces and recipes for the contact grill.",
         fakten: "{kochbuch.rezepte} recipes · {kochbuch.seiten} pages", knopf: "To the cookbook" }
     ],
     blickSatz: "Cake or soup? Just start searching. The app finds the recipe, whichever book it is in.",
@@ -101,19 +108,19 @@ window.PRODUKT_DATEN = {
       { symbol: "haken", titel: "Step by step", text: "One step per page in large type. The screen stays on while you cook." },
       { symbol: "offline", titel: "All on the device", text: "Works without internet, without an account and without ads." }
     ],
-    galerie: { text: "Six double pages, baking and cooking in turn. Tap an image to see it large.", bilder: [
-      { titel: "Black Forest cake", text: "From the baking book." },
-      { titel: "Spaghetti Bolognese", text: "From the cookbook." },
-      { titel: "Swedish cinnamon buns", text: "From the baking book." },
-      { titel: "Paella", text: "From the cookbook." },
-      { titel: "Butter croissants", text: "From the baking book." },
-      { titel: "Classic burger", text: "From the cookbook." }
+    galerie: { text: "Screens from the app, which is in German. Tap an image to see it large.", bilder: [
+      { titel: "Home", text: "Ideas for cooking and baking, different every day." },
+      { titel: "Recipes with filters", text: "One list for both books, here easy recipes that take up to an hour." },
+      { titel: "Recipe with kitchen slip", text: "Adjust the portions and tick off the ingredients." },
+      { titel: "Step by step", text: "Large type with the timer right below." },
+      { titel: "With what you have", text: "Tap the ingredients you have and see recipes that fit." },
+      { titel: "Shopping list", text: "A separate slip for each recipe." }
     ] },
     funktionen: [
       { gruppe: "Find a recipe", symbol: "suche", liste: [
         { symbol: "suche", name: "Search & filters", text: "By dish, ingredient or appliance, and by type, time, difficulty and allergens." },
-        { symbol: "uhr", name: "Quick to make", text: "Shows recipes that need little time." },
-        { symbol: "regal", name: "With what you have", text: "Tap the ingredients you have and see recipes that fit." },
+        { symbol: "uhr", name: "Quick to make", text: "Shows recipes that are ready in 30 minutes or less." },
+        { symbol: "regal", name: "With what you have", text: "Tap the ingredients you have. Recipes with the fewest missing items come first." },
         { symbol: "stern", name: "For today", text: "Suggestions on the home screen, with new ones whenever you like." }
       ] },
       { gruppe: "Cook & bake", symbol: "flamme", liste: [
@@ -128,7 +135,7 @@ window.PRODUKT_DATEN = {
         { symbol: "kamera", name: "Your own recipes", text: "Add your own, with a photo if you like." },
         { symbol: "buch", name: "Kitchen know-how", text: "Tables and tips from both books, plus a converter." },
         { symbol: "export", name: "Backup", text: "Save favourites, notes and your own recipes to a file and load them again." },
-        { symbol: "palette", name: "Light or dark", text: "Switch between them or follow your device." }
+        { symbol: "palette", name: "Light or dark", text: "Switch between them or follow your device, in three text sizes." }
       ] }
     ],
     schritte: [
@@ -136,6 +143,13 @@ window.PRODUKT_DATEN = {
       { titel: "Get ready", text: "Set the amount and tick off the ingredients. Anything missing goes on the shopping list." },
       { titel: "Start", text: "One step after another, with a timer." }
     ],
+    neu: { version: "2.0.0", datum: "25 Dec 2026", punkte: [
+      "The baking book and the cookbook now share one app",
+      "New look with the ingredients on a kitchen slip",
+      "“With what you have” finds recipes for your ingredients",
+      "Daily ideas for cooking and baking",
+      "32 new recipes for waffle iron, pan and contact grill"
+    ] },
     fragen: [
       { frage: "Do I have to choose a book in the app?", antwort: "No. Both books are included from the start. Search, filters and shopping list always cover everything." },
       { frage: "Can I get the books or the app?", antwort: "No. Everything is for private use only: the books are not sold anywhere and the app is not in any store. There is no download either." },

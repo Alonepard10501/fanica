@@ -7,6 +7,8 @@ window.PRODUKT_DATEN = {
     { datei: "bilder/app/backbuch-schwarzwaelder.webp", b: 1600, h: 1132 },
     { datei: "bilder/app/backbuch-zimtschnecken.webp", b: 1600, h: 1132 },
     { datei: "bilder/app/backbuch-croissants.webp", b: 1600, h: 1132 },
+    { datei: "bilder/app/backbuch-pancakes.webp", b: 1600, h: 1132 },
+    { datei: "bilder/app/backbuch-herzwaffeln.webp", b: 1600, h: 1132 },
     { datei: "bilder/app/backbuch-grundteige.webp", b: 1600, h: 1132 },
     { datei: "bilder/app/backbuch-rueckseite.webp", b: 1240, h: 877 }
   ],
@@ -23,11 +25,13 @@ window.PRODUKT_DATEN = {
       { symbol: "thermometer", titel: "Drei Geräte", text: "Angaben für Backofen, Airfryer und Thermomix, wo es passt." },
       { symbol: "werkzeug", titel: "Typische Fehler", text: "Was schiefgehen kann, steht beim Rezept, zusammen mit Tipps und Varianten." }
     ],
-    galerie: { text: "Umschlag und vier Doppelseiten. Tippe ein Bild an, um es groß zu sehen.", bilder: [
+    galerie: { text: "Umschlag und sechs Doppelseiten. Tippe ein Bild an, um es groß zu sehen.", bilder: [
       { titel: "Der Umschlag", text: "Ausschnitt der Vorderseite." },
       { titel: "Schwarzwälder Kirschtorte", text: "Das erste Rezept im Tortenkapitel." },
       { titel: "Schwedische Zimtschnecken", text: "Aus dem Kapitel Hefeteig, Brötchen & Brote." },
       { titel: "Butter-Croissants", text: "Zwei Tage Arbeit, Schritt für Schritt erklärt." },
+      { titel: "Fluffige American Pancakes", text: "Aus dem neuen Kapitel Waffeln, Pfannkuchen & Crêpes." },
+      { titel: "Klassische Herzwaffeln", text: "Der Grundteig für viele eigene Ideen." },
       { titel: "Die Grundteige", text: "Mürbeteig, Hefeteig und Brandteig, mit Platz für eigene Notizen." },
       { titel: "Die Rückseite", text: "Kann ich nicht? Doch." }
     ] },
@@ -41,7 +45,8 @@ window.PRODUKT_DATEN = {
         { symbol: "herz", name: "Muffins, Cupcakes & Kleingebäck", text: "{backbuch.muffins} Rezepte." },
         { symbol: "disc", name: "Kekse, Cookies & Brownies", text: "{backbuch.kekse} Rezepte." },
         { symbol: "flamme", name: "Hefeteig, Brötchen & Brote", text: "{backbuch.hefeteig} Rezepte." },
-        { symbol: "tropfen", name: "Cremes, Füllungen & Glasuren", text: "{backbuch.cremes} Grundzubereitungen, mehrere als Karten auf einer Seite." }
+        { symbol: "tropfen", name: "Cremes, Füllungen & Glasuren", text: "{backbuch.cremes} Grundzubereitungen, mehrere als Karten auf einer Seite." },
+        { symbol: "stapel", name: "Waffeln, Pfannkuchen & Crêpes", text: "{backbuch.waffeln} Rezepte, neu dazugekommen." }
       ] },
       { gruppe: "Beim Rezept", symbol: "liste", liste: [
         { symbol: "uhr", name: "Zeiten", text: "Stehen direkt unter dem Foto." },
@@ -65,7 +70,7 @@ window.PRODUKT_DATEN = {
     ],
     fragen: [
       { frage: "Kann ich das Buch bekommen?", antwort: "Nein. Es ist nur für den privaten Gebrauch gedacht und nicht im Handel. Auch einen Download gibt es nicht." },
-      { frage: "Für welche Geräte sind die Rezepte?", antwort: "Für den Backofen, dazu kommen Angaben für Airfryer und Thermomix, wo es passt. Manches aus dem Kühlschrank-Kapitel wird gar nicht gebacken." },
+      { frage: "Für welche Geräte sind die Rezepte?", antwort: "Die meisten für den Backofen, dazu kommen Angaben für Airfryer und Thermomix, wo es passt. Für Waffeln brauchst du ein Waffeleisen, für Pfannkuchen eine Pfanne. Manches aus dem Kühlschrank-Kapitel wird gar nicht gebacken." },
       { frage: "Steht jedes Rezept auf einer Doppelseite?", antwort: "Ja, bis auf Cremes, Füllungen und Glasuren. Die sind kürzer und stehen als Karten zu mehreren auf einer Seite." },
       { frage: "Wie genau sind die Nährwerte?", antwort: "Es sind Schätzwerte. Wie viel es wirklich ist, hängt von deinen Zutaten und der Stückgröße ab." },
       { frage: "Gibt es die Rezepte auch als App?", antwort: "Ja. Die App Topf\u00a0&\u00a0Teig enthält dieses Buch und das Kochbuch zusammen. Auch sie ist nur für den privaten Gebrauch." },
@@ -86,11 +91,13 @@ window.PRODUKT_DATEN = {
       { symbol: "thermometer", titel: "Three appliances", text: "Settings for oven, air fryer and Thermomix where they make sense." },
       { symbol: "werkzeug", titel: "Common mistakes", text: "What can go wrong is noted with the recipe, along with tips and variations." }
     ],
-    galerie: { text: "The cover and four double pages. Tap an image to see it large.", bilder: [
+    galerie: { text: "The cover and six double pages. Tap an image to see it large.", bilder: [
       { titel: "The cover", text: "Part of the front." },
       { titel: "Black Forest cake", text: "The first recipe in the layer cake chapter." },
       { titel: "Swedish cinnamon buns", text: "From the chapter on yeast dough, rolls and breads." },
       { titel: "Butter croissants", text: "Two days of work, explained step by step." },
+      { titel: "Fluffy American pancakes", text: "From the new chapter on waffles, pancakes and crêpes." },
+      { titel: "Classic heart waffles", text: "A basic batter for many ideas of your own." },
       { titel: "The basic doughs", text: "Shortcrust, yeast dough and choux, with room for your own notes." },
       { titel: "The back cover", text: "“Can’t do it? You can.”" }
     ] },
@@ -104,7 +111,8 @@ window.PRODUKT_DATEN = {
         { symbol: "herz", name: "Muffins, cupcakes & small bakes", text: "{backbuch.muffins} recipes." },
         { symbol: "disc", name: "Biscuits, cookies & brownies", text: "{backbuch.kekse} recipes." },
         { symbol: "flamme", name: "Yeast dough, rolls & breads", text: "{backbuch.hefeteig} recipes." },
-        { symbol: "tropfen", name: "Creams, fillings & glazes", text: "{backbuch.cremes} basic preparations, several to a page as cards." }
+        { symbol: "tropfen", name: "Creams, fillings & glazes", text: "{backbuch.cremes} basic preparations, several to a page as cards." },
+        { symbol: "stapel", name: "Waffles, pancakes & crêpes", text: "{backbuch.waffeln} recipes, newly added." }
       ] },
       { gruppe: "In each recipe", symbol: "liste", liste: [
         { symbol: "uhr", name: "Times", text: "Right below the photo." },
@@ -128,7 +136,7 @@ window.PRODUKT_DATEN = {
     ],
     fragen: [
       { frage: "Can I get the book?", antwort: "No. It is for private use only and not sold anywhere. There is no download either." },
-      { frage: "Which appliances are the recipes for?", antwort: "For the oven, with settings for air fryer and Thermomix where they make sense. Some of the fridge cakes aren’t baked at all." },
+      { frage: "Which appliances are the recipes for?", antwort: "Mostly for the oven, with settings for air fryer and Thermomix where they make sense. Waffles need a waffle iron, pancakes a pan. Some of the fridge cakes aren’t baked at all." },
       { frage: "Is every recipe on a double page?", antwort: "Yes, except for creams, fillings and glazes. They are shorter and appear as cards, several to a page." },
       { frage: "How exact are the nutrition figures?", antwort: "They are estimates. The real values depend on your ingredients and portion size." },
       { frage: "Is there an app with the recipes?", antwort: "Yes. The Topf\u00a0&\u00a0Teig app holds this book and the cookbook together. It is for private use only as well." },

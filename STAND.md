@@ -27,7 +27,7 @@ Geprüft wird nur über einen echten lokalen Server, nie per Datei-URL.
 | Projekte | **vierzehn** Kapitel: FaNiCa Fun 01 · Instinct Scoring 02 · NeonPunkt 03 · SetUpLeiste 04 · Campus Clash 05 · YourFilm 06 · ZeitAnker 07 · Instinct Familie 08 · Tankspur 09 · ScheinBar 10 · AblesBar 11 · Grow All-In-One 12 · ScoreWerk 13 (Windows-Programm und Android-App 1.5.0, betitelt „Private Nutzung“) · Topf & Teig 14 (zwei Rezeptbücher und eine Android-App, mit den Unterseiten Backbuch und Kochbuch). Dazu **ungezählt** PROJECT EMPIRE: kein Projekt mehr, bleibt mit Seite und Stempel „Gescheitert“ sichtbar, steht überall als Letztes |
 | Store-Wege (`BEZUG` in `inhalte.js`) | FaNiCa Play + Apple `live` · Instinct Apple `live`, Play `test` · NeonPunkt Play `test`, Apple `spaeter` (ruht nach Ablehnung) · SetUpLeiste GitHub-Release 1.0.0 |
 | Store-Gegenprobe 23.12.2026 | FaNiCa Play und Apple 1.210.0 · Instinct Apple 1.0.1, Play 404 · NeonPunkt Play 404, Apple-Lookup `resultCount 0` · Campus Clash, YourFilm, ZeitAnker, Tankspur, ScheinBar, AblesBar in keinem Store · SetUpLeiste-Download erreichbar (2,5 MB), einziges Release `setupleiste-v1.0.0` |
-| „Neu in der App“ (`daten/<app>.js`) | FaNiCa 1.210.0 · Campus Clash 4.18.0 · ScheinBar 1.0.19 · YourFilm 2.8.0 · AblesBar 1.4.0 · Instinct 1.0.1 · ScoreWerk 1.5.0 · Topf & Teig noch ohne diesen Abschnitt — `aufbau.js` zeigt höchstens fünf Punkte, DE und EN |
+| „Neu in der App“ (`daten/<app>.js`) | FaNiCa 1.210.0 · Campus Clash 4.18.0 · ScheinBar 1.0.19 · YourFilm 2.8.0 · AblesBar 1.4.0 · Instinct 1.0.1 · ScoreWerk 1.5.0 · Topf & Teig 2.0.0 — `aufbau.js` zeigt höchstens fünf Punkte, DE und EN |
 | Stand je Produkt | erhältlich: FaNiCa Fun, Instinct Scoring, SetUpLeiste · im Test (nicht in den Stores): NeonPunkt (Play-Test), YourFilm, ZeitAnker, Tankspur, ScheinBar, AblesBar, Grow All-In-One · in Arbeit: Campus Clash, Instinct Familie · gescheitert (Stufe `gescheitert`, roter Stempel über Karte, Karussellkarte und Produktkopf): PROJECT EMPIRE · privat (Stufe `privat`): ScoreWerk (eigene Beschriftung `scorewerk.stufe`), Topf & Teig — steht als `data-stand` an jeder Finder-Zeile in `index.html` |
 
 ## So arbeitet die Seite heute (nicht brechen)
@@ -57,8 +57,8 @@ Geprüft wird nur über einen echten lokalen Server, nie per Datei-URL.
   Änderung hochzählen (GitHub Pages hält Dateien zehn Minuten). Kein Knopf und kein Satz im Kopf; der
   Leitsatz steht als Abschluss unter dem Finder (`start.leitsatz`).
 - Private Produkte (ScoreWerk, Topf & Teig und seine beiden Buchseiten) tragen den goldenen Stempel „Privat“
-  (`.stempel.privat` in `gemeinsam.css`): Karussellkarte, Kopfkarte und Finder-Bild. Rot bleibt „Gescheitert“ vorbehalten.
-  Im Finder kommt er von selbst aus `data-stand="privat"`.
+  (`.stempel.privat` in `gemeinsam.css`): Karussellkarte, Kopfkarte und Finder. Rot bleibt „Gescheitert“ vorbehalten.
+  Im Finder kommt er von selbst aus `data-stand="privat"`: bei Querbildern auf dem Bild, bei Telefonbildern unter dem Text.
 - Karussell-Radius je Breite in `start.css`: Kartenbreite ÷ (2 × tan(180° ÷ Kartenzahl)) ist das Mindestmaß,
   darunter überdecken die Nachbarkarten die vordere. Es sind 15 Karten: 14 Projekte und PROJECT EMPIRE mit
   `data-ungezaehlt`; diese Karte zählt in der Ansage „vorn — 3 von 14“ nicht mit.
@@ -161,8 +161,9 @@ Geprüft wird nur über einen echten lokalen Server, nie per Datei-URL.
     je Kapitel steht dort.
   - Alles zur App steht nur auf der Hauptseite. Die App kennt keine Buchwahl, das sagt die Seite auch so.
   - Hinweis „Nur für den privaten Gebrauch — nicht im Handel“, kein Kauf, kein Preis, kein Download, kein PDF.
-  - Bilder nur aus den Büchern selbst; vom Umschlag nur der Ausschnitt mit dem Titelband. Beim Kochbuch nur
-    Doppelseiten mit Fotos von Pexels, die Wikimedia-Fotos brauchen eine Namensnennung.
+  - Hauptseite und Finder zeigen Aufnahmen aus der App (`bilder/app/topfteig-*.webp`, 540 × 1200), die Buchseiten
+    zeigen Umschlag und Doppelseiten (1600 × 1132). Vom Umschlag nur der Ausschnitt mit dem Titelband. Überall nur
+    Rezepte mit Fotos von Pexels, die Wikimedia-Fotos brauchen eine Namensnennung. Fotografen stehen in `bildquellen.html`.
   - Bewusst ohne Vergleichsspalte, `vergleich.text` nennt den Grund.
   - Beim Backbuch keine Kapitelzahl nennen.
 
@@ -194,9 +195,7 @@ Geprüft wird nur über einen echten lokalen Server, nie per Datei-URL.
 6. **Tipprunden-Quelle veraltet:** `daten.json` der FaNiCa-Webversion endet nach Rennen 9
    (Silverstone, Juli 2026), ebenso `rundendaten.json` der App. Neue Zahlen erst, wenn eine
    aktuelle Quelle vorliegt; dann `_werkzeuge_runde_bauen.py` laufen lassen.
-7. **Topf & Teig ergänzen:** echte Aufnahmen der gemeinsamen App (bis dahin zeigt die Galerie Doppelseiten aus
-   beiden Büchern), danach „Neu in der App“ mit der Versionsnummer. Vor dem Veröffentlichen jede App-Aussage der
-   Hauptseite an der fertigen App prüfen. Kommt der neue Buchteil dazu: Zahlen in `daten/buecher.js` und die
-   Kapitelliste in `daten/backbuch.js` und `daten/kochbuch.js` nachziehen.
+7. **Topf & Teig bei der nächsten App- oder Buchfassung:** „Neu in der App“ und App-Aufnahmen erneuern, Zahlen in
+   `daten/buecher.js` und die Kapitellisten in `daten/backbuch.js` und `daten/kochbuch.js` nachziehen.
 
 **Wissen:** Skill `entwickler-website` · `FaNiCa Brain\04_Wissen\Web\Web_Statische_Website_Bauen_Veroeffentlichen.md`
