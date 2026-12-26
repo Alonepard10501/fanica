@@ -62,12 +62,12 @@ window.PRODUKT_DATEN = {
       { titel: "Plätze belegen", text: "Fächer und Alltag starten. Die Zeit läuft, auch wenn das Handy in der Tasche steckt." },
       { titel: "Abholen und aufsteigen", text: "Fertiges abholen, eine der drei Kisten wählen und das nächste Level freischalten." }
     ],
-    neu: { version: "4.19.0", datum: "26.12.2026", punkte: [
-      "Neuer Start: ein aufgeschnittenes Schulhaus mit Räumen zum Antippen",
-      "Ein Hauptknopf tut immer den nächsten Schritt, „Abholen und weiter“ startet dieselben Plätze neu",
-      "Schule, Alltag, Truhen, Schmiede, Duell und Allianz haben eigene Räume mit 3D-Bildern",
-      "Wischen zwischen Reitern, Fächern und Bereichen",
-      "Figur im Profil mit sechs Farben zum Anprobieren"
+    neu: { version: "4.19.1", datum: "26.12.2026", punkte: [
+      "Neue Oberfläche seit 4.19.0: ein aufgeschnittenes Schulhaus mit Räumen zum Antippen",
+      "Fünf weitere Räume: Aula, Bibliothek, Werkraum, Loge und Spieltisch",
+      "Alle sechs Minispiele räumlich neu gestaltet",
+      "Allianz, Aufgaben, Shop, Nachrichten, Erfolge und Einstellungen im neuen Look",
+      "Ein Wisch bewegt die ganze Seite, dein Spielstand bleibt erhalten"
     ] },
     fragen: [
       { frage: "Kostet Campus Clash etwas?", antwort: "Gespielt wird kostenlos. Ein Premium ist vorbereitet, aber noch nicht käuflich: sechs statt drei Plätze im Werdegang, zwei statt einem im Alltag mit bis zu sechs statt drei Durchläufen, Direktnachrichten an Freunde und zwei weitere App-Symbole. In der Testfassung lässt es sich gratis für 30 Tage einschalten. Auch die Diamanten-Pakete im Shop sind noch nicht zu haben — Diamanten gibt es nur im Spiel." },
@@ -137,12 +137,12 @@ window.PRODUKT_DATEN = {
       { titel: "Fill your slots", text: "Start subjects and daily life. Time keeps running while the phone is in your pocket." },
       { titel: "Collect and level up", text: "Collect what is done, pick one of three crates and unlock the next level." }
     ],
-    neu: { version: "4.19.0", datum: "26 Dec 2026", punkte: [
-      "New start: a cut-open school building with rooms to tap",
-      "One main button always takes the next step; “Collect and continue” restarts the same slots",
-      "School, daily life, chests, forge, duel and alliance have rooms of their own with 3D pictures",
-      "Swipe between tabs, subjects and areas",
-      "Your character in the profile with six colours to try on"
+    neu: { version: "4.19.1", datum: "26 Dec 2026", punkte: [
+      "New look since 4.19.0: a cut-open school building with rooms to tap",
+      "Five more rooms: assembly hall, library, workshop, lodge and games table",
+      "All six mini-games redesigned in 3D space",
+      "Alliance, tasks, shop, messages, achievements and settings in the new look",
+      "One swipe moves the whole page, and your save is kept"
     ] },
     fragen: [
       { frage: "Does Campus Clash cost anything?", antwort: "Playing is free. A Premium is prepared but cannot be bought yet: six instead of three career slots, two instead of one in daily life with up to six instead of three runs, direct messages to friends and two more app icons. In the test build it can be switched on for 30 days free of charge. The diamond packs in the shop are not available yet either — diamonds only come from playing." },
