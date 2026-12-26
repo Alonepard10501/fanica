@@ -255,6 +255,20 @@
 .faq-eintrag[open] summary i::after { transform: translate(-50%, -50%) rotate(0deg); }
 .faq-eintrag p { margin: 0; padding: 0 20px 18px; max-width: 68ch; font-size: .97rem; line-height: 1.62; color: var(--grau-hell); }
 
+/* Testfassung */
+.test-karte {
+  display: grid; grid-template-columns: auto 1fr; gap: 18px 32px; align-items: center; margin-top: 26px;
+  padding: clamp(20px, 3vw, 30px); border-radius: 20px;
+  border: 1px solid color-mix(in srgb, var(--akzent-hell) 35%, transparent); background: rgba(255, 255, 255, .03);
+}
+.test-karte dl { display: flex; flex-wrap: wrap; gap: 10px 32px; margin: 0; }
+.test-karte dt { font-size: .82rem; color: var(--grau); }
+.test-karte dd { margin: 0; font-weight: 600; color: var(--creme); }
+.test-karte p, .test-karte details { grid-column: 1 / -1; margin: 0; font-size: .95rem; line-height: 1.6; color: var(--grau-hell); }
+.test-karte p { max-width: 78ch; }
+.test-karte summary { cursor: pointer; min-height: 32px; }
+.test-karte code { overflow-wrap: anywhere; font-size: .85rem; }
+
 /* 9 · Abschluss */
 .abschluss-band {
   position: relative; overflow: hidden; text-align: center;
@@ -286,6 +300,7 @@
 .nachbarn a:focus-visible { outline: 2px solid var(--akzent-hell); outline-offset: 2px; }
 
 @media (max-width: 760px) {
+  .test-karte { grid-template-columns: 1fr; }
   .zeitleiste { grid-template-columns: 1fr; gap: 22px; }
   .zeitleiste::before { top: 28px; bottom: 28px; left: 27px; right: auto; width: 2px; height: auto;
     background: linear-gradient(180deg, var(--akzent), color-mix(in srgb, var(--akzent) 15%, transparent)); }

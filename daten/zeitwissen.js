@@ -28,12 +28,12 @@ window.PRODUKT_DATEN = {
       { gruppe: "Erfassen", symbol: "uhr", liste: [
         { symbol: "uhr", name: "Ein- und ausstempeln", text: "Ein Fingertipp startet die laufende Uhr, ein zweiter beendet sie." },
         { symbol: "liste", name: "Aufgaben je Projekt", text: "Aufgaben laufen innerhalb der Arbeitszeit mit; eine neue kann die vorige automatisch pausieren." },
-        { symbol: "sanduhr", name: "Pausen automatisch", text: "Auf Wunsch zieht die App beim Ausstempeln ab einer eingestellten Dauer eine feste Pause ab. Bei Einträgen von Hand wählst du die Pause selbst." },
+        { symbol: "sanduhr", name: "Pausen automatisch", text: "Auf Wunsch zieht die App beim Ausstempeln ab einer eingestellten Dauer eine feste Pause ab, mit einer zweiten Stufe für lange Tage. Bei Einträgen von Hand wählst du die Pause selbst." },
         { symbol: "kreuz", name: "Überschneidungen", text: "Zwei Einträge zur selben Zeit meldet die App, bevor sie gespeichert werden." },
         { symbol: "stift", name: "Zwei Notizfelder", text: "Je Eintrag eine Arbeitsnotiz für den Kunden und eine Notiz für dich." }
       ] },
       { gruppe: "Soll und Konto", symbol: "ziel", liste: [
-        { symbol: "ziel", name: "Sollzeit frei wählbar", text: "Feste Zeit je Wochentag, Wochen-, Monats- oder Jahresstunden. Eine geänderte Sollzeit gilt für das ganze Konto, auch rückwirkend." },
+        { symbol: "ziel", name: "Sollzeit frei wählbar", text: "Feste Zeit je Wochentag, Wochen-, Monats- oder Jahresstunden. Bei einer Änderung wählst du, ab welchem Tag sie gilt, auf Wunsch auch rückwirkend." },
         { symbol: "sanduhr", name: "Zeitkonto", text: "Über- und Fehlstunden mit Startsaldo und Korrekturen von Hand." },
         { symbol: "kalender", name: "Vier Zeiträume", text: "Tag, Woche, Monat und — mit Premium — Jahr zeigen dieselben Zeiten in vier Zoomstufen." },
         { symbol: "ordner", name: "Eigenes Projekt-Soll", text: "Jedes Projekt kann eigene Stunden und ein eigenes Zeitkonto führen, getrennt vom persönlichen." },
@@ -53,9 +53,16 @@ window.PRODUKT_DATEN = {
       { titel: "Einstempeln", text: "Auf „Heute“ Projekt wählen und einstempeln. Die Uhr läuft sichtbar mit." },
       { titel: "Ausstempeln", text: "Am Feierabend ein Tipp — Saldo und Zeitkonto rechnet die App, auf Wunsch zieht sie auch die Pause ab." }
     ],
+    neu: { version: "1.0.0", datum: "26.12.2026", punkte: [
+      "Neue Sollzeit ab einem Tag deiner Wahl, frühere Tage rechnen weiter wie vorher",
+      "Zweite Pausenstufe, zum Beispiel 45 Minuten ab neun Stunden",
+      "Pausen zählen je Eintrag oder für den ganzen Tag",
+      "Läuft die Uhr über einen anderen Eintrag hinweg, bleibt die Zeit davor und danach erhalten",
+      "Erinnerungen sind für 40 Tage geplant und beachten freie Tage"
+    ] },
     fragen: [
       { frage: "Was ist kostenlos?", antwort: "Stempeln, Aufgaben, Pausen, Zeitkonto, Tages-, Wochen- und Monatsansicht sowie drei Projekte. Premium öffnet Bericht, Verdienst, Jahresübersicht, Urlaub, beliebig viele Projekte und auf Android das Widget." },
-      { frage: "Kann ich Premium schon kaufen?", antwort: "Nein. ZeitAnker steht noch in keinem Store. Geplant sind 0,49 € je vier Wochen oder 4,99 € im Jahr. Die ersten sieben Tage sind kostenlos; danach verlängert sich das Abo kostenpflichtig, wenn du nicht spätestens 24 Stunden vorher im Store kündigst. Verbindlich ist der Preis im Store." },
+      { frage: "Kann ich Premium schon kaufen?", antwort: "Nein. ZeitAnker steht noch in keinem Store; in der Testfassung lässt sich nichts kaufen. Geplant sind 0,49 € je vier Wochen oder 4,99 € im Jahr. Die ersten sieben Tage sind kostenlos; danach verlängert sich das Abo kostenpflichtig, wenn du nicht spätestens 24 Stunden vorher im Store kündigst. Verbindlich ist der Preis im Store." },
       { frage: "Brauche ich ein Konto oder Internet?", antwort: "Ein Konto gibt es nicht. Das Erfassen läuft ohne Verbindung; die Daten liegen auf dem Gerät und gehen höchstens mit der Gerätesicherung deines Systems mit. Netz nutzt nur das Abo: für den Kauf und die Abfrage beim Start." },
       { frage: "Wie zählt der heutige Tag?", antwort: "Nur mit der Zeit, die du schon gearbeitet hast. Das Soll wird erst nach Mitternacht abgezogen — sonst stündest du jeden Morgen im Minus. Nach vier von acht Stunden steht also bis Mitternacht ein Plus und am nächsten Tag ein Minus." },
       { frage: "Kann ich vergessene Zeiten nachtragen?", antwort: "Ja. Einträge lassen sich von Hand anlegen, ändern und löschen, auch für vergangene Tage. Pausen wählst du dabei in festen Stufen von 15 bis 60 Minuten." },
@@ -87,12 +94,12 @@ window.PRODUKT_DATEN = {
       { gruppe: "Tracking", symbol: "uhr", liste: [
         { symbol: "uhr", name: "Clock in and out", text: "One tap starts the running clock, a second one stops it." },
         { symbol: "liste", name: "Tasks per project", text: "Tasks run inside your working time; a new one can pause the previous one automatically." },
-        { symbol: "sanduhr", name: "Automatic breaks", text: "If you want, the app deducts a fixed break when you clock out after a set duration. For manual entries you choose the break yourself." },
+        { symbol: "sanduhr", name: "Automatic breaks", text: "If you want, the app deducts a fixed break when you clock out after a set duration, with a second level for long days. For manual entries you choose the break yourself." },
         { symbol: "kreuz", name: "Overlaps", text: "Two entries at the same time are flagged before they are saved." },
         { symbol: "stift", name: "Two note fields", text: "Per entry a work note for the client and a note for yourself." }
       ] },
       { gruppe: "Target and account", symbol: "ziel", liste: [
-        { symbol: "ziel", name: "Flexible target", text: "Fixed time per weekday, or weekly, monthly or yearly hours. A changed target applies to the whole account, including the past." },
+        { symbol: "ziel", name: "Flexible target", text: "Fixed time per weekday, or weekly, monthly or yearly hours. When you change it, you choose the day it applies from, including the past if you like." },
         { symbol: "sanduhr", name: "Time account", text: "Overtime and shortfall with an opening balance and manual corrections." },
         { symbol: "kalender", name: "Four periods", text: "Day, week, month and — with Premium — year show the same times at four zoom levels." },
         { symbol: "ordner", name: "Own project target", text: "Each project can keep its own hours and time account, separate from your personal one." },
@@ -112,9 +119,16 @@ window.PRODUKT_DATEN = {
       { titel: "Clock in", text: "Pick a project on “Today” and clock in. The clock runs visibly." },
       { titel: "Clock out", text: "One tap at the end of the day — the app works out balance and time account, and deducts the break if you switch that on." }
     ],
+    neu: { version: "1.0.0", datum: "26 Dec 2026", punkte: [
+      "New target hours from a day you choose; earlier days keep counting as before",
+      "A second break level, for example 45 minutes from nine hours on",
+      "Breaks count per entry or for the whole day",
+      "If the clock runs across another entry, the time before and after it is kept",
+      "Reminders are planned 40 days ahead and respect days off"
+    ] },
     fragen: [
       { frage: "What is free?", antwort: "Clocking, tasks, breaks, time account, day, week and month views and three projects. Premium unlocks the report, earnings, year overview, holidays, unlimited projects and the widget on Android." },
-      { frage: "Can I buy Premium yet?", antwort: "No. ZeitAnker is not in any store yet. Planned are €0.49 per four weeks or €4.99 per year. The first seven days are free; after that the subscription renews at the regular price unless you cancel in the store at least 24 hours beforehand. The store price is binding." },
+      { frage: "Can I buy Premium yet?", antwort: "No. ZeitAnker is not in any store yet; nothing can be bought in the test build. Planned are €0.49 per four weeks or €4.99 per year. The first seven days are free; after that the subscription renews at the regular price unless you cancel in the store at least 24 hours beforehand. The store price is binding." },
       { frage: "Do I need an account or internet?", antwort: "There is no account. Tracking works without a connection; the data is stored on the device and only leaves it with your system’s device backup, if that is switched on. Only the subscription uses a connection: to buy it and to check it at start." },
       { frage: "How does today count?", antwort: "Only with the time you have already worked. The target is deducted after midnight — otherwise you would start every morning in the minus. After four of eight hours you see a plus until midnight and a minus the next day." },
       { frage: "Can I add times I forgot?", antwort: "Yes. You can create, change and delete entries by hand, including for past days. Breaks are chosen in fixed steps from 15 to 60 minutes." },

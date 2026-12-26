@@ -479,6 +479,24 @@ de: {
     quelle: "Automatisch geladen — dieselbe öffentliche Quelle, aus der sich auch die App versorgt. Kalender, Ergebnisse und Countdown aktualisieren sich von selbst."
   },
 
+  /* ====================== TESTFASSUNG ================================= */
+  testapk: {
+    knopf: "APK testen",
+    hilfe: "So geht’s",
+    titel: "Testfassung ausprobieren",
+    kurz: "Testen",
+    satz: "Jeder kann mitmachen: laden, installieren, ausprobieren.",
+    schritte: [
+      { titel: "APK laden", text: "Tippe am besten gleich auf dem Android-Handy auf „APK testen“." },
+      { titel: "Installation erlauben", text: "Android fragt einmal, ob dein Browser Apps installieren darf. Danach kannst du die Erlaubnis wieder abschalten." },
+      { titel: "Ausprobieren und melden", text: "Sag mir, was hakt oder fehlt. Die Mailadresse steht auf der Startseite unter „Kontakt“." }
+    ],
+    fassung: "Fassung", groesse: "Größe", geraet: "Gerät", pruefsumme: "Prüfsumme (SHA-256)",
+    hinweis: "Eine Testfassung kann Fehler haben, deshalb nichts Wichtiges nur darin aufbewahren. Käufe sind darin nicht möglich. Für einen späteren Wechsel zur Store-Fassung musst du die Testfassung vielleicht erst deinstallieren; dabei gehen die Daten der App auf dem Gerät verloren.",
+    updateSelbst: "Neue Testfassungen findet die App selbst, sobald du in ihr nach Updates suchst.",
+    updateHier: "Neue Testfassungen gibt es hier auf der Seite; einfach laden und über die alte installieren."
+  },
+
   /* ====================== AKTIONEN / STORE ============================ */
   aktion: {
     androidUnter: "Google Play",
@@ -554,7 +572,7 @@ de: {
       { f: "Kann ich meine Daten mitnehmen?",
         a: "Bei mehreren Apps ja. Instinct Scoring sichert Runden, Schützen und Parcours als Datei, dazu CSV-Export und Rundenberichte als PDF; ein Backup wird vor dem Einspielen geprüft. YourFilm und AblesBar legen eine Sicherungsdatei an und spielen sie wieder ein, Campus Clash sichert den Spielstand als Text, Tankspur teilt die Tankungen als CSV." },
       { f: "Kommen noch Updates?",
-        a: "Ja, die Apps werden weiterentwickelt; nur PROJECT EMPIRE ist eingestellt. Updates laufen über den Store, aus dem du die App installiert hast; Campus Clash, YourFilm, Tankspur, ScheinBar und AblesBar prüfen in ihrer Testfassung außerhalb der Stores auf Knopfdruck selbst, ob es eine neue Fassung gibt." }
+        a: "Ja, die Apps werden weiterentwickelt; nur PROJECT EMPIRE ist eingestellt. Updates laufen über den Store, aus dem du die App installiert hast; Campus Clash, YourFilm, Tankspur, ScheinBar und AblesBar prüfen in ihrer Testfassung außerhalb der Stores auf Knopfdruck selbst, ob es eine neue Fassung gibt. Für NeonPunkt und ZeitAnker liegt die neueste Testfassung auf ihrer Seite." }
     ]
   },
 
@@ -1074,6 +1092,23 @@ en: {
     quelle: "Loaded automatically — the same public source the app itself uses. Calendar, results and countdown keep themselves up to date."
   },
 
+  testapk: {
+    knopf: "Test the APK",
+    hilfe: "How it works",
+    titel: "Try the test build",
+    kurz: "Test",
+    satz: "Anyone can join in: download, install, try it out.",
+    schritte: [
+      { titel: "Download the APK", text: "Tap “Test the APK”, ideally right on your Android phone." },
+      { titel: "Allow the installation", text: "Android asks once whether your browser may install apps. You can switch that permission off again afterwards." },
+      { titel: "Try it and report back", text: "Tell me what is stuck or missing. The mail address is on the start page under “Contact”." }
+    ],
+    fassung: "Version", groesse: "Size", geraet: "Device", pruefsumme: "Checksum (SHA-256)",
+    hinweis: "A test build can have bugs, so do not keep anything important only in there. Purchases are not possible in it. To switch to a store version later you may have to uninstall the test build first; the app’s data on the device is lost in the process.",
+    updateSelbst: "The app finds new test builds itself as soon as you search for updates in it.",
+    updateHier: "New test builds appear here on the page; just download and install them over the old one."
+  },
+
   aktion: {
     androidUnter: "Google Play",
     appleUnter: "App Store",
@@ -1126,7 +1161,7 @@ en: {
       { f: "Can I take my data with me?",
         a: "In several apps, yes. Instinct Scoring backs up rounds, archers and courses as a file, plus CSV export and round reports as PDF; a backup is verified before it is restored. YourFilm and AblesBar create a backup file and restore it, Campus Clash saves the game state as text, and Tankspur shares fill-ups as CSV." },
       { f: "Will there be more updates?",
-        a: "Yes, the apps are still being developed; only PROJECT EMPIRE has been discontinued. Updates come through the store you installed the app from; in their test builds outside the stores, Campus Clash, YourFilm, Tankspur, ScheinBar and AblesBar check for a new version themselves at the push of a button." }
+        a: "Yes, the apps are still being developed; only PROJECT EMPIRE has been discontinued. Updates come through the store you installed the app from; in their test builds outside the stores, Campus Clash, YourFilm, Tankspur, ScheinBar and AblesBar check for a new version themselves at the push of a button. For NeonPunkt and ZeitAnker, the latest test build is on their page." }
     ]
   },
 

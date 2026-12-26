@@ -17,7 +17,7 @@ window.PRODUKT_DATEN = {
       { symbol: "gruppe", titel: "Gemeinsam stärker", text: "Freunde per Code, Duelle über Minispiele, Allianzen mit bis zu zehn Mitgliedern, Wochenprojekt, Mauer und Wochenendturnier." },
       { symbol: "schild", titel: "Fair und privat", text: "Kein Konto, kein eigener Server, kein Pay-to-Win: Premium kauft Komfort, nie Werte." }
     ],
-    galerie: { text: "Vier Aufnahmen aus der Fassung 4.13.0 im Dunkelmodus, aus einem frischen Spielstand mit Beispielwerten. Schule und Markt sind seitdem neu geordnet.", bilder: [
+    galerie: { text: "Vier Aufnahmen aus der Fassung 4.13.0 im Dunkelmodus, aus einem frischen Spielstand mit Beispielwerten. Seit 4.19.0 sieht das Spiel ganz anders aus; neue Aufnahmen folgen.", bilder: [
       { titel: "Der Start", text: "Oben Level, Diamanten, Gesundheit, Energie und Geld; darunter Aufgaben und die laufenden Fächer." },
       { titel: "Der Lernplan", text: "Jedes Fach zeigt Dauer, Level und Restzeit; drei Plätze im Werdegang laufen gemeinsam." },
       { titel: "Markt und Ausrüstung", text: "Sieben Angebote je Tag; Gekauftes erscheint unter „Was du trägst“ und erhöht die Stärke." },
@@ -62,12 +62,12 @@ window.PRODUKT_DATEN = {
       { titel: "Plätze belegen", text: "Fächer und Alltag starten. Die Zeit läuft, auch wenn das Handy in der Tasche steckt." },
       { titel: "Abholen und aufsteigen", text: "Fertiges abholen, eine der drei Kisten wählen und das nächste Level freischalten." }
     ],
-    neu: { version: "4.18.0", datum: "04.10.2026", punkte: [
-      "Schule: Werdegang und Alltag stehen ganz oben, die Laufbahn zeigt eine kurze Übersicht",
-      "Markt: Inventar und Serien stehen direkt unter der Schmiede",
-      "Diamanten-Shop: jede Truhe einmal, ohne Stufen, nach Seltenheit sortiert — der Inhalt richtet sich nach deinem Level",
-      "Tonarten von günstig nach teuer, vor dem Kauf anhörbar",
-      "Allianz: acht weitere Mitgliedsfarben, Turnierspiel jede halbe Stunde, neu gestaltete Mauer-Seite"
+    neu: { version: "4.19.0", datum: "26.12.2026", punkte: [
+      "Neuer Start: ein aufgeschnittenes Schulhaus mit Räumen zum Antippen",
+      "Ein Hauptknopf tut immer den nächsten Schritt, „Abholen und weiter“ startet dieselben Plätze neu",
+      "Schule, Alltag, Truhen, Schmiede, Duell und Allianz haben eigene Räume mit 3D-Bildern",
+      "Wischen zwischen Reitern, Fächern und Bereichen",
+      "Figur im Profil mit sechs Farben zum Anprobieren"
     ] },
     fragen: [
       { frage: "Kostet Campus Clash etwas?", antwort: "Gespielt wird kostenlos. Ein Premium ist vorbereitet, aber noch nicht käuflich: sechs statt drei Plätze im Werdegang, zwei statt einem im Alltag mit bis zu sechs statt drei Durchläufen, Direktnachrichten an Freunde und zwei weitere App-Symbole. In der Testfassung lässt es sich gratis für 30 Tage einschalten. Auch die Diamanten-Pakete im Shop sind noch nicht zu haben — Diamanten gibt es nur im Spiel." },
@@ -92,7 +92,7 @@ window.PRODUKT_DATEN = {
       { symbol: "gruppe", titel: "Stronger together", text: "Friends by code, duels through mini games, alliances of up to ten members, a weekly project, a wall and a weekend tournament." },
       { symbol: "schild", titel: "Fair and private", text: "No account, no server of our own, no pay-to-win: Premium buys comfort, never stats." }
     ],
-    galerie: { text: "Four screenshots from version 4.13.0 in dark mode, taken from a fresh save with sample values. School and market have been rearranged since.", bilder: [
+    galerie: { text: "Four screenshots from version 4.13.0 in dark mode, taken from a fresh save with sample values. The game has looked completely different since 4.19.0; new screenshots will follow.", bilder: [
       { titel: "The start", text: "Level, diamonds, health, energy and money on top; below them tasks and the subjects that are running." },
       { titel: "The study plan", text: "Every subject shows its duration, level and time left; three career slots run together." },
       { titel: "Market and gear", text: "Seven offers a day; what you buy shows up under “What you wear” and raises your strength." },
@@ -137,12 +137,12 @@ window.PRODUKT_DATEN = {
       { titel: "Fill your slots", text: "Start subjects and daily life. Time keeps running while the phone is in your pocket." },
       { titel: "Collect and level up", text: "Collect what is done, pick one of three crates and unlock the next level." }
     ],
-    neu: { version: "4.18.0", datum: "4 Oct 2026", punkte: [
-      "School: your career and everyday life sit at the top, the career card shows a short overview",
-      "Market: inventory and series sit right below the forge",
-      "Diamond shop: every chest once, without tiers, sorted by rarity — the contents follow your level",
-      "Sound sets from cheap to expensive, playable before buying",
-      "Alliance: eight more member colours, tournament game every half hour, redesigned wall page"
+    neu: { version: "4.19.0", datum: "26 Dec 2026", punkte: [
+      "New start: a cut-open school building with rooms to tap",
+      "One main button always takes the next step; “Collect and continue” restarts the same slots",
+      "School, daily life, chests, forge, duel and alliance have rooms of their own with 3D pictures",
+      "Swipe between tabs, subjects and areas",
+      "Your character in the profile with six colours to try on"
     ] },
     fragen: [
       { frage: "Does Campus Clash cost anything?", antwort: "Playing is free. A Premium is prepared but cannot be bought yet: six instead of three career slots, two instead of one in daily life with up to six instead of three runs, direct messages to friends and two more app icons. In the test build it can be switched on for 30 days free of charge. The diamond packs in the shop are not available yet either — diamonds only come from playing." },

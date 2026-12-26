@@ -255,6 +255,23 @@
       </div>`);
   }
 
+  function testen() {
+    const a = ((window.BEZUG || {})[D.app] || {}).testapk;
+    const t = window.T ? T("testapk") : null;
+    if (!a || !t || !t.schritte) return null;
+    const werte = [[t.fassung, a.version], [t.groesse, a.groesse], [t.geraet, a.geraet[sp] || a.geraet.de]];
+    return abschnitt("testen", [t.titel, t.kurz], `
+      <ol class="zeitleiste">${t.schritte.map((e, i) => `
+        <li><span class="zl-nr" aria-hidden="true">${i + 1}</span>
+          <div><span class="zl-marke">${WORTE.schritt} ${i + 1}</span><h3>${sicher(e.titel)}</h3><p>${sicher(e.text)}</p></div></li>`).join("")}</ol>
+      <div class="test-karte">
+        <a class="nbtn ${sicher(D.stil || "b-scratch")}" href="${sicher(a.datei)}" rel="noopener" download><span>${sicher(t.knopf)}</span></a>
+        <dl>${werte.map(([k, v]) => `<div><dt>${sicher(k)}</dt><dd>${sicher(v)}</dd></div>`).join("")}</dl>
+        <p>${sicher(t.hinweis)} ${sicher(a.selbst ? t.updateSelbst : t.updateHier)}</p>
+        <details><summary>${sicher(t.pruefsumme)}</summary><code>${sicher(a.sha256)}</code></details>
+      </div>`, t.satz);
+  }
+
   function preise() {
     const p = hol("preise");
     if (!p || !p.karten || !p.karten.length) return null;
@@ -316,7 +333,7 @@
     const erlebnisKnoten = ort.querySelector(":scope > .erlebnis");
     if (erlebnisKnoten) erlebnisKnoten.remove();
     const teile = [buecher(), blick(), erlebnis(erlebnisKnoten), galerie(), D.familie ? familie() : null,
-      funktionen(), schritte(), neu(), preise(), fragen(), abschluss()].filter(Boolean);
+      funktionen(), schritte(), neu(), testen(), preise(), fragen(), abschluss()].filter(Boolean);
     ort.replaceChildren(...teile);
     const gal = ort.querySelector(".teil-bilder");
     if (gal) galerieEinrichten(gal);

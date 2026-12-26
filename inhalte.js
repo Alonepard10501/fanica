@@ -60,7 +60,29 @@
          `neonpunkt-info` — `neonpunkt` daneben ist das SPIEL, nicht
          die Seite. Beide liegen im selben Repo, nicht verwechseln. */
       webseite: "https://alonepard10501.github.io/fanica-fun/neonpunkt-info/",
-      standAndroid: "test", standApple: "spaeter", stil: "b-helix"
+      standAndroid: "test", standApple: "spaeter", stil: "b-helix",
+      testapk: {
+        datei: "https://github.com/Alonepard10501/fanica/releases/download/neonpunkt-test-2.32/NeonPunkt.apk",
+        version: "2.32", groesse: "2 MB", selbst: false,
+        geraet: { de: "Android 8.0 oder neuer", en: "Android 8.0 or newer" },
+        sha256: "b5f83e208f4a65de1177dd4881c945a0cbac34b4f005e4c5141642b7a4e49539"
+      }
+    },
+    yourfilm: {
+      testapk: {
+        datei: "https://github.com/Alonepard10501/yourfilm-releases/releases/download/v2.9.0/YourFilm.apk",
+        version: "2.9.0", groesse: "43 MB", selbst: true,
+        geraet: { de: "Android 7.0 oder neuer, 64 Bit", en: "Android 7.0 or newer, 64-bit" },
+        sha256: "2eb862a050d223fd740a7198510c97b3493ccb0be19a87096eca2680c7d1209b"
+      }
+    },
+    zeitwissen: {
+      testapk: {
+        datei: "https://github.com/Alonepard10501/fanica/releases/download/zeitanker-test-1.0.0/ZeitAnker.apk",
+        version: "1.0.0", groesse: "64 MB", selbst: false,
+        geraet: { de: "Android 7.0 oder neuer", en: "Android 7.0 or newer" },
+        sha256: "b8f4d8f0a5760c9a347451569f515637acb0820b041c06495429af1ccebc1ca7"
+      }
     },
     /* 🔴 SetUpLeiste ist ein WINDOWS-PROGRAMM, kein Store-Produkt.
        Statt Android/Apple gibt es genau einen Weg: die Installations-
@@ -169,6 +191,9 @@
       <path d="M12 3a14 14 0 0 1 0 18a14 14 0 0 1 0-18Z"/></svg>`,
     /* Vier Scheiben = Windows-Programm. Bewusst schlicht und selbst
        gezeichnet — kein Microsoft-Logo (Markenrichtlinien). */
+    laden: `<svg viewBox="0 0 24 24" width="22" height="22" fill="none"
+      stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+      <path d="M12 3.5v11M7.5 10.5 12 15l4.5-4.5M4.5 20h15"/></svg>`,
     windows: `<svg viewBox="0 0 24 24" width="22" height="22" fill="currentColor">
       <path d="M3 5.6 10.4 4.6v6.6H3V5.6Zm8.6-1.1L21 3.2v8H11.6V4.5ZM3 12.8h7.4v6.6L3 18.4v-5.6Zm8.6 0H21v8l-9.4-1.3v-6.7Z"/></svg>`,
     /* Fensterrahmen mit Titelleiste = eigene Website (nicht die Web-App). */

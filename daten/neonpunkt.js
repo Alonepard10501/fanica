@@ -68,7 +68,7 @@ window.PRODUKT_DATEN = {
       { frage: "Brauche ich Internet oder ein Konto?", antwort: "Ein Konto gibt es nicht, Werbung auch nicht. Gespielt wird ohne Internet. Netz braucht nur Premium: für Preise, Kauf und die Abfrage deines Abos bei Google Play." },
       { frage: "Wie läuft das Abo?", antwort: "Premium verlängert sich automatisch, alle vier Wochen oder jährlich, und ist jederzeit bei Google Play kündbar. Die sieben Tage nach der Einführung gehören nicht zum Abo und enden von selbst. Bietet der Store zusätzlich eine kostenlose Probezeit an, steht sie vor dem Kauf in der App; sie geht in das bezahlte Abo über, wenn du nicht vorher kündigst." },
       { frage: "Welches Gerät brauche ich?", antwort: "Ein Android-Gerät ab Android 8.0. Gespielt wird im Hochformat." },
-      { frage: "Wo bekomme ich NeonPunkt?", antwort: "NeonPunkt läuft im geschlossenen Test bei Google Play und ist noch nicht öffentlich erhältlich; eine iPhone-Fassung ist noch nicht im App Store." }
+      { frage: "Wo bekomme ich NeonPunkt?", antwort: "Als Testfassung lädst du die APK hier auf der Seite. Im Store ist NeonPunkt noch nicht öffentlich, bei Google Play läuft ein geschlossener Test; eine iPhone-Fassung ist noch nicht im App Store." }
     ],
     abschluss: { titel: "Ein Punkt. 48 Stunden.", text: "Du kannst ihn nie aufhalten — nur hinauszögern.", stand: "Im Test — noch nicht öffentlich im Store." }
   },
@@ -133,7 +133,7 @@ window.PRODUKT_DATEN = {
       { frage: "Do I need internet or an account?", antwort: "There is no account and no advertising. You play without internet. Only Premium needs a connection: for prices, the purchase and checking your subscription with Google Play." },
       { frage: "How does the subscription work?", antwort: "Premium renews automatically, every four weeks or yearly, and can be cancelled any time in Google Play. The seven days after the guide are not part of the subscription and end on their own. If the store also offers a free trial, the app shows it before you buy; it turns into the paid subscription unless you cancel first." },
       { frage: "Which device do I need?", antwort: "An Android device with Android 8.0 or later. The game runs in portrait mode." },
-      { frage: "Where can I get NeonPunkt?", antwort: "NeonPunkt is in closed testing on Google Play and not publicly available yet; an iPhone version is not in the App Store yet." }
+      { frage: "Where can I get NeonPunkt?", antwort: "You can download the test build as an APK here on this page. NeonPunkt is not public in any store yet, Google Play is running a closed test; an iPhone version is not in the App Store yet." }
     ],
     abschluss: { titel: "One dot. 48 hours.", text: "You can never stop it — only delay it.", stand: "In testing — not publicly in any store yet." }
   }

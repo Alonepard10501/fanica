@@ -20,6 +20,13 @@
         wege.push(`<a class="weg" href="${sicher(b.windows)}" rel="noopener" download>
           ${zeichen.windows || ""}<span>${sicher(T("start.wegWindows").replace("{groesse}", b.groesse))}</span></a>`);
       }
+      if (b.testapk) {
+        wege.push(`<a class="weg weg-test" href="${sicher(b.testapk.datei)}" rel="noopener" download>
+          ${zeichen.laden || ""}<span>${sicher(T("testapk.knopf"))} <em>· ${sicher(b.testapk.groesse)}</em></span></a>`);
+        if (document.getElementById("testen") && !ort.classList.contains("abschluss-wege")) {
+          wege.push(`<a class="weg weg-seite" href="#testen"><span>${sicher(T("testapk.hilfe"))}</span></a>`);
+        }
+      }
       [["android", "aktion.androidUnter", b.standAndroid],
        ["apple", "aktion.appleUnter", b.standApple]].forEach(([art, name, stand]) => {
         if (!b[art]) return;

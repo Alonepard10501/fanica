@@ -16,7 +16,7 @@ window.PRODUKT_DATEN = {
       { symbol: "barcode", titel: "Scannen statt tippen", text: "Der Barcode auf der Hülle führt über einen Warenkatalog und Wikidata zum Film — jeder Vorschlag will bestätigt werden." },
       { symbol: "ebenen", titel: "Drei Ebenen", text: "Film, Veröffentlichung und Exemplar bleiben getrennt: Blu-ray, 4K und Steelbook legst du als Ausgaben unter einem Film an." },
       { symbol: "euro", titel: "Vier getrennte Preise", text: "UVP und damaliger Ladenpreis an der Ausgabe, Kaufpreis und heutiger Wert am eigenen Stück — keiner wird aus einem anderen abgeleitet." },
-      { symbol: "schloss", titel: "Ohne Konto", text: "Kein Konto, kein eigener Server: Die Sammlung liegt in einer Datenbank auf deinem Handy. Ein Auszug ohne Preise, Standort und Notizen liegt für Freunde auf öffentlichen Weiterleitungs-Servern." }
+      { symbol: "schloss", titel: "Ohne Konto", text: "Kein Konto, kein eigener Server: Die Sammlung liegt in einer Datenbank auf deinem Handy. Hast du Freunde verbunden, liegt für sie ein Auszug ohne Preise, Standort und Notizen auf öffentlichen Weiterleitungs-Servern." }
     ],
     erlebnis: { titel: "Vom Barcode zum Regalplatz", kurz: "Scan", text: "Die App prüft die Prüfziffer und ordnet danach Film, Ausgabe und Exemplar zu — hier mit erfundenen Beispielen." },
     galerie: { text: "Fünf Aufnahmen aus Fassung 2.8.0 im Dunkelmodus. Die Filme darin sind Beispiele; die Cover zeigen den Platzhalter der App.", bilder: [
@@ -47,10 +47,10 @@ window.PRODUKT_DATEN = {
         { symbol: "muenze", name: "Preise automatisch", text: "UVP und damaliger Ladenpreis werden über den Barcode ermittelt — nur in Euro, sonst bleibt das Feld leer." },
         { symbol: "diagramm", name: "Statistik", text: "Ausgaben je Monat und Jahr, Vergleich mit der UVP, Formate, Genres, Altersfreigaben und Jahrzehnte." },
         { symbol: "auge", name: "Gesehen und bewertet", text: "Je Exemplar Gesehen-Haken, Datum, Bewertung und Favoriten-Herz." },
-        { symbol: "export", name: "Sichern und einlesen", text: "Filme, Ausgaben, Exemplare, Kaufdaten, Personen und Standorte als Sicherungsdatei, die vor dem Einspielen geprüft wird — ohne eigene Coverfotos und Freunde. Die CSV-Tabelle dient nur zur Ausgabe." }
+        { symbol: "export", name: "Sichern und einlesen", text: "Filme, Ausgaben, Exemplare, Kaufdaten, Personen und Standorte als Sicherungsdatei, die vor dem Einspielen geprüft wird — mit deinen eigenen Coverfotos, ohne Freunde. Die CSV-Tabelle dient nur zur Ausgabe." }
       ] },
       { gruppe: "Freunde und Ausleihe", symbol: "gruppe", liste: [
-        { symbol: "teilen", name: "Freundescode", text: "Freunde verbinden sich per QR-Code oder Text — gibt einer den Code ein, sind beide verbunden. Gib den Code nur an Menschen, die deine Liste sehen dürfen: Lösen lässt sich eine Verbindung nicht." },
+        { symbol: "teilen", name: "Freundescode", text: "Freunde verbinden sich per QR-Code oder Text — gibt einer den Code ein, sind beide verbunden. Gib den Code nur an Menschen, die deine Liste sehen dürfen. Einen Freund kannst du jederzeit wieder entfernen." },
         { symbol: "regal", name: "Sammlungen ansehen", text: "Ein Auszug der Sammlung reist über öffentliche Weiterleitungs-Server (ntfy) und kommt auch an, wenn eure Apps nicht gleichzeitig offen sind — solange zwischen euren Starts höchstens zwölf Stunden liegen." },
         { symbol: "chat", name: "Ausleihe anfragen", text: "Einen Film anfragen; der Besitzer verleiht oder lehnt im Postfach ab." },
         { symbol: "glocke", name: "Benachrichtigungen", text: "Anfragen, Zusagen, Absagen und neue Freundschaften erscheinen als Hinweis und als Benachrichtigung des Telefons, solange die App läuft. Beim nächsten Start kommen die letzten zwölf Stunden nach." },
@@ -62,21 +62,21 @@ window.PRODUKT_DATEN = {
       { titel: "Treffer bestätigen", text: "Den Vorschlag prüfen und auf „Was hast du bezahlt?“ antworten — oder überspringen." },
       { titel: "Cover und Platz", text: "Cover fotografieren und Zimmer, Regal und Fach wählen; beides lässt sich später nachholen." }
     ],
-    neu: { version: "2.8.0", datum: "26.09.2026", punkte: [
-      "Ein Freundescode verbindet jetzt beide Seiten",
-      "Ausleihe mit „Verleihen“ und „Ablehnen“ im Postfach",
-      "Benachrichtigungen bei Anfrage, Zusage, Absage und neuer Freundschaft",
-      "Das Karussell der Startseite zeigt nur noch Favoriten",
-      "UVP und damaliger Ladenpreis kommen automatisch über den Barcode"
+    neu: { version: "2.9.0", datum: "26.12.2026", punkte: [
+      "Ein Freund lässt sich wieder entfernen, danach bekommt er nichts mehr von deiner Sammlung",
+      "Ohne verbundene Freunde geht kein Auszug deiner Sammlung mehr ins Netz",
+      "Die Sicherung enthält jetzt auch deine eigenen Coverfotos",
+      "Ähnliche Titel werden nicht mehr verwechselt, eigene Angaben nicht mehr überschrieben",
+      "Neue Seite „Deine Daten“ zeigt, was die App wann abruft"
     ] },
     fragen: [
       { frage: "Kostet YourFilm etwas?", antwort: "Bis 40 Exemplare ist YourFilm kostenlos. Für mehr ist das Abo „YourFilm Voll“ geplant: 0,99 € je vier Wochen (bei Apple je Monat) oder 9,99 € im Jahr. Es ist noch in keinem Store angelegt, zu kaufen gibt es also nichts." },
       { frage: "Zählt ein Film oder eine Disc?", antwort: "Gezählt werden Exemplare, also deine Stücke. Läuft ein Abo später ab, bleiben die 40 zuerst erfassten sichtbar; Ausfuhr und Sicherung gehen immer." },
       { frage: "Brauche ich ein Konto oder einen Schlüssel?", antwort: "Nein. Die Filmdaten kommen ohne Anmeldung aus Wikidata und Wikipedia. Ein TMDb-Schlüssel ist freiwillig und wird nur auf dem Gerät gespeichert." },
       { frage: "Was, wenn der Barcode nicht gefunden wird?", antwort: "Nicht jeder Code steht im Warenkatalog. Dann führt die App durch Fotos von Vorder- und Rückseite, oder du trägst den Film von Hand ein. Der Katalog erlaubt rund 100 Abfragen am Tag mit etwa elf Sekunden Abstand; danach geht es am nächsten Tag weiter, Titelsuche und Handeingabe bleiben möglich." },
-      { frage: "Was geht von meiner Sammlung hinaus?", antwort: "Titel, Jahr, Format, Ausgabe, Freigabe, Genres, Bewertung, Gesehen, Favorit, die Cover-Adresse aus dem Netz und ob ein Exemplar verliehen ist — nie Kaufpreis, Kaufdatum, Standort, Notizen oder eigene Fotos. Die App schickt diesen Auszug bei jedem Start und nach Änderungen per HTTPS an ntfy.sh bzw. ntfy.envs.net, auch ohne verbundenen Freund und nicht Ende-zu-Ende-verschlüsselt. Mit dem Auszug geht eine zufällige Kennung deiner App mit, an verbundene Freunde auch dein Anzeigename. Außerdem fragt die App den Barcode bei UPCitemdb ab, auch beim Öffnen eines Films, dem ein Preis fehlt, und Filmtitel bei Wikidata und dem Filmkatalog Cinemeta." },
+      { frage: "Was geht von meiner Sammlung hinaus?", antwort: "Titel, Jahr, Format, Ausgabe, Freigabe, Genres, Bewertung, Gesehen, Favorit, die Cover-Adresse aus dem Netz und ob ein Exemplar verliehen ist — nie Kaufpreis, Kaufdatum, Standort, Notizen oder eigene Fotos. Diesen Auszug schickt die App nur, wenn du Freunde verbunden hast: per HTTPS über ntfy.sh bzw. ntfy.envs.net, nicht Ende-zu-Ende-verschlüsselt, zusammen mit einer zufälligen Kennung deiner App und deinem Anzeigenamen. Außerdem fragt die App den Barcode bei UPCitemdb ab, auch beim Öffnen eines Films, dem ein Preis fehlt, und Filmtitel bei Wikidata und dem Filmkatalog Cinemeta." },
       { frage: "Auf welchen Geräten läuft YourFilm?", antwort: "Auf Android-Handys und -Tablets ab Android 7.0. Eine iPhone-Fassung ab iOS 15.5 ist vorbereitet, aber noch nicht verfügbar. Die App spricht Deutsch und Englisch; sie startet auf Deutsch, umgestellt wird in den Einstellungen. Hell oder dunkel richtet sich nach dem Gerät." },
-      { frage: "Wann kommt die App in die Stores?", antwort: "YourFilm ist im Test. In Google Play und im App Store steht die App noch nicht; bis dahin kann sich am Umfang noch einiges ändern." }
+      { frage: "Wann kommt die App in die Stores?", antwort: "YourFilm ist im Test, die APK zum Ausprobieren gibt es hier auf der Seite. In Google Play und im App Store steht die App noch nicht; bis dahin kann sich am Umfang noch einiges ändern." }
     ],
     abschluss: { titel: "Deine Sammlung, sauber geordnet.", text: "Vom Barcode bis zum Regalfach.", stand: "Im Test — noch in keinem Store und nichts zu kaufen." }
   },
@@ -87,7 +87,7 @@ window.PRODUKT_DATEN = {
       { symbol: "barcode", titel: "Scan, don’t type", text: "The barcode on the case leads through a product catalogue and Wikidata to the film — every suggestion needs your confirmation." },
       { symbol: "ebenen", titel: "Three layers", text: "Film, release and copy stay separate: you add Blu-ray, 4K and steelbook as releases under one film." },
       { symbol: "euro", titel: "Four separate prices", text: "RRP and original shop price belong to the release, purchase price and current value to your copy — none is derived from another." },
-      { symbol: "schloss", titel: "No account", text: "No account, no server of our own: the collection lives in a database on your phone. An excerpt without prices, location or notes is kept on public relay servers for friends." }
+      { symbol: "schloss", titel: "No account", text: "No account, no server of our own: the collection lives in a database on your phone. If you connect friends, an excerpt without prices, location or notes is kept for them on public relay servers." }
     ],
     erlebnis: { titel: "From barcode to shelf", kurz: "Scan", text: "The app checks the check digit, then assigns film, release and copy — shown here with made-up examples." },
     galerie: { text: "Five captures of version 2.8.0 in dark mode, with the German interface. The films shown are examples; the covers show the app’s placeholder.", bilder: [
@@ -118,7 +118,7 @@ window.PRODUKT_DATEN = {
         { symbol: "muenze", name: "Prices filled in", text: "RRP and original shop price are looked up by barcode — in euros only, otherwise the field stays empty." },
         { symbol: "diagramm", name: "Statistics", text: "Spending per month and year, comparison with the RRP, formats, genres, age ratings and decades." },
         { symbol: "auge", name: "Watched and rated", text: "Per copy a watched tick, date, rating and favourite heart." },
-        { symbol: "export", name: "Back up and restore", text: "Films, releases, copies, purchase data, people and locations as a backup file that is checked before it is restored — without your own cover photos and friends. The CSV table is for export only." }
+        { symbol: "export", name: "Back up and restore", text: "Films, releases, copies, purchase data, people and locations as a backup file that is checked before it is restored — with your own cover photos, without friends. The CSV table is for export only." }
       ] },
       { gruppe: "Friends and loans", symbol: "gruppe", liste: [
         { symbol: "teilen", name: "Friend code", text: "Friends connect by QR code or text — once one enters the code, both are connected. Only share the code with people who may see your list: a connection cannot be ended." },
@@ -133,21 +133,21 @@ window.PRODUKT_DATEN = {
       { titel: "Confirm the match", text: "Check the suggestion and answer “What did you pay?” — or skip it." },
       { titel: "Cover and place", text: "Photograph the cover and pick room, shelf and compartment; both can be done later." }
     ],
-    neu: { version: "2.8.0", datum: "26 Sep 2026", punkte: [
-      "One friend code now connects both sides",
-      "Loans with “Lend” and “Decline” in the inbox",
-      "Notifications for requests, approvals, refusals and new friendships",
-      "The home carousel now shows favourites only",
-      "RRP and original shop price are filled in by barcode"
+    neu: { version: "2.9.0", datum: "26 Dec 2026", punkte: [
+      "You can remove a friend again; after that they get nothing more from your collection",
+      "Without connected friends, no excerpt of your collection goes online any more",
+      "The backup now includes your own cover photos",
+      "Similar titles are no longer mixed up, your own details no longer overwritten",
+      "The new page “Your data” shows what the app looks up and when"
     ] },
     fragen: [
       { frage: "Does YourFilm cost anything?", antwort: "YourFilm is free for up to 40 copies. A “YourFilm Full” subscription for more is planned: €0.99 per four weeks (per month with Apple) or €9.99 per year. It is not set up in any store yet, so there is nothing to buy." },
       { frage: "Does it count films or discs?", antwort: "It counts copies, i.e. your items. If a subscription ends later, the first 40 copies stay visible; export and backup always work." },
       { frage: "Do I need an account or a key?", antwort: "No. Film data comes from Wikidata and Wikipedia without sign-up. A TMDb key is optional and stored only on the device." },
       { frage: "What if the barcode is not found?", antwort: "Not every code is in the product catalogue. The app then guides you through photos of front and back, or you enter the film by hand. The catalogue allows about 100 lookups per day, roughly eleven seconds apart; after that it continues the next day, while title search and manual entry still work." },
-      { frage: "What of my collection leaves the device?", antwort: "Title, year, format, edition, age rating, genres, rating, watched, favourite, the online cover address and whether a copy is on loan — never purchase price, purchase date, location, notes or your own photos. The app sends this excerpt over HTTPS to ntfy.sh or ntfy.envs.net on every start and after changes, even without a connected friend and not end-to-end encrypted. A random ID of your app travels with the excerpt, and connected friends also receive your display name. The app also looks up the barcode at UPCitemdb, including when you open a film that lacks a price, and film titles at Wikidata and the film catalogue Cinemeta." },
+      { frage: "What of my collection leaves the device?", antwort: "Title, year, format, edition, age rating, genres, rating, watched, favourite, the online cover address and whether a copy is on loan — never purchase price, purchase date, location, notes or your own photos. The app sends this excerpt only if you have connected friends: over HTTPS via ntfy.sh or ntfy.envs.net, not end-to-end encrypted, together with a random ID of your app and your display name. The app also looks up the barcode at UPCitemdb, including when you open a film that lacks a price, and film titles at Wikidata and the film catalogue Cinemeta." },
       { frage: "Which devices does YourFilm run on?", antwort: "Android phones and tablets from Android 7.0. An iPhone version for iOS 15.5 and later is prepared but not available yet. The app speaks German and English; it starts in German and can be switched in the settings. Light or dark follows the device." },
-      { frage: "When will it be in the stores?", antwort: "YourFilm is in testing and not yet on Google Play or the App Store; until then the scope may still change." }
+      { frage: "When will it be in the stores?", antwort: "YourFilm is in testing; the APK to try it out is here on this page. It is not yet on Google Play or the App Store; until then the scope may still change." }
     ],
     abschluss: { titel: "Your collection, neatly sorted.", text: "From barcode to shelf compartment.", stand: "In testing — not in any store yet and nothing to buy." }
   }

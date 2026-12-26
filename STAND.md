@@ -2,15 +2,15 @@
 name: stand-entwickler-website
 description: "Die eine Stand-Datei für die Entwickler-Website: aktueller Stand, geltende Regeln der Seite, echte offene Punkte."
 tags: [projekt, webseite, stand]
-stand: 2026-12-25
+stand: 2026-12-26
 ---
 
 # STAND — Entwickler-Website
 
 Hier steht nur, was heute gilt. Aufbau, Prüfweg, Veröffentlichen und alle Fallen stehen im
-Skill `entwickler-website` (vor jeder Arbeit laden), die Lehren im Vault FaNiCa Brain. Erledigtes wird
+Skill `entwickler-website` (vor jeder Arbeit laden), die Lehren im Vault. Erledigtes wird
 nicht hier gesammelt, sondern als Wissen abgelegt und von hier entfernt.
-Projekt: `FaNiCa Brain\06_Projekte\Web\Entwickler_Website\INDEX.md`
+Projekt: Notiz `entwickler-website` im Vault. Die Notiznamen unten stehen ebenfalls dort.
 
 ## Grundsatz
 Die Seite ist online und läuft. Geändert wird nur auf Falks Auftrag. Der Ordner IST das
@@ -23,11 +23,12 @@ Geprüft wird nur über einen echten lokalen Server, nie per Datei-URL.
 |---|---|
 | Adresse | https://alonepard10501.github.io/fanica/ |
 | Repo | `Alonepard10501/fanica`, Zweig `main`, Pages aus der Wurzel |
-| Git | `origin/main` zeigt die Fassung mit vierzehn Projekten und „Topf & Teig“ als Hauptseite der beiden Bücher (mit neuem 3D-Symbol, veröffentlicht 25.12.2026) |
+| Git | `origin/main` zeigt die Fassung mit vierzehn Projekten und „Topf & Teig“ als Hauptseite der beiden Bücher (mit neuem 3D-Symbol, veröffentlicht 25.12.2026) und Knöpfen „APK testen“ (26.12.2026) |
 | Projekte | **vierzehn** Kapitel: FaNiCa Fun 01 · Instinct Scoring 02 · NeonPunkt 03 · SetUpLeiste 04 · Campus Clash 05 · YourFilm 06 · ZeitAnker 07 · Instinct Familie 08 · Tankspur 09 · ScheinBar 10 · AblesBar 11 · Grow All-In-One 12 · ScoreWerk 13 (Windows-Programm und Android-App 1.5.0, betitelt „Private Nutzung“) · Topf & Teig 14 (zwei Rezeptbücher und eine Android-App, mit den Unterseiten Backbuch und Kochbuch). Dazu **ungezählt** PROJECT EMPIRE: kein Projekt mehr, bleibt mit Seite und Stempel „Gescheitert“ sichtbar, steht überall als Letztes |
 | Store-Wege (`BEZUG` in `inhalte.js`) | FaNiCa Play + Apple `live` · Instinct Apple `live`, Play `test` · NeonPunkt Play `test`, Apple `spaeter` (ruht nach Ablehnung) · SetUpLeiste GitHub-Release 1.0.0 |
+| Test-APKs (`testapk` in `BEZUG`) | YourFilm 2.9.0 (Repo `yourfilm-releases`) · NeonPunkt 2.32 und ZeitAnker 1.0.0 (Releases im Repo `fanica`) |
 | Store-Gegenprobe 23.12.2026 | FaNiCa Play und Apple 1.210.0 · Instinct Apple 1.0.1, Play 404 · NeonPunkt Play 404, Apple-Lookup `resultCount 0` · Campus Clash, YourFilm, ZeitAnker, Tankspur, ScheinBar, AblesBar in keinem Store · SetUpLeiste-Download erreichbar (2,5 MB), einziges Release `setupleiste-v1.0.0` |
-| „Neu in der App“ (`daten/<app>.js`) | FaNiCa 1.210.0 · Campus Clash 4.18.0 · ScheinBar 1.0.19 · YourFilm 2.8.0 · AblesBar 1.4.0 · Instinct 1.0.1 · ScoreWerk 1.5.0 · Topf & Teig 2.0.0 — `aufbau.js` zeigt höchstens fünf Punkte, DE und EN |
+| „Neu in der App“ (`daten/<app>.js`) | FaNiCa 1.210.0 · Campus Clash 4.19.0 · ScheinBar 1.0.19 · YourFilm 2.9.0 · ZeitAnker 1.0.0 · AblesBar 1.4.0 · Instinct 1.0.1 · ScoreWerk 1.5.0 · Topf & Teig 2.0.0 — `aufbau.js` zeigt höchstens fünf Punkte, DE und EN |
 | Stand je Produkt | erhältlich: FaNiCa Fun, Instinct Scoring, SetUpLeiste · im Test (nicht in den Stores): NeonPunkt (Play-Test), YourFilm, ZeitAnker, Tankspur, ScheinBar, AblesBar, Grow All-In-One · in Arbeit: Campus Clash, Instinct Familie · gescheitert (Stufe `gescheitert`, roter Stempel über Karte, Karussellkarte und Produktkopf): PROJECT EMPIRE · privat (Stufe `privat`): ScoreWerk (eigene Beschriftung `scorewerk.stufe`), Topf & Teig — steht als `data-stand` an jeder Finder-Zeile in `index.html` |
 
 ## So arbeitet die Seite heute (nicht brechen)
@@ -84,12 +85,12 @@ Geprüft wird nur über einen echten lokalen Server, nie per Datei-URL.
   wandert zwischen Karte und Produktseite; ohne Browserunterstützung normaler Wechsel,
   bei reduzierter Bewegung aus.
 - Jede Unterseite hat ein eigenes Kapitel-Erlebnis im ersten Bildschirm.
-  → `FaNiCa Brain\03_Design\Layouts\Layouts_Kapitelkopf_App_Seiten.md`
+  → Notiz `kapitel-erlebnis-je-app-statt-gleicher-kopf`
 - Vergleichstabelle „Welche App ist für dich?“ führt zehn Projekte und das gescheiterte PROJECT EMPIRE (`app-1` … `app-11`, PROJECT EMPIRE ist `app-11`) in voller Länge; die
   Instinct Familie steht bewusst nicht drin (keine einzelne App). Farbe und Breite hängen an
   der Spaltennummer `app-N`, nicht am Namen.
 - Ein neues Produkt braucht die volle Checkliste im Skill.
-  → `FaNiCa Brain\06_Projekte\Web\Entwickler_Website\Entwickler_Website_Produkt_ergaenzen.md`
+  → Notiz `neue-app-auf-webseite-braucht-sechs-stellen`
 - HTML ohne Kommentare.
 - `texte.js` enthält nur Schlüssel, die eine Seite wirklich abruft (am 01.10.2026 per
   Laufzeitmessung über alle Seiten DE + EN von 682 auf 267 gekürzt). Ein neuer Schlüssel
@@ -107,8 +108,16 @@ Geprüft wird nur über einen echten lokalen Server, nie per Datei-URL.
 - Alle Store- und App-Adressen stehen an EINER Stelle: `const BEZUG` in `inhalte.js`. Ein Weg
   wird erst bei `"live"` zum Link; vor dem Umstellen die Store-Adresse per `curl` bzw.
   iTunes-Lookup prüfen.
+- Knopf „APK testen“ (Falk 26.12.2026): `testapk` in `BEZUG` mit `datei`, `version`, `groesse`, `geraet`,
+  `sha256`, `selbst`. Daraus entstehen der Knopf (Finder und Produktkopf) und der Abschnitt „Testfassung
+  ausprobieren“ mit Prüfsumme. Die Adresse nennt immer einen festen Release-Tag, nie `latest`, sonst passt die
+  Prüfsumme nicht mehr. Neue Testfassung: zuerst das Release anlegen, dann alle Felder ersetzen.
+  - Hinein darf nur eine Release-APK mit eigenem Schlüssel, nicht debuggable, geprüft
+    nach dem Skill `entwickler-website`.
+  - Kein Knopf: Grow All-In-One (kein Download-Link, KCanG § 6), Campus Clash (privat), Instinct Scoring (Store),
+    ScheinBar, AblesBar und Tankspur (noch nicht freigegeben).
 - Keine Browser-Fassung wird mehr verlinkt; die alten Web-Fassungen liegen nur unverlinkt
-  online. → `FaNiCa Brain\04_Wissen\Web\Web_Entwicklerseite_Pflege_und_Fallen.md`
+  online. → Notiz `browser-fassungen-nicht-mehr-verlinken`
 
 **Zahlen und Aussagen**
 - Tipprunden-Zahlen kommen aus `runde.js`, erzeugt von `_werkzeuge_runde_bauen.py` mit
@@ -124,20 +133,20 @@ Geprüft wird nur über einen echten lokalen Server, nie per Datei-URL.
 - Was eine App ins Netz schickt, steht je App in `datenschutz.html`; ändert sich das, dort mitziehen.
 - Alle Zahlen und Preise aus dem App-Code, nie geschätzt. Jede Preis-, Versions- oder
   Kennzahländerung einer App ist auch eine Website-Aufgabe.
-  → `FaNiCa Brain\00_Regeln_System\Gebietsregeln_Web.md` Abschnitt 1
+  → Notiz `preisaenderung-immer-auch-website-aufgabe`
 - Keine Entwickler-Kennzahlen (Testzahlen) und kein „Ehrlicher Stand“ auf der Seite.
-  → `FaNiCa Brain\00_Regeln_System\Gebietsregeln_Web.md` Abschnitt 2
+  → Notiz `kein-ehrlicher-stand-auf-der-website`
 
 **Aussehen**
 - Die Entwicklerseite bleibt ruhig: keine dauerhaft animierten Vollflächen-Hintergründe —
   die gehören auf die App-eigenen Seiten.
 - Falks sechs Hover-Effekte sind alle im Einsatz, nach Bedeutung zugeordnet.
-- App-Aufnahmen nur echt und im Dunkelmodus. → `FaNiCa Brain\04_Wissen\Apps\UI\UI_Dunkelmodus_Aufnahmen.md`
+- App-Aufnahmen nur echt und im Dunkelmodus. → Notiz `app-aufnahmen-gehoeren-in-den-dunkelmodus`
 - Fürs Handy gilt Fläche × Blur als Bremse, nicht die Zahl der Animationen.
-  → `FaNiCa Brain\04_Wissen\Web\Web_Performance_Bewegte_Weichzeichner.md`
+  → Notiz `bewegte-weichzeichner-sind-die-bremse`
 
 **Nachbarn**
-- Die Instinct-Seite ist ein eigenes Repo (`Projekte\Web\Instinct-Website\`) mit
+- Die Instinct-Seite ist ein eigenes Repo (`Alonepard10501/instinct-scoring-web`) mit
   eigenen Kopien von CSS, JS und Bildern — Instinct-Änderungen betreffen oft beide.
 
 - Campus Clash wird nicht verlinkt — die GitHub-Fassung ist privat (Falk 01.10.2026).
@@ -150,7 +159,7 @@ Geprüft wird nur über einen echten lokalen Server, nie per Datei-URL.
 
 - PROJECT EMPIRE (`project-empire.html`, `daten/empire.js`, Erlebnis `epochenlauf.js`/`.css`, Farbe
   Gold `#FFDE26`/`#E6C80B`, Knopf `b-heat`): kurz und knapp, KEIN anderes Spiel und keine Spielmarke
-  nennen (Falk 21.10.2026, rechtlich) → `FaNiCa Brain\06_Projekte\Web\Entwickler_Website\DECISIONS.md`.
+  nennen (Falk 21.10.2026, rechtlich) → Skill `entwickler-website`.
   Eingestellt: Stempel „Gescheitert“, kein Download, kein Preis, nirgends „in Arbeit“. Bilder nur echte Spielaufnahmen ohne private Daten
   (die Internet-Lobby-Aufnahme zeigt Falks IP-Adresse und bleibt draußen). Fakten aus den
   Spieldaten (`Content\Empire\Data`, `Core\data`), nie aus der Planung.
@@ -191,7 +200,7 @@ Geprüft wird nur über einen echten lokalen Server, nie per Datei-URL.
    keiner Seite mehr gibt; ihre Texte sind aus `texte.js` entfernt. Beim nächsten Umbau
    mitentfernen.
 3. **Galerien mit älterer Fassung** (die Galerie-Texte sagen das): Campus Clash zeigt 4.13.0
-   (Schule und Markt seit 4.16/4.18 neu geordnet), ScheinBar 1.0.16 (Schein-Detail vor 1.0.17) und
+   (seit 4.19.0 ganz neue Oberfläche), ScheinBar 1.0.16 (Schein-Detail vor 1.0.17) und
    eine Statistik aus einer früheren Testfassung, PROJECT EMPIRE die Testfassung vom
    11.10.2026. Neue Dunkelmodus-Aufnahmen brauchen Falks Gerät bzw. das laufende Spiel.
 4. **Zahlwörter** („Vierzehn Projekte“, „Zehn Projekte“ im Vergleich, „14“ bei „Über mich“, Vorschaubild
@@ -205,4 +214,4 @@ Geprüft wird nur über einen echten lokalen Server, nie per Datei-URL.
 7. **Topf & Teig bei der nächsten App- oder Buchfassung:** „Neu in der App“ und App-Aufnahmen erneuern, Zahlen in
    `daten/buecher.js` und die Kapitellisten in `daten/backbuch.js` und `daten/kochbuch.js` nachziehen.
 
-**Wissen:** Skill `entwickler-website` · `FaNiCa Brain\04_Wissen\Web\Web_Statische_Website_Bauen_Veroeffentlichen.md`
+**Wissen:** Skill `entwickler-website` · Notiz `statische-website-bauen-und-veroeffentlichen`
