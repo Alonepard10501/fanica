@@ -33,33 +33,19 @@
     fanica: {
       android: "https://play.google.com/store/apps/details?id=com.fanica.fun",
       apple:   "https://apps.apple.com/de/app/fanica-fun/id6795424070",
-      /* KEIN browser-Schlüssel mehr: `/fanica-fun/spiel/` war die alte
-         Qt-Web-Fassung von vor dem Flutter-Neubau — Falk 12.08.2026:
-         „Im Browser spielen muss raus". Der QR-Code zeigt deshalb
-         auf die App-Website. */
-      /* Eigene App-Website („FanicaFun.de — Eure private Tipprunde“).
-         Liegt in der WURZEL von fanica-fun. */
-      webseite: "https://alonepard10501.github.io/fanica-fun/",
+      produkt: "https://alonepard10501.github.io/fanica/fanica-fun.html",
       standAndroid: "live", standApple: "live", stil: "b-ripple"
     },
     instinct: {
       android: "https://play.google.com/store/apps/details?id=de.bogensportinstinct.instinct_scoring",
       apple:   "https://apps.apple.com/de/app/instinct-scoring/id6795424223",
-      /* KEIN browser-Schlüssel (Falk 12.08.2026: „beide weg"). */
-      /* Eigenständige App-Website (eigenes Repo instinct-scoring-web). */
-      webseite: "https://alonepard10501.github.io/instinct-scoring-web/",
+      produkt: "https://alonepard10501.github.io/fanica/instinct-scoring.html",
       standAndroid: "test", standApple: "live", stil: "b-grass"
     },
     neonpunkt: {
       android: "https://play.google.com/store/apps/details?id=de.fanica.neonpunkt",
       apple:   "https://apps.apple.com/de/app/id6795088815",
-      /* KEIN browser-Schlüssel (Falk 12.08.2026: „beide weg") — das
-         Spiel unter `/fanica-fun/neonpunkt/` liegt weiter da, wird aber
-         nirgends mehr verlinkt. */
-      /* Eigene App-Website („48 Stunden. Ein Punkt.“). Heißt bewusst
-         `neonpunkt-info` — `neonpunkt` daneben ist das SPIEL, nicht
-         die Seite. Beide liegen im selben Repo, nicht verwechseln. */
-      webseite: "https://alonepard10501.github.io/fanica-fun/neonpunkt-info/",
+      produkt: "https://alonepard10501.github.io/fanica/neonpunkt.html",
       standAndroid: "test", standApple: "spaeter", stil: "b-helix",
       testapk: {
         datei: "https://github.com/Alonepard10501/fanica/releases/download/neonpunkt-test-2.32/NeonPunkt.apk",
@@ -149,7 +135,7 @@
       </div>
       ${offen.length ? `<p class="bezug-hinweis">${sicher(hol("aktion.bezugHinweis"))}</p>` : ""}
       <div class="qr">
-        <div data-qr="${sicher(b.browser || b.webseite)}"></div>
+        <div data-qr="${sicher(b.browser || b.produkt)}"></div>
         <div class="qr-text">
           <h4>${sicher(hol("aktion.qrTitel"))}</h4>
           <p>${sicher(hol("aktion.qrText"))}</p>
