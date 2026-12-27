@@ -12,7 +12,7 @@ window.PRODUKT_DATEN = {
   ],
   de: {
     fakten: ["Android · iOS", "Ohne Geldeinsatz", "Bis zu zehn Spieler je Runde"],
-    blickSatz: "Eine private Tipprunde für Motorsport-Freunde: Vor jedem Rennen tippt ihr die ersten Fünf — um Punkte, Trophäen und Ehre.",
+    blickSatz: "Eine private Tipprunde für Motorsport-Freunde: Vor jedem Rennen tippt ihr die ersten fünf Plätze, ab 2027 je nach Gruppe auch zehn — um Punkte, Trophäen und Ehre.",
     vorteile: [
       { symbol: "auge", titel: "Kein Abschreiben", text: "Die Tipps der anderen siehst du erst, wenn du selbst final getippt hast — ohne eigenen Tipp erst zum Rennstart." },
       { symbol: "pokal", titel: "Klare Wertung", text: "Drei Punkte für den exakten Platz, einer für den richtigen Fahrer auf falschem Platz." },
@@ -22,7 +22,7 @@ window.PRODUKT_DATEN = {
     erlebnis: { titel: "Rennkalender und eine echte Runde", kurz: "Live", text: "Der Countdown zum nächsten Lauf, in der Winterpause das letzte Rennen, und die Zahlen der Tipprunde, für die FaNiCa Fun gebaut wurde." },
     galerie: { text: "Sechs Aufnahmen aus Fassung 1.210 mit erfundenen Mitspielern.", bilder: [
       { titel: "Start und Tabelle", text: "Countdown zum Tippschluss, die ersten drei der Runde und die Rangliste mit Trophäen, Trefferquote und Punkten." },
-      { titel: "Dein Top-5-Tipp", text: "Qualifying und Startaufstellung lassen sich übernehmen; darunter wählst du fünf Fahrer in Teamfarben." },
+      { titel: "Dein Tipp", text: "Qualifying und Startaufstellung lassen sich übernehmen; darunter wählst du fünf Fahrer in Teamfarben." },
       { titel: "Die letzten Rennen", text: "Ergebnis und Qualifying nebeneinander, das Treppchen des Tages und die Tipps der Runde." },
       { titel: "Verlauf und Bestenlisten", text: "Punkte- und Rangverlauf der Saison, dazu Strecken-Rekorde und ewige Bestenliste (Premium)." },
       { titel: "Gruppen-Erfolge", text: "Wer in der Gruppe bei welchem Erfolg vorn liegt, je Saison oder gesamt (Premium)." },
@@ -31,7 +31,7 @@ window.PRODUKT_DATEN = {
     funktionenSatz: "Stand 1.210 — im App Store und bei Google Play.",
     funktionen: [
       { gruppe: "Tippen", symbol: "ziel", liste: [
-        { symbol: "liste", name: "Top-5-Tipp", text: "Fünf Fahrer in der Reihenfolge wählen, in der sie ins Ziel kommen." },
+        { symbol: "liste", name: "Dein Tipp", text: "Fünf Fahrer in der Reihenfolge wählen, in der sie ins Ziel kommen. Ab 2027 legt der Organisator fest, ob ihr fünf oder zehn Plätze tippt." },
         { symbol: "kalender", name: "Ab dem Qualifying", text: "Die Tippliste öffnet mit dem Qualifying — mit den Fahrern dieses Wochenendes, Ersatzfahrer eingeschlossen." },
         { symbol: "stift", name: "Nur final", text: "Ein abgeschickter Tipp ist verbindlich; wann er abgegeben wurde, sieht jeder in der Runde." },
         { symbol: "haken", name: "Automatisch eintragen", text: "Ein Haken übernimmt die Quali-Top-5 oder die Startaufstellung: Liegt sie schon vor, fragt die App, sonst trägt sie vier Stunden vor Tippschluss ein. Der Haken gilt nur für das laufende Wochenende." },
@@ -127,11 +127,11 @@ window.PRODUKT_DATEN = {
       { frage: "Auf welchen Geräten läuft die App?", antwort: "Auf Android ab Version 7 sowie auf iPhone und iPad ab Version 15. Die Widgets für den Startbildschirm gibt es nur auf Android." },
       { frage: "Gehört die App zur Formel 1?", antwort: "Nein. FaNiCa Fun ist eine unabhängige Fan-App ohne Verbindung zur Formula One Group; die Rennergebnisse stammen aus öffentlichen Datenquellen." }
     ],
-    abschluss: { titel: "Tippe die ersten Fünf.", text: "Die anderen siehst du erst danach." }
+    abschluss: { titel: "Tippe jedes Rennen.", text: "Die anderen siehst du erst danach." }
   },
   en: {
     fakten: ["Android · iOS", "No money involved", "Up to ten players per round"],
-    blickSatz: "A private prediction game for motorsport friends: before every race you predict the top five — for points, trophies and bragging rights.",
+    blickSatz: "A private prediction game for motorsport friends: before every race you predict the top five, from 2027 the top ten if your group chooses — for points, trophies and bragging rights.",
     vorteile: [
       { symbol: "auge", titel: "No copying", text: "You only see everyone else’s picks once you have made your own final pick — without one, not until the race starts." },
       { symbol: "pokal", titel: "Clear scoring", text: "Three points for the exact place, one for the right driver in the wrong place." },
@@ -141,7 +141,7 @@ window.PRODUKT_DATEN = {
     erlebnis: { titel: "Race calendar and a real round", kurz: "Live", text: "The countdown to the next race, during the winter break the last race, and the numbers of the prediction round FaNiCa Fun was built for." },
     galerie: { text: "Six captures of version 1.210 with made-up players; the app is shown in German here.", bilder: [
       { titel: "Start and table", text: "Countdown to the deadline, the top three of the round and the table with trophies, hit rate and points." },
-      { titel: "Your top-five pick", text: "Take over qualifying or the starting grid, or choose five drivers in team colours below." },
+      { titel: "Your pick", text: "Take over qualifying or the starting grid, or choose five drivers in team colours below." },
       { titel: "The latest races", text: "Result and qualifying side by side, the podium of the day and the picks of the round." },
       { titel: "Charts and tables", text: "Points and rank over the season, plus track records and the all-time table (Premium)." },
       { titel: "Group achievements", text: "Who in the group leads each achievement, per season or overall (Premium)." },
@@ -150,7 +150,7 @@ window.PRODUKT_DATEN = {
     funktionenSatz: "As of 1.210 — on the App Store and Google Play.",
     funktionen: [
       { gruppe: "Predicting", symbol: "ziel", liste: [
-        { symbol: "liste", name: "Top-five pick", text: "Choose five drivers in the order you expect them to finish." },
+        { symbol: "liste", name: "Your pick", text: "Choose five drivers in the order you expect them to finish. From 2027 the organizer decides whether you pick five or ten places." },
         { symbol: "kalender", name: "From qualifying", text: "The pick list opens with qualifying — with the drivers of that weekend, reserve drivers included." },
         { symbol: "stift", name: "Final only", text: "A submitted pick is binding; everyone in the round sees when it was made." },
         { symbol: "haken", name: "Fill in automatically", text: "A tick takes over the qualifying top five or the starting grid: if it is already known the app asks, otherwise it fills in four hours before the deadline. The tick only applies to the current weekend." },
@@ -246,6 +246,6 @@ window.PRODUKT_DATEN = {
       { frage: "Which devices does the app run on?", antwort: "Android 7 or later, and iPhone and iPad from version 15. The home screen widgets are only available on Android." },
       { frage: "Is the app part of Formula 1?", antwort: "No. FaNiCa Fun is an independent fan app with no connection to the Formula One Group; race results come from public data sources." }
     ],
-    abschluss: { titel: "Predict the top five.", text: "You only see the others afterwards." }
+    abschluss: { titel: "Predict every race.", text: "You only see the others afterwards." }
   }
 };

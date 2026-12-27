@@ -63,12 +63,12 @@ de: {
   fanica: {
     merksatzKeiner: "In <b>{n}</b> abgegebenen Tippreihen lag noch <b>kein einziges Mal</b> jemand auf allen fünf Plätzen richtig.",
     merksatzTreffer: "In {n} Tippreihen gab es {t}× alle fünf Plätze richtig.",
-    karteKurz: "Mit Freunden auf die ersten Fünf tippen",
+    karteKurz: "Mit Freunden auf jedes Rennen tippen",
     statusPille: "Live bei Google Play & im App Store",
     untertitel: "Die Tipprunde für Motorsport-Freunde",
-    claim: "Tippe die ersten Fünf.",
+    claim: "Tippe jedes Rennen.",
     claimZwei: "Die anderen siehst du erst danach.",
-    positionierung: "Getippt wird auf die Top 5 jedes Rennens — ohne Geldeinsatz, nur um Punkte, Pokale und Ehre. Du kannst allein gegen deine eigene Bestleistung antreten oder eine private Runde mit Freunden eröffnen, zu der die anderen per Code dazukommen. Ein Profil legst du einmal an, danach zählt jeder Tipp auf deine Karriere ein.",
+    positionierung: "Getippt wird auf die ersten fünf Plätze jedes Rennens, ab 2027 je nach Gruppe auch auf zehn — ohne Geldeinsatz, nur um Punkte, Pokale und Ehre. Du kannst allein gegen deine eigene Bestleistung antreten oder eine private Runde mit Freunden eröffnen, zu der die anderen per Code dazukommen. Ein Profil legst du einmal an, danach zählt jeder Tipp auf deine Karriere ein.",
 
     mehrKnopf: "Alles über FaNiCa Fun",
     rundeTitel: "Wie es wirklich aussieht",
@@ -687,12 +687,12 @@ en: {
   fanica: {
     merksatzKeiner: "Across <b>{n}</b> predictions submitted, <b>not once</b> has anyone got all five places right.",
     merksatzTreffer: "Across {n} predictions, all five places came out right {t}×.",
-    karteKurz: "Predict the top five with friends",
+    karteKurz: "Predict every race with friends",
     statusPille: "Live on Google Play & the App Store",
     untertitel: "The prediction game for motorsport friends",
-    claim: "Predict the top five.",
+    claim: "Predict every race.",
     claimZwei: "You only see the others afterwards.",
-    positionierung: "You predict the top five of each race — no money involved, just points, trophies and bragging rights. Play solo against your own best score, or open a private round your friends join with a code. You create a profile once; from then on every prediction counts towards your career.",
+    positionierung: "You predict the top five of each race, from 2027 the top ten if your group chooses — no money involved, just points, trophies and bragging rights. Play solo against your own best score, or open a private round your friends join with a code. You create a profile once; from then on every prediction counts towards your career.",
 
     mehrKnopf: "Everything about FaNiCa Fun",
     rundeTitel: "What it actually looks like",
