@@ -19,8 +19,7 @@ ANONYM = False          # False = echte Profilnamen (Falks Entscheidung 31.07.)
 
 STUDIO = os.path.join("C:", os.sep, "Users", "Falk", "Desktop", "KI-Workflow")
 
-QUELLE = os.path.join(STUDIO, "Projekte", "Apps", "FaNiCa Fun",
-                      "Google Play", "5 Webseite und Webversion", "daten.json")
+QUELLE = os.path.join(STUDIO, "Projekte", "Web", "Pages-fanica-fun", "daten.json")
 ZIEL = os.path.join(os.path.dirname(os.path.abspath(__file__)), "runde.js")
 
 d = json.loads(io.open(QUELLE, encoding="utf-8").read())

@@ -146,8 +146,7 @@ Geprüft wird nur über einen echten lokalen Server, nie per Datei-URL.
   → Notiz `bewegte-weichzeichner-sind-die-bremse`
 
 **Nachbarn**
-- Die Instinct-Seite ist ein eigenes Repo (`Alonepard10501/instinct-scoring-web`) mit
-  eigenen Kopien von CSS, JS und Bildern — Instinct-Änderungen betreffen oft beide.
+- Eigene App-Webseiten gibt es nicht, jede App hat hier ihre Produktseite.
 
 - Campus Clash wird nicht verlinkt — die GitHub-Fassung ist privat (Falk 01.10.2026).
 
