@@ -65,9 +65,9 @@
     zeitwissen: {
       testapk: {
         datei: "https://github.com/Alonepard10501/fanica/releases/download/zeitanker-test-1.0.0/ZeitAnker.apk",
-        version: "1.0.0", groesse: "64 MB", selbst: false,
+        version: "1.1.0", groesse: "65 MB", selbst: false,
         geraet: { de: "Android 7.0 oder neuer", en: "Android 7.0 or newer" },
-        sha256: "b8f4d8f0a5760c9a347451569f515637acb0820b041c06495429af1ccebc1ca7"
+        sha256: "dd931d95f58e5f258379ffe918209dbe97b67b0f3756bb9c950ba11d748f772c"
       }
     },
     /* 🔴 SetUpLeiste ist ein WINDOWS-PROGRAMM, kein Store-Produkt.
