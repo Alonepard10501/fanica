@@ -179,7 +179,7 @@
   function fuss() {
     const el = document.createElement("footer");
     el.className = "fuss";
-    el.innerHTML = `<div class="f-marke"><img src="bilder/marke/logo-fanica.webp" alt="FaNiCa Studio" width="109" height="58" loading="lazy"><p>© ${new Date().getFullYear()} FaNiCa · Falk Carstensen</p></div>
+    el.innerHTML = `<div class="f-marke"><img src="bilder/marke/logo-fanica.webp" alt="FaNiCa Studio" width="109" height="58" loading="lazy"><p>© ${new Date().getFullYear()} FaNiCa</p></div>
       <nav aria-label="${sicher(text("fuss.rechtliches"))}"><a href="impressum.html">${text("fuss.impressum")}</a><a href="datenschutz.html">${text("fuss.datenschutz")}</a><a href="bildquellen.html">${text("fuss.bildquellen")}</a></nav>
       <p class="f-klein">${sicher(text("fuss.kooperation"))} ${sicher(text("fuss.kein"))}</p>`;
     return el;
