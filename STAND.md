@@ -2,7 +2,7 @@
 name: stand-entwickler-website
 description: "Die eine Stand-Datei für die Entwickler-Website: aktueller Stand, geltende Regeln der Seite, echte offene Punkte."
 tags: [projekt, webseite, stand]
-stand: 2026-12-26
+stand: 2026-12-30
 ---
 
 # STAND — Entwickler-Website
@@ -23,12 +23,12 @@ Geprüft wird nur über einen echten lokalen Server, nie per Datei-URL.
 |---|---|
 | Adresse | https://alonepard10501.github.io/fanica/ |
 | Repo | `Alonepard10501/fanica`, Zweig `main`, Pages aus der Wurzel |
-| Git | `origin/main` zeigt die Fassung mit vierzehn Projekten und „Topf & Teig“ als Hauptseite der beiden Bücher (mit neuem 3D-Symbol, veröffentlicht 25.12.2026) und Knöpfen „APK testen“ (26.12.2026) |
-| Projekte | **vierzehn** Kapitel: FaNiCa Fun 01 · Instinct Scoring 02 · NeonPunkt 03 · SetUpLeiste 04 · Campus Clash 05 · YourFilm 06 · ZeitAnker 07 · Instinct Familie 08 · Tankspur 09 · ScheinBar 10 · AblesBar 11 · Grow All-In-One 12 · ScoreWerk 13 (Windows-Programm und Android-App 1.5.0, betitelt „Private Nutzung“) · Topf & Teig 14 (zwei Rezeptbücher und eine Android-App, mit den Unterseiten Backbuch und Kochbuch). Dazu **ungezählt** PROJECT EMPIRE: kein Projekt mehr, bleibt mit Seite und Stempel „Gescheitert“ sichtbar, steht überall als Letztes |
+| Git | `origin/main` zeigt die Fassung mit vierzehn Projekten und „Topf & Teig“ als Hauptseite der beiden Bücher (mit neuem 3D-Symbol, veröffentlicht 25.12.2026) und Knöpfen „APK testen“ (26.12.2026). Die berichtigten Inhalte vom 30.12.2026 liegen als lokaler Commit bereit, noch nicht gepusht |
+| Projekte | **vierzehn** Kapitel: FaNiCa Fun 01 · Instinct Scoring 02 · NeonPunkt 03 · SetUpLeiste 04 · Campus Clash 05 · YourFilm 06 · ZeitAnker 07 · Instinct Familie 08 · Tankspur 09 · ScheinBar 10 · AblesBar 11 · Grow All-In-One 12 · ScoreWerk 13 (Windows-Programm und Android-App 1.5.1, betitelt „Private Nutzung“) · Topf & Teig 14 (zwei Rezeptbücher und eine Android-App, mit den Unterseiten Backbuch und Kochbuch). Dazu **ungezählt** PROJECT EMPIRE: kein Projekt mehr, bleibt mit Seite und Stempel „Gescheitert“ sichtbar, steht überall als Letztes |
 | Store-Wege (`BEZUG` in `inhalte.js`) | FaNiCa Play + Apple `live` · Instinct Apple `live`, Play `test` · NeonPunkt Play `test`, Apple `spaeter` (ruht nach Ablehnung) · SetUpLeiste GitHub-Release 1.0.0 |
 | Test-APKs (`testapk` in `BEZUG`) | YourFilm 2.9.0 (Repo `yourfilm-releases`) · NeonPunkt 2.32 und ZeitAnker 1.1.0 (Releases im Repo `fanica`, bei ZeitAnker weiter unter der Kennung `zeitanker-test-1.0.0`) |
-| Store-Gegenprobe 23.12.2026 | FaNiCa Play und Apple 1.210.0 · Instinct Apple 1.0.1, Play 404 · NeonPunkt Play 404, Apple-Lookup `resultCount 0` · Campus Clash, YourFilm, ZeitAnker, Tankspur, ScheinBar, AblesBar in keinem Store · SetUpLeiste-Download erreichbar (2,5 MB), einziges Release `setupleiste-v1.0.0` |
-| „Neu in der App“ (`daten/<app>.js`) | FaNiCa 1.210.0 · Campus Clash 4.19.1 · ScheinBar 1.0.19 · YourFilm 2.9.0 · ZeitAnker 1.1.0 · AblesBar 1.4.0 · Instinct 1.0.1 · ScoreWerk 1.5.0 · Topf & Teig 2.0.0 — `aufbau.js` zeigt höchstens fünf Punkte, DE und EN |
+| Store-Gegenprobe 30.12.2026 | FaNiCa Play und Apple 1.210.0 · Instinct Apple 1.10.0 (seit 29.12.2026), Play 404 · NeonPunkt Play 404, Apple-Lookup `resultCount 0` · Campus Clash, YourFilm, ZeitAnker, Tankspur, ScheinBar, AblesBar in keinem Store · SetUpLeiste-Download erreichbar (2,5 MB), einziges Release `setupleiste-v1.0.0` |
+| „Neu in der App“ (`daten/<app>.js`) | FaNiCa 1.210.0 · Campus Clash 4.22.0 · ScheinBar 1.0.22 · YourFilm 2.9.0 · ZeitAnker 1.1.0 · AblesBar 1.5.0 · Instinct 1.10.0 · ScoreWerk 1.5.1 · Topf & Teig 2.1.0 — `aufbau.js` zeigt höchstens fünf Punkte, DE und EN |
 | Stand je Produkt | erhältlich: FaNiCa Fun, Instinct Scoring, SetUpLeiste · im Test (nicht in den Stores): NeonPunkt (Play-Test), YourFilm, ZeitAnker, Tankspur, ScheinBar, AblesBar, Grow All-In-One · in Arbeit: Campus Clash, Instinct Familie · gescheitert (Stufe `gescheitert`, roter Stempel über Karte, Karussellkarte und Produktkopf): PROJECT EMPIRE · privat (Stufe `privat`): ScoreWerk (eigene Beschriftung `scorewerk.stufe`), Topf & Teig — steht als `data-stand` an jeder Finder-Zeile in `index.html` |
 
 ## So arbeitet die Seite heute (nicht brechen)
@@ -125,8 +125,9 @@ Geprüft wird nur über einen echten lokalen Server, nie per Datei-URL.
   Countdown aus Jolpica obendrauf, nach Saisonende das letzte Rennen mit den ersten Fünf; ohne Netz
   bleibt die Kachel unsichtbar. Der Satz über dem Block
   nennt sich „Momentaufnahme“ und setzt Rennen, Ort und Monat aus `runde.js` ein (`stand`, `zuletzt`).
-- Instinct Scoring sichert nur Runden, Schützen und Parcours (`backup_actions.dart`) — die Seite
-  verspricht keine vollständige Sicherung, bis die App mehr mitnimmt.
+- Instinct Scoring sichert seit 1.10.0 alles außer Profil und Passwort (Runden, Schützen, Parcours, Ausrüstung,
+  Gruppen, Varianten, Turniere, Spine-Profile, Zielfotos). Sichern ist gratis, Einspielen gehört zu Premium.
+- YourFilm schickt den Sammlungsauszug nur mit verbundenen Freunden; `texte.js` und `datenschutz.html` sagen dasselbe.
 - Kostenlose Probe: bei Instinct Scoring, NeonPunkt und ScheinBar läuft sie in der App und endet von selbst;
   bei ZeitAnker gehört sie zum Store-Abo und wird ohne Kündigung kostenpflichtig. Nie in einem Satz vermischen.
 - Instinct-Preise: App Store je Monat, Google Play je vier Wochen — immer beides nennen.
@@ -141,6 +142,10 @@ Geprüft wird nur über einen echten lokalen Server, nie per Datei-URL.
 - Die Entwicklerseite bleibt ruhig: keine dauerhaft animierten Vollflächen-Hintergründe —
   die gehören auf die App-eigenen Seiten.
 - Falks sechs Hover-Effekte sind alle im Einsatz, nach Bedeutung zugeordnet.
+- Aufnahmen tragen die Fassung im Dateinamen (`campus-markt-4220.webp`), denn Bilder laden ohne `?v=`. ScheinBar 1.0.22,
+  AblesBar 1.5.0 und Campus Clash 4.22.0 sind aus dem Code der ausgelieferten Fassung gerendert, mit Beispieldaten,
+  nicht am Gerät aufgenommen. Instinct 1.10.0 stammt aus dem Store-Paket. Campus-Bilder sind 1169 px hoch, Instinct 1170 px
+  (`start.js` nennt beide Höhen).
 - App-Aufnahmen nur echt und im Dunkelmodus. → Notiz `app-aufnahmen-gehoeren-in-den-dunkelmodus`
 - Fürs Handy gilt Fläche × Blur als Bremse, nicht die Zahl der Animationen.
   → Notiz `bewegte-weichzeichner-sind-die-bremse`
@@ -186,22 +191,18 @@ Geprüft wird nur über einen echten lokalen Server, nie per Datei-URL.
 
 ## Bekannt und bewusst belassen
 - Karussell auf dem Handy: seit 01.10.2026 ohne Überlappung (eigener Radius in `start.css`, Winkel aus `--karten`, das setzt `app.js`); die hinteren Karten sind gedimmt, die vordere leuchtet.
-- Zwei Instinct-Screenshots sind schon in Falks Originalaufnahme rechts angeschnitten; nur
-  per Neuaufnahme zu beheben, kein Blocker.
 
 ## Offen
 1. **Store-Wege freischalten**, sobald Instinct Play bzw. NeonPunkt (Play und Apple) live sind:
    `standAndroid`/`standApple` in `inhalte.js`, vorher die Adresse prüfen. Gegenprobe
-   01.10.2026 nachmittags: Instinct Play 404, NeonPunkt Play 404, NeonPunkt Apple-Lookup
+   30.12.2026: Instinct Play 404, NeonPunkt Play 404, NeonPunkt Apple-Lookup
    `resultCount 0` — bleibt `test`/`spaeter`.
 2. **Toter Code in `inhalte.js`:** die alten Bausteine (Funktionsblöcke, Umfang-Schleife,
    Bögen, Spine-Rechner, Trophäen, Bezugsleiste mit QR …) greifen auf Container, die es auf
    keiner Seite mehr gibt; ihre Texte sind aus `texte.js` entfernt. Beim nächsten Umbau
    mitentfernen.
-3. **Galerien mit älterer Fassung** (die Galerie-Texte sagen das): Campus Clash zeigt 4.13.0
-   (seit 4.19.0 ganz neue Oberfläche), ScheinBar 1.0.16 (Schein-Detail vor 1.0.17) und
-   eine Statistik aus einer früheren Testfassung, PROJECT EMPIRE die Testfassung vom
-   11.10.2026. Neue Dunkelmodus-Aufnahmen brauchen Falks Gerät bzw. das laufende Spiel.
+3. **Galerien mit älterer Fassung** (die Galerie-Texte sagen das): NeonPunkt zeigt 2.30, YourFilm 2.8.0,
+   ScoreWerk 1.5.0 (Oberfläche unverändert), PROJECT EMPIRE die Testfassung vom 11.10.2026.
 4. **Zahlwörter** („Vierzehn Projekte“, „Zehn Projekte“ im Vergleich, „14“ bei „Über mich“, Vorschaubild
    `og-bild.png`) stehen in `index.html` und `texte.js` (DE + EN) — beim nächsten Projekt mitziehen.
 5. **Grow All-In-One ergänzen:** jetzt Kapitel 12 (Falk: „Mache das fertig und Pushe“), ohne

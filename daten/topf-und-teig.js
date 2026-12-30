@@ -70,18 +70,17 @@ window.PRODUKT_DATEN = {
       { titel: "Bereitlegen", text: "Menge einstellen und Zutaten abhaken. Was fehlt, kommt auf die Einkaufsliste." },
       { titel: "Loslegen", text: "Einen Schritt nach dem anderen, mit Wecker." }
     ],
-    neu: { version: "2.0.0", datum: "25.12.2026", punkte: [
-      "Back- und Kochbuch stecken zusammen in einer App",
-      "Neues Aussehen mit Zutaten auf dem Küchenbon",
-      "„Mit dem, was da ist“ findet Rezepte zu deinen Zutaten",
-      "Jeden Tag Vorschläge zum Kochen und Backen",
-      "32 neue Rezepte für Waffeleisen, Pfanne und Kontaktgrill"
+    neu: { version: "2.1.0", datum: "26.12.2026", punkte: [
+      "Neue Fassungen holt die App über einen Update-Knopf in den Einstellungen",
+      "Seit 2.0.0: Back- und Kochbuch zusammen in einer App",
+      "Seit 2.0.0: „Mit dem, was da ist“ findet Rezepte zu deinen Zutaten",
+      "Seit 2.0.0: jeden Tag Vorschläge zum Kochen und Backen"
     ] },
     fragen: [
       { frage: "Muss ich in der App ein Buch auswählen?", antwort: "Nein. Beide Bücher sind von Anfang an drin. Suche, Filter und Einkaufsliste gelten immer für alles." },
       { frage: "Kann ich Bücher oder App bekommen?", antwort: "Nein. Alles ist nur für den privaten Gebrauch gedacht: Die Bücher sind nicht im Handel, die App ist in keinem Store. Auch einen Download gibt es nicht." },
       { frage: "Gibt es die beiden Bücher noch einzeln?", antwort: "Ja. Es bleiben zwei eigene Bücher in A4, jedes mit eigener Seite hier. Nur die App fasst sie zusammen." },
-      { frage: "Welche Daten sammelt die App?", antwort: "Keine. Favoriten, Notizen und eigene Rezepte bleiben auf dem Gerät. Hinaus gehen sie nur, wenn du selbst eine Sicherung speicherst oder die Einkaufsliste teilst." },
+      { frage: "Welche Daten sammelt die App?", antwort: "Keine. Favoriten, Notizen und eigene Rezepte bleiben auf dem Gerät. Hinaus gehen sie nur, wenn du selbst eine Sicherung speicherst oder die Einkaufsliste teilst. Ins Netz geht die App nur für den Update-Knopf." },
       { frage: "Für welche Geräte ist die App?", antwort: "Für Handys und Tablets mit Android." },
       { frage: "In welcher Sprache sind Bücher und App?", antwort: "Auf Deutsch." }
     ],
@@ -143,18 +142,17 @@ window.PRODUKT_DATEN = {
       { titel: "Get ready", text: "Set the amount and tick off the ingredients. Anything missing goes on the shopping list." },
       { titel: "Start", text: "One step after another, with a timer." }
     ],
-    neu: { version: "2.0.0", datum: "25 Dec 2026", punkte: [
-      "The baking book and the cookbook now share one app",
-      "New look with the ingredients on a kitchen slip",
-      "“With what you have” finds recipes for your ingredients",
-      "Daily ideas for cooking and baking",
-      "32 new recipes for waffle iron, pan and contact grill"
+    neu: { version: "2.1.0", datum: "26 Dec 2026", punkte: [
+      "The app gets new versions through an update button in the settings",
+      "Since 2.0.0: baking book and cookbook together in one app",
+      "Since 2.0.0: “With what you have” finds recipes for your ingredients",
+      "Since 2.0.0: suggestions for cooking and baking every day"
     ] },
     fragen: [
       { frage: "Do I have to choose a book in the app?", antwort: "No. Both books are included from the start. Search, filters and shopping list always cover everything." },
       { frage: "Can I get the books or the app?", antwort: "No. Everything is for private use only: the books are not sold anywhere and the app is not in any store. There is no download either." },
       { frage: "Do the two books still exist separately?", antwort: "Yes. They remain two separate A4 books, each with its own page here. Only the app brings them together." },
-      { frage: "What data does the app collect?", antwort: "None. Favourites, notes and your own recipes stay on the device. They only leave it if you save a backup or share the shopping list yourself." },
+      { frage: "What data does the app collect?", antwort: "None. Favourites, notes and your own recipes stay on the device. They only leave it if you save a backup or share the shopping list yourself. The app only goes online for the update button." },
       { frage: "Which devices does the app run on?", antwort: "Android phones and tablets." },
       { frage: "Which language are the books and the app in?", antwort: "German." }
     ],

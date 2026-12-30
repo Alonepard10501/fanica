@@ -3,10 +3,12 @@ window.PRODUKT_DATEN = {
   app: "campus", seite: "campus-clash", stil: "b-heat",
   symbol: "bilder/marke/app-campus.webp",
   bilder: [
-    { datei: "bilder/app/campus-start.webp", b: 540, h: 1200 },
-    { datei: "bilder/app/campus-lernplan.webp", b: 540, h: 1200 },
-    { datei: "bilder/app/campus-markt.webp", b: 540, h: 1200 },
-    { datei: "bilder/app/campus-schmiede.webp", b: 540, h: 1200 }
+    { datei: "bilder/app/campus-schulhof-4220.webp", b: 540, h: 1169 },
+    { datei: "bilder/app/campus-klassenfahrt-4220.webp", b: 540, h: 1169 },
+    { datei: "bilder/app/campus-meisterschaft-4220.webp", b: 540, h: 1169 },
+    { datei: "bilder/app/campus-markt-4220.webp", b: 540, h: 1169 },
+    { datei: "bilder/app/campus-schrank-4220.webp", b: 540, h: 1169 },
+    { datei: "bilder/app/campus-profil-4220.webp", b: 540, h: 1169 }
   ],
   de: {
     fakten: ["Android · iOS geplant", "Ohne Konto", "Einzelspiel offline"],
@@ -17,36 +19,41 @@ window.PRODUKT_DATEN = {
       { symbol: "gruppe", titel: "Gemeinsam stärker", text: "Freunde per Code, Duelle über Minispiele, Allianzen mit bis zu zehn Mitgliedern, Wochenprojekt, Mauer und Wochenendturnier." },
       { symbol: "schild", titel: "Fair und privat", text: "Kein Konto, kein eigener Server, kein Pay-to-Win: Premium kauft Komfort, nie Werte." }
     ],
-    galerie: { text: "Vier Aufnahmen aus der Fassung 4.13.0 im Dunkelmodus, aus einem frischen Spielstand mit Beispielwerten. Seit 4.19.0 sieht das Spiel ganz anders aus; neue Aufnahmen folgen.", bilder: [
-      { titel: "Der Start", text: "Oben Level, Diamanten, Gesundheit, Energie und Geld; darunter Aufgaben und die laufenden Fächer." },
-      { titel: "Der Lernplan", text: "Jedes Fach zeigt Dauer, Level und Restzeit; drei Plätze im Werdegang laufen gemeinsam." },
-      { titel: "Markt und Ausrüstung", text: "Sieben Angebote je Tag; Gekauftes erscheint unter „Was du trägst“ und erhöht die Stärke." },
-      { titel: "Die Schmiede", text: "Gegenstände mit Diamanten eine Seltenheit höher aufwerten, bis Mythisch." }
+    galerie: { text: "Sechs Aufnahmen aus Fassung 4.22.0 im Dunkelmodus, mit einer Spielfigur auf Level 20 und Beispielwerten.", bilder: [
+      { titel: "Der Start", text: "Das aufgeschnittene Schulhaus: jeder Raum ist ein Ziel zum Antippen, darunter steht dein Schultag mit fünf Stationen." },
+      { titel: "Die Klassenfahrt", text: "Paris mit drei Stationen in neun Stunden; am Ende warten eine Reisetruhe und ein Andenken." },
+      { titel: "Die Meisterschaft", text: "Einen Verein anmelden und in der Kreisliga um den Vereinspokal antreten." },
+      { titel: "Der Markt", text: "Angebote mit Preisschild; Pfeile zeigen, ob ein Stück besser oder schlechter ist als das, was du trägst." },
+      { titel: "Der Schrank", text: "Alles, was dir gehört. Was du anlegst, trägt auch deine Figur." },
+      { titel: "Das Profil", text: "Die Figur mit ihrer Ausrüstung, darunter Duellstärke, Wissen und Sport." }
     ] },
     erlebnis: { titel: "Die Uhr läuft weiter", kurz: "Live", text: "Jedes Training hat einen festen Endzeitpunkt. Beim nächsten Öffnen rechnet das Spiel die vergangene Zeit nach." },
     funktionen: [
       { gruppe: "Werdegang", symbol: "hut", liste: [
         { symbol: "buch", name: "Fächer lernen", text: "Acht Startfächer, jedes zahlt auf einen von acht Skills ein — vier Wissen, vier Sport." },
         { symbol: "hut", name: "Studium oder Ausbildung", text: "Ab Level 20 geht es weiter, danach folgen Hauptjob und eigenes Unternehmen." },
-        { symbol: "ebenen", name: "Plätze je Bereich", text: "Der Werdegang hat drei Plätze, die gleichzeitig laufen, der Alltag einen mit bis zu drei Durchläufen hintereinander." },
+        { symbol: "ebenen", name: "Plätze je Bereich", text: "Der Werdegang hat drei Plätze, die gleichzeitig laufen, der Alltag einen. Gelernt wird bis zu acht Stunden am Stück weiter; im Alltag laufen so viele Durchläufe hintereinander, wie in acht Stunden passen, mindestens drei." },
         { symbol: "ziel", name: "Spezialisierung", text: "Wer sich festlegt, öffnet Elite-Vereine, Elite-Nebenjobs oder Elite-Jobs." },
-        { symbol: "stern", name: "Neues Schuljahr", text: "Ab Level 80 kannst du ein neues Schuljahr beginnen: zurück auf Level 20, dafür dauerhaft mehr Lohn und kürzeres Training. Danach öffnet die Sternwarte." }
+        { symbol: "stern", name: "Neues Schuljahr", text: "Ab Level 40 kannst du ein neues Schuljahr beginnen: zurück auf Level 20, dafür dauerhaft mehr Lohn und kürzeres Training. Danach öffnet die Sternwarte." }
       ] },
       { gruppe: "Alltag und Markt", symbol: "muenze", liste: [
         { symbol: "muenze", name: "Alltag", text: "Vereine, Nebenjobs, Aufträge und Jobs bringen Geld — jeder Bereich mit eigener Seite." },
-        { symbol: "stapel", name: "Markt, Fahrzeuge und Serien", text: "Täglich sieben Kleidungsstücke im Angebot, ab Level 10 Fahrzeuge vom Bobby Car bis zum Privatjet; eine voll eingefügte Serie gibt dauerhaft die Hälfte ihrer Boni." },
+        { symbol: "stapel", name: "Markt, Schrank und Serien", text: "Täglich neue Kleidung im Angebot, ab Level 10 auch Fahrzeuge. Im Schrank legt ein Tipp das Beste an; eine voll eingefügte Serie gibt dauerhaft die Hälfte ihrer Boni." },
+        { symbol: "haus", name: "Zimmer und Album", text: "Ab Level 6 ein eigenes Zimmer mit neun Möbeln und Pokalwand, ab Level 8 ein Sammelalbum mit 122 Einträgen." },
+        { symbol: "ort", name: "Klassenfahrten", text: "Ab Level 7 zu zehn Zielen, je drei Stationen; am Ende gibt es eine Reisetruhe." },
         { symbol: "werkzeug", name: "Schmiede", text: "Gegenstände mit Diamanten eine Seltenheit höher aufwerten, bis Mythisch; zwei gleichartige Stücke lassen sich auch ohne Diamanten zu einem selteneren kombinieren." },
-        { symbol: "geschenk", name: "Kisten und Truhen", text: "Jeder Levelaufstieg bringt drei verdeckte Kisten: Geld, Diamanten oder einen 24-Stunden-Schub. Truhen gibt es für Erfolge, Siege, die Allianzmauer und sieben Tage Einloggen am Stück." },
-        { symbol: "spiel", name: "Sechs Minispiele", text: "Münzwurf, Rot oder Schwarz, Schere-Stein-Papier, Vier gewinnt, Paare und Tic Tac Toe — um Diamanten, jedes alle vier Stunden, ohne Einsatz." },
+        { symbol: "geschenk", name: "Kisten und Truhen", text: "Jeder Levelaufstieg bringt drei verdeckte Kisten: Geld, Diamanten oder einen 24-Stunden-Schub. Truhen gibt es für Erfolge, Siege, die Allianzmauer und fünf volle Schultage. Sie haben vier Güten mit sichtbaren Chancen, spätestens die zehnte ist mindestens Golden." },
+        { symbol: "spiel", name: "Sechs Minispiele", text: "Münzwurf, Rot oder Schwarz, Schere-Stein-Papier, Vier gewinnt, Paare und Tic Tac Toe — um Diamanten, jedes alle vier Stunden, ohne Einsatz und in drei Stufen von leicht bis schwer." },
         { symbol: "stern", name: "Diamanten-Shop", text: "Für erspielte Diamanten: alle Truhen und Kisten, Tonarten zum Probehören und für sieben Tage ein Tutor oder eine Aushilfe als zusätzlicher Platz." }
       ] },
       { gruppe: "Duell und Kampf", symbol: "duell", liste: [
-        { symbol: "duell", name: "Rundenkampf", text: "100 Lebenspunkte je Seite; die Stärke wirkt über die Trefferchance." },
+        { symbol: "duell", name: "Rundenkampf", text: "100 Lebenspunkte je Seite. Je Runde wählst du Vorstoß, Finte oder Konter oder lässt automatisch kämpfen; richtige Wahl baut Schwung auf, bis ein Volltreffer sitzt." },
         { symbol: "person", name: "Mitschüler", text: "Mitschüler anfreunden oder herausfordern — die Gegnerwahl zeigt ihre Stärke." },
         { symbol: "gruppe", name: "Freundes-Bots", text: "Eigene Bots ausbilden, alle sechs Stunden herausfordern — ein Minispiel entscheidet — und als Helfer einsetzen." },
         { symbol: "spiel", name: "Freundesduell", text: "Freunde zu drei Runden eines Minispiels herausfordern, bis zu fünf Herausforderungen am Tag; der Sieger bekommt eine Duell-Truhe. Damit die Herausforderung ankommt, muss dein Freund die App innerhalb von zwölf Stunden öffnen." },
-        { symbol: "pokal", name: "Aufgaben und Erfolge", text: "Tages-, Wochen- und Monatsaufgaben bringen Geld, Diamanten und Levelpunkte. Sind alle Wochenaufgaben geschafft, öffnet sich die Wochenkiste; Erfolge bringen Truhen." },
-        { symbol: "kalender", name: "Tagesereignisse", text: "Etwa jeden dritten Tag verändert ein Ereignis das Spiel für einen Tag." }
+        { symbol: "pokal", name: "Ligen", text: "Ab Level 5 eine Kampfliga mit fünf Stufen, ab Level 11 die Vereinsmeisterschaft von der Kreisliga bis zur Bundesliga." },
+        { symbol: "liste", name: "Aufgaben und Erfolge", text: "Tages-, Wochen- und Monatsaufgaben bringen Geld, Diamanten und Levelpunkte. Hast du alle fünf Wochenaufgaben bis Stufe drei geschafft, öffnet sich die Wochenkiste; Erfolge bringen Truhen." },
+        { symbol: "kalender", name: "Tagesereignisse", text: "Jeden dritten Tag passiert etwas in der Schule, und du wählst eine von drei Antworten." }
       ] },
       { gruppe: "Freunde und Allianz", symbol: "gruppe", liste: [
         { symbol: "teilen", name: "Freundescode", text: "Freunde verbinden sich per Code oder QR-Code — ohne Konto und ohne eigenen Server." },
@@ -58,19 +65,19 @@ window.PRODUKT_DATEN = {
       ] }
     ],
     schritte: [
-      { titel: "Spielstand anlegen", text: "Namen eingeben und auf Level 1 starten — bis zu drei Spielstände passen auf ein Gerät." },
+      { titel: "Spielstand anlegen", text: "Nach dem Start geht es direkt in die Schule, auf Level 1. Bis zu drei Spielstände passen auf ein Gerät." },
       { titel: "Plätze belegen", text: "Fächer und Alltag starten. Die Zeit läuft, auch wenn das Handy in der Tasche steckt." },
       { titel: "Abholen und aufsteigen", text: "Fertiges abholen, eine der drei Kisten wählen und das nächste Level freischalten." }
     ],
-    neu: { version: "4.19.1", datum: "26.12.2026", punkte: [
-      "Neue Oberfläche seit 4.19.0: ein aufgeschnittenes Schulhaus mit Räumen zum Antippen",
-      "Fünf weitere Räume: Aula, Bibliothek, Werkraum, Loge und Spieltisch",
-      "Alle sechs Minispiele räumlich neu gestaltet",
-      "Allianz, Aufgaben, Shop, Nachrichten, Erfolge und Einstellungen im neuen Look",
-      "Ein Wisch bewegt die ganze Seite, dein Spielstand bleibt erhalten"
+    neu: { version: "4.22.0", datum: "29.12.2026", punkte: [
+      "Eigenes Zimmer mit neun Möbeln und Pokalwand ab Level 6",
+      "Klassenfahrten zu zehn Zielen ab Level 7",
+      "Sammelalbum mit 122 Einträgen ab Level 8",
+      "Vereinsmeisterschaft in vier Ligen ab Level 11, dazu 29 Titel",
+      "Kleidung und Ausrüstung sind an der Figur zu sehen"
     ] },
     fragen: [
-      { frage: "Kostet Campus Clash etwas?", antwort: "Gespielt wird kostenlos. Ein Premium ist vorbereitet, aber noch nicht käuflich: sechs statt drei Plätze im Werdegang, zwei statt einem im Alltag mit bis zu sechs statt drei Durchläufen, Direktnachrichten an Freunde und zwei weitere App-Symbole. In der Testfassung lässt es sich gratis für 30 Tage einschalten. Auch die Diamanten-Pakete im Shop sind noch nicht zu haben — Diamanten gibt es nur im Spiel." },
+      { frage: "Kostet Campus Clash etwas?", antwort: "Gespielt wird kostenlos. Ein Premium ist vorbereitet, aber noch nicht käuflich: sechs statt drei Plätze im Werdegang, zwei statt einem im Alltag mit mindestens sechs statt drei Durchläufen, Direktnachrichten an Freunde und zwei weitere App-Symbole. In der Testfassung lässt es sich gratis für 30 Tage einschalten. Auch die Diamanten-Pakete im Shop sind noch nicht zu haben — Diamanten gibt es nur im Spiel." },
       { frage: "Ist das Pay-to-Win?", antwort: "Nein. Premium kauft Tempo und Komfort, nie Werte, die ein Gratis-Spieler nicht auch erreichen kann." },
       { frage: "Brauche ich Internet oder ein Konto?", antwort: "Ein Konto gibt es nicht. Das ganze Einzelspiel läuft offline; Netz brauchen nur Freunde, Allianz und Direktnachrichten — ohne eigenen Server — sowie die Suche nach einer neuen Fassung in den Einstellungen." },
       { frage: "Was geht von meinem Spielstand hinaus?", antwort: "Sobald du mit Netz spielst, meldet die App Spielkennung, Spielername, Level, Fachstufen, Stärke, Punkte sowie Geschlecht und Farbe der Spielfigur an die öffentlichen Weiterleitungs-Server ntfy.sh und ntfy.envs.net — auch ohne Freunde. Chat und Mitgliederliste der Allianz sind zusätzlich verschlüsselt, Einladungen, Direktnachrichten und dein Spielerstand nicht. Nimm deshalb keinen echten Namen als Spielernamen. Die Kamera wird nur zum Scannen eines QR-Codes gebraucht, Bilder werden weder gespeichert noch gesendet; unter Android schickt der eingebaute QR-Leser von Google technische Nutzungsdaten an Google." },
@@ -92,36 +99,41 @@ window.PRODUKT_DATEN = {
       { symbol: "gruppe", titel: "Stronger together", text: "Friends by code, duels through mini games, alliances of up to ten members, a weekly project, a wall and a weekend tournament." },
       { symbol: "schild", titel: "Fair and private", text: "No account, no server of our own, no pay-to-win: Premium buys comfort, never stats." }
     ],
-    galerie: { text: "Four screenshots from version 4.13.0 in dark mode, taken from a fresh save with sample values. The game has looked completely different since 4.19.0; new screenshots will follow.", bilder: [
-      { titel: "The start", text: "Level, diamonds, health, energy and money on top; below them tasks and the subjects that are running." },
-      { titel: "The study plan", text: "Every subject shows its duration, level and time left; three career slots run together." },
-      { titel: "Market and gear", text: "Seven offers a day; what you buy shows up under “What you wear” and raises your strength." },
-      { titel: "The forge", text: "Upgrade items with diamonds one rarity higher, up to mythic." }
+    galerie: { text: "Six screenshots from version 4.22.0 in dark mode, with a level 20 character and sample values.", bilder: [
+      { titel: "The start", text: "The cut-open school building: every room can be tapped, and below it is your school day with five stops." },
+      { titel: "The class trip", text: "Paris with three stops in nine hours; a travel chest and a souvenir wait at the end." },
+      { titel: "The championship", text: "Enter a club and play for the club cup in the district league." },
+      { titel: "The market", text: "Offers with price tags; arrows show whether an item is better or worse than what you wear." },
+      { titel: "The wardrobe", text: "Everything you own. Whatever you put on, your character wears too." },
+      { titel: "The profile", text: "The character with its gear, then duel strength, knowledge and sport." }
     ] },
     erlebnis: { titel: "The clock keeps running", kurz: "Live", text: "Every training has a fixed end time. The next time you open the app, the game settles the time that has passed." },
     funktionen: [
       { gruppe: "Career", symbol: "hut", liste: [
         { symbol: "buch", name: "Learn subjects", text: "Eight starting subjects, each feeding one of eight skills — four knowledge, four sport." },
         { symbol: "hut", name: "University or apprenticeship", text: "From level 20 it continues, followed by a main job and your own company." },
-        { symbol: "ebenen", name: "Slots per area", text: "Your career has three slots that run at the same time, daily life one with up to three runs in a row." },
+        { symbol: "ebenen", name: "Slots per area", text: "Your career has three slots that run at the same time, daily life has one. Studying continues for up to eight hours in a row; daily life repeats as many runs as fit into eight hours, at least three." },
         { symbol: "ziel", name: "Specialisation", text: "Commit to one path to unlock elite clubs, elite side jobs or elite jobs." },
-        { symbol: "stern", name: "New school year", text: "From level 80 you can start a new school year: back to level 20, in return for permanently higher pay and shorter training. Then the observatory opens." }
+        { symbol: "stern", name: "New school year", text: "From level 40 you can start a new school year: back to level 20, in return for permanently higher pay and shorter training. Then the observatory opens." }
       ] },
       { gruppe: "Daily life and market", symbol: "muenze", liste: [
         { symbol: "muenze", name: "Daily life", text: "Clubs, side jobs, assignments and jobs earn money — each area with its own page." },
-        { symbol: "stapel", name: "Market, vehicles and series", text: "Seven pieces of clothing on offer every day, vehicles from a Bobby Car to a private jet from level 10; a fully inserted series permanently gives half of its bonuses." },
+        { symbol: "stapel", name: "Market, wardrobe and series", text: "New clothing on offer every day, vehicles too from level 10. In the wardrobe one tap puts on the best you own; a fully inserted series permanently gives half of its bonuses." },
+        { symbol: "haus", name: "Room and album", text: "From level 6 a room of your own with nine pieces of furniture and a trophy wall, from level 8 a collector’s album with 122 entries." },
+        { symbol: "ort", name: "Class trips", text: "From level 7 to ten destinations with three stops each; a travel chest waits at the end." },
         { symbol: "werkzeug", name: "Forge", text: "Upgrade items with diamonds one rarity higher, up to mythic; two pieces of the same kind can also be combined into a rarer one without diamonds." },
-        { symbol: "geschenk", name: "Crates and chests", text: "Every level-up brings three hidden crates: money, diamonds or a 24-hour boost. Chests come from achievements, wins, the alliance wall and logging in seven days in a row." },
-        { symbol: "spiel", name: "Six mini games", text: "Coin toss, red or black, rock-paper-scissors, four in a row, pairs and tic-tac-toe — for diamonds, each every four hours, with no stake." },
+        { symbol: "geschenk", name: "Crates and chests", text: "Every level-up brings three hidden crates: money, diamonds or a 24-hour boost. Chests come from achievements, wins, the alliance wall and five full school days. They have four grades with visible odds, and the tenth at the latest is at least golden." },
+        { symbol: "spiel", name: "Six mini games", text: "Coin toss, red or black, rock-paper-scissors, four in a row, pairs and tic-tac-toe — for diamonds, each every four hours, with no stake and in three levels from easy to hard." },
         { symbol: "stern", name: "Diamond shop", text: "For diamonds you have earned: all chests and crates, sound sets to listen to first, and a tutor or helper as an extra slot for seven days." }
       ] },
       { gruppe: "Duel and fight", symbol: "duell", liste: [
-        { symbol: "duell", name: "Turn-based fight", text: "100 hit points per side; strength works through the chance to hit." },
+        { symbol: "duell", name: "Turn-based fight", text: "100 hit points per side. Each round you choose attack, feint or counter, or let the fight run automatically; the right choice builds momentum until a critical hit lands." },
         { symbol: "person", name: "Classmates", text: "Befriend or challenge classmates — the opponent picker shows their strength." },
         { symbol: "gruppe", name: "Friend bots", text: "Train your own bots, challenge them every six hours — a mini game decides — and use them as helpers." },
         { symbol: "spiel", name: "Friend duel", text: "Challenge friends to three rounds of a mini game, up to five challenges a day; the winner gets a duel chest. For the challenge to arrive, your friend has to open the app within twelve hours." },
-        { symbol: "pokal", name: "Tasks and achievements", text: "Daily, weekly and monthly tasks bring money, diamonds and level points. Complete every weekly task and the weekly crate opens; achievements bring chests." },
-        { symbol: "kalender", name: "Daily events", text: "About every third day an event changes the game for one day." }
+        { symbol: "pokal", name: "Leagues", text: "A fight league with five tiers from level 5, and from level 11 the club championship from the district league to the national league." },
+        { symbol: "liste", name: "Tasks and achievements", text: "Daily, weekly and monthly tasks bring money, diamonds and level points. Take all five weekly tasks to tier three and the weekly crate opens; achievements bring chests." },
+        { symbol: "kalender", name: "Daily events", text: "Every third day something happens at school, and you pick one of three answers." }
       ] },
       { gruppe: "Friends and alliance", symbol: "gruppe", liste: [
         { symbol: "teilen", name: "Friend code", text: "Friends connect by code or QR code — no account and no server of our own." },
@@ -133,19 +145,19 @@ window.PRODUKT_DATEN = {
       ] }
     ],
     schritte: [
-      { titel: "Create a save", text: "Enter a name and start at level 1 — up to three saves fit on one device." },
+      { titel: "Create a save", text: "After launch you go straight to school, at level 1. Up to three saves fit on one device." },
       { titel: "Fill your slots", text: "Start subjects and daily life. Time keeps running while the phone is in your pocket." },
       { titel: "Collect and level up", text: "Collect what is done, pick one of three crates and unlock the next level." }
     ],
-    neu: { version: "4.19.1", datum: "26 Dec 2026", punkte: [
-      "New look since 4.19.0: a cut-open school building with rooms to tap",
-      "Five more rooms: assembly hall, library, workshop, lodge and games table",
-      "All six mini-games redesigned in 3D space",
-      "Alliance, tasks, shop, messages, achievements and settings in the new look",
-      "One swipe moves the whole page, and your save is kept"
+    neu: { version: "4.22.0", datum: "29 Dec 2026", punkte: [
+      "A room of your own with nine pieces of furniture and a trophy wall from level 6",
+      "Class trips to ten destinations from level 7",
+      "Collector’s album with 122 entries from level 8",
+      "Club championship in four leagues from level 11, plus 29 titles",
+      "Clothing and gear are visible on the character"
     ] },
     fragen: [
-      { frage: "Does Campus Clash cost anything?", antwort: "Playing is free. A Premium is prepared but cannot be bought yet: six instead of three career slots, two instead of one in daily life with up to six instead of three runs, direct messages to friends and two more app icons. In the test build it can be switched on for 30 days free of charge. The diamond packs in the shop are not available yet either — diamonds only come from playing." },
+      { frage: "Does Campus Clash cost anything?", antwort: "Playing is free. A Premium is prepared but cannot be bought yet: six instead of three career slots, two instead of one in daily life with at least six instead of three runs, direct messages to friends and two more app icons. In the test build it can be switched on for 30 days free of charge. The diamond packs in the shop are not available yet either — diamonds only come from playing." },
       { frage: "Is it pay-to-win?", antwort: "No. Premium buys speed and comfort, never stats a free player could not reach as well." },
       { frage: "Do I need internet or an account?", antwort: "There is no account. The whole single-player game runs offline; only friends, alliance and direct messages need a connection — without a server of our own — plus the search for a new version in the settings." },
       { frage: "What of my game leaves the device?", antwort: "Once you play with a connection, the app reports your game ID, player name, level, subject levels, strength, points and your character’s gender and colour to the public relay servers ntfy.sh and ntfy.envs.net — even without friends. Alliance chat and member list are additionally encrypted, invitations, direct messages and your player status are not. So don’t use your real name as player name. The camera is only used to scan a QR code; images are neither stored nor sent. On Android, the built-in QR reader by Google sends technical usage data to Google." },

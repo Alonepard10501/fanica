@@ -6,16 +6,16 @@
 
   const PRODUKTE = {
     fanica:      { stil: "b-ripple",  bilder: ["app/fanica-tippen-1210", "app/fanica-start-1210", "app/fanica-ergebnisse-1210"] },
-    instinct:    { stil: "b-grass",   bilder: ["app/instinct-1-start", "app/instinct-2-ziel", "app/instinct-3-statistik"] },
+    instinct:    { stil: "b-grass",   bilder: ["app/instinct-start-1100", "app/instinct-runde-1100", "app/instinct-auswertung-1100"] },
     setupleiste: { stil: "b-lantern", bilder: [] },
     neonpunkt:   { stil: "b-helix",   bilder: ["app/neonpunkt-spiel", "app/neonpunkt-start", "app/neonpunkt-bestenliste"] },
     yourfilm:    { stil: "b-heat",    bilder: ["app/yourfilm-regal", "app/yourfilm-start", "app/yourfilm-statistik"] },
     zeitwissen:  { stil: "b-heat",    bilder: ["app/zeitanker-1-heute", "app/zeitanker-2-zeitraum"] },
     tankspur:    { stil: "b-heat",    bilder: ["app/tankspur-uebersicht", "app/tankspur-preis", "app/tankspur-jahre"] },
-    scheinbar:   { stil: "b-lantern", bilder: ["app/scheinbar-schein", "app/scheinbar-start", "app/scheinbar-ziehungen"] },
-    ablesbar:    { stil: "b-lantern", bilder: ["app/ablesbar-uebersicht", "app/ablesbar-eingabe", "app/ablesbar-rechnung"] },
+    scheinbar:   { stil: "b-lantern", bilder: ["app/scheinbar-tresor-1022", "app/scheinbar-schein-1022", "app/scheinbar-ziehungen-1022"] },
+    ablesbar:    { stil: "b-lantern", bilder: ["app/ablesbar-hauptseite-150", "app/ablesbar-uebersicht-150", "app/ablesbar-pruefung-150"] },
     grow:        { stil: "b-grass",   bilder: [] },
-    campus:      { stil: "b-heat",    bilder: ["app/campus-start", "app/campus-lernplan", "app/campus-schmiede"] },
+    campus:      { stil: "b-heat",    bilder: ["app/campus-schulhof-4220", "app/campus-klassenfahrt-4220", "app/campus-profil-4220"] },
     familie:     { stil: "b-grass",   bilder: ["app/familie-start", "app/familie-module", "app/familie-analyse"] },
     scorewerk:   { stil: "b-lantern", quer: [1200, 712], bilder: ["app/scorewerk-uebersicht", "app/scorewerk-chart"] },
     topfteig:    { stil: "b-lantern", teile: "topfteig.teile",
@@ -66,7 +66,7 @@
       if (!p.bilder.length) {
         return `<img class="finder-symbol" src="${eintrag(id).querySelector("img").getAttribute("src")}" alt="" width="132" height="132">`;
       }
-      const [b, h] = p.quer || [540, id === "instinct" ? 1170 : 1200];
+      const [b, h] = p.quer || [540, id === "instinct" ? 1170 : id === "campus" ? 1169 : 1200];
       const punkte = p.bilder.length < 2 ? "" : `<div class="finder-punkte">${p.bilder.map((x, i) => `
         <button type="button" data-bild="${i}" aria-pressed="${i === bild}"
           aria-label="${sicher(T("start.bildZeigen").replace("{nr}", i + 1))}"></button>`).join("")}</div>`;

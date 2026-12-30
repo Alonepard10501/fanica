@@ -3,9 +3,12 @@ window.PRODUKT_DATEN = {
   app: "instinct", seite: "instinct-scoring", stil: "b-grass",
   symbol: "bilder/marke/app-instinct.webp",
   bilder: [
-    { datei: "bilder/app/instinct-1-start.webp", b: 540, h: 1170 },
-    { datei: "bilder/app/instinct-2-ziel.webp", b: 540, h: 1170 },
-    { datei: "bilder/app/instinct-3-statistik.webp", b: 540, h: 1170 }
+    { datei: "bilder/app/instinct-start-1100.webp", b: 540, h: 1170 },
+    { datei: "bilder/app/instinct-runde-1100.webp", b: 540, h: 1170 },
+    { datei: "bilder/app/instinct-auswertung-1100.webp", b: 540, h: 1170 },
+    { datei: "bilder/app/instinct-parcours-1100.webp", b: 540, h: 1170 },
+    { datei: "bilder/app/instinct-statistik-1100.webp", b: 540, h: 1170 },
+    { datei: "bilder/app/instinct-ausruestung-1100.webp", b: 540, h: 1170 }
   ],
   de: {
     fakten: ["Fünf Wertungssysteme", "Werten ohne Internet", "Werten bleibt gratis"],
@@ -13,14 +16,17 @@ window.PRODUKT_DATEN = {
     vorteile: [
       { symbol: "ziel", titel: "Ein Tipp je Treffer", text: "Trefferzone antippen, die App rechnet die Punkte im gewählten Wertungssystem aus." },
       { symbol: "offline", titel: "Werten ohne Netz", text: "Runden, Parcours und Statistik liegen auf dem Gerät, ohne Werbung und ohne Tracking — im Wald wie zu Hause." },
-      { symbol: "telefon", titel: "Gebaut für draußen", text: "Große Tasten für Kill, Körper und Vorbei, gut zu treffen auch mit Handschuh." },
+      { symbol: "telefon", titel: "Gebaut für draußen", text: "Große, erhabene Tasten für Spot, Kill, Körper und Vorbei, gut zu treffen auch mit Handschuh." },
       { symbol: "schild", titel: "Der Schütze entscheidet", text: "Die App bewertet und korrigiert nichts. Abgeschlossene Runden bleiben unverändert." }
     ],
     erlebnis: { titel: "Fünf Wertungssysteme, eine Scheibe", kurz: "Scheibe", text: "Tipp auf eine Zone — du siehst sofort, was sie in jedem System zählt. Genau diese Umrechnung nimmt dir die App im Parcours ab." },
-    galerie: { text: "Aufnahmen aus der laufenden App, im Dunkelmodus.", bilder: [
-      { titel: "Die Startseite", text: "Neue Runde, Profil, Spine-Rechner und Statistik — der grüne Knopf führt direkt zur Runde." },
-      { titel: "Ziel für Ziel", text: "Entfernung, Pflock und Steigung oben, darunter das Zielfoto und die großen Trefferzonen." },
-      { titel: "Die Statistik", text: "Punkteschnitt, Trefferquote je Zone und Bestwert der letzten zehn Runden, filterbar nach Schütze, Zuggewicht und Wertungssystem." }
+    galerie: { text: "Sechs Aufnahmen aus Fassung 1.10.0 im Dunkelmodus. Schützen, Parcours und Punkte darin sind Beispiele.", bilder: [
+      { titel: "Die Startseite", text: "Neue Runde, Profil, Spine-Rechner und Statistiken — die grüne Taste führt direkt zur Runde." },
+      { titel: "Ziel für Ziel", text: "Oben das Tier mit Entfernung, Pflock und Steigung, darunter je Schütze die großen Treffertasten für Spot, Kill, Körper und Vorbeigeschossen." },
+      { titel: "Die Auswertung", text: "Das Podium mit den Plätzen eins bis drei, darunter Kennzahlen und alle Schützen mit ihrem Schnitt." },
+      { titel: "Der eigene Parcours", text: "Jedes Ziel mit Tier, Entfernung, Pflock und Steigung; Runden und Bilder liegen in eigenen Reitern." },
+      { titel: "Die Statistik", text: "Punkteschnitt, Trefferquote je Zone und Rekord, filterbar nach Schütze, Zuggewicht und Spielmodus." },
+      { titel: "Die Ausrüstung", text: "Bögen mit Zuggewicht und Pfeilsetups mit Spine und Gewicht auf einer Seite." }
     ] },
     funktionen: [
       { gruppe: "Runde", symbol: "ziel", liste: [
@@ -32,8 +38,8 @@ window.PRODUKT_DATEN = {
         { symbol: "uhr", name: "Unterbrechen und fortsetzen", text: "Eine laufende Runde lässt sich jederzeit später weiterspielen." }
       ] },
       { gruppe: "Parcours und Ausrüstung", symbol: "ort", liste: [
-        { symbol: "ort", name: "Eigene Parcours", text: "Jedes Ziel mit Tiermotiv, Entfernung, Pflock und Steigung — einmal angelegt, immer in der Runde." },
-        { symbol: "suche", name: "Parcours-Suche", text: "Bogenplätze und Parcours in Deutschland nach Postleitzahl und Umkreis finden, mit Daten von OpenStreetMap (Premium+)." },
+        { symbol: "ort", name: "Eigene Parcours", text: "Jedes Ziel mit Tiermotiv, Entfernung, Pflock und Steigung — einmal angelegt, immer in der Runde. Zielfotos sind gratis und liegen im Reiter „Bilder“." },
+        { symbol: "suche", name: "Parcours-Suche", text: "Bogenplätze und Parcours in Deutschland, Österreich und der Schweiz nach Postleitzahl und Umkreis finden, mit Daten von OpenStreetMap (Premium+)." },
         { symbol: "pfeil", name: "Bögen und Pfeilsetups", text: "Typ, Zuggewicht, Bogenlänge und Standhöhe, dazu Schaft, Spine, Länge, FOC, Befiederung und Spitze." },
         { symbol: "stapel", name: "Ausrüstung je Runde", text: "Die Ausrüstung wird je Runde festgehalten — die Historie stimmt auch nach einem Umbau." },
         { symbol: "rechner", name: "Spine-Rechner", text: "Empfiehlt den passenden Holzspine in Pfund und Carbonspine als Zahl und übernimmt ihn als Pfeilsetup (Premium)." }
@@ -48,10 +54,11 @@ window.PRODUKT_DATEN = {
       ] },
       { gruppe: "Daten und Turniere", symbol: "schild", liste: [
         { symbol: "offline", name: "Ohne Internet", text: "Werten, Parcours und Statistik laufen ohne Netz; das Profil liegt auf dem Gerät." },
-        { symbol: "download", name: "Backup als Datei", text: "Runden, Schützen und Parcours als Datei mit Prüfsumme sichern — ohne Bögen, Pfeilsetups, Gruppen, eigene Turniere und Fotos. Das Einspielen gehört zu Premium." },
+        { symbol: "download", name: "Backup als Datei", text: "Runden, Schützen, Parcours, Bögen, Pfeilsetups, Gruppen, eigene Varianten, Turniere, Spine-Profile und Zielfotos in einer Datei mit Prüfsumme. Das Profil und sein Passwort sind nicht dabei, die Datei ist nicht verschlüsselt. Sichern ist gratis, das Einspielen gehört zu Premium." },
         { symbol: "teilen", name: "Bericht als PDF", text: "Den Rundenbericht als PDF teilen (Premium+)." },
         { symbol: "kalender", name: "Turniere", text: "Übersicht großer Turnierserien mit Saisonhinweis und Link zum Veranstalter, dazu eigene Turniere mit Datum (Premium)." },
-        { symbol: "globus", name: "Deutsch und Englisch", text: "Die Sprache lässt sich in den Einstellungen wechseln; einzelne Texte gibt es nur auf Deutsch." }
+        { symbol: "palette", name: "Aussehen", text: "Hell, dunkel oder wie das Gerät, drei Schriftgrößen und Treffertasten als Scheibe, farbig oder einfarbig." },
+        { symbol: "globus", name: "Deutsch und Englisch", text: "Die Sprache lässt sich in den Einstellungen wechseln." }
       ] }
     ],
     schritte: [
@@ -59,18 +66,19 @@ window.PRODUKT_DATEN = {
       { titel: "Ziel für Ziel werten", text: "Trefferzone antippen, weiter zum nächsten Ziel. Die Punkte rechnet die App." },
       { titel: "Auswerten", text: "Podium am Ende, alles Weitere in der Statistik und im Bericht als PDF." }
     ],
-    neu: { version: "1.0.1 (App Store)", datum: "04.08.2026", punkte: [
-      "Weißes App-Symbol als Standard",
-      "Das App-Symbol lässt sich jetzt auch auf dem iPhone wechseln",
-      "Die Datensicherung sitzt direkt im Profil unter den Profil-Einstellungen",
-      "Kleinere Verbesserungen an den Einstellungen"
+    neu: { version: "1.10.0 (App Store)", datum: "29.12.2026", punkte: [
+      "Neue Gestaltung „Klassisch“ mit Holz, Himmel und Logo",
+      "Neue Startseite: eine offene Runde siehst du auf einen Blick",
+      "Dunkelgrüne, erhabene Tasten und Bilder echter Gegenstände statt Symbole",
+      "Optik „Lichtung“ mit Fotos aus dem Wald (Premium+)",
+      "Das App-Symbol lässt sich jetzt schon mit Premium wechseln"
     ] },
     preise: {
       satz: "Runden schießen und werten bleibt dauerhaft kostenlos. Premium+ lässt sich einmalig sieben Tage gratis testen — ohne Zahlung und ohne Abo.",
       karten: [
         { name: "Gratis", preis: "0 €", zusatz: "für immer", punkte: ["Spielen und Runden komplett", "3 Schützen, je 1 Bogen und Setup", "Historie: letzte Runde", "Backup erstellen, Name ändern", "Eigene Parcours anlegen"] },
-        { name: "Premium", preis: "1,99 €", zusatz: "im Monat (App Store) bzw. je 4 Wochen (Google Play) · oder 19,99 € im Jahr", punkte: ["Unbegrenzt Schützen und Gruppen", "Statistik komplett, Profil, Turniere", "Mehrere Bögen und Setups, Equipment ändern", "Löschen, Backup einspielen", "Spine-Rechner (1 Pfeil-Profil)", "Historie: letzte 3 Runden", "7 Farben und 10 Symbole"] },
-        { name: "Premium+", preis: "2,99 €", zusatz: "im Monat (App Store) bzw. je 4 Wochen (Google Play) · oder 29,99 € im Jahr", punkte: ["Alles aus Premium", "Duell-Modus", "Volle Historie", "Parcours-Suche (PLZ und Umkreis)", "Alle 30 Farben und 30 Symbole", "Spine-Profile speichern und vergleichen", "Statistik-Export (CSV)", "Rundenbericht als PDF", "Turnier-Ergebnisliste teilen", "App-Symbol wechseln"] }
+        { name: "Premium", preis: "1,99 €", zusatz: "im Monat (App Store) bzw. je 4 Wochen (Google Play) · oder 19,99 € im Jahr", punkte: ["Unbegrenzt Schützen und Gruppen", "Statistik komplett, Profil, Turniere", "Mehrere Bögen und Setups, Equipment ändern", "Löschen, Backup einspielen", "Spine-Rechner (1 Pfeil-Profil)", "Historie: letzte 3 Runden", "7 Farben und 10 Symbole", "App-Symbol wechseln"] },
+        { name: "Premium+", preis: "2,99 €", zusatz: "im Monat (App Store) bzw. je 4 Wochen (Google Play) · oder 29,99 € im Jahr", punkte: ["Alles aus Premium", "Duell-Modus", "Volle Historie", "Parcours-Suche (PLZ und Umkreis)", "Alle 30 Farben und 30 Symbole", "Spine-Profile speichern und vergleichen", "Statistik-Export (CSV)", "Rundenbericht als PDF", "Turnier-Ergebnisliste teilen", "Optik „Lichtung“ mit Fotos aus dem Wald"] }
       ],
       fuss: "Alle Preise inkl. MwSt. Das Abo verlängert sich automatisch und ist jederzeit über den App Store bzw. Google Play kündbar."
     },
@@ -91,14 +99,17 @@ window.PRODUKT_DATEN = {
     vorteile: [
       { symbol: "ziel", titel: "One tap per hit", text: "Tap the hit zone; the app works out the points in the chosen scoring system." },
       { symbol: "offline", titel: "Scores without a signal", text: "Rounds, courses and statistics are kept on the device, without ads or tracking — in the woods as at home." },
-      { symbol: "telefon", titel: "Built for outdoors", text: "Large buttons for kill, body and miss, easy to hit even with a glove." },
+      { symbol: "telefon", titel: "Built for outdoors", text: "Large raised buttons for spot, kill, body and miss, easy to hit even with a glove." },
       { symbol: "schild", titel: "The archer decides", text: "The app neither judges nor corrects. Finished rounds stay unchanged." }
     ],
     erlebnis: { titel: "Five scoring systems, one target", kurz: "Target", text: "Tap a zone and see at once what it counts in every system. That is exactly the conversion the app does for you on the course." },
-    galerie: { text: "Screens from the running app, in dark mode.", bilder: [
+    galerie: { text: "Six screens from version 1.10.0 in dark mode. The archers, course and points in them are examples; the screens show the German version.", bilder: [
       { titel: "The home screen", text: "New round, profile, spine calculator and statistics — the green button leads straight to the round." },
-      { titel: "Target by target", text: "Distance, peg and slope at the top, below them the target photo and the large hit zones." },
-      { titel: "The statistics", text: "Average score, hit rate per zone and best score of the last ten rounds, filtered by archer, draw weight and scoring system." }
+      { titel: "Target by target", text: "The animal with distance, peg and slope at the top, below it large hit buttons for spot, kill, body and miss for each archer." },
+      { titel: "The result", text: "The podium with places one to three, followed by key figures and every archer with their average." },
+      { titel: "Your own course", text: "Every target with animal, distance, peg and slope; rounds and pictures have tabs of their own." },
+      { titel: "The statistics", text: "Average score, hit rate per zone and record, filtered by archer, draw weight and scoring mode." },
+      { titel: "The gear", text: "Bows with draw weight and arrow setups with spine and weight on one page." }
     ] },
     funktionen: [
       { gruppe: "Round", symbol: "ziel", liste: [
@@ -110,8 +121,8 @@ window.PRODUKT_DATEN = {
         { symbol: "uhr", name: "Pause and resume", text: "A running round can be continued later at any time." }
       ] },
       { gruppe: "Courses and gear", symbol: "ort", liste: [
-        { symbol: "ort", name: "Your own courses", text: "Every target with animal, distance, peg and slope — set up once, always in the round." },
-        { symbol: "suche", name: "Course search", text: "Find archery ranges and courses in Germany by postcode and radius, using OpenStreetMap data (Premium+)." },
+        { symbol: "ort", name: "Your own courses", text: "Every target with animal, distance, peg and slope — set up once, always in the round. Target photos are free and kept in the “Pictures” tab." },
+        { symbol: "suche", name: "Course search", text: "Find archery ranges and courses in Germany, Austria and Switzerland by postcode and radius, using OpenStreetMap data (Premium+)." },
         { symbol: "pfeil", name: "Bows and arrow setups", text: "Type, draw weight, bow length and brace height, plus shaft, spine, length, FOC, fletching and point." },
         { symbol: "stapel", name: "Gear per round", text: "The gear is recorded for each round — the history stays right even after a change." },
         { symbol: "rechner", name: "Spine calculator", text: "Recommends the matching wood spine in pounds and carbon spine as a number and saves it as an arrow setup (Premium)." }
@@ -126,10 +137,11 @@ window.PRODUKT_DATEN = {
       ] },
       { gruppe: "Data and tournaments", symbol: "schild", liste: [
         { symbol: "offline", name: "No internet needed", text: "Scoring, courses and statistics work without a connection; the profile is kept on the device." },
-        { symbol: "download", name: "Backup as a file", text: "Save rounds, archers and courses as a file with checksum — without bows, arrow setups, groups, your own tournaments and photos. Restoring is part of Premium." },
+        { symbol: "download", name: "Backup as a file", text: "Rounds, archers, courses, bows, arrow setups, groups, your own variants, tournaments, spine profiles and target photos in one file with checksum. The profile and its password are not included, and the file is not encrypted. Backing up is free, restoring is part of Premium." },
         { symbol: "teilen", name: "Report as PDF", text: "Share the round report as a PDF (Premium+)." },
         { symbol: "kalender", name: "Tournaments", text: "Overview of major tournament series with season note and link to the organiser, plus your own tournaments with a date (Premium)." },
-        { symbol: "globus", name: "German and English", text: "Switch the language in the settings; a few texts are in German only." }
+        { symbol: "palette", name: "Appearance", text: "Light, dark or like the device, three text sizes and hit buttons as target face, coloured or plain." },
+        { symbol: "globus", name: "German and English", text: "Switch the language in the settings." }
       ] }
     ],
     schritte: [
@@ -137,18 +149,19 @@ window.PRODUKT_DATEN = {
       { titel: "Score target by target", text: "Tap the hit zone, move on to the next target. The app does the maths." },
       { titel: "Review", text: "Podium at the end, everything else in the statistics and the PDF report." }
     ],
-    neu: { version: "1.0.1 (App Store)", datum: "4 Aug 2026", punkte: [
-      "White app icon as the default",
-      "The app icon can now be changed on the iPhone too",
-      "Backup now sits directly in the profile under the profile settings",
-      "Minor improvements to the settings"
+    neu: { version: "1.10.0 (App Store)", datum: "29 Dec 2026", punkte: [
+      "New “Classic” look with wood, sky and logo",
+      "New home screen: an open round is visible at a glance",
+      "Dark green raised buttons and pictures of real objects instead of symbols",
+      "“Clearing” look with photos from the woods (Premium+)",
+      "The app icon can now be changed with Premium already"
     ] },
     preise: {
       satz: "Shooting and scoring rounds stays free for good. Premium+ can be tried once for seven days — no payment and no subscription.",
       karten: [
         { name: "Free", preis: "€0", zusatz: "forever", punkte: ["Full rounds and scoring", "3 archers, 1 bow and setup each", "History: last round", "Create backup, change name", "Create your own courses"] },
-        { name: "Premium", preis: "€1.99", zusatz: "a month (App Store) or every 4 weeks (Google Play) · or €19.99 a year", punkte: ["Unlimited archers and groups", "Full statistics, profile, tournaments", "Several bows and setups, edit equipment", "Delete, restore backup", "Spine calculator (1 arrow profile)", "History: last 3 rounds", "7 colours and 10 symbols"] },
-        { name: "Premium+", preis: "€2.99", zusatz: "a month (App Store) or every 4 weeks (Google Play) · or €29.99 a year", punkte: ["Everything in Premium", "Duel mode", "Full history", "Course search (postcode and radius)", "All 30 colours and 30 symbols", "Save and compare spine profiles", "Statistics export (CSV)", "Round report as PDF", "Share tournament results", "Change app icon"] }
+        { name: "Premium", preis: "€1.99", zusatz: "a month (App Store) or every 4 weeks (Google Play) · or €19.99 a year", punkte: ["Unlimited archers and groups", "Full statistics, profile, tournaments", "Several bows and setups, edit equipment", "Delete, restore backup", "Spine calculator (1 arrow profile)", "History: last 3 rounds", "7 colours and 10 symbols", "Change app icon"] },
+        { name: "Premium+", preis: "€2.99", zusatz: "a month (App Store) or every 4 weeks (Google Play) · or €29.99 a year", punkte: ["Everything in Premium", "Duel mode", "Full history", "Course search (postcode and radius)", "All 30 colours and 30 symbols", "Save and compare spine profiles", "Statistics export (CSV)", "Round report as PDF", "Share tournament results", "“Clearing” look with photos from the woods"] }
       ],
       fuss: "All prices incl. VAT. The subscription renews automatically and can be cancelled at any time via the App Store or Google Play."
     },
@@ -158,7 +171,7 @@ window.PRODUKT_DATEN = {
       { frage: "Which scoring systems does it know?", antwort: "IFAA Hunter with 20/16/12, IFAA Animal with up to three arrows (20/16/12, then 14/10/8, then 8/6/4), WA 3D with 11/10/8/5, target face with 5/4/3 and Club 3D with 20/18/16/14/10/8. The points may differ from the current federation rules; for your tournament you can set up your own variant with your own points." },
       { frage: "Which devices does the app run on?", antwort: "iPhone and iPad with iOS 15 or later, Android 7.0 or later. On Google Play it is still in testing." },
       { frage: "What needs a subscription?", antwort: "Statistics, profile, tournaments, spine calculator, groups, deleting entries and restoring a backup need Premium. The history shows the last round for free, the last three with Premium and all of them with Premium+." },
-      { frage: "How do I cancel the subscription?", antwort: "In the App Store or on Google Play under “Subscriptions”. The “Premium beenden” button in the app does not cancel the subscription." },
+      { frage: "How do I cancel the subscription?", antwort: "In the App Store or on Google Play under “Subscriptions”. The “End Premium” button in the app does not cancel the subscription." },
       { frage: "Who is behind the app?", antwort: "Instinct Scoring is a cooperation between Bogensport Instinct and FaNiCa Fun — made by archers for archers." }
     ],
     abschluss: { titel: "Your course. Your performance. Your progress.", text: "The archer decides. The app documents.", stand: "Available on the App Store — still in testing on Google Play." }

@@ -61,18 +61,18 @@ window.PRODUKT_DATEN = {
       { titel: "Abrufen", text: "„Kurse abrufen“ holt Kurse und Kennzahlen, die Wertungen entstehen von selbst." },
       { titel: "Ansehen", text: "Übersicht, Signale, Zonen und Verlauf vergleichen." }
     ],
-    neu: { version: "1.5.0", datum: "24.12.2026", punkte: [
-      "Depot-Übersicht mit 3D-Diagrammen und Vergleich zum Stichtag",
-      "Zwei weitere Wertungen: Piotroski F-Score und Trend-Template",
-      "Regelsignal aus fünf Stimmen mit Begründung",
-      "Flaggen, Wimpel und Zonen mit eigenen Schaltern",
-      "ScoreWerk als App für Android"
+    neu: { version: "1.5.1", datum: "26.12.2026", punkte: [
+      "Fehler beim Start behoben",
+      "Update-Knopf in der Android-App",
+      "Seit 1.5.0: Depot-Übersicht mit 3D-Diagrammen und Vergleich zum Stichtag",
+      "Seit 1.5.0: Piotroski F-Score, Trend-Template und Regelsignal aus fünf Stimmen",
+      "Seit 1.5.0: ScoreWerk als App für Android"
     ] },
     fragen: [
       { frage: "Kann ich ScoreWerk bekommen?", antwort: "Nein. ScoreWerk ist nur für die private Nutzung gebaut; es gibt keinen Download und nichts zu kaufen." },
       { frage: "Ist das eine Anlageberatung?", antwort: "Nein. Das Programm rechnet feste Regeln nach. Kaufen, Halten und Verkaufen sind das Ergebnis dieser Regeln, keine Empfehlung." },
       { frage: "Auf welchen Geräten läuft es?", antwort: "Als Programm unter Windows und als App für Android. Eine iPhone-Fassung ist vorbereitet, aber noch nicht gebaut." },
-      { frage: "Braucht ScoreWerk Internet?", antwort: "Nur zum Abrufen von Kursen, Kennzahlen und Index-Listen. Alles Gespeicherte lässt sich ohne Netz ansehen." },
+      { frage: "Braucht ScoreWerk Internet?", antwort: "Nur zum Abrufen von Kursen, Kennzahlen und Index-Listen und für den Update-Knopf. Alles Gespeicherte lässt sich ohne Netz ansehen." },
       { frage: "Woher kommen die Daten?", antwort: "Kurse und Kennzahlen aus frei zugänglichen Finanzquellen im Netz, die Index-Listen aus Wikipedia. Gespeichert wird alles nur auf dem eigenen Gerät." },
       { frage: "In welcher Sprache läuft es?", antwort: "Nur auf Deutsch." }
     ],
@@ -128,18 +128,18 @@ window.PRODUKT_DATEN = {
       { titel: "Fetch", text: "One button fetches prices and key figures; the ratings follow by themselves." },
       { titel: "Look", text: "Compare overview, signals, zones and history." }
     ],
-    neu: { version: "1.5.0", datum: "24 Dec 2026", punkte: [
-      "Portfolio overview with 3D charts and comparison to the key date",
-      "Two more ratings: Piotroski F-Score and Trend Template",
-      "Rule signal from five votes with reasons",
-      "Flags, pennants and zones with their own switches",
-      "ScoreWerk as an Android app"
+    neu: { version: "1.5.1", datum: "26 Dec 2026", punkte: [
+      "Start-up error fixed",
+      "Update button in the Android app",
+      "Since 1.5.0: portfolio overview with 3D charts and comparison with the reference date",
+      "Since 1.5.0: Piotroski F-Score, trend template and a rule signal from five votes",
+      "Since 1.5.0: ScoreWerk as an app for Android"
     ] },
     fragen: [
       { frage: "Can I get ScoreWerk?", antwort: "No. ScoreWerk was built for private use only; there is no download and nothing to buy." },
       { frage: "Is this investment advice?", antwort: "No. The program works through fixed rules. Buy, hold and sell are the result of those rules, not a recommendation." },
       { frage: "Which devices does it run on?", antwort: "As a program on Windows and as an app on Android. An iPhone version is prepared but not built yet." },
-      { frage: "Does ScoreWerk need the internet?", antwort: "Only to fetch prices, key figures and index lists. Everything stored can be viewed offline." },
+      { frage: "Does ScoreWerk need the internet?", antwort: "Only to fetch prices, key figures and index lists and for the update button. Everything stored can be viewed offline." },
       { frage: "Where does the data come from?", antwort: "Prices and key figures from freely available financial sources on the web, the index lists from Wikipedia. Everything is stored only on your own device." },
       { frage: "Which language does it use?", antwort: "German only." }
     ],
