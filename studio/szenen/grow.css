@@ -13,7 +13,7 @@
 .gr-links { padding: 40px 28px 0 26px; font-family: var(--serif); }
 .gr-seite figure { margin: 0; background: #f2ead9; padding: 9px 9px 0; box-shadow: 0 5px 9px rgba(40, 26, 10, .42), 0 0 1px rgba(40, 26, 10, .6); } .gr-seite figure img { width: 100%; height: auto; } .gr-seite figcaption { font: italic 400 28px/1.6 var(--serif); text-align: center; color: #21190f; }
 .gr-foto figure { width: 262px; margin: 6px auto 0; rotate: -2.5deg; } .gr-links[data-i="0"] .gr-foto figure { width: 340px; margin-top: 40px; }
-.gr-links dl { margin: 18px 0 0; } .gr-links dl div { display: flex; justify-content: space-between; gap: 1rem; padding: 7px 0; border-bottom: 1px solid rgba(33, 25, 15, .32); font-size: 28px; white-space: nowrap; } .gr-links dt { color: #4b3d28; } .gr-links dd { margin: 0; font-style: italic; }
+.gr-links .gr-app figure { width: 350px; margin-top: 8px; }
 .gr-links ul { list-style: none; padding: 0; margin-top: 64px; } .gr-links li { font: italic 400 46px/1.15 var(--serif); padding: 26px 0 26px 58px; position: relative; border-bottom: 1px solid rgba(33, 25, 15, .32); } .gr-links li::before { content: ""; position: absolute; left: 6px; top: 32px; width: 17px; height: 32px; border: solid #1d6a3f; border-width: 0 4px 4px 0; rotate: 42deg; }
 .gr-paar { display: grid; grid-template-columns: 1fr 1fr; gap: 26px 22px; margin-top: 12px; } .gr-paar figure:nth-child(odd) { rotate: -2deg; } .gr-paar figure:nth-child(even) { rotate: 1.6deg; }
 

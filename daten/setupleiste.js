@@ -2,7 +2,11 @@
 window.PRODUKT_DATEN = {
   app: "setupleiste", seite: "setupleiste", stil: "b-lantern",
   symbol: "bilder/marke/app-setupleiste.webp",
-  bilder: [],
+  bilder: [
+    { datei: "bilder/app/setupleiste-bestwerte-100.webp", b: 1600, h: 900 },
+    { datei: "bilder/app/setupleiste-leiste-100.webp", b: 1600, h: 900 },
+    { datei: "bilder/app/setupleiste-zahnrad-100.webp", b: 1600, h: 900 }
+  ],
   de: {
     fakten: ["Windows · 64 Bit", "Kostenlos", "Ohne Konto"],
     blickSatz: "Eine schmale Leiste mittig am oberen Bildschirmrand, die live zeigt, was der Rechner gerade tut — und nebenbei Bestwerte sammelt.",
@@ -13,6 +17,11 @@ window.PRODUKT_DATEN = {
       { symbol: "schild", titel: "Ehrlich beschriftet", text: "Die Prozessor-Watt sind geschätzt, der Akkustand in mAh ist umgerechnet. Das steht im Zahnrad-Menü; in der Leiste trägt nur der Akku ein Sternchen." }
     ],
     erlebnis: { titel: "So sieht die Leiste aus", kurz: "Leiste", text: "Nachgebaut im Hausstil, mit den wichtigsten Feldern des Programms und leicht gekürzten Beschriftungen." },
+    galerie: { text: "Drei echte Aufnahmen aus Fassung 1.0.0 unter Windows, auf dunklem Grund.", bilder: [
+      { titel: "Die Bestwerte", text: "Der Pokal öffnet die Liste mit Tiefst- und Höchstwerten für Heute, Woche, Monat, Jahr und gesamt." },
+      { titel: "Die Leiste", text: "Eine Zeile am oberen Bildschirmrand, hier in der Größe Mittel." },
+      { titel: "Das Zahnrad-Menü", text: "Jede Anzeige hat ihre Farbe und lässt sich einzeln abschalten." }
+    ] },
     szene: [
       { titel: "Oben, ganz schmal", text: "Die Leiste sitzt mittig am Bildschirmrand und bleibt über allen Fenstern." },
       { titel: "Der Rechner arbeitet", text: "Ping, Prozessor, Grafikkarte, Speicher und Watt laufen live mit." },
@@ -73,6 +82,11 @@ window.PRODUKT_DATEN = {
       { symbol: "schild", titel: "Honestly labelled", text: "Processor watts are estimated, battery mAh is converted. The gear menu says so; in the bar itself only the battery carries an asterisk." }
     ],
     erlebnis: { titel: "What the bar looks like", kurz: "Bar", text: "Rebuilt in the house style with the program’s main fields. The labels are translated here; the program itself is in German." },
+    galerie: { text: "Three real captures of version 1.0.0 on Windows, on a dark background. The program is in German.", bilder: [
+      { titel: "The records", text: "The trophy opens the list with lows and highs for today, week, month, year and in total." },
+      { titel: "The bar", text: "One line at the top of the screen, here in the medium size." },
+      { titel: "The gear menu", text: "Every reading has its own colour and can be switched off separately." }
+    ] },
     szene: [
       { titel: "At the top, very slim", text: "The bar sits in the middle of the screen edge and stays above all windows." },
       { titel: "The computer at work", text: "Ping, processor, graphics card, memory and watts run along live." },

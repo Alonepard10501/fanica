@@ -77,7 +77,8 @@ window.PRODUKT_DATEN = {
       { titel: "Tanken eintragen", text: "Der Knopf „Tanken“ öffnet das Formular — von Hand ausfüllen oder den Beleg fotografieren." },
       { titel: "Auswertung ablesen", text: "Übersicht und Statistik zeigen Ausgaben, Verbrauch und Preise, Jahr für Jahr." }
     ],
-    neu: { version: "1.0.1", datum: "Testfassung vom 30.12.2026", punkte: [
+    neu: { version: "1.0.2", datum: "Testfassung vom 30.12.2026", punkte: [
+      "Mehr Sicherheit bei der Anmeldung; Konten und Daten auf dem Handy bleiben erhalten",
       "Häkchen „Nicht vollgetankt“ für Teilfüllungen",
       "Wiederherstellungscode für ein vergessenes Passwort",
       "Sicherung mit Fahrzeugen, Fotos und Einstellungen in einer Datei",
@@ -173,7 +174,8 @@ window.PRODUKT_DATEN = {
       { titel: "Log a fill-up", text: "The “Fill up” button opens the form — fill it in by hand or photograph the receipt." },
       { titel: "Read the analysis", text: "Overview and statistics show spending, consumption and prices, year by year." }
     ],
-    neu: { version: "1.0.1", datum: "Test build of 30 Dec 2026", punkte: [
+    neu: { version: "1.0.2", datum: "Test build of 30 Dec 2026", punkte: [
+      "Safer sign-in; accounts and data on the phone are kept",
       "“Not filled up” tick box for partial fills",
       "Recovery code for a forgotten password",
       "Backup with vehicles, photos and settings in one file",

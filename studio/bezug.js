@@ -59,35 +59,40 @@
         "dd931d95f58e5f258379ffe918209dbe97b67b0f3756bb9c950ba11d748f772c")
     },
     familie: {
+      version: "1.0.1",
+      testapk: apk("fanica/releases/download/familie-test-1.0.1/Instinct-Familie.apk",
+        "1.0.1", "110 MB", false, AB7,
+        "11f23657866cc7f00f0b0456f3cacda0806fc932cb3c12c21b4b145c4f972239"),
       hinweis: {
-        de: "Die Testfassung der Instinct Familie folgt",
-        en: "A test build of the Instinct family will follow"
+        de: "Frühere Testfassung auf dem Handy? Erst Daten sichern, dann die alte deinstallieren.",
+        en: "Earlier test build on your phone? Back up your data first, then uninstall the old one."
+      },
+      wechsel: {
+        de: "Diese Fassung ist neu signiert und lässt sich nicht über eine frühere Testfassung installieren. Sichere zuerst deine Daten und deinstalliere dann die alte Fassung; dabei verschwinden ihre Daten vom Gerät. Neue Testfassungen gibt es hier auf der Seite.",
+        en: "This build has a new signature and cannot be installed over an earlier test build. Back up your data first, then uninstall the old build; its data is removed from the device. New test builds appear here on the page."
       }
     },
     tankspur: {
-      version: "1.0.1",
-      testapk: apk("fanica/releases/download/tankspur-test-1.0.1/Tankspur.apk",
-        "1.0.1", "92 MB", false, AB7,
-        "53345cb409a9bf40d1eb7bd53652827cfda5ba0a46f13fa4088818b5afbcf177")
+      version: "1.0.2",
+      testapk: apk("fanica/releases/download/tankspur-test-1.0.2/Tankspur.apk",
+        "1.0.2", "92 MB", false, AB7,
+        "a2032cfbca2b90fea58c37dc9441b62d3f37f7ebefe7146e720d7fa430a006da")
     },
     scheinbar: {
-      version: "1.0.22",
-      testapk: apk("scheinbar-releases/releases/download/v1.0.22-2023/ScheinBar.apk",
-        "1.0.22", "42 MB", true, AB7_64,
-        "eeb90de2e2bdecdff4a329dd2138de8287011775072fd07ff40fad991d2395c2")
+      version: "1.0.23",
+      testapk: apk("scheinbar-releases/releases/download/v1.0.23-2024/ScheinBar.apk",
+        "1.0.23", "42 MB", true, AB7_64,
+        "8051814652a87c3ee3bf4ad693da2a24f8a6dfbd45ba395473a8401060bb48c1")
     },
     ablesbar: {
-      version: "1.5.0",
-      testapk: apk("bk-abrechnung-releases/releases/download/v1.5.0-2019/AblesBar.apk",
-        "1.5.0", "38 MB", true, AB7_64,
-        "7bc779baf4fd739d97859fa992adde888107a3df6bc89392cb9fba349984ee09")
+      version: "1.5.1",
+      testapk: apk("bk-abrechnung-releases/releases/download/v1.5.1-2020/AblesBar.apk",
+        "1.5.1", "38 MB", true, AB7_64,
+        "171be25ef8c5a2b1bd9bd7cd1a19623e347361926cd3ea9907b0e88293773a61")
     },
     grow: {
-      version: "1.2.1",
-      testapk: apk("grow-all-in-one-releases/releases/download/v1.2.1/GrowAllInOne.apk",
-        "1.2.1", "109 MB", true, AB7,
-        "069a168bfdce7791f379740a6ff439aefb0c24f6d48f183d256743dee2f187ef"),
-      erwachsene: true
+      version: "1.3.0",
+      hinweis: { de: "Nur für Erwachsene. Im Test, hier kein Download.", en: "Adults only. In testing, no download here." }
     },
     scorewerk: {
       version: "1.5.1",

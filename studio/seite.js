@@ -140,12 +140,12 @@
   if (preise) abschnitt("preise", S.preise, `<p class="vorsatz">${sicher(preise.satz)}</p><div class="preise">${preise.karten.map((k) => `<div class="auf"><h3>${sicher(k.name)}</h3><p class="preis">${sicher(k.preis)}</p><p class="zusatz">${sicher(k.zusatz)}</p><ul>${k.punkte.map((x) => `<li>${sicher(x)}</li>`).join("")}</ul></div>`).join("")}</div>${preise.fuss ? `<p class="vorsatz">${sicher(preise.fuss)}</p>` : ""}`);
 
   /// Testfassung.
-  const test = ((window.BEZUG || {})[id] || {}).testapk, A = text("testapk");
+  const test = ((window.BEZUG || {})[id] || {}).testapk, wechsel = ((window.BEZUG || {})[id] || {}).wechsel, A = text("testapk");
   if (test && A) {
     const geraet = test.geraet && (test.geraet[sprache] || test.geraet.de), knopf = wegListe(id).find((w) => w.art === "laden");
     const el = abschnitt("testen", A.titel, `<div class="testen"><div><p class="vorsatz">${sicher(A.satz)}</p><div class="wege">${weg(knopf, id, "haupt")}</div>
       <dl class="daten">${[[A.fassung, test.version], [A.groesse, test.groesse && wert(test.groesse)], [A.geraet, geraet]].filter((x) => x[1]).map((x) => `<div><dt>${sicher(x[0])}</dt><dd>${sicher(x[1])}</dd></div>`).join("")}${test.sha256 ? `<div class="summe"><dt>${sicher(A.pruefsumme)}</dt><dd><code>${sicher(test.sha256)}</code><button type="button">${S.kopieren}</button></dd></div>` : ""}</dl></div>
-      <ol>${A.schritte.map((x) => `<li><b>${sicher(x.titel)}</b><span>${sicher(x.text)}</span></li>`).join("")}</ol><p class="klein">${sicher(test.selbst ? A.updateSelbst : A.updateHier)} ${sicher(A.hinweis)}</p></div>`);
+      <ol>${A.schritte.map((x) => `<li><b>${sicher(x.titel)}</b><span>${sicher(x.text)}</span></li>`).join("")}</ol><p class="klein">${sicher(wechsel ? wechsel[sprache] || wechsel.de : test.selbst ? A.updateSelbst : A.updateHier)} ${sicher(A.hinweis)}</p></div>`);
     const k = el.querySelector(".summe button");
     if (k) k.addEventListener("click", async () => {
       try { await navigator.clipboard.writeText(test.sha256); } catch (e) { getSelection().selectAllChildren(el.querySelector("code")); return; }
@@ -156,7 +156,7 @@
   /// Fragen und Abschluss.
   const fragen = f("fragen") || [], schluss = f("abschluss"), pruef = ((window.BEZUG || {})[id] || {}).sha256;
   if (fragen.length) abschnitt("fragen", S.fragen, `<div class="fragen">${fragen.map((x) => `<details name="fragen"><summary>${sicher(x.frage)}</summary><p>${sicher(x.antwort)}</p></details>`).join("")}</div>`, "frag-teil");
-  if (schluss) abschnitt("schluss", "", `<h2 class="auf">${sicher(schluss.titel)}</h2><p class="claim">${sicher(schluss.text)}</p>${wege(id, { mehr: false, hinweis: false })}<p class="klein">${sicher(schluss.stand)}</p>${pruef ? `<p class="klein pruef">${sicher(text("testapk.pruefsumme"))}: <code>${sicher(pruef)}</code></p>` : ""}`, "schluss");
+  if (schluss) abschnitt("schluss", "", `<h2 class="auf">${sicher(schluss.titel)}</h2><p class="claim">${sicher(schluss.text)}</p>${wege(id, { mehr: false, hinweis: Boolean(wechsel) })}<p class="klein">${sicher(schluss.stand)}</p>${pruef ? `<p class="klein pruef">${sicher(text("testapk.pruefsumme"))}: <code>${sicher(pruef)}</code></p>` : ""}`, "schluss");
 
   main.append(...abschnitte);
 

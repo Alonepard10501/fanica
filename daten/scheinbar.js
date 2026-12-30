@@ -74,8 +74,9 @@ window.PRODUKT_DATEN = {
       { titel: "Prüfen und speichern", text: "Erkannte Angaben kontrollieren, Teilnahmezeitraum setzen — nur echte Ziehungstage sind wählbar." },
       { titel: "Ergebnis ablesen", text: "Der Schein zeigt je Ziehung Treffer und Gewinnklasse, die Zusatzspiele auf eigener Karte." }
     ],
-    neu: { version: "1.0.22", datum: "28.12.2026", punkte: [
-      "Neue Gestaltung: Dein Schein liegt auf dem Schreibtisch, darunter der Tresor",
+    neu: { version: "1.0.23", datum: "30.12.2026", punkte: [
+      "Mehr Sicherheit bei der Anmeldung; Konten und Daten auf dem Handy bleiben erhalten",
+      "Seit 1.0.22: Neue Gestaltung: Dein Schein liegt auf dem Schreibtisch, darunter der Tresor",
       "Neue untere Leiste mit dem roten Knopf „Schein scannen“ in der Mitte",
       "Die Ziehungen zeigen, wie viele Richtige auf deinem Schein stehen",
       "Seit 1.0.21: Der Scan liest auch den Zeitraum und fragt nach, wenn etwas schlecht lesbar ist",
@@ -156,8 +157,9 @@ window.PRODUKT_DATEN = {
       { titel: "Check and save", text: "Review what was recognised and set the entry period — only real draw days can be picked." },
       { titel: "Read the result", text: "The ticket shows hits and prize tier for every draw, the extra games on a card of their own." }
     ],
-    neu: { version: "1.0.22", datum: "28 Dec 2026", punkte: [
-      "New design: your ticket lies on the desk, below it the vault",
+    neu: { version: "1.0.23", datum: "30 Dec 2026", punkte: [
+      "Safer sign-in; accounts and data on the phone are kept",
+      "Since 1.0.22: New design: your ticket lies on the desk, below it the vault",
       "New bottom bar with the red “Scan ticket” button in the middle",
       "The draws show how many you got right on your ticket",
       "Since 1.0.21: the scan also reads the period and asks when something is hard to read",

@@ -230,8 +230,8 @@ TEXTE.en = {
       { bild: "weather", name: "Instinct Weather", rolle: "In progress", text: "A Shoot Score from 0 to 100 based on wind, gusts, rain, temperature and light, the best time of day and kit advice." },
       { bild: "pack", name: "Instinct Pack", rolle: "In progress", text: "An inventory with photos, packing lists per occasion and for several people, plus a look at what is often missing." },
       { bild: "range", name: "Instinct Range", rolle: "In progress", text: "Judging distances in ten settings and eight game modes, with an Eye Score by distance and terrain." },
-      { bild: "community", name: "Instinct Community", rolle: "In progress", text: "Meant for exchange with other archers: posts, courses and dates. Currently a preview on your own device, not connected to others." },
-      { bild: "trade", name: "Instinct Trade", rolle: "In progress", text: "Meant as a market for used archery gear. Currently a preview with example listings, without buying or selling." },
+      { bild: "community", name: "Instinct Community", rolle: "In progress", text: "Meant for exchange with other archers: posts, courses and dates. Currently only with your own posts on the device, not connected to others." },
+      { bild: "trade", name: "Instinct Trade", rolle: "In progress", text: "Meant as a market for used archery gear. Currently closed: buying and selling will only work once the market is connected to others." },
       { bild: "ai", name: "AI-Instinct", rolle: "In progress", text: "Expert advice on traditional archery — ask instead of search." },
       { bild: "familie", name: "Instinct Family", rolle: "The parent app", text: "Brings together what sits in the individual apps: one view of all archers, all results, how it fits together." }
     ],

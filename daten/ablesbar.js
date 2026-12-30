@@ -80,8 +80,9 @@ window.PRODUKT_DATEN = {
       { titel: "Zähler ablesen", text: "Am Monatsende und am Stichtag jeden Stand eintippen oder fotografieren und den Vorschlag bestätigen." },
       { titel: "Kosten eintragen", text: "Kostensätze und Abschläge je Periode pflegen — die Übersicht zeigt, ob Guthaben oder Nachzahlung aufläuft." }
     ],
-    neu: { version: "1.5.0", datum: "29.12.2026", punkte: [
-      "Neue Gestaltung mit neuer Hauptseite: Haus, Zählerraum und die drei Verbräuche",
+    neu: { version: "1.5.1", datum: "30.12.2026", punkte: [
+      "Mehr Sicherheit bei der Anmeldung; Konten und Daten auf dem Handy bleiben erhalten",
+      "Seit 1.5.0: Neue Gestaltung mit neuer Hauptseite: Haus, Zählerraum und die drei Verbräuche",
       "Abrechnung des Vermieters prüfen und das Ergebnis als PDF teilen",
       "Erinnerung ans Ablesen, anfangs ausgeschaltet, mit einstellbarer Uhrzeit",
       "Bessere Darstellung bei großer Schrift und auf schmalen Geräten",
@@ -167,8 +168,9 @@ window.PRODUKT_DATEN = {
       { titel: "Read the meters", text: "At the end of the month and on the cut-off date, type in each reading or photograph it and confirm the suggestion." },
       { titel: "Enter the costs", text: "Maintain cost rates and instalments per period — the overview shows whether a refund or a top-up is building up." }
     ],
-    neu: { version: "1.5.0", datum: "29 Dec 2026", punkte: [
-      "New design with a new main page: house, meter room and the three consumptions",
+    neu: { version: "1.5.1", datum: "30 Dec 2026", punkte: [
+      "Safer sign-in; accounts and data on the phone are kept",
+      "Since 1.5.0: New design with a new main page: house, meter room and the three consumptions",
       "Check your landlord’s statement and share the result as a PDF",
       "Reading reminder, off at first, with a time you can set",
       "Better display with large text and on narrow devices",

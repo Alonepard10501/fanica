@@ -7,8 +7,8 @@
   const LAUF = [[0, 0], [.10, .085], [.235, .245], [.395, .352], [.445, .428], [.59, .552], [.64, .628], [.78, .752], [.83, .828], [1, 1]];
   const SEITEN = [[.215, .352], [.428, .552], [.628, .752], [.828, 1.2]];
   const WORTE = {
-    de: { titel: "Aus Tagen wird<br>ein Tagebuch.", unter: "Ein Zeitraffer vom Keimling bis zur Jungpflanze.", tag: "Tag {n}", werte: [["Temperatur", "22,4 °C"], ["Luftfeuchte", "61 %"], ["Notiz", "Neues Blattpaar"]], plan: ["Wochenplan", "Zielbereiche", "Lernteil"], bild: "Zeitraffer: Ein Kräuterkeimling wächst unter einer Lampe, daneben liegt ein aufgeschlagenes Tagebuch.", ende: "Nur für Erwachsene, im Rahmen der geltenden Gesetze." },
-    en: { titel: "Days become<br>a diary.", unter: "A time-lapse from seedling to young plant.", tag: "Day {n}", werte: [["Temperature", "22.4 °C"], ["Humidity", "61 %"], ["Note", "New pair of leaves"]], plan: ["Weekly plan", "Target ranges", "Learning section"], bild: "Time-lapse: a herb seedling grows under a lamp, next to it lies an open diary.", ende: "Adults only, within the applicable laws." }
+    de: { titel: "Aus Tagen wird<br>ein Tagebuch.", unter: "Ein Zeitraffer vom Keimling bis zur Jungpflanze.", tag: "Tag {n}", app: "Aufnahme aus der App", plan: ["Wochenplan", "Zielbereiche", "Lernteil"], bild: "Zeitraffer: Ein Kräuterkeimling wächst unter einer Lampe, daneben liegt ein aufgeschlagenes Tagebuch.", ende: "Nur für Erwachsene, im Rahmen der geltenden Gesetze." },
+    en: { titel: "Days become<br>a diary.", unter: "A time-lapse from seedling to young plant.", tag: "Day {n}", app: "Shot from the app", plan: ["Weekly plan", "Target ranges", "Learning section"], bild: "Time-lapse: a herb seedling grows under a lamp, next to it lies an open diary.", ende: "Adults only, within the applicable laws." }
   };
   const FOTOS = [3, 13, 27, 36], SB = 430, SH = 560;
   const klemme = (x, a = 0, b = 1) => Math.min(b, Math.max(a, x)), sanft = (x) => { x = klemme(x); return x * x * (3 - 2 * x); };
@@ -34,14 +34,15 @@
     const S = window.STUDIO, W = WORTE[sprache] || WORTE.de, stationen = S.feld("grow", "szene") || [], tagText = (n) => S.setzen(W.tag, { n });
     const still = ruhig || location.protocol === "file:" || !("createImageBitmap" in window) || Boolean(navigator.connection && navigator.connection.saveData);
     const foto = (i) => `<figure><img src="${PFAD}tag-${i}.webp" alt="" width="300" height="300" loading="lazy"><figcaption>${tagText(FOTOS[i])}</figcaption></figure>`;
-    const links = [`<div class="gr-foto">${foto(0)}</div>`, `<div class="gr-foto">${foto(1)}</div><dl>${W.werte.map(([a, b]) => `<div><dt>${a}</dt><dd>${b}</dd></div>`).join("")}</dl>`, `<ul>${W.plan.map((x) => `<li>${x}</li>`).join("")}</ul>`, `<div class="gr-paar">${FOTOS.map((_, i) => foto(i)).join("")}</div>`];
+    const aufnahme = `<figure><img src="${PFAD}app-verlauf.webp" alt="" width="540" height="610" loading="lazy"><figcaption>${W.app}</figcaption></figure>`;
+    const links = [`<div class="gr-foto">${foto(0)}</div>`, `<div class="gr-foto gr-app">${aufnahme}</div>`, `<ul>${W.plan.map((x) => `<li>${x}</li>`).join("")}</ul>`, `<div class="gr-paar">${FOTOS.map((_, i) => foto(i)).join("")}</div>`];
     el.classList.add("gr"); el.classList.toggle("gr-still", still);
     el.innerHTML = `<div class="gr-weg"><div class="gr-buehne">
       <div class="gr-film"><img class="gr-stand" alt="${W.bild}" decoding="async"><canvas aria-hidden="true"></canvas>
         ${still ? "" : stationen.map((x, i) => `<div class="gr-seite gr-links" data-i="${i}" aria-hidden="true">${links[i]}</div><div class="gr-seite gr-rechts" data-i="${i}"><small>${tagText([5, 18, 29, 37][i])}</small><h3>${sicher(x.titel)}</h3><p>${sicher(x.text)}</p></div>`).join("")}</div>
       <div class="gr-rand"></div>
       <div class="gr-kopf"><h2>${W.titel}</h2><p>${W.unter}</p></div>
-      ${still ? `<ol class="gr-liste">${stationen.map((x, i) => `<li>${foto(i)}<h3>${sicher(x.titel)}</h3><p>${sicher(x.text)}</p></li>`).join("")}</ol>` : `<p class="gr-tag" aria-hidden="true"></p>`}
+      ${still ? `<ol class="gr-liste">${stationen.map((x, i) => `<li>${i === 1 ? aufnahme : foto(i)}<h3>${sicher(x.titel)}</h3><p>${sicher(x.text)}</p></li>`).join("")}</ol>` : `<p class="gr-tag" aria-hidden="true"></p>`}
       <p class="gr-ende">${W.ende}</p>
     </div></div>`;
     const q = (s) => el.querySelector(s), weg = q(".gr-weg"), buehne = q(".gr-buehne"), rahmen = q(".gr-film"), stand = q(".gr-stand"), leinwand = q("canvas"), stift = leinwand.getContext("2d", { alpha: false }), kopf = q(".gr-kopf"), zaehler = q(".gr-tag"), ende = q(".gr-ende"), L = [...el.querySelectorAll(".gr-links")], R = [...el.querySelectorAll(".gr-rechts")], punkte = {};

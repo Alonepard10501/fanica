@@ -2,9 +2,14 @@
 window.PRODUKT_DATEN = {
   app: "grow", seite: "grow-all-in-one", stil: "b-grass",
   symbol: "bilder/marke/app-grow.webp",
-  bilder: [],
+  bilder: [
+    { datei: "bilder/app/grow-start-130.webp", b: 540, h: 1200 },
+    { datei: "bilder/app/grow-zelt-130.webp", b: 540, h: 1200 },
+    { datei: "bilder/app/grow-wasser-130.webp", b: 540, h: 1200 },
+    { datei: "bilder/app/grow-verlauf-130.webp", b: 540, h: 1200 }
+  ],
   de: {
-    fakten: ["Android ab 7.0", "Deutsch, Tagebuch auch englisch", "Ohne Online-Konto", "Nur für Erwachsene"],
+    fakten: ["Android ab 7.0", "Nur auf Deutsch", "Ohne Online-Konto", "Nur für Erwachsene"],
     blickSatz: "Ein Anbau-Tagebuch und eine Lernhilfe für Erwachsene, im Rahmen der geltenden Gesetze.",
     vorteile: [
       { symbol: "buch", titel: "Tagebuch", text: "Pflanzen, Durchgänge, Werte und Fotos an einem Ort." },
@@ -12,6 +17,12 @@ window.PRODUKT_DATEN = {
       { symbol: "hut", titel: "Lernen", text: "Grundlagen in einem eigenen Lernteil." },
       { symbol: "schloss", titel: "Auf dem Gerät", text: "Kein Online-Konto: Profil und Daten liegen auf dem Handy. Ist die Android-Sicherung eingeschaltet, kommen sie auch in dein Google-Konto." }
     ],
+    galerie: { text: "Vier Aufnahmen aus Fassung 1.3.0 im Dunkelmodus. Die Einträge darin sind Beispiele.", bilder: [
+      { titel: "Der Start", text: "Das Zelt mit den wichtigsten Werten, darunter die Bereiche der App." },
+      { titel: "Das Zelt", text: "Töpfe mit Name, Farbe und Größe. Ein Tipp öffnet den Topf zum Ändern und Gießen." },
+      { titel: "Wasser", text: "Gesamtmenge, Durchschnitt und letzte Gabe für jeden Topf." },
+      { titel: "Verlauf", text: "Jede Gabe mit Zeit und Menge, dazu das Diagramm." }
+    ] },
     szene: [
       { titel: "Anlegen", text: "Pflanze und Durchgang bekommen ihren Platz im Tagebuch." },
       { titel: "Festhalten", text: "Werte, Notizen und Fotos stehen in zeitlicher Folge." },
@@ -43,15 +54,15 @@ window.PRODUKT_DATEN = {
     ],
     fragen: [
       { frage: "Für wen ist die App?", antwort: "Nur für Erwachsene, im Rahmen der geltenden Gesetze. Sie dokumentiert und erklärt, sie wirbt für nichts." },
-      { frage: "Wo bekomme ich sie?", antwort: "Grow All-In-One ist im Test und in keinem Store. Die Testfassung für Android liegt hier auf der Seite, nur für Erwachsene. Halte dich an die Gesetze deines Landes." },
-      { frage: "Kann ich meine Daten sichern?", antwort: "Teilweise. Tagebuch, Messwerte und Fotos lassen sich in eine Datei sichern und wieder einlesen. Pflanzen- und Zeltbereich, Ausgaben, Wochenplan und Lernstand gehören nicht dazu." },
-      { frage: "Können zwei Personen die App auf einem Gerät nutzen?", antwort: "Dafür ist sie nicht gedacht. Profile trennen Pflanzen, Zelt und Ausgaben; Tagebuch, Wochenplan und Lernstand sehen alle Profile auf dem Gerät gemeinsam." },
+      { frage: "Wo bekomme ich sie?", antwort: "Grow All-In-One ist im Test und in keinem Store. Auf dieser Seite gibt es keinen Download." },
+      { frage: "Kann ich meine Daten sichern?", antwort: "Ja. Eine Datei nimmt alle Daten deines Profils aus allen Bereichen samt Fotos auf, nur nicht das Passwort und den Schlüssel für die Bildanalyse. Du kannst sie wieder einlesen." },
+      { frage: "Können zwei Personen die App auf einem Gerät nutzen?", antwort: "Ja, jede mit einem eigenen Profil. Die Daten eines Profils sehen andere Profile auf dem Gerät nicht." },
       { frage: "Brauche ich ein Konto oder Internet?", antwort: "Kein Online-Konto. Für Pflanzen, Zelt und Auswertung legst du ein Profil mit E-Mail und Passwort an, das auf dem Gerät liegt. Merk dir das Passwort, zurücksetzen lässt es sich nicht. Netz brauchen nur die freiwillige Bildanalyse (mit eigenem Schlüssel bei Anthropic oder auf einem eigenen Rechner) und die Update-Prüfung bei GitHub auf Knopfdruck." }
     ],
-    abschluss: { titel: "Festhalten. Planen. Lernen.", text: "Nur für Erwachsene, im Rahmen der geltenden Gesetze.", stand: "Im Test — Testfassung nur für Erwachsene, in keinem Store und nichts zu kaufen." }
+    abschluss: { titel: "Festhalten. Planen. Lernen.", text: "Nur für Erwachsene, im Rahmen der geltenden Gesetze.", stand: "Im Test — nur für Erwachsene, in keinem Store, hier kein Download." }
   },
   en: {
-    fakten: ["Android 7.0 or later", "In German, diary also in English", "No online account", "Adults only"],
+    fakten: ["Android 7.0 or later", "In German only", "No online account", "Adults only"],
     blickSatz: "A growing diary and learning aid for adults, within the applicable laws.",
     vorteile: [
       { symbol: "buch", titel: "Diary", text: "Plants, runs, values and photos in one place." },
@@ -59,6 +70,12 @@ window.PRODUKT_DATEN = {
       { symbol: "hut", titel: "Learning", text: "The basics in a learning section of its own." },
       { symbol: "schloss", titel: "On the device", text: "No online account: profile and data are kept on the phone. If Android’s backup is switched on, they are also saved to your Google account." }
     ],
+    galerie: { text: "Four screens from version 1.3.0 in dark mode, shown in German. The entries in them are examples.", bilder: [
+      { titel: "The start", text: "The tent with the main readings, below it the sections of the app." },
+      { titel: "The tent", text: "Pots with name, colour and size. A tap opens the pot to change or water it." },
+      { titel: "Water", text: "Total, average and last watering for every pot." },
+      { titel: "History", text: "Every watering with time and amount, plus the chart." }
+    ] },
     szene: [
       { titel: "Set up", text: "Plant and run get their place in the diary." },
       { titel: "Record", text: "Readings, notes and photos are kept in order of time." },
@@ -90,11 +107,11 @@ window.PRODUKT_DATEN = {
     ],
     fragen: [
       { frage: "Who is the app for?", antwort: "Adults only, within the applicable laws. It records and explains; it promotes nothing." },
-      { frage: "Where can I get it?", antwort: "Grow All-In-One is in testing and in no store. The test build for Android is here on the page, for adults only. Follow the laws of your country." },
-      { frage: "Can I back up my data?", antwort: "In part. Diary, readings and photos can be saved to a file and restored. The plant and tent sections, expenses, weekly plan and learning progress are not part of it." },
-      { frage: "Can two people use the app on one device?", antwort: "It is not meant for that. Profiles separate plants, tent and expenses; diary, weekly plan and learning progress are shared by all profiles on the device." },
+      { frage: "Where can I get it?", antwort: "Grow All-In-One is in testing and in no store. There is no download on this page." },
+      { frage: "Can I back up my data?", antwort: "Yes. One file holds all the data of your profile from every section, including photos, but not the password or the key for the image analysis. You can restore it." },
+      { frage: "Can two people use the app on one device?", antwort: "Yes, each with a profile of their own. Other profiles on the device do not see its data." },
       { frage: "Do I need an account or internet?", antwort: "No online account. For plants, tent and evaluation you create a profile with e-mail and password that is kept on the device. Remember the password, it cannot be reset. Only the optional image analysis (with your own key at Anthropic or on your own computer) and the update check at GitHub, at the push of a button, need a connection." }
     ],
-    abschluss: { titel: "Record. Plan. Learn.", text: "Adults only, within the applicable laws.", stand: "In testing — test build for adults only, in no store and nothing to buy." }
+    abschluss: { titel: "Record. Plan. Learn.", text: "Adults only, within the applicable laws.", stand: "In testing — adults only, in no store, no download here." }
   }
 };

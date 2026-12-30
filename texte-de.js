@@ -231,8 +231,8 @@ TEXTE.de = {
       { bild: "weather", name: "Instinct Weather", rolle: "In Arbeit", text: "Shoot Score von 0 bis 100 aus Wind, Böen, Regen, Temperatur und Licht, beste Zeit des Tages und Hinweise zur Ausrüstung." },
       { bild: "pack", name: "Instinct Pack", rolle: "In Arbeit", text: "Inventar mit Fotos, Packlisten je Anlass und für mehrere Personen, dazu eine Auswertung, was oft fehlt." },
       { bild: "range", name: "Instinct Range", rolle: "In Arbeit", text: "Entfernungen schätzen in zehn Umgebungen und acht Spielmodi, mit Eye Score je Distanz und Gelände." },
-      { bild: "community", name: "Instinct Community", rolle: "In Arbeit", text: "Gedacht für den Austausch mit anderen Schützen: Beiträge, Parcours und Termine. Zurzeit eine Vorschau auf dem eigenen Gerät, ohne Verbindung zu anderen." },
-      { bild: "trade", name: "Instinct Trade", rolle: "In Arbeit", text: "Gedacht als Markt für gebrauchtes Bogensport-Material. Zurzeit eine Vorschau mit Beispielanzeigen, ohne Kauf und Verkauf." },
+      { bild: "community", name: "Instinct Community", rolle: "In Arbeit", text: "Gedacht für den Austausch mit anderen Schützen: Beiträge, Parcours und Termine. Zurzeit nur mit deinen eigenen Beiträgen auf dem Gerät, ohne Verbindung zu anderen." },
+      { bild: "trade", name: "Instinct Trade", rolle: "In Arbeit", text: "Gedacht als Markt für gebrauchtes Bogensport-Material. Zurzeit geschlossen: Kaufen und Verkaufen gehen erst, wenn der Markt mit anderen verbunden ist." },
       { bild: "ai", name: "AI-Instinct", rolle: "In Arbeit", text: "Fachberatung zum traditionellen Bogenschießen — fragen statt suchen." },
       { bild: "familie", name: "Instinct Familie", rolle: "Die Dach-App", text: "Führt zusammen, was in den einzelnen Apps liegt: ein Blick auf alle Schützen, alle Ergebnisse, das Zusammenspiel." }
     ],
