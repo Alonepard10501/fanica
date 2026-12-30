@@ -252,11 +252,6 @@ p:last-child { margin-bottom: 0; }
   --akzent: var(--rot);
   --akzent-hell: var(--rot-hell);
 }
-/* „Auf einen Blick" vergleicht ALLE DREI Apps — deshalb bekommt der
-   Abschnitt bewusst KEINE App-Farbe (rot gehörte FaNiCa Fun allein und
-   sah aus, als sei die Tabelle nur zu dieser einen App).
-   Falk 31.07.: „welche App ist für dich hat noch die falschen Farben".
-   Neutrales Silberweiß stellt die drei gleichberechtigt nebeneinander. */
 [data-kapitel="vergleich"] {
   --akzent: #8E97A3;
   --akzent-hell: #D7DDE4;
@@ -271,12 +266,6 @@ p:last-child { margin-bottom: 0; }
   transition: background 1.1s var(--weich);
 }
 
-/* ============================================================
-   HOLOGRAFISCHER HINTERGRUND (Falk 30.07.)
-   Schlichtes Schwarz wirkte leer. Jetzt: schimmernde Lichtbrechung
-   wie auf einer Hologramm-Folie — vier Ebenen übereinander,
-   alle mit CSS erzeugt, kein einziges Bild.
-   ============================================================ */
 
 /* 1) Regenbogen-Schimmer: breite, sehr weiche Farbbänder, die langsam
       wandern. mix-blend-mode legt sie wie Öl auf Wasser über den Grund. */
@@ -500,13 +489,6 @@ p:last-child { margin-bottom: 0; }
   transition: color .5s var(--weich);
 }
 
-/* 🔴 Acht Produkte in der Kopfzeile (21.08.2026): Die Namen sind lang
-   („Instinct Scoring", „Instinct Familie", „Campus Clash") und brachen
-   selbst bei 1600 px zweizeilig um — die Leiste wirkte gedrängt und die
-   Einträge standen ungleichmäßig. `white-space: nowrap` hält jeden Namen
-   in einer Zeile, der kleinere Zwischenraum und die etwas kleinere Schrift
-   schaffen den nötigen Platz. Wer ein neuntes Produkt ergänzt, prüft das
-   hier nach. */
 .kopf-nav {
   display: flex; align-items: center;
   gap: clamp(.4rem, 1.1vw, 1.1rem);
@@ -552,25 +534,8 @@ p:last-child { margin-bottom: 0; }
   .kopf-marke img { width: 26px; height: 26px; }
   .sprachknopf { padding: 5px 10px; font-size: .72rem; }
 
-  /* Auf den Unterseiten stehen die Produktnamen im Kopf. Auf dem Handy
-     brechen sie mehrzeilig um und die Kopfzeile kippt — dort bleibt
-     deshalb nur der Rückweg zur Startseite. Von dort sind alle Produkte
-     als Kacheln direkt anklickbar, es geht nichts verloren.
-
-     🔴 Die Regel gilt für JEDEN Produktlink, nicht für eine Liste von
-     Dateinamen (21.08.2026): Vorher standen hier fünf Namen fest
-     aufgezählt. Als YourFilm, ZeitWissen und die Instinct Familie
-     dazukamen, blieben genau die drei stehen — auf 500 px waren nur
-     3 von 9 Punkten sichtbar, obwohl der Kommentar das Gegenteil
-     behauptete. `:not()` statt Aufzählung: Wer ein Produkt ergänzt,
-     muss hier nichts mehr nachziehen. */
   .kopf-nav a:not([href="index.html"]) { display: none; }
 
-  /* 🔴 Die AKTUELLE Seite bleibt stehen (21.08.2026). Vorher war sie
-     mit ausgeblendet — auf dem Handy stand dann nur noch
-     „← Startseite" da, und niemand sah mehr, auf welcher Seite er
-     gerade ist. Sie ist kein Link, kostet also keinen Platz für
-     Bedienung, gibt aber die Orientierung zurück. */
   .kopf-hier { font-size: .76rem; }
 }
 @media (max-width: 400px) {
@@ -1286,16 +1251,6 @@ p:last-child { margin-bottom: 0; }
   font-size: .8rem; color: var(--creme); white-space: nowrap;
 }
 
-/* ---------------------------------------------- Einblenden beim Scrollen
-   🔴 ABGESCHALTET am 22.08.2026 (Falk-Entscheid). Alles ist sofort
-   sichtbar. Vorher standen alle 43 Karten auf `opacity: 0` und wurden
-   erst beim Hinunterscrollen eingeblendet — bei neun Produkten und
-   22.000 px Seitenlänge blieben beim schnellen Durchscrollen ganze
-   Abschnitte leer, und wer per Anker sprang, sah eine leere Seite.
-
-   Die Klassen `.auf` und `.da` bleiben im HTML und im Skript stehen:
-   Sie schaden nichts, und ein Zurückdrehen wäre nur diese eine Regel.
-   Die sanfte Bewegung bleibt — nur der unsichtbare Startzustand ist weg. */
 .auf {
   opacity: 1;
   transition: opacity .85s var(--weich), transform .85s var(--weich);
@@ -1404,11 +1359,6 @@ p:last-child { margin-bottom: 0; }
 
 
 
-/* ============================================================
-   ZEITRAFFER — die 48 Stunden sichtbar gemacht (Falk 30.07.)
-   Ersetzt die frühere Explosionszeichnung: dort war im Standbild
-   nicht erkennbar, dass sich etwas bewegt.
-   ============================================================ */
 .raffer {
   border: 1px solid rgba(255,255,255,.12);
   border-radius: var(--radius-gross);
@@ -1664,7 +1614,6 @@ body[data-kapitel="neonpunkt"] .raffer-kopf .nbtn[hidden] { display: none; }
 }
 .verband p { margin: 0; font-size: .88rem; color: var(--grau-hell); }
 
-/* ---- Klappbereiche im Kontakt-Abschnitt (Falk 30.07.) ---- */
 .klapp {
   display: grid; gap: .7rem;
   margin-top: clamp(2.4rem, 5vw, 3.4rem);
@@ -1756,28 +1705,12 @@ body[data-kapitel="neonpunkt"] .raffer-kopf .nbtn[hidden] { display: none; }
 .vergleich {
   width: 100%; border-collapse: collapse;
   margin-top: clamp(1.6rem, 3.4vw, 2.4rem);
-  /* 🔴 21.08.2026 (Falks Handy-Befund: „die Statistik unten ist
-     zusammengeschoben"): 620px stammte aus der Drei-App-Zeit. Bei fünf
-     (jetzt sechs) Produktspalten quetschte table-layout:fixed alles in
-     die Handy-Breite — die Spaltenköpfe schoben sich ineinander, Wörter
-     brachen buchstabenweise. Die Hülle scrollt seitwärts (steht oben,
-     .tabelle-huelle) — die Tabelle braucht dafür ihre ECHTE Breite. */
   font-size: .92rem; min-width: 93rem;
-  /* GLEICH BREITE SPALTEN. Ohne das richtet sich jede Spalte nach ihrem
-     längsten Text — die FaNiCa-Spalte war dadurch 442 px breit, Instinct
-     nur 261 px, und die beiden standen weit auseinander.
-     (Falk 31.07.: „sind nun ziemlich weit auseinander, führe sie wieder
-     näher zusammen.") Mit fixed + gleicher Breite je App-Spalte stehen
-     die drei sauber im Raster; lange Texte brechen dann um. */
   table-layout: fixed;
 }
 /* Die Merkmal-Spalte links darf schmal bleiben, die drei App-Spalten
    teilen sich den Rest zu gleichen Teilen. */
 .vergleich thead th:first-child { width: 15rem; }
-/* 🔴 Seit 21.08.2026 FÜNF Produktspalten (Campus Clash + SetUpLeiste
-   kamen dazu). Breite und Farbe hängen an der SPALTENNUMMER — wer
-   umsortiert oder ergänzt, muss BEIDE Listen mitziehen (Merksatz aus
-   dem Skill: „Farbe hängt an der Spaltennummer, nicht am App-Namen"). */
 .vergleich thead th.app-1,
 .vergleich thead th.app-2,
 .vergleich thead th.app-3,
@@ -2246,12 +2179,6 @@ body[data-kapitel="neonpunkt"] .raffer-kopf .nbtn[hidden] { display: none; }
   body { background: #fff; color: #000; }
 }
 
-/* ============================================================
-   BUTTONS — Falks Lieblingsdesigns aus Obsidian
-   (Erinnerung: button-designs-hover-effekte · 6 Hover-Effekte)
-   Muster: dunkler Grund, Farbverlauf, ::before-Sweep beim Hover,
-   Beschriftung im <span> darüber.
-   ============================================================ */
 .nbtn {
   position: relative; overflow: hidden;
   display: inline-flex; align-items: center; justify-content: center;
@@ -2271,14 +2198,6 @@ body[data-kapitel="neonpunkt"] .raffer-kopf .nbtn[hidden] { display: none; }
 .nbtn:focus-visible { outline: 3px solid var(--akzent-hell); outline-offset: 3px; }
 .nbtn.gross-knopf { padding: 15px 32px; font-size: 1.04rem; }
 
-/* ============================================================
-   DIE SECHS EFFEKTE — nach Falks Vorlage "HOVER BUTTON EFFECTS"
-   ------------------------------------------------------------
-   Jeder Knopf spiegelt SEINEN Effekt wider, nicht nur eine Farbe.
-   Zwei davon folgen dem Mauszeiger: Ripple und Lantern lesen
-   --mx/--my (setzt app.js). Ohne JS sitzen sie in der Mitte —
-   der Effekt geht dann nicht verloren, er ist nur nicht ortsgenau.
-   ============================================================ */
 
 /* 1 · RIPPLE — Welle laeuft vom ZEIGERPUNKT nach aussen.
    Zwei Ringe mit Versatz ergeben die Wellenbewegung, nicht nur
@@ -2422,12 +2341,7 @@ body[data-kapitel="neonpunkt"] .raffer-kopf .nbtn[hidden] { display: none; }
 .nbtn.b-lantern:hover::before { width: 300px; height: 300px; }
 .nbtn.b-lantern:hover { box-shadow: 0 0 26px -6px #ffca4a; }
 
-/* ---- 7. Effekt: „Kanten-Licht" (Baustein 7 der Sammlung) ----
-   Quelle: Uiverse.io von milegelu (MIT), von Falk geliefert 02.08.2026,
-   akzentgetönt statt fester Farbe. BEDEUTUNG: der Weg HINAUS auf eine
-   eigene Produkt-Webseite („Zur App-Webseite ↗") — damit bleibt
-   b-scratch exklusiv den Zurück-Knöpfen. Färbt sich über die
-   Kapitel-Variable --akzent von selbst je Produkt. */
+/* Quelle: Uiverse.io von milegelu (MIT) */
 .nbtn.b-kante {
   background: linear-gradient(140deg,
     color-mix(in srgb, var(--akzent) 55%, #0A0C10) 10%,
@@ -2486,9 +2400,6 @@ body[data-kapitel="neonpunkt"] .raffer-kopf .nbtn[hidden] { display: none; }
   pointer-events: none; user-select: none; z-index: 0;
 }
 
-/* 6 · HELIX — DNA-Doppelhelix in VIOLETT-BLAU (Falks Vorgabe;
-   vorher war der Knopf gruen). Zwei gegenlaeufige Schimmer-Baender
-   ergeben die verdrehten Straenge. */
 .nbtn.b-helix {
   background: linear-gradient(135deg, #1b1038, #0c0820);
   border-color: #8b5cf6; color: #e4dcff;
@@ -2518,11 +2429,6 @@ body[data-kapitel="neonpunkt"] .raffer-kopf .nbtn[hidden] { display: none; }
   .nbtn::before, .nbtn::after { transition: none !important; }
 }
 
-/* ---- Instinct Familie: die zehn Apps als Kacheln ----
-   Falk 21.08.2026: Symbole zeigen, Funktionen nennen, "Coming Soon" —
-   noch keine Inhalte. Deshalb bewusst schlicht: Zeichen, Name, Rolle,
-   ein Satz. Kein Bild, weil es noch keine echten Screenshots gibt
-   (Regel: nur echte App-Bilder, nie gemalte). */
 .familie-apps {
   display: grid; gap: clamp(.7rem, 1.6vw, 1.1rem);
   grid-template-columns: repeat(auto-fit, minmax(210px, 1fr));
@@ -2535,9 +2441,6 @@ body[data-kapitel="neonpunkt"] .raffer-kopf .nbtn[hidden] { display: none; }
   border-radius: 14px;
   background: color-mix(in srgb, var(--akzent) 5%, transparent);
 }
-/* 🔴 Echtes App-Symbol statt Emoji (22.08.2026). Der weiche Rahmen
-   nimmt den Bildern die harte Kante — sie sind quadratisch, die Kachel
-   ist es nicht. */
 .familie-symbol {
   width: 52px; height: 52px; border-radius: 12px;
   display: block; margin-bottom: .15rem;
@@ -2556,12 +2459,6 @@ body[data-kapitel="neonpunkt"] .raffer-kopf .nbtn[hidden] { display: none; }
 }
 
 /* ---- App-Kacheln im Hero: die drei Apps zum Anklicken ---- */
-/* 🔴 Seit 21.08.2026 NEUN Produkte. Die Spaltenzahl muss zur Anzahl
-   passen: Bei fünf festen Spalten brach die Reihe 5+2 um und der
-   Scroll-Hinweis lag hinter der letzten Kachel (derselbe Fehler wie am
-   20.08. bei 3+2). Jetzt: eine Reihe zu neunt (breit), zu viert ab
-   1100px, zu dritt ab 900px, zu zweit auf dem Handy — unten genug Luft
-   für den Hinweis. Wer ein achtes Produkt ergänzt, zieht das hier mit. */
 .app-reihe {
   display: grid; gap: clamp(.7rem, 1.8vw, 1.2rem);
   grid-template-columns: repeat(9, 1fr);
@@ -2631,8 +2528,6 @@ body[data-kapitel="neonpunkt"] .raffer-kopf .nbtn[hidden] { display: none; }
   gap: clamp(1rem, 3vw, 2.4rem); flex-wrap: wrap;
   margin-bottom: clamp(1.2rem, 3vw, 2rem);
 }
-/* Das Kooperationslogo steht neben Falks Logo, aber untergeordnet —
-   es ist der Partner, nicht die Hauptmarke. Rund 62 % der Größe. */
 .hero-logo-klein { width: clamp(112px, 17vw, 285px); }
 .hero-logos-klein { margin: 0; }
 .hero-logos-klein img { max-width: 220px; }
@@ -2698,13 +2593,6 @@ body[data-kapitel="neonpunkt"] .raffer-kopf .nbtn[hidden] { display: none; }
   background: linear-gradient(90deg, var(--akzent), transparent);
 }
 
-/* ============================================================
-   LESBARKEIT — Falk 31.07.2026: "Die Schriften muessen deutlicher
-   sein und besser lesbar gemacht werden."
-   Vorgehen: hellere Grautoene (mehr Kontrast gegen Schwarz),
-   etwas groessere Grundschrift, kraeftigere Strichstaerke bei
-   Kleintext. Wirkt ueberall, weil an den Variablen gedreht wird.
-   ============================================================ */
 :root {
   --grau:      #A9B0B9;   /* vorher zu dunkel gegen Schwarz */
   --grau-hell: #DDE1E6;
@@ -2722,13 +2610,6 @@ body { line-height: 1.72; letter-spacing: .005em; }
 .kennung        { font-weight: 700; }
 .bogen-daten b  { color: var(--grau-hell); font-size: .76rem; }
 
-/* ============================================================
-   HANDY-OPTIMIERUNG — Falk 31.07.2026
-   "die Boegen werden klappbar und nicht so gross auf dem Handy
-    dargestellt, die scheibe kann man auf dem Handy auch nicht
-    lesen und das scrollen ist fuer das handy sehr anstrengend
-    da die seiten nicht wirklich nachladen."
-   ============================================================ */
 
 /* ---- Boegen: klappbar (<details>) ---- */
 .bogen > summary.bogen-kopf {
@@ -2819,13 +2700,6 @@ body { line-height: 1.72; letter-spacing: .005em; }
   .hologramm::before, .hologramm::after { animation: none !important; }
   .kulisse { background-attachment: scroll !important; }
 
-  /* 🔴 DIE eigentliche Bremse (Falk 31.07.: „auf dem Handy muss
-     flüssiger laufen im Browser"): die .licht-Ebenen sind bis zu
-     120vw grosse Kreise mit blur(90px), die dauerhaft WANDERN. Ein
-     bewegter Weichzeichner dieser Groesse muss bei jedem Bild neu
-     berechnet werden — das kostet mehr als alles andere zusammen.
-     Loesung: Bewegung aus, Weichzeichner kleiner, Ebene einfrieren.
-     Das Licht bleibt sichtbar, es steht nur still. */
   .licht span {
     animation: none !important;
     will-change: auto !important;      /* keine Dauer-Ebene mehr halten */
@@ -2880,12 +2754,6 @@ body { line-height: 1.72; letter-spacing: .005em; }
   .logo-paar img { max-width: 42vw; }
 }
 
-/* ============================================================
-   ECHTE LAUFENDE RUNDE — Balken, Anteile, Saisonsieger
-   Zahlen kommen aus runde.js (aus der echten App-Datenlage
-   gerechnet). Falk 31.07.: "vergleiche ziehen ... hoch
-   professionell ... Balkendiagramme".
-   ============================================================ */
 
 /* ---- Balkendiagramm: eine Zeile je Spieler bzw. Strecke ---- */
 .balken {
@@ -3024,15 +2892,6 @@ body { line-height: 1.72; letter-spacing: .005em; }
   .balken-fuellung, .anteil-teil { animation: none; }
 }
 
-/* ============================================================
-   WO ES DIE APPS GIBT — Android · Apple · Browser
-   Falk 31.07.2026: „sorge fuer die richtige anbindung und
-   bennenung Android/Apple/Browser."
-   Ein verfuegbarer Weg ist ein <a> und leuchtet in der Kapitel-
-   farbe; ein noch nicht freigegebener ist ein <span> (.bezug-wartet),
-   sichtbar gedaempft und NICHT anklickbar — so laeuft niemand in
-   eine 404-Seite.
-   ============================================================ */
 .bezug-titel {
   margin: 0 0 .9rem;
   font-size: clamp(1.05rem, 2vw, 1.28rem);
@@ -3042,11 +2901,6 @@ body { line-height: 1.72; letter-spacing: .005em; }
   grid-template-columns: repeat(auto-fit, minmax(190px, 1fr));
   max-width: 760px;
 }
-/* VIER Wege: sauberes 2x2 statt 3+1 — `auto-fit` wuerde drei Kaesten
-   nebeneinander legen und den vierten allein darunter (Nachzuegler).
-   Haengt an der ANZAHL (4. Kind), nicht an der Website-Kachel:
-   FaNiCa hat seit 12.08.2026 nur noch drei Wege (Browser-Fassung raus)
-   und soll dreispaltig bleiben. */
 .bezug:has(> :nth-child(4)) {
   grid-template-columns: repeat(2, minmax(190px, 1fr));
   max-width: 520px;
@@ -3135,14 +2989,6 @@ a.bezug-weg.bezug-webseite .bezug-zeichen {
   .bezug-weg { padding: .75rem .9rem; }
 }
 
-/* ============================================================
-   LIVE — „Das naechste Rennen" (von live.js gefuellt)
-   Falk 31.07.2026: „das soll automatisch passieren so wie die
-   aktualisierung aller daten und naechsten Rennen Countdown."
-   Das Feld ist LEER, solange nichts geladen wurde — es nimmt
-   dann auch keinen Platz weg. Erst mit der Klasse .live-da
-   (setzt live.js) wird es sichtbar.
-   ============================================================ */
 .live-feld:empty { display: none; }
 .live-feld { margin-top: clamp(2rem, 4vw, 3rem); }
 
@@ -3222,39 +3068,6 @@ a.bezug-weg.bezug-webseite .bezug-zeichen {
   .live-punkt { animation: none; }   /* Handy: keine Dauerschleife */
 }
 
-/* ============================================================
-   🔴 TEMPO: bewegte Weichzeichner gedrosselt (Falk 22.08.2026)
-   ============================================================
-   „Das Laden der Seite muss ohne Verzoegerungen passieren und nicht
-   harken."
-
-   GEMESSEN, nicht vermutet: Das Laden dauert 154 ms — das war nie das
-   Problem. Die Bremse sind 20 bewegte Flaechen mit Weichzeichner,
-   zusammen 16,1 Millionen Pixel, die der Browser bei JEDEM Bild neu
-   rechnet:
-     • .hologramm  2084×1347 px mit blur(150px), dauerhaft driftend
-     • 13 .licht-Ebenen (eine je Kapitel) mit ~800×800 px, blur(90px)
-
-   Mit vier Produkten ging das auf. Mit NEUN sind es dreimal so viele
-   Lichtebenen — dieselbe Rechnung, dreifache Last.
-
-   Die Loesung stand seit dem 31.07. fuer das Handy bereit und ist dort
-   erprobt; sie gilt jetzt fuer ALLE Bildschirme. Das Licht bleibt
-   sichtbar, es steht nur still, der Weichzeichner ist kleiner.
-
-   🔴 Die DECKKRAFT wird nicht angefasst — ein Versuch damit machte den
-   Hintergrund am 31.07. bunt statt dunkel.
-
-   🔴 Steht bewusst am DATEIENDE: `.licht-intro span:nth-child(1)` ist
-   staerker als `.licht span`, eine Regel weiter oben haette verloren.
-   Gemessen: vorher liefen 29 Dauer-Animationen weiter, danach 0.
-
-   Bewegung, die etwas ERZAEHLT (Zeitraffer, Zaehler, Hover-Effekte),
-   bleibt unberuehrt. Angehalten wird nur, was im Hintergrund driftet. */
-/* 🔴 `:nth-child` mitnehmen — die Originalregeln heissen
-   `.licht-intro span:nth-child(1)` und sind damit staerker als ein
-   blosses `.licht-intro span`. Ohne diesen Zusatz lief die Bewegung
-   weiter (gemessen: 19 von 29 Animationen blieben aktiv). */
 .licht span,
 .licht span:nth-child(1), .licht span:nth-child(2),
 .licht span:nth-child(3), .licht span:nth-child(4),
@@ -3275,42 +3088,15 @@ a.bezug-weg.bezug-webseite .bezug-zeichen {
 .hologramm::before, .hologramm::after,
 .gitter, .koerner, .spuren i { animation: none; }
 
-/* ============================================================
-   APP-KARUSSELL im Hero (Falk 22.08.2026)
-   ============================================================
-   Neun Karten im Kreis: Symbol, Name, Kurzinfo, Status. Ein Klick
-   fuehrt DIREKT auf die App-Seite.
-
-   🔴 Es dreht sich NICHT von selbst (Falks Vorgabe). Es gibt KEINE
-      `animation`-Regel hier — nur `transition`, und die kostet nur
-      etwas, waehrend wirklich gedreht wird. Wer eine Dauer-Rotation
-      ergaenzt, baut die Bremse wieder ein, die am 22.08. entfernt
-      wurde (29 Dauer-Animationen -> 0).
-
-   Der Ring wird ueber `--dreh` gedreht; jede Karte steht ueber ihren
-   eigenen Winkel `--i` fest im Kreis. Das Skript aendert nur `--dreh`. */
 .karussell {
   position: relative;
   display: flex; align-items: center; justify-content: center;
   gap: clamp(.4rem, 1.5vw, 1.2rem);
   margin: clamp(2.2rem, 5vh, 3.4rem) auto clamp(5.6rem, 10vh, 7.5rem);
-  /* 🔴 Unten mehr Luft (22.08.2026 gemessen): Der Hinweis endete
-     bei 1127 px, der Scroll-Hinweis begann bei 1121 - sie lagen
-     6 px uebereinander. */
-  /* 🔴 FESTE Breite (22.08.2026): Mit `max-width` schrumpfte das
-     Karussell auf die Breite seines Inhalts — der Ring ist nur 200 px
-     breit, die Karten stehen ueber `translateZ` davor. Die absolut
-     gesetzten Pfeile landeten dadurch mitten auf den Karten
-     (gemessen: x=540 und x=814 statt aussen). */
   width: min(1100px, 94vw);
 }
 
 .karussell-buehne {
-  /* 🔴 Feste Breite statt `flex: 1 1 auto` (22.08.2026): Der Ring ist
-     nur 200 px breit, die Karten ragen ueber `translateZ` weit
-     darueber hinaus — ohne feste Breite schrumpfte die Buehne auf die
-     Ringbreite, und die Pfeile rutschten mitten zwischen die Karten
-     (gemessen: x=534 und x=820 statt aussen). */
   flex: 1 1 auto;
   padding: 0 60px;          /* Platz fuer die Pfeile am Rand */
   height: 300px;
@@ -3339,11 +3125,6 @@ a.bezug-weg.bezug-webseite .bezug-zeichen {
   background: linear-gradient(180deg,
     color-mix(in srgb, var(--af) 10%, #0C0C11) 0%,
     #0A0A0F 100%);
-  /* Der Radius steckt in einer Variablen, damit er sich mit der
-     Fensterbreite ändern kann (Falk 22.08.2026: „am PC kann sich das
-     über die gesamte breite erstrecken"). Vorher stand hier fest
-     300px — dadurch blieb der Kreis bei 1600 px Fenster genauso eng
-     wie bei 900 px. */
   transform: rotateY(calc(360deg / 15 * var(--i))) translateZ(var(--radius, 300px));
   backface-visibility: hidden;
   transition: border-color .3s var(--weich), box-shadow .3s var(--weich);
@@ -3370,10 +3151,6 @@ a.bezug-weg.bezug-webseite .bezug-zeichen {
 
 /* Die Pfeile — der einzige Weg, das Karussell zu drehen. */
 .karussell-pfeil {
-  /* 🔴 Absolut an den AUSSENRAND (22.08.2026): Im Textfluss landeten die
-     Pfeile mitten auf den Karten — der Ring ist nur 200 px breit, die
-     Karten ragen ueber `translateZ` weit darueber hinaus. `z-index`
-     hebt sie ueber die 3D-Ebene, sonst liegen sie dahinter. */
   position: absolute; top: 50%; transform: translateY(-50%);
   z-index: 3;
   width: 46px; height: 46px;
@@ -3420,24 +3197,6 @@ a.bezug-weg.bezug-webseite .bezug-zeichen {
   .karussell-ring { transition: none; }
 }
 
-/* ══════════════════════════════════════════════════════════════════════
-   App-Symbol je Kapitel, farbig umrandet (Falk 22.08.2026)
-   „in jedem Kapitel das App Logo … verwende auch das Umrand-Feature was
-    du beim Grow All-In-One Intro verwendet hast … Zwischen Überschrift
-    und Kapitel Zentriert"
-
-   Übernommen aus grow_intro.dart → _RandMaler:
-     · Verlauf schräg bei 137,48°
-     · vier Farbstopps bei 10 / 45 / 67 / 87 %
-     · 4 px Randstärke, dunkler Kern darunter
-   Unterschied: Dort sind die Farben fest (Grow-Grün/Violett), hier kommen
-   sie aus `--akzent`/`--akzent-hell` der jeweiligen Sektion — so trägt
-   jedes Kapitel seinen eigenen Ring in seiner Hausfarbe.
-
-   🔴 Keine Animation. Der Ring ist ein statischer Verlauf; nach dem
-   Tempo-Fund vom selben Tag kommt hier nichts Bewegtes mehr dazu
-   (siehe Erinnerung „bewegte-weichzeichner-sind-die-bremse").
-   ══════════════════════════════════════════════════════════════════════ */
 
 .app-symbol {
   /* Zentriert zwischen Überschrift und Kapitelinhalt */
@@ -3507,25 +3266,6 @@ a.bezug-weg.bezug-webseite .bezug-zeichen {
   .app-symbol { transition: none; }
 }
 
-/* ══════════════════════════════════════════════════════════════════════
-   Leuchtende Kapitelzahl (Falk 22.08.2026)
-   „die Kapitelzahl muss leuchten es gibt eine vorlage wie wir
-    leuchtende ränder darstellen"
-
-   Vorlage: UI-Baustein Nr. 17 „Gradient-Rand-Knopf" (Uiverse/StealthWorm)
-   aus `08_Assets\Design-Bausteine\UI-Bausteine — Webseiten (CSS).md` —
-   derselbe Rand-Trick wie beim App-Symbol darunter:
-     · zwei background-Ebenen, padding-box innen + border-box außen
-     · Verlauf bei 137,48°
-   🔴 Aus der Vorlage übernommen: `padding-box`, NICHT `content-box`.
-      Die content-box endet am Innenabstand und erbt `border-radius`
-      nicht — der dunkle Kern säße sonst als Rechteck in der Pille
-      (real aufgetreten am 02.08.2026, im Baustein vermerkt).
-
-   Farbe kommt wie beim Symbol aus `--akzent` der Sektion, also trägt
-   jedes Kapitel seine eigene leuchtende Zahl.
-   🔴 Ohne Animation — der Verlauf steht still (Tempo-Fund 22.08.2026).
-   ══════════════════════════════════════════════════════════════════════ */
 
 .kennung {
   /* aus dem Fließtext zur eigenständigen Marke */
@@ -3575,26 +3315,6 @@ a.bezug-weg.bezug-webseite .bezug-zeichen {
   }
 }
 
-/* ══════════════════════════════════════════════════════════════════════
-   Die großen Umriss-Ziffern rechts (01…09) leuchten (Falk 22.08.2026)
-   „die kapitelzahl rechts im Bild soll im umriss leuchten … 03 04 05 06
-    … diese zahlen"
-
-   Vorher: `-webkit-text-stroke` mit 30 % Farbe bei 55 % Deckkraft —
-   ein blasser Strich, kein Licht. Der Umriss blieb, was fehlte, war
-   der Hof darum.
-
-   Ein Umriss leuchtet nicht über `text-shadow`: Der Schatten folgt der
-   FLÄCHE der Ziffer, und die ist hier `transparent`. Er würde die Ziffer
-   als gefüllten Block nachzeichnen statt ihrer Kontur zu folgen.
-   Deshalb `drop-shadow()` — der Filter arbeitet auf dem GERENDERTEN
-   Ergebnis, also auf dem Strich selbst. Drei gestaffelte Höfe ergeben
-   den Verlauf von scharf nach weich.
-
-   🔴 Kein Puls, keine Animation: Es sind neun Ziffern mit je ~200×200 px
-      Weichzeichner — bewegt wären das wieder Hunderttausende Pixel je
-      Bild (siehe „bewegte-weichzeichner-sind-die-bremse", 22.08.2026).
-   ══════════════════════════════════════════════════════════════════════ */
 
 .abschnitt[data-nr]::before {
   /* Kräftigerer Strich in der vollen Kapitelfarbe statt 30 % davon */
@@ -3616,8 +3336,6 @@ a.bezug-weg.bezug-webseite .bezug-zeichen {
   }
 }
 
-/* ── Dasselbe auf den Unterseiten (Falk 22.08.2026:
-      „genau und auch auf allen unterseiten anwenden") ──────────────── */
 
 /* Das Symbol im Ring heißt dort `.symbol-bild` (vorher trug es die
    Klasse `.kapitel-logo-klein` mit eigener Breite — die würde den Ring
@@ -3679,23 +3397,6 @@ main.unterseite[data-nr]::before {
   margin-right: auto;
 }
 
-/* ══════════════════════════════════════════════════════════════════════
-   „Kapitel" links neben die große Ziffer (Falk 22.08.2026)
-   „Die Pille Kapitel 3 muss entfernt werden, Kapitel kommt Links von
-    der Zahl Rechts hin so das das auf einer höhe ist und Kapitel
-    leuchtet so wie die zahl" · „spart platz und nichts ist doppelt"
-
-   Vorher stand die Kapitelnummer ZWEIMAL auf dem Schirm: als Pille
-   („KAPITEL 09 · IM TEST") und als große Ziffer („09"). Dazu der
-   Teststatus doppelt — einmal in der Pille, einmal in der Statuspille
-   darunter. Die Pille ist weg; das Wort „Kapitel" hängt jetzt als
-   ::after am selben Element wie die Ziffer.
-
-   Warum ::after und nicht ein zweites Element: So können die beiden
-   Teile nicht auseinanderlaufen — eine Position, eine Farbe, ein
-   Leuchten. Die Grundlinie teilen sie sich über `align-items: baseline`
-   am gemeinsamen Träger.
-   ══════════════════════════════════════════════════════════════════════ */
 
 .abschnitt[data-nr],
 main.unterseite[data-nr] {
@@ -3713,26 +3414,8 @@ main.unterseite[data-nr]::after {
   content: attr(data-wort);
   position: absolute;
 
-  /* 🔴 „Kapitel" ist GENAUSO GROSS wie die Ziffer (Falk 22.08.2026:
-     „Kapitel hat die gleiche größe wie die zahl").
-
-     Vorher stand es klein daneben — mit 1 px Umriss auf 17,85 px
-     Schrift war es praktisch unsichtbar: Ein hohler Buchstabe ohne
-     Füllung braucht einen Strich, der zu seiner Größe passt. Die
-     Ziffer hat 2,5 px auf 238 px; dieselbe Regel gilt jetzt für beide.
-
-     Alle Maße hängen weiter an EINER Größe, damit nichts auseinander
-     läuft. Gemessen bei 1400 px: Ziffer „03" = 256 × 238 px, also
-     1,08em Breite und genau 1em bis zur Unterkante. */
   --nr: clamp(6rem, 17vw, 15rem);
 
-  /* 🔴 „Kapitel" steht LINKS am Rand, die Ziffer rechts (Falk
-     22.08.2026: „Kapitel soll Links stehen und die Zahl rechts").
-
-     Vorher hingen beide rechts und das Wort schob sich nur nach links
-     weg — gemessen bei 1400 px: Wort ab 173 px, Ziffer ab 1102 px, aber
-     beide an derselben Kante verankert. Jetzt hängt jedes an seinem
-     eigenen Rand, die Zeile spannt sich über die volle Breite. */
   top: var(--nr-oben);
   left: var(--nr-rechts);
   right: auto;
@@ -3755,18 +3438,6 @@ main.unterseite[data-nr]::after {
   white-space: nowrap;
 }
 
-/* 🔴 Das Ausblenden unter 640 px ist WEG (Falk 22.08.2026: „kapitel steht
-   trotzdem noch nicht auf der webseite neben den zahlen").
-
-   Die Regel stammt aus der Zeit, als „Kapitel" klein neben der Ziffer
-   stand — damals hätte es auf dem Handy den Rand gesprengt. Seit es
-   dieselbe Schriftgröße hat, schrumpft es über `clamp()` mit der Ziffer
-   zusammen und passt: bei 390 px Fensterbreite sind es 258 px Wort plus
-   72 px Ziffer, gemessen.
-
-   Die Lehre daraus: Wer eine Schutzregel einbaut, muss sie mit dem
-   Grund zusammen verwerfen. Sonst versteckt sie später etwas, das
-   längst passt — und man sucht den Fehler woanders. */
 
 @supports not (background: color-mix(in oklab, red 50%, blue)) {
   .abschnitt[data-nr]::after,
@@ -3776,24 +3447,10 @@ main.unterseite[data-nr]::after {
   }
 }
 
-/* ── „KAPITEL 03" braucht seine eigene Zeile ──────────────────────────
-   Seit „Kapitel" so groß ist wie die Ziffer (Falk 22.08.2026), spannt
-   sich die Schriftzeile über fast die ganze Breite — gemessen 909 px
-   für das Wort plus 256 px für die Ziffer bei 1400 px Fensterbreite.
-
-   Sie liegt zwar hinter dem Inhalt (z-index 0 gegen 1), aber Statuspille
-   und App-Symbol standen mitten in den Buchstaben. Der Kapitelkopf
-   beginnt jetzt unterhalb der Schriftzeile: eine Zeile Titel, darunter
-   der Inhalt. */
 .abschnitt[data-nr],
 main.unterseite[data-nr] { padding-top: 0; }
 .abschnitt[data-nr] > .huelle,
 main.unterseite[data-nr] > .huelle {
-  /* 🔴 Ersetzt das Polster des Abschnitts, statt es zu ergaenzen.
-     Gemessen: `.abschnitt` bringt schon 117 px mit; zusammen mit den
-     174 px hier begann der Inhalt erst bei 291 px, obwohl die
-     Schriftzeile bei 321 px Gesamthoehe endet - daher der leere Streifen.
-     1,0em der Ziffernschrift ist genau ihre Unterkante, plus .35em Luft. */
   padding-top: calc(var(--nr-oben) + clamp(6rem, 17vw, 15rem) + 1.1rem);
   /* Der erste Summand ist --nr-oben, also der Abstand der Ziffer
      zur Oberkante - der wurde vorher vergessen und fehlte als
@@ -3802,19 +3459,6 @@ main.unterseite[data-nr] > .huelle {
 
 /* Auf schmalen Schirmen ist die Schriftzeile ausgeblendet (siehe unten),
    dort wäre der Abstand nur Leerraum. */
-/* ══════════════════════════════════════════════════════════════════════
-   Ein Blick in die App — Screenshots mit Erklärung (Falk 22.08.2026)
-   „füge die screenshots für die releases hinzu und erkläre daran die app"
-
-   Nicht nur Bilder aufhängen: Jedes trägt einen Titel und einen Satz,
-   der sagt, was darauf zu sehen ist. Deshalb <figure>/<figcaption>
-   statt eines nackten <img> — das ist auch für Vorleseprogramme die
-   richtige Form.
-
-   Die Bilder sind 540 × 1200 px (aus 1080 × 2400 halbiert) und als
-   WEBP gespeichert: aus 1,9 MB wurden 275 KB. `loading="lazy"` steht
-   im HTML — fünf Handybilder je Seite wären sonst Ladezeit beim Öffnen.
-   ══════════════════════════════════════════════════════════════════════ */
 
 .app-bilder {
   display: grid;
@@ -3898,17 +3542,6 @@ main.unterseite[data-nr] > .huelle {
   .app-bild img { border-color: var(--akzent); }
 }
 
-/* ── „Kapitel" auf schmalen Schirmen (Falk 22.08.2026) ────────────────
-   Gemessen nach dem Entfernen der Ausblendung: Bei 390 px Fensterbreite
-   braucht das Wort 357 px, die Ziffer 83 px, dazu die Ränder — es ragte
-   links heraus. Bei 640 px stand es in Statuspille und App-Symbol.
-
-   Grund: `clamp(6rem, 17vw, 15rem)` hat bei 5,5rem seine Untergrenze;
-   darunter schrumpft nur noch das Fenster, nicht die Schrift.
-
-   Lösung: Unter 760 px hängt die Größe rein an der Fensterbreite (vw),
-   sodass Wort und Ziffer mitschrumpfen. Ausgeblendet wird nichts mehr —
-   Falk will es sehen. */
 @media (max-width: 760px) {
   .abschnitt[data-nr]::before,
   main.unterseite[data-nr]::before,
@@ -3939,18 +3572,6 @@ main.unterseite[data-nr] > .huelle {
   }
 }
 
-/* ══════════════════════════════════════════════════════════════════════
-   App-Bereich: schwebend, volle Breite am PC, Wischen auf dem Handy
-   (Falk 22.08.2026: „auf der webseite muss oben der bereich wo die apps
-    präsentiert werden, schweben, auf dem Handy muss man durch wischen
-    die Anzeige wechseln können, am PC kann sich das über die gesamte
-    breite erstrecken")
-
-   Drei Dinge, gemessen vorher: Das Karussell war auf 1100 px gedeckelt
-   und nutzte bei 1600 px Fenster nur zwei Drittel; es stand fest im
-   Fluss statt zu schweben; auf dem Handy drehte der 3D-Ring, statt zu
-   wischen.
-   ══════════════════════════════════════════════════════════════════════ */
 
 /* ── 1 · SCHWEBEN ─────────────────────────────────────────────────────
    Der Bereich hebt sich vom Hintergrund ab: eigene Fläche, weicher
@@ -3958,9 +3579,6 @@ main.unterseite[data-nr] > .huelle {
    beim Scrollen kleben; „schweben" heißt hier optisch abgehoben. */
 .karussell {
   /* Die feste 1100px-Deckelung fällt weg (siehe Punkt 2) */
-  /* 🔴 `100%` statt `vw`: vw rechnet den Scrollbalken MIT, dadurch
-     ragte das Karussell bei 1100 px Fenster 11 px hinaus und
-     erzeugte Querscrollen (gemessen 22.08.2026). */
   width: min(1560px, 100% - 2rem);
 
   padding: clamp(1.4rem, 3vw, 2.4rem) clamp(1rem, 2vw, 1.8rem);
@@ -3999,16 +3617,6 @@ main.unterseite[data-nr] > .huelle {
   }
 }
 
-/* ── 3 · HANDY: Wischen statt Gedränge ───────────────────────────────
-   Gemessen bei 390 px: Das Karussell war 316 px breit, davon gingen
-   2 × 60 px an das Pfeil-Polster — für den Ring blieben 196 px. Die
-   Karten (127 px) standen auf einem 300-px-Kreis und überlappten sich;
-   die Pfeile lagen mitten darauf (bei 1 px und 275 px, also innerhalb
-   der Kartenfläche).
-
-   Auf dem Handy wird gewischt (Falks Vorgabe) — die Pfeile sind dort
-   Beiwerk. Also: kleinerer Kreis, größere Karten, Pfeile schmaler und
-   halb durchsichtig, damit sie nicht stören. */
 @media (max-width: 700px) {
   .karussell { padding: 1.2rem .6rem; }
 
@@ -4038,36 +3646,12 @@ main.unterseite[data-nr] > .huelle {
   }
 }
 
-/* Sehr schmale Geräte (320 px): Dort blieben nach Polster und Pfeilen
-   nur 178 px für eine 196 px breite Karte — der Pfeil lag darauf.
-   Gemessen 22.08.2026. */
 @media (max-width: 360px) {
   .karussell-buehne { padding: 0 26px; }
   .app-karte { --radius: 165px; }
   .karussell-pfeil { width: 44px; height: 44px; }
 }
 
-/* ══════════════════════════════════════════════════════════════════════
-   Sauberer Umriss ohne Linien IM Buchstaben (Falk 22.08.2026:
-   „Das Wort Kapitel sieht komisch aus … entferne die Verbindungen
-    innerhalb eines Buchstaben")
-
-   Das Problem: `-webkit-text-stroke` zeichnet JEDE Teilkontur eines
-   Zeichens nach. Die Buchstaben der Schrift „Saira" bestehen aus
-   überlappenden Teilformen — beim „K" liegen Stamm und Schrägstriche
-   übereinander, beim „A" der Querbalken. Der Strich malt deren Kanten
-   mit, obwohl sie im gefüllten Buchstaben unsichtbar wären.
-
-   Die Lösung: Statt eines Umrisses eine GEFÜLLTE Ebene, aus der eine
-   zweite, etwas kleinere Kopie ausgestanzt wird. Was übrig bleibt, ist
-   die Außenkontur — die inneren Nähte verschwinden, weil beide Ebenen
-   dort dasselbe zeichnen.
-
-   Umgesetzt über zwei Schatten in Gegenrichtung (`paint-order` genügt
-   hier nicht, weil es die Teilkonturen nicht zusammenführt):
-   Die Fläche bleibt gefüllt in Hintergrundfarbe, der Umriss entsteht
-   als Schatten rundum.
-   ══════════════════════════════════════════════════════════════════════ */
 
 .abschnitt[data-nr]::before,
 main.unterseite[data-nr]::before,
@@ -4102,15 +3686,6 @@ main.unterseite[data-nr]::after {
   main.unterseite[data-nr]::after { --umriss: var(--akzent-hell); }
 }
 
-/* ══════════════════════════════════════════════════════════════════════
-   Leisten-Vorschau für die SetUpLeiste (Falk 31.08.2026)
-   „Baue für die Setupleiste eigene Felder für die Vorschau"
-
-   Von der SetUpLeiste gibt es keine Screenshots — das Programm läuft auf
-   dem Rechner, ein Start hätte eine Leiste über Falks Bildschirm gelegt.
-   Deshalb ist sie hier nachgebaut: dieselben Beschriftungen wie in
-   `einstellungen.cpp` SEGMENTE[], plausible Beispielwerte.
-   ══════════════════════════════════════════════════════════════════════ */
 
 .leisten-vorschau {
   display: flex;

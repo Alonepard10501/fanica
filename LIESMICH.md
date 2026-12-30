@@ -40,7 +40,7 @@ automatisch ausgelassen.
 | `aufbau.js` · `aufbau.css` · `daten/<app>.js` | Der Inhalt jeder Produktseite: eine Vorlage, befüllt aus einer Datendatei je App (DE + EN) |
 | `topf-und-teig.html` · `topf-und-teig.css` | Hauptseite für beide Rezeptbücher und die App; `backbuch.html` und `kochbuch.html` sind ihre Unterseiten |
 | `daten/buecher.js` | Seiten-, Rezept- und Kapitelzahlen beider Bücher, nur hier ändern |
-| `runde.js` | Zahlen der echten Tipprunde, erzeugt mit `python _werkzeuge_runde_bauen.py` aus `Projekte\Web\Pages-fanica-fun\daten.json` |
+| `runde.js` | Zahlen der echten Tipprunde, erzeugt aus den App-Daten |
 | `live.js` | Nächstes Rennen und Countdown, bei jedem Aufruf frisch aus einer öffentlichen Quelle |
 | `wege.js` | Store- und Download-Knöpfe aus `BEZUG` für Startseite und Produktseiten |
 | `gemeinsam.css` · `uebergang.js` | Alle Seiten: weicher Seitenwechsel (App-Symbol wandert mit) und das Menü „Die Apps“ auf den Produktseiten |

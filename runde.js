@@ -1,16 +1,3 @@
-/* ============================================================
-   runde.js — Zahlen aus Falks LAUFENDER Tipprunde
-   ------------------------------------------------------------
-   Erzeugt aus der echten App-Datenlage (daten.json der Webversion),
-   Stand: nach 9 von 22 Rennen der Saison 2026.
-
-   NICHTS ist geschaetzt — jede Zahl ist aus den echten Tipps
-   gerechnet. Es stehen nur Spieler-VORNAMEN darin, wie in jeder
-   Sport-Tabelle; keine Nachnamen, Mails, Orte oder Beitrittscodes.
-
-   Aktualisieren: Skript `_werkzeuge_runde_bauen.py` erneut laufen lassen,
-   sobald daten.json neuer ist.
-   ============================================================ */
 window.RUNDE = {
   "saison": 2026,
   "gefahren": 9,

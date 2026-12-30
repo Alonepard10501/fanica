@@ -145,9 +145,6 @@
       grund: "linear-gradient(180deg, #0B0502, #1E0D04 52%, #0D0602)",
       akzent: "#D84C0C", akzentHell: "#FF9A3C"
     },
-    // „Auf einen Blick" vergleicht alle drei Apps — bewusst NEUTRAL,
-    // damit die Tabelle nicht nach einer einzelnen App aussieht.
-    // (Falk 31.07.: „hat noch die falschen Farben in der Überschrift".)
     vergleich: {
       grund: "linear-gradient(180deg, #06070A, #0C0E13 55%, #07080B)",
       akzent: "#8E97A3", akzentHell: "#D7DDE4"
@@ -248,18 +245,6 @@
   }
 
 
-  /* ========================================================
-     APP-KARUSSELL — dreht sich NUR auf Zuruf
-     ========================================================
-     🔴 Falk 22.08.2026: „sie rotieren nicht von selbst man muss das
-        selber machen." Deshalb gibt es hier keinen Timer und keine
-        Animationsschleife — nur eine Zahl, die sich beim Klicken,
-        Ziehen oder Tastendruck aendert. Solange niemand anfasst,
-        rechnet nichts.
-
-     Der Schritt ergibt sich aus der Kartenzahl (360° geteilt durch
-     ihre Anzahl). Der Winkel im CSS (.app-karte rotateY) muss dazu
-     passen — kommt eine Karte dazu, ist er dort mitzuziehen. */
   function karussellEinrichten() {
     const ring = document.getElementById("karussell-ring");
     if (!ring) return;
@@ -343,14 +328,6 @@
       e.stopPropagation();
     }, true);
 
-    /* 🔴 Finger-Wischen braucht EIGENE Behandlung (Falk 22.08.2026,
-       gemessen): Mit nur pointerdown/-up passierte auf dem Handy
-       nichts — der Browser deutet die Wischgeste als Scrollen und
-       schickt `pointercancel`, bevor `pointerup` kommt.
-
-       Deshalb hier touchstart/-move/-end. Waagerecht wird gedreht und
-       das Scrollen unterbunden; senkrecht bleibt Scrollen, sonst käme
-       man über dem Karussell nicht mehr die Seite hinunter. */
     let tx = null, ty = null, waagerecht = false;
 
     buehne?.addEventListener("touchstart", (e) => {
@@ -878,9 +855,6 @@
   function spurenEinrichten() {
     const feld = document.querySelector(".spuren");
     if (!feld || ruhig) return;
-    // Auf dem Handy gar nicht erst erzeugen: neun dauerhaft animierte
-    // Elemente kosten Bildrate, sind dort aber kaum zu sehen.
-    // (Falk 31.07.: „auf dem Handy muss flüssiger laufen im Browser".)
     if (window.matchMedia("(max-width: 900px)").matches) return;
     const farben = ["var(--rot)", "var(--tuerkis)", "var(--violett)", "var(--gelb)"];
     for (let i = 0; i < 9; i++) {
@@ -1179,11 +1153,6 @@
     }, { passive: true });
   }
 
-  /* ---- Bögen: auf dem Handy klappbar, ab 780 px dauerhaft offen ----
-     Falk 31.07.: „die Bögen werden klappbar und nicht so groß auf dem
-     Handy dargestellt". <details> ist von Haus aus zu; ab Tablet-Breite
-     öffnen wir alle und lassen sie offen (das CSS blendet dort Pfeil und
-     Mini-Vorschau aus, so wirkt der Kopf wie eine normale Überschrift). */
   function boegenEinrichten() {
     const boegen = document.querySelectorAll("details.bogen");
     if (!boegen.length) return;
@@ -1203,14 +1172,6 @@
     else breit.addListener(anpassen);          /* ältere Browser */
   }
 
-  /* ---- Knöpfe: Effekt folgt dem Mauszeiger ----
-     Falks Vorlage schreibt für zwei der sechs Effekte ausdrücklich den
-     Zeigerpunkt vor: Ripple `surface: wave(x,y)` und Lantern
-     `light: glow(x,y)`. Ohne das gingen beide immer aus der Mitte los —
-     das war der Grund, warum sie „nicht den Effekt hatten".
-     Hier werden nur zwei CSS-Variablen gesetzt, die Optik macht das CSS.
-     Auf Touch-Geräten gibt es keinen Zeiger — dort bleibt die Mitte,
-     der Effekt geht also nicht verloren. */
   function knopfZeigerEinrichten() {
     if (matchMedia("(hover: none)").matches) return;
     document.querySelectorAll(".nbtn.b-ripple, .nbtn.b-lantern").forEach(k => {

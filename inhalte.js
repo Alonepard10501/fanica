@@ -11,24 +11,6 @@
     .replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;")
     .replace(/"/g, "&quot;");
 
-  /* ============================================================
-     WO ES DIE APPS GIBT — die EINE Wahrheit für alle Seiten.
-     Hier stehen die echten Paket-IDs (Android) und ASC-App-IDs
-     (Apple) sowie die Browser-Fassungen. Ändert sich etwas, wird
-     es NUR hier geändert — Startseite und Unterseiten holen es
-     sich von hier.
-
-     🔴 STATUS je Weg (Stand 12.08.2026, jede Adresse einzeln
-     per Abruf geprüft — nur bestätigte Wege sind Links):
-       "live"    = öffentlich erreichbar, wird zum Knopf
-       "test"    = Google Play, geschlossener Test
-       "pruefung"= Apple prüft noch
-       "spaeter" = Store-Weg ruht, kommt später
-     Geprüft 12.08.: FaNiCa Play 200 ✓ · FaNiCa Apple ✓ (1.170) ·
-     Instinct Apple ✓ (1.0.1) · Instinct Play 404 · NeonPunkt
-     Play/Apple 404. Sobald etwas freigegeben ist, hier auf "live"
-     setzen — mehr ist nicht nötig, alle Seiten ziehen nach.
-     ============================================================ */
   const BEZUG = {
     fanica: {
       android: "https://play.google.com/store/apps/details?id=com.fanica.fun",
@@ -70,12 +52,6 @@
         sha256: "dd931d95f58e5f258379ffe918209dbe97b67b0f3756bb9c950ba11d748f772c"
       }
     },
-    /* 🔴 SetUpLeiste ist ein WINDOWS-PROGRAMM, kein Store-Produkt.
-       Statt Android/Apple gibt es genau einen Weg: die Installations-
-       datei aus dem GitHub-Release. Adresse am 19.08.2026 geprueft
-       (HTTP 200, 2.512.935 Bytes = exakt die Originaldatei).
-       Neue Fassung: neues Release anlegen und die Version hier
-       hochzaehlen — sonst laedt die Seite die alte Datei. */
     setupleiste: {
       windows: "https://github.com/Alonepard10501/fanica/releases/download/setupleiste-v1.0.0/SetUpLeiste-Setup-1.0.0.exe",
       version: "1.0.0",
@@ -85,14 +61,6 @@
   };
   window.BEZUG = BEZUG;   // damit app.js dieselben Adressen nutzt
 
-  /* Baut die Wege-Leiste: Android · Apple · Browser (+ eigene Website).
-     Nur ein „live"-Weg wird zum echten Link. Alles andere ist ein
-     <span> mit der ehrlichen Beschriftung — so klickt niemand auf
-     eine 404-Seite und weiß trotzdem, woran er ist.
-
-     Der vierte Weg „Website" erscheint NUR, wenn die App eine eigene
-     Seite hat (`webseite` in BEZUG). Stand 12.08.2026 haben alle drei
-     Apps eine — jede Leiste zeigt also vier Wege (2×2-Raster). */
   function bezugsLeiste(schluessel, hol) {
     const b = BEZUG[schluessel];
     if (!b) return "";
@@ -102,9 +70,6 @@
       { art: "apple",   ziel: b.apple,   stand: b.standApple,
         knopf: hol("aktion.appleKnopf"),   unter: hol("aktion.appleUnter") }
     ];
-    /* Browser-Weg nur, wenn die App eine gepflegte Web-Fassung hat.
-       FaNiCa hat seit dem Flutter-Neubau KEINE mehr (Falk 12.08.2026:
-       „Im Browser spielen muss raus") — der Schlüssel fehlt dort. */
     if (b.browser) {
       wege.push({ art: "browser", ziel: b.browser, stand: "live",
         knopf: hol("aktion.browserKnopf"), unter: hol("aktion.browserUnter") });
@@ -330,9 +295,6 @@
 
     const iBoegen = el("instinct-boegen");
     if (iBoegen) {
-      /* Klappbar (<details>): auf dem Handy zugeklappt und schmal,
-         ab 780 px per CSS dauerhaft offen (Falk 31.07.: „die Bögen werden
-         klappbar und nicht so groß auf dem Handy dargestellt"). */
       iBoegen.innerHTML = hol("instinct.boegen").map(b => `
         <details class="bogen auf" style="--bf:${sicher(b.farbe)}">
           <summary class="bogen-kopf">
@@ -664,18 +626,9 @@
         .map(o => `<li>${sicher(o)}</li>`).join("");
     }
 
-    /* ---------------- INSTINCT FAMILIE: die zehn Apps ----------------
-       Symbol, Name, Rolle, ein Satz — mehr nicht (Falk 21.08.2026:
-       "noch keine Inhalte sondern nur funktionen erwaehnen und Coming
-       Soon schreiben"). Steht auf der Startseite UND der Unterseite,
-       deshalb beide Container. */
     ["familie-apps", "familie-apps-unter"].forEach(id => {
       const ziel = el(id);
       if (!ziel) return;
-      /* 🔴 Echte App-Symbole statt Emoji (Falk 22.08.2026). Sie liegen
-         alle in `Instinct Familie\_Icons\` im selben Stil — nichts
-         ausgedacht. `alt=""` bleibt leer, weil der Name direkt darunter
-         steht: sonst liest ein Screenreader ihn zweimal vor. */
       ziel.innerHTML = hol("familie.apps").map(a => `
         <div class="familie-app">
           <img class="familie-symbol" src="bilder/familie/${sicher(a.bild)}.webp"
@@ -685,18 +638,6 @@
           <span class="familie-text">${sicher(a.text)}</span>
         </div>`).join("");
     });
-
-    /* ---------------- INSTINCT: die DSB-Fassung im Bau ----------------
-       Steht nur auf der Instinct-Unterseite. Auf allen anderen Seiten
-       fehlt der Container und der Block entfällt lautlos. */
-    const dsbDazu = el("instinct-dsb-dazu");
-    if (dsbDazu) {
-      dsbDazu.innerHTML = hol("instinct.dsbDazu").map(b => `
-        <div class="funktion">
-          <b>${sicher(b.name)}</b>
-          <span>${sicher(b.text)}</span>
-        </div>`).join("");
-    }
 
     const zBesonders = el("zeitwissen-besonders");
     if (zBesonders) {
@@ -769,11 +710,6 @@
 
       const rZahlen = el("runde-zahlen");
       if (rZahlen) {
-        /* 🔴 Beschriftungen aus texte.js, NICHT hier fest eintippen
-           (21.08.2026): Vorher standen sie als Zeichenketten hier —
-           auf der englischen Seite erschien mitten im Englischen
-           „Jahre / läuft die Runde schon". Die Zahlen kommen aus
-           runde.js, die Wörter aus der Übersetzung. */
         const werte = [RU.jahre, RU.gesamtTipps, RU.spieler, RU.abstand];
         const z = hol("fanica.rundeZahlen").map((b, i) => ({
           zahl: werte[i], einheit: b.einheit, text: b.text

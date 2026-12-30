@@ -98,7 +98,6 @@ de: {
     claimZwei: "Du kannst ihn nie aufhalten.",
     positionierung: "Ein Neon-Punkt wächst achtundvierzig Stunden lang, bis er den ganzen Bildschirm füllt. Tippst du ihn an, beginnt er klein von vorn — in der nächsten von sechzehn Neonfarben. Aufhalten kannst du ihn nicht. Nur hinauszögern.",
 
-    /* --- Zeitraffer: die 48 Stunden in 12 Sekunden (Falk 30.07.) --- */
     rafferTitel: "48 Stunden in zwölf Sekunden",
     rafferText: "So läuft es wirklich ab — nur im Zeitraffer. Der Punkt wächst, die Uhr läuft mit. Tipp ihn an, dann beginnt er klein von vorn und wechselt die Farbe.",
     rafferKnopfStart: "▶ Zeitraffer starten",
@@ -116,10 +115,6 @@ de: {
     mehrKnopf: "Alles über NeonPunkt"
   },
 
-  /* ============ KAPITEL 4 — SETUPLEISTE (Windows-Programm) ============
-     Alle Angaben aus dem Quellcode und der LIESMICH.txt des Programms:
-     KI-Workflow\Programme\SetUpLeiste     Messwerte-Liste = enum RekordId in sensoren.h (11 Eintraege),
-     Version + Herausgeber aus installer.iss. ============================ */
   setupleiste: {
     vorschauText: "Akku und FPS sind hier nicht abgebildet.",
     vorschauFelder: [{ name: "PING", wert: "18 ms" }, { name: "NETZ ↓↑", wert: "94 / 41" }, { name: "RAM", wert: "18,4 / 32 GB" }, { name: "CPU", wert: "23 %" }, { name: "CPU-W", wert: "46 W" }, { name: "GPU", wert: "67 %" }, { name: "TAKT", wert: "2 610 MHz" }, { name: "VRAM", wert: "7,1 / 12 GB" }, { name: "GPU-W", wert: "184 W" }, { name: "TEMP", wert: "62 / 51 °C" }, { name: "STROM", wert: "230 W · 1,84 kWh" }, { name: "LAUFZEIT", wert: "4:12 h" }, { name: "AUFLÖSUNG", wert: "2560×1440 · 165 Hz" }],
@@ -133,11 +128,6 @@ de: {
     mehrKnopf: "Alles über die SetUpLeiste"
   },
 
-  /* ============ KAPITEL 5 — CAMPUS CLASH (IN BEARBEITUNG) ============
-     Alle Zahlen aus dem Projekt (docs/01_PRODUCT.md, 02_FEATURES.md,
-     15_CURRENT_STATUS.md, skill_catalog.dart 27 Fächer, allianz_rolle.dart
-     4 Rollen/13 Rechte). 🔴 KEIN Preis nennen — es existiert noch keine
-     Bezahlfunktion (nur beschrifteter Testmodus). ===================== */
   campus: {
     planTitel: "Dein Stundenplan läuft weiter",
     planFachEins: "Deutsch",
@@ -582,7 +572,6 @@ de: {
     text: "Fragen zu einer App, ein Fehler gefunden, eine Idee? Ich lese jede Mail selbst — es gibt ja niemand anderen.",
     knopf: "fanicafuntipp@gmail.com",
 
-    /* --- Aufklappbarer Kontaktbereich (Falk 30.07.) --- */
     klappTitel: "Nachricht schreiben",
     klappText: "Wähle ein Thema, trag deinen Namen und deine E-Mail ein und schreib, worum es geht. Beim Absenden öffnet sich dein E-Mail-Programm mit der fertigen Nachricht — du musst sie nur noch abschicken.",
 
