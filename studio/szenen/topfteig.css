@@ -1,0 +1,36 @@
+/* Kinoszene Topf & Teig */
+.tt { background: #0b0705; color: #fbf1e6; }
+.tt-weg { height: 450vh; }
+.tt-buehne { position: sticky; top: 0; height: 100vh; height: 100svh; overflow: clip; contain: layout paint; background: #0b0705; }
+.tt-welt { position: absolute; left: 50%; top: 50%; width: 0; height: 0; will-change: transform; } .tt-welt img { max-width: none; }
+.tt-tisch img { position: absolute; }
+.tt-ding, .tt-buch, .tt-blatt, .tt-haupt { position: absolute; left: 0; top: 0; will-change: transform; }
+.tt-ding { aspect-ratio: 1; visibility: hidden; } .tt-ding > * { position: absolute; inset: 0; width: 100%; height: 100%; } .tt-ding .tt-sch { left: -12%; top: -12%; width: 130%; height: 130%; }
+.tt-dreh { will-change: transform; } .tt-dreh img { position: absolute; inset: 0; width: 100%; height: 100%; }
+
+.tt-buch { aspect-ratio: 900 / 1274; perspective: 190em; } .tt-buch > * { position: absolute; inset: 0; width: 100%; height: 100%; }
+.tt-buchschatten { transform-origin: 100% 50%; border-radius: 1em; box-shadow: 1.6em 2.4em 3em .2em rgba(0, 0, 0, .8), .4em .6em .8em rgba(0, 0, 0, .7); }
+.tt-block { background: #d9cfbd; box-shadow: .22em .22em 0 #efe7d8, .4em .4em 0 #b9ad97, .62em .62em 0 #efe7d8, .84em .84em 0 #8f836e, 1.1em 1.1em 0 #1a0e0a; } .tt-seite { background-size: 200% 100%; background-position: 100% 0; filter: sepia(.2) brightness(.92); }
+.tt-klappe { transform-origin: 0 50%; transform-style: preserve-3d; } .tt-klappe > * { position: absolute; inset: 0; width: 100%; height: 100%; backface-visibility: hidden; } .tt-klappe img { box-shadow: 0 0 0 .12em rgba(0, 0, 0, .5); } .tt-klappe i { transform: rotateY(180deg); background-size: 200% 100%; filter: sepia(.2) brightness(.92); }
+.tt-blatt { visibility: hidden; height: auto; box-shadow: 0 1em 2.4em rgba(0, 0, 0, .6); }
+
+.tt-telefon { position: relative; width: 46.4em; height: 100em; border-radius: 6.4em; padding: .8em; background: linear-gradient(115deg, #b9bcc1, #55585d 8%, #1b1c1f 30%, #26282b 70%, #45484d 92%, #8c8f94); } .tt-haupt { position: absolute; visibility: hidden; }
+.tt-glas { position: relative; width: 100%; height: 100%; border-radius: 5.7em; overflow: hidden; background: #020202; border: 1.2em solid #050506; } .tt-glas img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; }
+ .tt-glas img + img { transform: translate3d(101%, 0, 0); transition: transform .36s cubic-bezier(.3, .7, .2, 1); } .tt-glas img.an { transform: none; }
+.tt-telschatten { position: absolute; inset: 0; border-radius: 6.4em; box-shadow: 3em 4.6em 6em 1em rgba(0, 0, 0, .82), .8em 1.2em 1.8em rgba(0, 0, 0, .8); will-change: transform; } .tt-haupt .tt-glas { z-index: 1; } .tt-haupt::before { content: ""; position: absolute; inset: 0; border-radius: inherit; background: inherit; }
+
+.tt-licht { position: absolute; inset: 0; pointer-events: none; background: radial-gradient(75% 85% at 42% 40%, transparent 42%, rgba(8, 4, 2, .72)), linear-gradient(rgba(8, 4, 2, var(--d, 0)), rgba(8, 4, 2, var(--d, 0))); }
+.tt-text { position: absolute; left: var(--rand); max-width: 28rem; text-shadow: 0 2px 20px #0b0705, 0 0 5px rgba(11, 7, 5, .95), 0 0 46px #0b0705; }
+.tt h2 { font: var(--kopf); font-size: clamp(2.9rem, 5.9vw, 6rem); line-height: 1; } .tt h3 { font: var(--kopf); font-size: clamp(1.9rem, 3vw, 3.2rem); line-height: 1.08; } .tt-text p { margin-top: 1rem; font-size: clamp(1.1rem, 1.35vw, 1.45rem); line-height: 1.5; color: #f3e4d3; }
+.tt-kopf { top: 50%; translate: 0 -46%; max-width: 44vw; } .tt-wandel { left: 0; right: 0; bottom: 6%; max-width: none; text-align: center; visibility: hidden; } .tt-wandel p { font: var(--kopf); font-size: clamp(1.4rem, 2.1vw, 2.2rem); }
+.tt-station { visibility: hidden; max-width: 25vw; } .tt-station[data-i="0"] { left: auto; right: var(--rand); top: 40%; } .tt-station[data-i="1"] { top: 34%; max-width: 27vw; } .tt-station[data-i="2"] { left: auto; right: var(--rand); bottom: 9%; max-width: 30vw; } .tt-station[data-i="3"] { top: 46%; max-width: 27vw; }
+.tt-ende { visibility: hidden; left: 0; right: 0; top: 50%; translate: 0 -46%; max-width: none; padding: 0 var(--rand); text-align: center; }
+
+/* Hochformat */
+[data-art=hoch] .tt-text { right: var(--rand); max-width: none; } [data-art=hoch] .tt-kopf { top: 8%; translate: none; } [data-art=hoch] .tt-station { left: var(--rand); right: var(--rand); top: auto; bottom: 12%; } [data-art=hoch] .tt-text p { margin-top: .5rem; } [data-art=hoch] .tt-wandel { bottom: 14%; left: var(--rand); right: var(--rand); }
+[data-art=hoch] .tt-licht { background: linear-gradient(transparent 58%, rgba(8, 4, 2, calc(.82 - var(--d, 0))) 76%), radial-gradient(110% 70% at 50% 38%, transparent 45%, rgba(8, 4, 2, .6)), linear-gradient(rgba(8, 4, 2, var(--d, 0)), rgba(8, 4, 2, var(--d, 0))); }
+
+/* Ruhige Fassung */
+.tt-ruhe { padding: 6rem var(--rand); background: linear-gradient(rgba(12, 6, 3, .62), rgba(12, 6, 3, .86) 40%), url(../../bilder/szene/topfteig/tisch.webp) 50% 0 / cover; } .tt-ruhekopf { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 20rem), 1fr)); align-items: center; gap: 1rem 3rem; } .tt-ruhekopf p { font-size: 1.2rem; } .tt-ruhekopf img { width: min(100%, 26rem); height: auto; } @media (min-width: 48rem) { .tt-ruhekopf { grid-template-columns: 1.2fr 1fr; } .tt-ruhekopf h2 { align-self: end; } .tt-ruhekopf p { align-self: start; } .tt-ruhekopf img { grid-area: 1 / 2 / span 2; justify-self: end; } }
+.tt-ruhe ol { list-style: none; padding: 0; margin: 4rem 0; display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 15rem), 1fr)); gap: 3rem 2rem; } .tt-ruhe .tt-telefon { font-size: 4.6px; margin-bottom: 1.6rem; } .tt-ruhe li p { margin-top: .5rem; color: #ecdcc9; font-size: 1.1rem; }
+@media (max-height: 560px) and (orientation: landscape) { .tt h3 { font-size: 1.4rem; } .tt-text p { font-size: .98rem; margin-top: .4rem; } }

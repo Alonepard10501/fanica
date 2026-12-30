@@ -73,7 +73,7 @@ window.PRODUKT_DATEN = {
       { frage: "Für welche Geräte sind die Rezepte?", antwort: "Die meisten für den Backofen, dazu kommen Angaben für Airfryer und Küchenmaschine mit Kochfunktion, wo es passt. Für Waffeln brauchst du ein Waffeleisen, für Pfannkuchen eine Pfanne. Manches aus dem Kühlschrank-Kapitel wird gar nicht gebacken." },
       { frage: "Steht jedes Rezept auf einer Doppelseite?", antwort: "Ja, bis auf Cremes, Füllungen und Glasuren. Die sind kürzer, kommen ohne Einkaufsliste und Utensilien aus und stehen als Karten zu mehreren auf einer Seite." },
       { frage: "Wie genau sind die Nährwerte?", antwort: "Es sind Schätzwerte. Wie viel es wirklich ist, hängt von deinen Zutaten und der Stückgröße ab." },
-      { frage: "Gibt es die Rezepte auch als App?", antwort: "Ja. Die App Topf\u00a0&\u00a0Teig enthält dieses Buch und das Kochbuch zusammen. Auch sie ist nur für den privaten Gebrauch." },
+      { frage: "Gibt es die Rezepte auch als App?", antwort: "Ja. Die App Topf\u00a0&\u00a0Teig enthält dieses Buch und das Kochbuch zusammen. Die Testfassung für Android liegt auf ihrer Seite." },
       { frage: "In welcher Sprache ist das Buch?", antwort: "Auf Deutsch." }
     ],
     abschluss: { titel: "Kann ich nicht? Doch.", text: "{backbuch.rezepte} Rezepte und Grundzubereitungen, Schritt für Schritt.", stand: "Nur für den privaten Gebrauch — nicht im Handel, kein Download." }
@@ -139,7 +139,7 @@ window.PRODUKT_DATEN = {
       { frage: "Which appliances are the recipes for?", antwort: "Mostly for the oven, with settings for air fryer and food processor with cooking function where they make sense. Waffles need a waffle iron, pancakes a pan. Some of the fridge cakes aren’t baked at all." },
       { frage: "Is every recipe on a double page?", antwort: "Yes, except for creams, fillings and glazes. They are shorter, have no shopping list or utensils and appear as cards, several to a page." },
       { frage: "How exact are the nutrition figures?", antwort: "They are estimates. The real values depend on your ingredients and portion size." },
-      { frage: "Is there an app with the recipes?", antwort: "Yes. The Topf\u00a0&\u00a0Teig app holds this book and the cookbook together. It is for private use only as well." },
+      { frage: "Is there an app with the recipes?", antwort: "Yes. The Topf\u00a0&\u00a0Teig app holds this book and the cookbook together. The test build for Android is on its page." },
       { frage: "Which language is the book in?", antwort: "German." }
     ],
     abschluss: { titel: "Can’t do it? You can.", text: "{backbuch.rezepte} recipes and basic preparations, step by step.", stand: "For private use only — not for sale, no download." }

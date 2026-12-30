@@ -2,146 +2,98 @@
 <html lang="de">
 <head>
 <meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>AblesBar — Zählerstände ablesen, Betriebskosten prüfen (im Test)</title>
 <meta name="description" content="AblesBar im Test: Zähler fotografieren, die App liest die Ziffern und rechnet Verbrauch und Betriebskosten gegen die Abschläge — Gas, Wasser, Strom, komplett auf dem Gerät.">
-<meta name="theme-color" content="#07070A">
+<meta name="author" content="FaNiCa">
+<meta name="theme-color" content="#08090b">
 <meta name="color-scheme" content="dark">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="FaNiCa Studio">
+<meta property="og:title" content="AblesBar — Zählerstände ablesen, Betriebskosten prüfen (im Test)">
+<meta property="og:description" content="AblesBar im Test: Zähler fotografieren, die App liest die Ziffern und rechnet Verbrauch und Betriebskosten gegen die Abschläge — Gas, Wasser, Strom, komplett auf dem Gerät.">
+<meta property="og:url" content="https://alonepard10501.github.io/fanica/ablesbar.html">
+<meta property="og:image" content="https://alonepard10501.github.io/fanica/bilder/welt/og-ablesbar.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:locale" content="de_DE">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="canonical" href="https://alonepard10501.github.io/fanica/ablesbar.html">
 <link rel="icon" href="bilder/marke/favicon.svg" type="image/svg+xml">
-<link rel="stylesheet" href="style.css?v=20261230c">
-<link rel="stylesheet" href="gemeinsam.css?v=20261226a">
-<link rel="stylesheet" href="produkt.css?v=20261225f">
-<link rel="stylesheet" href="aufbau.css?v=20261226a">
+<link rel="apple-touch-icon" href="bilder/marke/icon-192.png">
+<link rel="preload" href="studio/schrift/eng-fett.woff" as="font" type="font/woff" crossorigin>
+<link rel="stylesheet" href="studio/welten.css?v=20261230e">
+<link rel="stylesheet" href="studio/seite.css?v=20261230e">
+<link rel="stylesheet" href="studio/licht.css?v=20261230e">
+<link rel="stylesheet" href="studio/funktionen.css?v=20261230e">
+<link rel="stylesheet" href="studio/abschnitte.css?v=20261230e">
+<link rel="stylesheet" href="studio/szenen/ablesbar.css?v=20261230e">
+<style>@media (prefers-reduced-motion: no-preference) { @view-transition { navigation: auto; } }</style>
 </head>
-<body data-kapitel="ablesbar">
-
-<a class="sprunglink" href="#inhalt" data-t="nav.sprung">Zum Inhalt springen</a>
-
-<div class="kulisse" aria-hidden="true"
-     style="background:linear-gradient(180deg,#05080C,#0D1420 52%,#070A10)"></div>
-<div class="seiten-grund" aria-hidden="true"></div>
-
-<header class="kopf fest">
- <div class="kopf-innen">
-  <a class="kopf-marke" href="index.html">
-    <img src="bilder/marke/icon-fanica.webp" alt="" width="30" height="30">
-    <span>FaNiCa<b>.</b></span>
-  </a>
-  <nav class="kopf-nav" aria-label="Navigation">
-    <a href="index.html" data-t="startseiteKurz">← Startseite</a>
-    <details class="produktwahl">
-      <summary data-t="nav.apps">Die Apps</summary>
+<body class="seite" data-app="ablesbar" data-ton="ablesbar">
+<a class="sprung" href="#inhalt">Zum Inhalt springen</a>
+<main id="inhalt">
+  <section class="auftritt" data-welt="ablesbar">
+    <div class="bild"><img src="bilder/welt/ablesbar-1600.webp" srcset="bilder/welt/ablesbar-900.webp 900w, bilder/welt/ablesbar-1600.webp 1600w, bilder/welt/ablesbar-2560.webp 2560w" sizes="100vw" alt="" decoding="async" draggable="false" fetchpriority="high"></div>
+    <div class="schatten"></div>
+    <div class="text"><h1 class="name"><span>AblesBar</span></h1><p class="claim">Ablesen. Abrechnen. Fertig.</p></div>
+  </section>
+  <section class="szene" data-szene="ablesbar"></section>
+  <noscript>
+    <section class="teil">
+      <p>AblesBar im Test: Zähler fotografieren, die App liest die Ziffern und rechnet Verbrauch und Betriebskosten gegen die Abschläge — Gas, Wasser, Strom, komplett auf dem Gerät.</p>
+      <p><a href="https://github.com/Alonepard10501/bk-abrechnung-releases/releases/download/v1.5.0-2019/AblesBar.apk">APK testen</a> (Fassung 1.5.0 · 38 MB)</p>
+      <h2>Auf einen Blick</h2>
       <ul>
-        <li><a href="fanica-fun.html">FaNiCa Fun</a></li>
-        <li><a href="instinct-scoring.html">Instinct Scoring</a></li>
-        <li><a href="neonpunkt.html">NeonPunkt</a></li>
-        <li><a href="setupleiste.html">SetUpLeiste</a></li>
-        <li><a href="campus-clash.html">Campus Clash</a></li>
-        <li><a href="yourfilm.html">YourFilm</a></li>
-        <li><a href="zeitwissen.html">ZeitAnker</a></li>
-        <li><a href="instinct-familie.html">Instinct Familie</a></li>
-        <li><a href="tankspur.html">Tankspur</a></li>
-        <li><a href="scheinbar.html">ScheinBar</a></li>
-        <li><span class="kopf-hier" aria-current="page">AblesBar</span></li>
-        <li><a href="grow-all-in-one.html">Grow All-In-One</a></li>
-        <li><a href="scorewerk.html">ScoreWerk</a></li>
-        <li><a href="topf-und-teig.html">Topf&nbsp;&amp;&nbsp;Teig</a></li>
-        <li><a href="project-empire.html">PROJECT EMPIRE</a></li>
+        <li><strong>Foto statt Abschreiben:</strong> Die Texterkennung auf dem Gerät schlägt die Ziffern vor, bestätigt wird in der Korrektur-Ansicht.</li>
+        <li><strong>Guthaben oder Nachzahlung:</strong> Monat für Monat stehen die Kosten gegen die anteiligen Abschläge — die Differenz ist jederzeit sichtbar.</li>
+        <li><strong>Auf den Cent gerechnet:</strong> Stände in Tausendstel, Beträge in Cent. Jahresbeträge verteilt die App auf zwölf Monate und rundet dabei je Monat auf den Cent.</li>
+        <li><strong>Bleibt auf dem Gerät:</strong> Kein Server, kein fremdes Konto — die App selbst geht nur für den Update-Knopf ins Netz.</li>
       </ul>
-    </details>
-  </nav>
- </div>
-</header>
-
-<main id="inhalt" class="unterseite produktseite">
-  <div class="huelle">
-
-    <header class="produktkopf">
-      <div class="app-symbol">
-        <img class="symbol-bild" src="bilder/marke/app-ablesbar.webp"
-             alt="AblesBar — App-Symbol" width="128" height="128">
-      </div>
-      <div class="produktkopf-text">
-        <p class="produktkopf-zeile">
-          <span class="produktkopf-nr"><span data-t="meta.kapitelWort">Kapitel</span> 11</span>
-          <span class="produkt-stufe" data-stufe="test" data-t="start.filterTest">Im Test</span></p>
-        <h1>AblesBar</h1>
-        <p class="produktkopf-art" data-t="ablesbar.untertitel"></p>
-        <p class="produktkopf-claim"><b data-t="ablesbar.claim"></b>
-          <span data-t="ablesbar.claimZwei"></span></p>
-        <p class="produktkopf-stand" data-t="ablesbar.statusPille"></p>
-        <div class="produkt-wege" data-wege="ablesbar" data-webseite></div>
-      </div>
-    </header>
-
-    <nav class="seiten-inhalt" id="seiten-inhalt" data-t="produkt.inhaltName" data-t-attr="aria-label"
-         aria-label="Auf dieser Seite"></nav>
-
-    <div class="aufbau" id="aufbau">
-      <section class="erlebnis" id="erlebnis">
-        <div class="zaehlerwerk" id="zaehlerwerk">
-          <div class="zw-werk">
-            <span class="zw-marke" data-t="ablesbar.zaehlerwerkStand"></span>
-            <div class="zw-rollen" id="zw-rollen" aria-hidden="true"></div>
-            <span class="zw-einheit" id="zw-einheit"></span>
-            <p class="zw-vorlesen" id="zw-vorlesen" aria-live="polite"></p>
-          </div>
-
-          <div class="zw-leiste">
-            <div class="zw-reiter" id="zw-reiter"
-                 data-t="ablesbar.zaehlerwerkBereich" data-t-attr="aria-label">
-              <button class="zw-reiter-knopf" type="button" data-b="gas"
-                      aria-pressed="true" data-t="ablesbar.zaehlerwerkGas"></button>
-              <button class="zw-reiter-knopf" type="button" data-b="wasser"
-                      aria-pressed="false" data-t="ablesbar.zaehlerwerkWasser"></button>
-              <button class="zw-reiter-knopf" type="button" data-b="strom"
-                      aria-pressed="false" data-t="ablesbar.zaehlerwerkStrom"></button>
-            </div>
-
-            <div class="zw-werte">
-              <div class="zw-wert">
-                <em data-t="ablesbar.zaehlerwerkVerbrauch"></em>
-                <b id="zw-verbrauch"></b>
-              </div>
-              <div class="zw-wert">
-                <em data-t="ablesbar.zaehlerwerkVormonat"></em>
-                <b id="zw-vormonat"></b>
-              </div>
-              <div class="zw-wert zw-saldo" id="zw-saldo-feld">
-                <em data-t="ablesbar.zaehlerwerkSaldo"></em>
-                <b id="zw-saldo"></b>
-              </div>
-            </div>
-          </div>
-
-          <div class="zw-balken" aria-hidden="true"><i id="zw-fortschritt"></i></div>
-        </div>
-      </section>
-    </div>
-  </div>
+      <h2>Funktionen</h2>
+      <ul>
+        <li>Foto-Ablesung</li>
+        <li>Korrektur-Ansicht</li>
+        <li>Kluge Ziffernwahl</li>
+        <li>Alle Zähler auf einer Seite</li>
+        <li>Eine Ablesung im Monat</li>
+        <li>Warnung bei Sprüngen</li>
+        <li>Erinnerung</li>
+        <li>Zählerwechsel</li>
+        <li>Erstanlage in fünf Schritten</li>
+        <li>Wohnsituation</li>
+        <li>Wohnung und Haus</li>
+        <li>Eigener Stichtag</li>
+        <li>Mehrere Objekte</li>
+        <li>Kostensätze je Periode</li>
+        <li>Gebäude oder Wohnung</li>
+        <li>Eigene Posten</li>
+        <li>Heizkosten nach Fläche und Verbrauch</li>
+        <li>Die Rechnung</li>
+        <li>Abrechnung prüfen</li>
+        <li>Hochrechnung</li>
+        <li>Perioden-Vergleich</li>
+        <li>Drei Diagramme</li>
+        <li>Vorjahr im Blick</li>
+        <li>Bereichsseiten</li>
+        <li>CSV-Einfuhr und -Ausfuhr</li>
+        <li>Sicherung</li>
+        <li>Farben und Sprache</li>
+      </ul>
+      <p><a href="index.html">Alle Projekte</a> · <a href="impressum.html">Impressum</a> · <a href="datenschutz.html">Datenschutz</a> · <a href="bildquellen.html">Bildquellen</a></p>
+    </section>
+  </noscript>
 </main>
-
-<footer class="fuss">
-  <div class="huelle">
-    <div class="fuss-unten">
-      <nav class="fuss-links" data-t="fuss.rechtliches" data-t-attr="aria-label" aria-label="Rechtliches">
-        <a href="index.html" data-t="startseiteFuss">Startseite</a>
-        <a href="impressum.html" data-t="fuss.impressum">Impressum</a>
-        <a href="datenschutz.html" data-t="fuss.datenschutz">Datenschutz</a>
-        <a href="bildquellen.html" data-t="fuss.bildquellen">Bildquellen</a>
-      </nav>
-      <span>© <span id="jahr">2026</span> FaNiCa</span>
-    </div>
-  </div>
-</footer>
-
-<script src="texte.js?v=20261230c"></script>
-<script src="inhalte.js?v=20261230c"></script>
-<script src="symbole.js"></script>
-<script src="daten/ablesbar.js?v=20261230b"></script>
-<script src="aufbau.js?v=20261226a"></script>
-<script src="wege.js?v=20261226a"></script>
-<script src="app.js?v=20261230c"></script>
-<script src="produkt.js?v=20261225f"></script>
+<script src="daten/buecher.js?v=20261230e"></script>
+<script src="texte-de.js?v=20261230e"></script>
+<script src="texte-en.js?v=20261230e"></script>
+<script src="texte.js?v=20261230e"></script>
+<script src="studio/bezug.js?v=20261230e"></script>
+<script src="studio/worte.js?v=20261230e"></script>
+<script src="studio/kern.js?v=20261230e"></script>
+<script src="studio/instrumente.js?v=20261230e"></script>
+<script src="daten/ablesbar.js?v=20261230e"></script>
+<script src="studio/szenen/ablesbar.js?v=20261230e"></script>
+<script src="studio/seite.js?v=20261230e"></script>
 </body>
 </html>

@@ -3,12 +3,17 @@ window.PRODUKT_DATEN = {
   app: "fanica", seite: "fanica-fun", stil: "b-ripple",
   symbol: "bilder/marke/app-fanica.webp",
   bilder: [
-    { datei: "bilder/app/fanica-start-1210.webp", b: 540, h: 1170 },
-    { datei: "bilder/app/fanica-tippen-1210.webp", b: 540, h: 1170 },
-    { datei: "bilder/app/fanica-ergebnisse-1210.webp", b: 540, h: 1170 },
-    { datei: "bilder/app/fanica-verlauf-1210.webp", b: 540, h: 1170 },
-    { datei: "bilder/app/fanica-erfolge-1210.webp", b: 540, h: 1170 },
-    { datei: "bilder/app/fanica-chat-1210.webp", b: 540, h: 1170 }
+    { datei: "bilder/app/fanica-start-1211.webp", b: 860, h: 1864 },
+    { datei: "bilder/app/fanica-tippen-1211.webp", b: 860, h: 1864 },
+    { datei: "bilder/app/fanica-ergebnisse-1211.webp", b: 860, h: 1864 },
+    { datei: "bilder/app/fanica-verlauf-1211.webp", b: 860, h: 1864 },
+    { datei: "bilder/app/fanica-weltrangliste-1211.webp", b: 860, h: 1864 },
+    { datei: "bilder/app/fanica-karriere-1211.webp", b: 860, h: 1864 },
+    { datei: "bilder/app/fanica-erfolge-1211.webp", b: 860, h: 1864 },
+    { datei: "bilder/app/fanica-gruppen-erfolge-1211.webp", b: 860, h: 1864 },
+    { datei: "bilder/app/fanica-chat-1211.webp", b: 860, h: 1864 },
+    { datei: "bilder/app/fanica-start-classic-1211.webp", b: 860, h: 1864 },
+    { datei: "bilder/app/fanica-start-rennen-1211.webp", b: 860, h: 1864 }
   ],
   de: {
     fakten: ["Android · iOS", "Ohne Geldeinsatz", "Bis zu zehn Spieler je Runde"],
@@ -20,15 +25,26 @@ window.PRODUKT_DATEN = {
       { symbol: "sync", titel: "Ergebnis kommt selbst", text: "Die App holt Ergebnis und Startaufstellung aus öffentlichen Datenquellen und rechnet die Punkte aus." }
     ],
     erlebnis: { titel: "Rennkalender und eine echte Runde", kurz: "Live", text: "Der Countdown zum nächsten Lauf, in der Winterpause das letzte Rennen, und die Zahlen der Tipprunde, für die FaNiCa Fun gebaut wurde." },
-    galerie: { text: "Sechs Aufnahmen aus Fassung 1.210 mit erfundenen Mitspielern.", bilder: [
-      { titel: "Start und Tabelle", text: "Countdown zum Tippschluss, die ersten drei der Runde und die Rangliste mit Trophäen, Trefferquote und Punkten." },
-      { titel: "Dein Tipp", text: "Qualifying und Startaufstellung lassen sich übernehmen; darunter wählst du fünf Fahrer in Teamfarben." },
-      { titel: "Die letzten Rennen", text: "Ergebnis und Qualifying nebeneinander, das Treppchen des Tages und die Tipps der Runde." },
-      { titel: "Verlauf und Bestenlisten", text: "Punkte- und Rangverlauf der Saison, dazu Strecken-Rekorde und ewige Bestenliste (Premium)." },
-      { titel: "Gruppen-Erfolge", text: "Wer in der Gruppe bei welchem Erfolg vorn liegt, je Saison oder gesamt (Premium)." },
-      { titel: "Gruppenchat", text: "Nachrichten in der Farbe des Spielers, wichtige Infos oben angepinnt." }
+    galerie: { text: "So sieht das nächste Update 1.211 aus. In den Stores gibt es derzeit 1.210; die neue Gestaltung kommt mit dem Update. Die Mitspieler sind erfunden.", bilder: [
+      { titel: "Start und Tabelle", text: "Der Countdown vor der Flagge des Gastgeberlands, die ersten drei als Wagen in ihrer Spielerfarbe, darunter die Rangliste mit Trophäen, Quoten und Punkten." },
+      { titel: "Dein Tipp", text: "Fünf Lampen zählen bis zum Tippschluss, deine ersten fünf stehen in der Startaufstellung. Darunter wählst du die Fahrer in Teamfarben, hier in einer Gruppe mit zehn Plätzen." },
+      { titel: "Das Ergebnis", text: "Das Treppchen des Tages mit den Helmen der Runde. Darunter liegt jeder Tipp offen, umschaltbar auf das Ergebnis, auf Welt und WM." },
+      { titel: "Der Saisonverlauf", text: "Die Saison als räumliches Diagramm, ein Band je Spieler, dazu der Punkteschnitt der letzten vier Rennen (Premium)." },
+      { titel: "Die Weltrangliste", text: "Spieler und Gruppen über die eigene Runde hinaus, gesamt oder je Rennen." },
+      { titel: "Die Karriere", text: "Podeste, Tagessiege und Pokale über alle Saisons und Gruppen." },
+      { titel: "Deine Erfolge", text: "Die Vitrine mit Sammler-Rang und den größten Stücken." },
+      { titel: "Spieler im Vergleich", text: "Der Platzverlauf eines Spielers über die Saison, auf Wunsch neben den anderen der Gruppe (Premium)." },
+      { titel: "Gruppenchat", text: "Nachrichten in der Farbe des Spielers, wichtige Infos oben angepinnt." },
+      { titel: "Optik „Classic“", text: "Dieselbe Startseite in ruhigen Farben, mit der Strecke neben dem Countdown." },
+      { titel: "Optik „Rennen“", text: "Drei Wagen im Tunnel, der Führende vorn. Zwischen den drei Optiken wechselst du im Profil." }
     ] },
     funktionenSatz: "Stand 1.210 — im App Store und bei Google Play.",
+    szene: [
+      { titel: "Vor dem Rennen", text: "Bis acht Stunden vor dem Start gibst du deinen Tipp ab. Was die anderen getippt haben, siehst du erst danach.", bild: "bilder/app/fanica-tippen-1211.webp" },
+      { titel: "Nach der Zielflagge", text: "Ergebnis und Punkte kommen von selbst, und jeder Tipp der Runde liegt offen.", bild: "bilder/app/fanica-ergebnisse-1211.webp" },
+      { titel: "Über die Saison", text: "Rennen für Rennen verschiebt sich die Tabelle. Der Verlauf zeigt, wo jemand aufgeholt hat.", bild: "bilder/app/fanica-verlauf-1211.webp" },
+      { titel: "Über die Jahre", text: "Podeste, Tagessiege und Pokale bleiben in deiner Karriere, auch wenn eine neue Saison beginnt.", bild: "bilder/app/fanica-karriere-1211.webp" }
+    ],
     funktionen: [
       { gruppe: "Tippen", symbol: "ziel", liste: [
         { symbol: "liste", name: "Dein Tipp", text: "Fünf Fahrer in der Reihenfolge wählen, in der sie ins Ziel kommen. Ab 2027 legt der Organisator fest, ob ihr fünf oder zehn Plätze tippt; dafür braucht ihr eine neuere Fassung als 1.210." },
@@ -130,6 +146,19 @@ window.PRODUKT_DATEN = {
     abschluss: { titel: "Tippe jedes Rennen.", text: "Die anderen siehst du erst danach." }
   },
   en: {
+    bilder: [
+      { datei: "bilder/app/fanica-start-1211-en.webp", b: 860, h: 1864 },
+      { datei: "bilder/app/fanica-tippen-1211-en.webp", b: 860, h: 1864 },
+      { datei: "bilder/app/fanica-ergebnisse-1211-en.webp", b: 860, h: 1864 },
+      { datei: "bilder/app/fanica-verlauf-1211-en.webp", b: 860, h: 1864 },
+      { datei: "bilder/app/fanica-weltrangliste-1211-en.webp", b: 860, h: 1864 },
+      { datei: "bilder/app/fanica-karriere-1211-en.webp", b: 860, h: 1864 },
+      { datei: "bilder/app/fanica-erfolge-1211-en.webp", b: 860, h: 1864 },
+      { datei: "bilder/app/fanica-gruppen-erfolge-1211-en.webp", b: 860, h: 1864 },
+      { datei: "bilder/app/fanica-chat-1211-en.webp", b: 860, h: 1864 },
+      { datei: "bilder/app/fanica-start-classic-1211-en.webp", b: 860, h: 1864 },
+      { datei: "bilder/app/fanica-start-rennen-1211-en.webp", b: 860, h: 1864 }
+    ],
     fakten: ["Android · iOS", "No money involved", "Up to ten players per round"],
     blickSatz: "A private prediction game for motorsport friends: before every race you predict the top five, from 2027 with a newer version the top ten if your group chooses — for points, trophies and bragging rights.",
     vorteile: [
@@ -139,15 +168,26 @@ window.PRODUKT_DATEN = {
       { symbol: "sync", titel: "Results arrive by themselves", text: "The app fetches the result and starting grid from public data sources and works out the points." }
     ],
     erlebnis: { titel: "Race calendar and a real round", kurz: "Live", text: "The countdown to the next race, during the winter break the last race, and the numbers of the prediction round FaNiCa Fun was built for." },
-    galerie: { text: "Six captures of version 1.210 with made-up players; the app is shown in German here.", bilder: [
-      { titel: "Start and table", text: "Countdown to the deadline, the top three of the round and the table with trophies, hit rate and points." },
-      { titel: "Your pick", text: "Take over qualifying or the starting grid, or choose five drivers in team colours below." },
-      { titel: "The latest races", text: "Result and qualifying side by side, the podium of the day and the picks of the round." },
-      { titel: "Charts and tables", text: "Points and rank over the season, plus track records and the all-time table (Premium)." },
-      { titel: "Group achievements", text: "Who in the group leads each achievement, per season or overall (Premium)." },
-      { titel: "Group chat", text: "Messages in the player’s colour, important info pinned at the top." }
+    galerie: { text: "This is what the next update 1.211 looks like. The stores currently offer 1.210; the new design arrives with the update. The players are made up.", bilder: [
+      { titel: "Home and table", text: "The countdown in front of the host country’s flag, the top three as cars in their player colour, and the table with trophies, rates and points below." },
+      { titel: "Your pick", text: "Five lights count down to the deadline and your first five stand on the grid. Below you choose the drivers in team colours, here in a group that predicts ten places." },
+      { titel: "The result", text: "The podium of the day with the helmets of the round. Every pick is open below, with switches to the result, the world and the championship." },
+      { titel: "The season chart", text: "The season as a spatial chart with one band per player, plus the average points of the last four races (Premium)." },
+      { titel: "The world ranking", text: "Players and groups beyond your own round, overall or race by race." },
+      { titel: "The career", text: "Podiums, day wins and trophies across all seasons and groups." },
+      { titel: "Your achievements", text: "The showcase with your collector rank and the biggest pieces." },
+      { titel: "Players compared", text: "One player’s position over the season, next to the others in the group if you like (Premium)." },
+      { titel: "Group chat", text: "Messages in the player’s colour, important info pinned at the top." },
+      { titel: "The “Classic” look", text: "The same home screen in calm colours, with the track next to the countdown." },
+      { titel: "The “Rennen” look", text: "Three cars in the tunnel, the leader in front. You switch between the three looks in your profile." }
     ] },
     funktionenSatz: "As of 1.210 — on the App Store and Google Play.",
+    szene: [
+      { titel: "Before the race", text: "You hand in your pick until eight hours before the start. You only see what the others chose afterwards.", bild: "bilder/app/fanica-tippen-1211-en.webp" },
+      { titel: "After the flag", text: "Result and points arrive by themselves, and every pick of the round is open.", bild: "bilder/app/fanica-ergebnisse-1211-en.webp" },
+      { titel: "Over the season", text: "The table shifts race by race. The chart shows where someone caught up.", bild: "bilder/app/fanica-verlauf-1211-en.webp" },
+      { titel: "Over the years", text: "Podiums, day wins and trophies stay in your career, even when a new season begins.", bild: "bilder/app/fanica-karriere-1211-en.webp" }
+    ],
     funktionen: [
       { gruppe: "Predicting", symbol: "ziel", liste: [
         { symbol: "liste", name: "Your pick", text: "Choose five drivers in the order you expect them to finish. From 2027 the organizer decides whether you pick five or ten places; this needs a newer version than 1.210." },

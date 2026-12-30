@@ -1,0 +1,35 @@
+/* Kinoszene ScoreWerk */
+.sw { background: #05060c; color: #f3f5fb; }
+.sw-weg { height: 460vh; } .sw[data-art=hoch] .sw-weg { height: 430vh; }
+.sw-buehne { position: sticky; top: 0; height: 100vh; height: 100svh; overflow: clip; contain: layout paint; background: #05060c; }
+.sw-himmel { position: absolute; inset: 0; will-change: transform, opacity; } .sw-himmel img { width: 100%; height: 100%; max-width: none; object-fit: cover; }
+.sw canvas { position: absolute; inset: 0; width: 100%; height: 100%; max-width: none; }
+.sw-raum { position: absolute; inset: 0; perspective-origin: 50% 50%; pointer-events: none; }
+.sw-welt { position: absolute; left: 50%; top: 50%; width: 0; height: 0; transform-style: preserve-3d; will-change: transform; }
+.sw-schirm { position: absolute; left: 0; top: 0; visibility: hidden; transform-origin: 0 0; padding: 3px; border-radius: 12px; background: linear-gradient(120deg, #9aa6bf, #2b303d 12%, #171a23 45%, #2b303d 80%, #c6d0e6); box-shadow: 0 40px 90px rgba(0, 0, 0, .75), 0 0 70px rgba(120, 160, 255, .20); }
+.sw-schirm img { width: 100%; height: auto; max-width: none; border-radius: 9px; }
+
+.sw-warte { position: absolute; left: 50%; top: 50%; width: max(100vw, 177.78svh); aspect-ratio: 16 / 9; transform: translate(-50%, -50%); transform-origin: 59.5% 42%; will-change: transform, opacity; pointer-events: none; }
+.sw-warte img { position: absolute; inset: 0; width: 100%; height: 100%; max-width: none; } .sw-tor { position: absolute; inset: 0; -webkit-mask: url(../../bilder/szene/scorewerk/bogen.webp) 0 0 / 100% 100%; mask: url(../../bilder/szene/scorewerk/bogen.webp) 0 0 / 100% 100%; overflow: hidden; }
+.sw-l { clip-path: inset(0 calc(100% - 59.57%) 0 0); } .sw-r { clip-path: inset(0 0 0 59.57%); } .sw-tor img { will-change: transform; }
+.sw-warte::after { content: ""; position: absolute; inset: 0; background: linear-gradient(transparent 60%, rgba(3, 4, 9, .82) 88%), linear-gradient(90deg, rgba(3, 4, 9, .55), transparent 40%); }
+.sw-nacht { position: absolute; inset: 0; background: #020308; pointer-events: none; }
+
+.sw-marken span { position: absolute; left: 0; top: 0; visibility: hidden; font: 600 clamp(.95rem, 1.05vw, 1.2rem)/1.2 var(--mono); white-space: nowrap; color: #e6ecfa; text-shadow: 0 0 10px #05060c, 0 0 3px #05060c; will-change: transform, opacity; }
+.sw-text { position: absolute; left: var(--rand); max-width: 27rem; text-shadow: 0 2px 22px #05060c, 0 0 4px rgba(5, 6, 12, .9); }
+.sw h2 { font: 300 clamp(2.6rem, 5.4vw, 5.4rem)/1.02 var(--mono); letter-spacing: -.06em; } .sw-kopf { bottom: 9%; max-width: 46rem; }
+.sw h3 { font: 300 clamp(1.7rem, 2.7vw, 2.9rem)/1.1 var(--mono); letter-spacing: -.05em; } .sw-text p { margin-top: 1rem; font-size: clamp(1.05rem, 1.25vw, 1.35rem); line-height: 1.5; color: #ccd5e8; }
+.sw-station { visibility: hidden; bottom: 14%; max-width: 25vw; } .sw-station[data-i="1"] { left: auto; right: var(--rand); bottom: 7%; max-width: 24vw; } .sw-station[data-i="2"] { bottom: 9%; max-width: 24vw; } .sw-station[data-i="3"] { left: 50%; translate: -50% 0; bottom: 5.5%; max-width: 46rem; width: 80vw; text-align: center; } .sw-station[data-i="3"] p { margin-top: .4rem; }
+.sw-ende { visibility: hidden; bottom: 10%; max-width: 46rem; } .sw-ende p { max-width: 34rem; }
+
+/* Hochformat */
+[data-art=hoch] .sw-text { right: var(--rand); max-width: none; } [data-art=hoch] .sw-station { bottom: 11%; left: var(--rand); right: var(--rand); max-width: none; width: auto; translate: none; text-align: left; } [data-art=hoch] .sw-station p { margin-top: .5rem; } [data-art=hoch] .sw-marken span { font-size: .84rem; } [data-art=hoch] .sw-warte { left: 34%; top: 40%; } [data-art=hoch] .sw-warte::after { background: linear-gradient(transparent 58%, #05060c 96%); } [data-art=hoch] .sw-kopf { bottom: 13%; }
+[data-art=hoch] .sw-schirm { border-radius: 26px; overflow: hidden; } [data-art=hoch] .sw-schirm:not([data-i="2"]) img { aspect-ratio: 312 / 679; object-fit: cover; border-radius: 23px; }
+
+[data-art=hoch] .sw-schirm[data-i="2"] { aspect-ratio: 1 / .92; border-radius: 16px; } [data-art=hoch] .sw-schirm[data-i="2"] img { width: 172%; margin-left: -27.5%; border-radius: 0; }
+
+/* Ruhige Fassung */
+.sw-still .sw-weg { height: auto; } .sw-still .sw-buehne { position: relative; height: auto; overflow: hidden; display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 26rem), 1fr)); gap: 3rem; padding: 6rem var(--rand) 20rem; contain: none; } .sw-still canvas { inset: auto 0 0; height: 22rem; }
+.sw-still .sw-text { position: relative; inset: auto; left: auto; right: auto; bottom: auto; translate: none; max-width: none; width: auto; visibility: visible !important; opacity: 1 !important; transform: none !important; text-align: left; } .sw-still :is(.sw-kopf, .sw-ende) { grid-column: 1 / -1; }
+.sw-still .sw-station img { width: 100%; height: auto; border-radius: 8px; margin-bottom: 1.2rem; } .sw-still :is(.sw-warte, .sw-raum, .sw-marken, .sw-nacht) { display: none; }
+@media (max-height: 560px) and (orientation: landscape) { .sw h3 { font-size: 1.3rem; } .sw-text p { font-size: .95rem; margin-top: .4rem; } }

@@ -7,7 +7,7 @@
 
   const HALTBAR = 6 * 60 * 60 * 1000;
 
-  /* ---------- kleiner Zwischenspeicher (überlebt Seitenwechsel) ---------- */
+  /// kleiner Zwischenspeicher (überlebt Seitenwechsel).
   function ausSpeicher(name) {
     try {
       const roh = localStorage.getItem("fanica_live_" + name);
@@ -24,7 +24,7 @@
     } catch (e) { }
   }
 
-  /* ---------- Abruf mit Zeitlimit ---------- */
+  /// Abruf mit Zeitlimit.
   async function hole(weg) {
     const zwischen = ausSpeicher(weg);
     if (zwischen) return zwischen;
@@ -44,7 +44,7 @@
     }
   }
 
-  /* ---------- Ländernamen auf Deutsch (wie in der App) ---------- */
+  /// Ländernamen auf Deutsch (wie in der App).
   const LAND = {
     Australia: "Australien", China: "China", Japan: "Japan", USA: "USA",
     Bahrain: "Bahrain", "Saudi Arabia": "Saudi-Arabien", Canada: "Kanada",
@@ -58,7 +58,7 @@
   const land = (s) =>
     (window.SPRACHE === "en") ? s : (LAND[s] || s);
 
-  /* ---------- Countdown bis zum nächsten Rennen ---------- */
+  /// Countdown bis zum nächsten Rennen.
   function countdownStarten(kachel, ziel, texte) {
     const zahl = kachel.querySelector("[data-countdown]");
     if (!zahl) return;
@@ -80,7 +80,7 @@
     setInterval(tick, 60000);
   }
 
-  /* ---------- Rennkachel ---------- */
+  /// Rennkachel.
   const erstesRennen = (daten) => daten?.MRData?.RaceTable?.Races?.[0];
 
   async function letztesRennen() {
@@ -152,7 +152,7 @@
     ], hol("live.ersteFuenf", "Die ersten Fünf") + ": " + fahrer.map((f, i) => (i + 1) + ". " + f).join(" · "));
   }
 
-  /* ---------- Hilfen ---------- */
+  /// Hilfen.
   function esc(s) {
     return String(s == null ? "" : s)
       .replace(/&/g, "&amp;").replace(/</g, "&lt;")
@@ -170,7 +170,7 @@
     } catch (e) { return ersatz; }
   }
 
-  /* ---------- Start ---------- */
+  /// Start.
   function los() {
     rennenZeigen();
   }

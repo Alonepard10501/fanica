@@ -3,12 +3,14 @@ window.PRODUKT_DATEN = {
   app: "campus", seite: "campus-clash", stil: "b-heat",
   symbol: "bilder/marke/app-campus.webp",
   bilder: [
-    { datei: "bilder/app/campus-schulhof-4220.webp", b: 540, h: 1169 },
-    { datei: "bilder/app/campus-klassenfahrt-4220.webp", b: 540, h: 1169 },
-    { datei: "bilder/app/campus-meisterschaft-4220.webp", b: 540, h: 1169 },
-    { datei: "bilder/app/campus-markt-4220.webp", b: 540, h: 1169 },
-    { datei: "bilder/app/campus-schrank-4220.webp", b: 540, h: 1169 },
-    { datei: "bilder/app/campus-profil-4220.webp", b: 540, h: 1169 }
+    { datei: "bilder/app/campus-schulhof-4220.webp", b: 860, h: 1861 },
+    { datei: "bilder/app/campus-faecher-4220.webp", b: 860, h: 1861 },
+    { datei: "bilder/app/campus-klassenfahrt-4220.webp", b: 860, h: 1861 },
+    { datei: "bilder/app/campus-meisterschaft-4220.webp", b: 860, h: 1861 },
+    { datei: "bilder/app/campus-markt-4220.webp", b: 860, h: 1861 },
+    { datei: "bilder/app/campus-schrank-4220.webp", b: 860, h: 1861 },
+    { datei: "bilder/app/campus-profil-4220.webp", b: 860, h: 1861 },
+    { datei: "bilder/app/campus-viergewinnt-4220.webp", b: 860, h: 1861 }
   ],
   de: {
     fakten: ["Android · iOS geplant", "Ohne Konto", "Einzelspiel offline"],
@@ -19,15 +21,23 @@ window.PRODUKT_DATEN = {
       { symbol: "gruppe", titel: "Gemeinsam stärker", text: "Freunde per Code, Duelle über Minispiele, Allianzen mit bis zu zehn Mitgliedern, Wochenprojekt, Mauer und Wochenendturnier." },
       { symbol: "schild", titel: "Fair und privat", text: "Kein Konto, kein eigener Server, kein Pay-to-Win: Premium kauft Komfort, nie Werte." }
     ],
-    galerie: { text: "Sechs Aufnahmen aus Fassung 4.22.0 im Dunkelmodus, mit einer Spielfigur auf Level 20 und Beispielwerten.", bilder: [
-      { titel: "Der Start", text: "Das aufgeschnittene Schulhaus: jeder Raum ist ein Ziel zum Antippen, darunter steht dein Schultag mit fünf Stationen." },
+    galerie: { text: "Acht Aufnahmen aus Fassung 4.22.0 im Dunkelmodus, mit einer Spielfigur auf Level 20 und Beispielwerten.", bilder: [
+      { titel: "Der Start", text: "Das aufgeschnittene Schulhaus: Jeder Raum ist ein Ziel zum Antippen, darunter steht dein Schultag mit fünf Stationen." },
+      { titel: "Die Fächer", text: "27 Fächer mit eigener Stufe. Ein Knopf lernt bis zu acht Stunden am Stück weiter." },
       { titel: "Die Klassenfahrt", text: "Paris mit drei Stationen in neun Stunden; am Ende warten eine Reisetruhe und ein Andenken." },
       { titel: "Die Meisterschaft", text: "Einen Verein anmelden und in der Kreisliga um den Vereinspokal antreten." },
-      { titel: "Der Markt", text: "Angebote mit Preisschild; Pfeile zeigen, ob ein Stück besser oder schlechter ist als das, was du trägst." },
+      { titel: "Der Markt", text: "Angebote mit Preisschild in Spielgeld; Pfeile zeigen, ob ein Stück besser oder schlechter ist als das, was du trägst." },
       { titel: "Der Schrank", text: "Alles, was dir gehört. Was du anlegst, trägt auch deine Figur." },
-      { titel: "Das Profil", text: "Die Figur mit ihrer Ausrüstung, darunter Duellstärke, Wissen und Sport." }
+      { titel: "Das Profil", text: "Die Figur mit ihrer Ausrüstung, darunter Duellstärke, Wissen und Sport." },
+      { titel: "Ein Minispiel", text: "Vier gewinnt gegen den Roboter in drei Stufen, eines von sechs Minispielen." }
     ] },
     erlebnis: { titel: "Die Uhr läuft weiter", kurz: "Live", text: "Jedes Training hat einen festen Endzeitpunkt. Beim nächsten Öffnen rechnet das Spiel die vergangene Zeit nach." },
+    szene: [
+      { titel: "Der Schultag beginnt", text: "Jeder Raum im Schulhaus führt in einen Bereich. Fünf Stationen geben dem Tag eine Richtung.", bild: "bilder/app/campus-schulhof-4220.webp" },
+      { titel: "Die Uhr läuft weiter", text: "Ein Fach lernt bis zu acht Stunden am Stück, auch wenn das Handy in der Tasche steckt.", bild: "bilder/app/campus-faecher-4220.webp" },
+      { titel: "Raus aus der Schule", text: "Ab Level 7 führen Klassenfahrten zu zehn Zielen, ab Level 11 spielt dein Verein um den Aufstieg.", bild: "bilder/app/campus-klassenfahrt-4220.webp" },
+      { titel: "Aus dem Schüler wird jemand", text: "Kleidung und Ausrüstung sind an der Figur zu sehen. Später folgen Studium oder Ausbildung, Hauptjob und eigenes Unternehmen.", bild: "bilder/app/campus-profil-4220.webp" }
+    ],
     funktionen: [
       { gruppe: "Werdegang", symbol: "hut", liste: [
         { symbol: "buch", name: "Fächer lernen", text: "Acht Startfächer, jedes zahlt auf einen von acht Skills ein — vier Wissen, vier Sport." },
@@ -99,15 +109,23 @@ window.PRODUKT_DATEN = {
       { symbol: "gruppe", titel: "Stronger together", text: "Friends by code, duels through mini games, alliances of up to ten members, a weekly project, a wall and a weekend tournament." },
       { symbol: "schild", titel: "Fair and private", text: "No account, no server of our own, no pay-to-win: Premium buys comfort, never stats." }
     ],
-    galerie: { text: "Six screenshots from version 4.22.0 in dark mode, with a level 20 character and sample values.", bilder: [
-      { titel: "The start", text: "The cut-open school building: every room can be tapped, and below it is your school day with five stops." },
+    galerie: { text: "Eight screenshots from version 4.22.0 in dark mode, with a level 20 character and sample values. The game is in German.", bilder: [
+      { titel: "The home screen", text: "The school building cut open: every room is a target to tap, with your school day in five stops below." },
+      { titel: "The subjects", text: "27 subjects, each with its own level. One button keeps you learning for up to eight hours in a row." },
       { titel: "The class trip", text: "Paris with three stops in nine hours; a travel chest and a souvenir wait at the end." },
-      { titel: "The championship", text: "Enter a club and play for the club cup in the district league." },
-      { titel: "The market", text: "Offers with price tags; arrows show whether an item is better or worse than what you wear." },
+      { titel: "The championship", text: "Enter a club and compete for the club trophy in the district league." },
+      { titel: "The market", text: "Offers priced in game money; arrows show whether an item is better or worse than what you are wearing." },
       { titel: "The wardrobe", text: "Everything you own. Whatever you put on, your character wears too." },
-      { titel: "The profile", text: "The character with its gear, then duel strength, knowledge and sport." }
+      { titel: "The profile", text: "The character with its gear, followed by duel strength, knowledge and sport." },
+      { titel: "A minigame", text: "Connect four against the robot in three levels, one of six minigames." }
     ] },
     erlebnis: { titel: "The clock keeps running", kurz: "Live", text: "Every training has a fixed end time. The next time you open the app, the game settles the time that has passed." },
+    szene: [
+      { titel: "The school day begins", text: "Every room in the school building leads to an area. Five stops give the day a direction.", bild: "bilder/app/campus-schulhof-4220.webp" },
+      { titel: "The clock keeps running", text: "A subject keeps learning for up to eight hours in a row, even with the phone in your pocket.", bild: "bilder/app/campus-faecher-4220.webp" },
+      { titel: "Out of school", text: "From level 7, class trips lead to ten destinations; from level 11, your club plays for promotion.", bild: "bilder/app/campus-klassenfahrt-4220.webp" },
+      { titel: "The pupil becomes someone", text: "Clothes and gear are visible on the character. University or an apprenticeship, a main job and your own company follow later.", bild: "bilder/app/campus-profil-4220.webp" }
+    ],
     funktionen: [
       { gruppe: "Career", symbol: "hut", liste: [
         { symbol: "buch", name: "Learn subjects", text: "Eight starting subjects, each feeding one of eight skills — four knowledge, four sport." },

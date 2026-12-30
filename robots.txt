@@ -1,7 +1,4 @@
 User-agent: *
 Allow: /
-Disallow: /impressum.html
-Disallow: /datenschutz.html
-Disallow: /bildquellen.html
 
 Sitemap: https://alonepard10501.github.io/fanica/sitemap.xml

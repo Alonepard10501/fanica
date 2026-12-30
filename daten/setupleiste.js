@@ -13,6 +13,12 @@ window.PRODUKT_DATEN = {
       { symbol: "schild", titel: "Ehrlich beschriftet", text: "Die Prozessor-Watt sind geschätzt, der Akkustand in mAh ist umgerechnet. Das steht im Zahnrad-Menü; in der Leiste trägt nur der Akku ein Sternchen." }
     ],
     erlebnis: { titel: "So sieht die Leiste aus", kurz: "Leiste", text: "Nachgebaut im Hausstil, mit den wichtigsten Feldern des Programms und leicht gekürzten Beschriftungen." },
+    szene: [
+      { titel: "Oben, ganz schmal", text: "Die Leiste sitzt mittig am Bildschirmrand und bleibt über allen Fenstern." },
+      { titel: "Der Rechner arbeitet", text: "Ping, Prozessor, Grafikkarte, Speicher und Watt laufen live mit." },
+      { titel: "Der Bestwert bleibt", text: "Elf Bestwerte sammelt die Leiste, für Tag, Woche, Monat, Jahr und gesamt." },
+      { titel: "Nur was du brauchst", text: "Im Zahnrad-Menü schaltest du jede Anzeige einzeln ab und wählst eine von drei Größen." }
+    ],
     funktionen: [
       { gruppe: "Live-Werte", symbol: "monitor", liste: [
         { symbol: "globus", name: "Ping und Netz", text: "Antwortzeit ins Internet, dazu was gerade empfangen und gesendet wird." },
@@ -22,7 +28,7 @@ window.PRODUKT_DATEN = {
         { symbol: "blitz", name: "Akku, Strom, Laufzeit, Auflösung", text: "Ladebalken, Leistung samt Verbrauch heute, Laufzeit seit dem Start und Bildwiederholrate." }
       ] },
       { gruppe: "Bestwerte", symbol: "pokal", liste: [
-        { symbol: "pokal", name: "Elf Messwerte", text: "Temperaturen, Leistungen, Ping und Leitung mit Höchst- und Tiefstwert, Datenmengen als Summe, Laufzeit als längster Wert." },
+        { symbol: "pokal", name: "Elf Bestwerte", text: "Temperaturen, Leistungen, Ping und Leitung mit Höchst- und Tiefstwert, Datenmengen als Summe, Laufzeit als längster Wert." },
         { symbol: "kalender", name: "Sechs Spalten", text: "Heute, Woche, Monat, Jahr und Gesamt, dazu „Möglich“ — ein fester Richtwert für Temperatur und Watt." },
         { symbol: "download", name: "Leitung messen", text: "Ein Knopf lädt rund 25 MB Testdaten und führt das Ergebnis getrennt nach WLAN und Kabel, gedacht für Leitungen bis etwa 400 Mbit/s." },
         { symbol: "flamme", name: "Stromzähler", text: "Grafikkarte und Prozessor zusammen, aufsummiert für Tag, Woche, Monat, Jahr und gesamt; ohne NVIDIA-Karte nur der Prozessor." },
@@ -67,6 +73,12 @@ window.PRODUKT_DATEN = {
       { symbol: "schild", titel: "Honestly labelled", text: "Processor watts are estimated, battery mAh is converted. The gear menu says so; in the bar itself only the battery carries an asterisk." }
     ],
     erlebnis: { titel: "What the bar looks like", kurz: "Bar", text: "Rebuilt in the house style with the program’s main fields. The labels are translated here; the program itself is in German." },
+    szene: [
+      { titel: "At the top, very slim", text: "The bar sits in the middle of the screen edge and stays above all windows." },
+      { titel: "The computer at work", text: "Ping, processor, graphics card, memory and watts run along live." },
+      { titel: "The record stays", text: "The bar collects eleven records, for the day, week, month, year and overall." },
+      { titel: "Only what you need", text: "In the gear menu you switch off each reading and pick one of three sizes." }
+    ],
     funktionen: [
       { gruppe: "Live readings", symbol: "monitor", liste: [
         { symbol: "globus", name: "Ping and network", text: "Response time to the internet, plus what is being received and sent right now." },
@@ -76,7 +88,7 @@ window.PRODUKT_DATEN = {
         { symbol: "blitz", name: "Battery, power, uptime, resolution", text: "Charge bar, power with today’s consumption, uptime since boot and refresh rate." }
       ] },
       { gruppe: "Records", symbol: "pokal", liste: [
-        { symbol: "pokal", name: "Eleven readings", text: "Temperatures, power, ping and line speed with high and low, data volumes as a total, uptime as the longest value." },
+        { symbol: "pokal", name: "Eleven records", text: "Temperatures, power, ping and line speed with high and low, data volumes as a total, uptime as the longest value." },
         { symbol: "kalender", name: "Six columns", text: "Today, week, month, year and total, plus “possible” — a fixed guide value for temperature and watts." },
         { symbol: "download", name: "Measure your line", text: "One button loads about 25 MB of test data and keeps the result separately for Wi-Fi and cable, meant for lines up to roughly 400 Mbit/s." },
         { symbol: "flamme", name: "Power meter", text: "Graphics card and processor together, summed up for day, week, month, year and total; without an NVIDIA card the processor only." },

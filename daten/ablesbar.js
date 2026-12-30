@@ -3,12 +3,14 @@ window.PRODUKT_DATEN = {
   app: "ablesbar", seite: "ablesbar", stil: "b-lantern",
   symbol: "bilder/marke/app-ablesbar.webp",
   bilder: [
-    { datei: "bilder/app/ablesbar-hauptseite-150.webp", b: 540, h: 1200 },
-    { datei: "bilder/app/ablesbar-uebersicht-150.webp", b: 540, h: 1200 },
-    { datei: "bilder/app/ablesbar-eingabe-150.webp", b: 540, h: 1200 },
-    { datei: "bilder/app/ablesbar-gas-150.webp", b: 540, h: 1200 },
-    { datei: "bilder/app/ablesbar-rechnung-150.webp", b: 540, h: 1200 },
-    { datei: "bilder/app/ablesbar-pruefung-150.webp", b: 540, h: 1200 }
+    { datei: "bilder/app/ablesbar-hauptseite-150.webp", b: 810, h: 1800 },
+    { datei: "bilder/app/ablesbar-eingabe-150.webp", b: 810, h: 1800 },
+    { datei: "bilder/app/ablesbar-uebersicht-150.webp", b: 810, h: 1800 },
+    { datei: "bilder/app/ablesbar-gas-150.webp", b: 810, h: 1800 },
+    { datei: "bilder/app/ablesbar-statistik-150.webp", b: 810, h: 1800 },
+    { datei: "bilder/app/ablesbar-kosten-150.webp", b: 810, h: 1800 },
+    { datei: "bilder/app/ablesbar-rechnung-150.webp", b: 810, h: 1800 },
+    { datei: "bilder/app/ablesbar-pruefung-150.webp", b: 810, h: 1800 }
   ],
   de: {
     fakten: ["Android", "Gas · Wasser · Strom", "Ohne Server"],
@@ -20,14 +22,22 @@ window.PRODUKT_DATEN = {
       { symbol: "schloss", titel: "Bleibt auf dem Gerät", text: "Kein Server, kein fremdes Konto — die App selbst geht nur für den Update-Knopf ins Netz." }
     ],
     erlebnis: { titel: "Ein Zählerwerk zum Ausprobieren", kurz: "Zähler", text: "Die Rollen drehen vom Stand des Vormonats auf den neuen — daraus werden Monatsverbrauch und Stand gegen die Abschläge. Die Werte sind Beispiele." },
-    galerie: { text: "Sechs Ansichten aus Fassung 1.5.0 im Dunkelmodus. Adresse, Zählerstände und Beträge darin sind Beispiele.", bilder: [
+    galerie: { text: "Acht Ansichten aus Fassung 1.5.0 im Dunkelmodus. Adresse, Zählerstände und Beträge darin sind Beispiele.", bilder: [
       { titel: "Die Hauptseite", text: "Das Haus, der Zählerraum und die drei Verbräuche auf einen Blick." },
-      { titel: "Die Übersicht", text: "Gas, Wasser, Strom und Nebenkosten mit Verbrauch und Kosten der laufenden Periode." },
       { titel: "Die Eingabe", text: "Ein Ablesedatum, darunter jeder aktive Zähler mit seinem letzten Stand und einem Feld für den neuen — oder dem Kamera-Knopf." },
+      { titel: "Die Übersicht", text: "Gas, Wasser, Strom und Nebenkosten mit Verbrauch und Kosten der laufenden Periode." },
       { titel: "Die Bereichsseite", text: "Gas einzeln betrachtet, mit Monatsverbrauch und Vergleich der Jahre." },
+      { titel: "Die Statistik", text: "Der Verbrauch Monat für Monat über mehrere Jahre, darunter die Jahressummen." },
+      { titel: "Die Nebenkosten", text: "Kosten und Abschläge der Periode, die Differenz bis heute und die Hochrechnung zum Stichtag." },
       { titel: "Die Rechnung", text: "Gesamtwerte der Periode mit Guthaben oder Nachzahlung, dazu die einzelnen Monate." },
       { titel: "Die Prüfung", text: "Die Beträge des Vermieters neben deiner eigenen Rechnung, mit der Abweichung je Posten." }
     ] },
+    szene: [
+      { titel: "Einmal im Monat in den Keller", text: "Ein Datum gilt für alle Zähler. Du tippst die Stände ein oder fotografierst sie.", bild: "bilder/app/ablesbar-eingabe-150.webp" },
+      { titel: "Aus Ständen wird Verbrauch", text: "Gas, Wasser und Strom stehen getrennt, jeder Monat neben denen der Vorjahre.", bild: "bilder/app/ablesbar-statistik-150.webp" },
+      { titel: "Kosten gegen Abschläge", text: "Schon vor dem Stichtag siehst du, ob eine Erstattung oder eine Nachzahlung aufläuft.", bild: "bilder/app/ablesbar-kosten-150.webp" },
+      { titel: "Dann kommt der Brief", text: "Du trägst die Beträge des Vermieters ein, die App zeigt die Abweichung je Posten.", bild: "bilder/app/ablesbar-pruefung-150.webp" }
+    ],
     funktionen: [
       { gruppe: "Ablesen", symbol: "zaehler", liste: [
         { symbol: "kamera", name: "Foto-Ablesung", text: "Zähler fotografieren oder ein Bild aus der Galerie wählen — erkannt wird auf dem Gerät." },
@@ -85,9 +95,9 @@ window.PRODUKT_DATEN = {
       { frage: "Ersetzt das die Abrechnung vom Vermieter?", antwort: "Nein. Die App rechnet mit den Werten, die du einträgst. „Abrechnung prüfen“ zeigt, wo die Beträge deines Vermieters davon abweichen; eine Rechtsberatung ist das nicht. Verbindlich ist die Abrechnung von Vermieter oder Versorger." },
       { frage: "Was brauche ich dafür?", antwort: "Ein 64-Bit-Handy ab Android 7.0, für die Foto-Ablesung mit Kamera. Die App gibt es auf Deutsch und Englisch. Du kannst ein Profil anlegen oder als Gast starten." },
       { frage: "Wo liegen meine Daten?", antwort: "Auf dem Gerät — ohne Server und ohne externes Konto, und jedes Profil wie auch der Gast hat einen eigenen Datenraum. Die App selbst geht nur für den Update-Knopf ins Netz. Googles ML Kit, das die Texterkennung mitbringt, kann technische Nutzungsdaten an Google senden, nie das Foto und nie die Ziffern; und ist die Android-Sicherung ins Google-Konto eingeschaltet, nimmt Android die App-Daten darin auf." },
-      { frage: "Wann kommt die App in die Stores?", antwort: "AblesBar läuft als Android-Testfassung außerhalb der Stores und kommt über einen Update-Knopf in der App. Ein Store-Eintrag steht noch aus." }
+      { frage: "Wann kommt die App in die Stores?", antwort: "AblesBar ist im Test. Die APK für Android lädst du hier auf der Seite, neue Fassungen holt danach der Update-Knopf in der App. Ein Store-Eintrag steht noch aus." }
     ],
-    abschluss: { titel: "Jeder Zähler, jeder Monat.", text: "Ablesen genügt — den Rest rechnet die App.", stand: "Im Test — Testfassung außerhalb der Stores, nichts zu kaufen." }
+    abschluss: { titel: "Jeder Zähler, jeder Monat.", text: "Ablesen genügt — den Rest rechnet die App.", stand: "Im Test — die Testfassung kann jeder laden, zu kaufen gibt es nichts." }
   },
   en: {
     fakten: ["Android", "Gas · water · electricity", "No server"],
@@ -99,14 +109,22 @@ window.PRODUKT_DATEN = {
       { symbol: "schloss", titel: "Stays on the device", text: "No server, no outside account — the app itself only goes online for the update button." }
     ],
     erlebnis: { titel: "A meter to try", kurz: "Meter", text: "The wheels turn from last month’s reading to the new one — that gives the monthly consumption and the balance against the instalments. The values are examples." },
-    galerie: { text: "Six views of version 1.5.0 in dark mode, shown in German. Address, readings and amounts in them are examples.", bilder: [
-      { titel: "The main page", text: "The house, the meter room and the three consumptions at a glance." },
-      { titel: "The overview", text: "Gas, water, electricity and running costs with consumption and cost for the current period." },
-      { titel: "The entry screen", text: "One reading date, then every active meter with its last reading and a field for the new one — or the camera button." },
-      { titel: "The area page", text: "Gas on its own, with monthly consumption and a comparison of the years." },
-      { titel: "The statement", text: "Totals for the period with credit or back payment, plus the individual months." },
+    galerie: { text: "Eight views of version 1.5.0 in dark mode, shown in German. Address, readings and amounts in them are examples.", bilder: [
+      { titel: "The home screen", text: "The house, the meter room and the three consumptions at a glance." },
+      { titel: "The entry page", text: "One reading date, below it every active meter with its last reading and a field for the new one — or the camera button." },
+      { titel: "The overview", text: "Gas, water, electricity and service costs with consumption and costs of the current period." },
+      { titel: "One area", text: "Gas on its own, with monthly consumption and a comparison of the years." },
+      { titel: "The statistics", text: "Consumption month by month over several years, with the yearly totals below." },
+      { titel: "The service costs", text: "Costs and instalments of the period, the difference so far and the projection to the closing date." },
+      { titel: "The bill", text: "Totals of the period with credit or back payment, plus the individual months." },
       { titel: "The check", text: "The landlord’s amounts next to your own calculation, with the difference per item." }
     ] },
+    szene: [
+      { titel: "Down to the cellar once a month", text: "One date covers all meters. You type the readings in or photograph them.", bild: "bilder/app/ablesbar-eingabe-150.webp" },
+      { titel: "Readings become consumption", text: "Gas, water and electricity stay apart, every month next to those of earlier years.", bild: "bilder/app/ablesbar-statistik-150.webp" },
+      { titel: "Costs against instalments", text: "Well before the closing date you see whether a refund or a back payment is building up.", bild: "bilder/app/ablesbar-kosten-150.webp" },
+      { titel: "Then the letter arrives", text: "You enter the landlord’s amounts, and the app shows the difference per item.", bild: "bilder/app/ablesbar-pruefung-150.webp" }
+    ],
     funktionen: [
       { gruppe: "Reading", symbol: "zaehler", liste: [
         { symbol: "kamera", name: "Photo reading", text: "Photograph the meter or pick an image from the gallery — recognition runs on the device." },
@@ -164,8 +182,8 @@ window.PRODUKT_DATEN = {
       { frage: "Does it replace the landlord’s statement?", antwort: "No. The app calculates with the values you enter. The statement check shows where your landlord’s amounts differ; it is not legal advice. The statement from your landlord or supplier is the binding one." },
       { frage: "What do I need?", antwort: "A 64-bit phone with Android 7.0 or later, with a camera for photo readings. The app comes in German and English. You can create a profile or start as a guest." },
       { frage: "Where is my data?", antwort: "On the device — no server and no outside account, and every profile as well as the guest has a data space of its own. The app itself only goes online for the update button. Google’s ML Kit, which provides the text recognition, may send technical usage data to Google, never the photo and never the digits; and if Android backup to your Google account is switched on, Android includes the app data in it." },
-      { frage: "When will it be in the stores?", antwort: "AblesBar runs as an Android test build outside the stores and is updated through a button inside the app. A store listing is still to come." }
+      { frage: "When will it be in the stores?", antwort: "AblesBar is in testing. You download the APK for Android here on the page; after that, the update button inside the app fetches new versions. A store listing is still to come." }
     ],
-    abschluss: { titel: "Every meter, every month.", text: "Just read it — the app works out the rest.", stand: "In testing — test build outside the stores, nothing to buy." }
+    abschluss: { titel: "Every meter, every month.", text: "Just read it — the app works out the rest.", stand: "In testing — anyone can download the test build, nothing to buy." }
   }
 };

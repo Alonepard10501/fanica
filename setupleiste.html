@@ -2,111 +2,88 @@
 <html lang="de">
 <head>
 <meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>SetUpLeiste — die Leistungsanzeige für den Bildschirmrand</title>
-<meta name="description" content="Alles über die SetUpLeiste: elf Messwerte mit Bestwerten, die vier Knöpfe, was gemessen und was gerechnet ist. Kostenlos für Windows 10 und 11.">
-<meta name="theme-color" content="#07070A">
+<meta name="description" content="Alles über die SetUpLeiste: vierzehn Anzeigen, elf Bestwerte, die vier Knöpfe, was gemessen und was gerechnet ist. Kostenlos für Windows 10 und 11.">
+<meta name="author" content="FaNiCa">
+<meta name="theme-color" content="#08090b">
 <meta name="color-scheme" content="dark">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="FaNiCa Studio">
+<meta property="og:title" content="SetUpLeiste — die Leistungsanzeige für den Bildschirmrand">
+<meta property="og:description" content="Alles über die SetUpLeiste: vierzehn Anzeigen, elf Bestwerte, die vier Knöpfe, was gemessen und was gerechnet ist. Kostenlos für Windows 10 und 11.">
+<meta property="og:url" content="https://alonepard10501.github.io/fanica/setupleiste.html">
+<meta property="og:image" content="https://alonepard10501.github.io/fanica/bilder/welt/og-setupleiste.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:locale" content="de_DE">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="canonical" href="https://alonepard10501.github.io/fanica/setupleiste.html">
 <link rel="icon" href="bilder/marke/favicon.svg" type="image/svg+xml">
-<link rel="stylesheet" href="style.css?v=20261230c">
-<link rel="stylesheet" href="gemeinsam.css?v=20261226a">
-<link rel="stylesheet" href="produkt.css?v=20261225f">
-<link rel="stylesheet" href="aufbau.css?v=20261226a">
+<link rel="apple-touch-icon" href="bilder/marke/icon-192.png">
+<link rel="preload" href="studio/schrift/eng-fett.woff" as="font" type="font/woff" crossorigin>
+<link rel="stylesheet" href="studio/welten.css?v=20261230e">
+<link rel="stylesheet" href="studio/seite.css?v=20261230e">
+<link rel="stylesheet" href="studio/licht.css?v=20261230e">
+<link rel="stylesheet" href="studio/funktionen.css?v=20261230e">
+<link rel="stylesheet" href="studio/abschnitte.css?v=20261230e">
+<link rel="stylesheet" href="studio/szenen/setupleiste.css?v=20261230e">
+<style>@media (prefers-reduced-motion: no-preference) { @view-transition { navigation: auto; } }</style>
 </head>
-<body data-kapitel="setupleiste">
-
-<a class="sprunglink" href="#inhalt" data-t="nav.sprung">Zum Inhalt springen</a>
-
-<div class="kulisse" aria-hidden="true"
-     style="background:linear-gradient(180deg,#05080C,#0A1119 55%,#060A0F)"></div>
-<div class="seiten-grund" aria-hidden="true"></div>
-
-<header class="kopf fest">
- <div class="kopf-innen">
-  <a class="kopf-marke" href="index.html">
-    <img src="bilder/marke/icon-fanica.webp" alt="" width="30" height="30">
-    <span>FaNiCa<b>.</b></span>
-  </a>
-  <nav class="kopf-nav" aria-label="Navigation">
-    <a href="index.html" data-t="startseiteKurz">← Startseite</a>
-    <details class="produktwahl">
-      <summary data-t="nav.apps">Die Apps</summary>
+<body class="seite" data-app="setupleiste" data-ton="setupleiste">
+<a class="sprung" href="#inhalt">Zum Inhalt springen</a>
+<main id="inhalt">
+  <section class="auftritt" data-welt="setupleiste">
+    <div class="bild"><img src="bilder/welt/setupleiste-1600.webp" srcset="bilder/welt/setupleiste-900.webp 900w, bilder/welt/setupleiste-1600.webp 1600w, bilder/welt/setupleiste-2560.webp 2560w" sizes="100vw" alt="" decoding="async" draggable="false" fetchpriority="high"></div>
+    <div class="schatten"></div>
+    <div class="text"><h1 class="name"><span>SetUpLeiste</span></h1><p class="claim">Was dein Rechner gerade tut. Eine schmale Zeile, ganz oben.</p></div>
+  </section>
+  <section class="szene" data-szene="setupleiste"></section>
+  <noscript>
+    <section class="teil">
+      <p>Alles über die SetUpLeiste: vierzehn Anzeigen, elf Bestwerte, die vier Knöpfe, was gemessen und was gerechnet ist. Kostenlos für Windows 10 und 11.</p>
+      <p><a href="https://github.com/Alonepard10501/fanica/releases/download/setupleiste-v1.0.0/SetUpLeiste-Setup-1.0.0.exe">Für Windows laden</a> (Fassung 1.0.0 · 2,5 MB)</p>
+      <h2>Auf einen Blick</h2>
       <ul>
-        <li><a href="fanica-fun.html">FaNiCa Fun</a></li>
-        <li><a href="instinct-scoring.html">Instinct Scoring</a></li>
-        <li><a href="neonpunkt.html">NeonPunkt</a></li>
-        <li><span class="kopf-hier" aria-current="page">SetUpLeiste</span></li>
-        <li><a href="campus-clash.html">Campus Clash</a></li>
-        <li><a href="yourfilm.html">YourFilm</a></li>
-        <li><a href="zeitwissen.html">ZeitAnker</a></li>
-        <li><a href="instinct-familie.html">Instinct Familie</a></li>
-        <li><a href="tankspur.html">Tankspur</a></li>
-        <li><a href="scheinbar.html">ScheinBar</a></li>
-        <li><a href="ablesbar.html">AblesBar</a></li>
-        <li><a href="grow-all-in-one.html">Grow All-In-One</a></li>
-        <li><a href="scorewerk.html">ScoreWerk</a></li>
-        <li><a href="topf-und-teig.html">Topf&nbsp;&amp;&nbsp;Teig</a></li>
-        <li><a href="project-empire.html">PROJECT EMPIRE</a></li>
+        <li><strong>Immer im Blick:</strong> Die Leiste bleibt über allen Fenstern — im Spiel, beim Rendern, beim Arbeiten.</li>
+        <li><strong>Vierzehn Anzeigen:</strong> Von Ping über Auslastung bis Watt, jede einzeln an- und abschaltbar. Ein weiteres Feld für FPS bleibt derzeit leer.</li>
+        <li><strong>Bestwerte:</strong> Elf Bestwerte für Heute, Woche, Monat, Jahr und gesamt — Höchst- und Tiefstwerte, dazu Datenmengen und die längste Laufzeit.</li>
+        <li><strong>Ehrlich beschriftet:</strong> Die Prozessor-Watt sind geschätzt, der Akkustand in mAh ist umgerechnet. Das steht im Zahnrad-Menü; in der Leiste trägt nur der Akku ein Sternchen.</li>
       </ul>
-    </details>
-  </nav>
- </div>
-</header>
-
-<main id="inhalt" class="unterseite produktseite">
-  <div class="huelle">
-
-    <header class="produktkopf">
-      <div class="app-symbol">
-        <img class="symbol-bild" src="bilder/marke/app-setupleiste.webp"
-             alt="SetUpLeiste — App-Symbol" width="128" height="128">
-      </div>
-      <div class="produktkopf-text">
-        <p class="produktkopf-zeile">
-          <span class="produktkopf-nr"><span data-t="meta.kapitelWort">Kapitel</span> 04</span>
-          <span class="produkt-stufe" data-stufe="live" data-t="start.filterLive">Erhältlich</span></p>
-        <h1>SetUpLeiste</h1>
-        <p class="produktkopf-art" data-t="setupleiste.untertitel"></p>
-        <p class="produktkopf-claim"><b data-t="setupleiste.claim"></b>
-          <span data-t="setupleiste.claimZwei"></span></p>
-        <p class="produktkopf-stand" data-t="setupleiste.statusPille"></p>
-        <div class="produkt-wege" data-wege="setupleiste" data-webseite></div>
-      </div>
-    </header>
-
-    <nav class="seiten-inhalt" id="seiten-inhalt" data-t="produkt.inhaltName" data-t-attr="aria-label"
-         aria-label="Auf dieser Seite"></nav>
-
-    <div class="aufbau" id="aufbau">
-      <section class="erlebnis" id="erlebnis">
-        <div class="leisten-vorschau" id="setupleiste-vorschau"></div>
-        <p class="leise leisten-fuss" data-t="setupleiste.vorschauText"></p>
-      </section>
-    </div>
-  </div>
+      <h2>Funktionen</h2>
+      <ul>
+        <li>Ping und Netz</li>
+        <li>Prozessor und Arbeitsspeicher</li>
+        <li>Grafikkarte</li>
+        <li>Temperatur</li>
+        <li>Akku, Strom, Laufzeit, Auflösung</li>
+        <li>Elf Bestwerte</li>
+        <li>Sechs Spalten</li>
+        <li>Leitung messen</li>
+        <li>Stromzähler</li>
+        <li>Aufzeichnen und Anzeigen getrennt</li>
+        <li>Zahnrad</li>
+        <li>Pokal</li>
+        <li>Pfeil und X</li>
+        <li>Bleibt nach dem Neustart</li>
+        <li>Installer</li>
+        <li>Autostart</li>
+        <li>Deinstallieren mit Rückfrage</li>
+      </ul>
+      <p><a href="index.html">Alle Projekte</a> · <a href="impressum.html">Impressum</a> · <a href="datenschutz.html">Datenschutz</a> · <a href="bildquellen.html">Bildquellen</a></p>
+    </section>
+  </noscript>
 </main>
-
-<footer class="fuss">
-  <div class="huelle">
-    <div class="fuss-unten">
-      <nav class="fuss-links" data-t="fuss.rechtliches" data-t-attr="aria-label" aria-label="Rechtliches">
-        <a href="index.html" data-t="startseiteFuss">Startseite</a>
-        <a href="impressum.html" data-t="fuss.impressum">Impressum</a>
-        <a href="datenschutz.html" data-t="fuss.datenschutz">Datenschutz</a>
-        <a href="bildquellen.html" data-t="fuss.bildquellen">Bildquellen</a>
-      </nav>
-      <span>© <span id="jahr">2026</span> FaNiCa</span>
-    </div>
-  </div>
-</footer>
-
-<script src="texte.js?v=20261230c"></script>
-<script src="inhalte.js?v=20261230c"></script>
-<script src="symbole.js"></script>
-<script src="daten/setupleiste.js?v=20261230b"></script>
-<script src="aufbau.js?v=20261226a"></script>
-<script src="wege.js?v=20261226a"></script>
-<script src="app.js?v=20261230c"></script>
-<script src="produkt.js?v=20261225f"></script>
+<script src="daten/buecher.js?v=20261230e"></script>
+<script src="texte-de.js?v=20261230e"></script>
+<script src="texte-en.js?v=20261230e"></script>
+<script src="texte.js?v=20261230e"></script>
+<script src="studio/bezug.js?v=20261230e"></script>
+<script src="studio/worte.js?v=20261230e"></script>
+<script src="studio/kern.js?v=20261230e"></script>
+<script src="studio/instrumente.js?v=20261230e"></script>
+<script src="daten/setupleiste.js?v=20261230e"></script>
+<script src="studio/szenen/setupleiste.js?v=20261230e"></script>
+<script src="studio/seite.js?v=20261230e"></script>
 </body>
 </html>

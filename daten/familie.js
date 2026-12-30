@@ -11,7 +11,7 @@ window.PRODUKT_DATEN = {
     { datei: "bilder/app/familie-modul.webp", b: 540, h: 1200 }
   ],
   de: {
-    fakten: ["Neun Apps in einer", "Eine Analyse über alle", "Deine Einträge liegen auf dem Gerät"],
+    fakten: ["Zehn Apps, neun davon in einer", "Eine Analyse über alle", "Deine Einträge liegen auf dem Gerät"],
     blickSatz: "Eine Dach-App für den Bogensport: die Instinct-Apps unter einem Start, verbunden über eine gemeinsame Drehscheibe.",
     vorteile: [
       { symbol: "ebenen", titel: "Ein Start für alle", text: "Ein Tipp öffnet die echte App mit voller Funktion, der Familien-Knopf führt zurück." },
@@ -28,6 +28,12 @@ window.PRODUKT_DATEN = {
       { titel: "Eine App öffnet sich", text: "Ein Tipp auf Scoring öffnet die echte App mit voller Funktion; der Familien-Knopf führt zurück." }
     ] },
     familieSatz: "Jede App hat einen klaren Zweck und steht für sich — die Dach-App führt sie zusammen.",
+    szene: [
+      { titel: "Ein Start", text: "Alle Instinct-Apps stehen untereinander, jede mit Nummer, Farbe und Zweck.", bild: "bilder/app/familie-start.webp" },
+      { titel: "Ein Tipp öffnet die ganze App", text: "Scoring, Builder, Coach oder Tune laufen darin mit vollem Umfang. Der Familien-Knopf führt zurück.", bild: "bilder/app/familie-modul.webp" },
+      { titel: "Die Daten kommen zusammen", text: "Schützen, Ausrüstung und Runden sammelt die Analyse an einem Ort.", bild: "bilder/app/familie-analyse.webp" },
+      { titel: "Jeder Rat hat einen Grund", text: "Zu jeder Empfehlung steht, ob sie gemessen ist, aus der Fachliteratur kommt oder auf Erfahrung beruht.", bild: "bilder/app/familie-zielwerte.webp" }
+    ],
     funktionen: [
       { gruppe: "Start", symbol: "ebenen", liste: [
         { symbol: "liste", name: "Alle Apps auf einen Blick", text: "Die Startseite zeigt die Instinct-Apps mit Nummer, Symbol und Zweckzeile." },
@@ -56,7 +62,7 @@ window.PRODUKT_DATEN = {
       { titel: "Analyse aufrufen", text: "Der Knopf ANALYSE sammelt die Kennzahlen ein und zeigt deine Schützen und die Empfehlungen." }
     ],
     fragen: [
-      { frage: "Gibt es die Instinct Familie schon?", antwort: "Noch nicht. Eine Testfassung der Dach-App mit neun Apps gibt es; Community und Trade zeigen darin nur Beispiele. AI-Instinct entsteht noch. Im Store ist bisher allein Instinct Scoring." },
+      { frage: "Gibt es die Instinct Familie schon?", antwort: "Noch nicht. Die Testfassung der Dach-App mit neun Apps ist gebaut und folgt auf dieser Seite als Download; Community und Trade zeigen darin nur Beispiele. AI-Instinct, die zehnte, entsteht noch als eigene App. Im Store ist bisher allein Instinct Scoring." },
       { frage: "Brauche ich die Familie für Instinct Scoring?", antwort: "Nein. Instinct Scoring ist eine eigenständige App und funktioniert ohne die Familie." },
       { frage: "Bewertet die Familie meine Leistung?", antwort: "Es gilt der Leitsatz „Der Schütze entscheidet. Die App dokumentiert.“ Die App vergleicht Werte mit Zielbereichen und gibt Hinweise mit Begründung. Was du daraus machst, entscheidest du." },
       { frage: "Brauche ich Internet?", antwort: "Für das Wetter in Weather und im Coach ja: Die Vorhersage kommt von Open-Meteo. Ohne Netz zeigt Weather berechnete Modellwerte und kennzeichnet sie. Training, Pfeilbau, Werkstattbuch, Packlisten, Schätztraining und das Werten laufen ohne Netz." },
@@ -69,7 +75,7 @@ window.PRODUKT_DATEN = {
     abschluss: { titel: "Zehn Apps. Ein Bogensport.", text: "Jede für sich. Alle zusammen.", stand: "In Arbeit — noch in keinem Store und nichts zu kaufen." }
   },
   en: {
-    fakten: ["Nine apps in one", "One analysis across all", "Your entries are stored on the device"],
+    fakten: ["Ten apps, nine of them in one", "One analysis across all", "Your entries are stored on the device"],
     blickSatz: "One umbrella app for archery: the Instinct apps under one start, connected by a shared hub.",
     vorteile: [
       { symbol: "ebenen", titel: "One start for all", text: "A tap opens the real app with every feature, the family button takes you back." },
@@ -86,6 +92,12 @@ window.PRODUKT_DATEN = {
       { titel: "An app opens", text: "A tap on Scoring opens the real app with full function; the Family button leads back." }
     ] },
     familieSatz: "Every app has one clear purpose and stands on its own — the umbrella app brings them together.",
+    szene: [
+      { titel: "One start", text: "All Instinct apps are listed one below the other, each with number, colour and purpose.", bild: "bilder/app/familie-start.webp" },
+      { titel: "One tap opens the whole app", text: "Scoring, Builder, Coach or Tune run inside it in full. The Family button leads back.", bild: "bilder/app/familie-modul.webp" },
+      { titel: "The data comes together", text: "The analysis gathers archers, gear and rounds in one place.", bild: "bilder/app/familie-analyse.webp" },
+      { titel: "Every hint has a reason", text: "Each recommendation states whether it is measured, taken from specialist literature or based on experience.", bild: "bilder/app/familie-zielwerte.webp" }
+    ],
     funktionen: [
       { gruppe: "Start", symbol: "ebenen", liste: [
         { symbol: "liste", name: "All apps at a glance", text: "The home screen shows the Instinct apps with number, icon and purpose line." },
@@ -114,7 +126,7 @@ window.PRODUKT_DATEN = {
       { titel: "Open the analysis", text: "The ANALYSIS button collects the figures and shows your archers and the recommendations." }
     ],
     fragen: [
-      { frage: "Is the Instinct family available yet?", antwort: "Not yet. There is a test build of the umbrella app with nine apps; Community and Trade only show examples in it. AI-Instinct is still in the making. So far only Instinct Scoring is in a store." },
+      { frage: "Is the Instinct family available yet?", antwort: "Not yet. The test build of the umbrella app with nine apps is finished and will follow on this page as a download; Community and Trade only show examples in it. AI-Instinct, the tenth, is still in the making as an app of its own. So far only Instinct Scoring is in a store." },
       { frage: "Do I need the family for Instinct Scoring?", antwort: "No. Instinct Scoring is a standalone app and works without the family." },
       { frage: "Does the family judge my performance?", antwort: "The motto applies: “The archer decides. The app documents.” The app compares values with target ranges and gives hints with reasons. What you make of them is up to you." },
       { frage: "Do I need internet?", antwort: "For the weather in Weather and Coach, yes: the forecast comes from Open-Meteo. Without a connection Weather shows calculated model values and labels them. Training, arrow building, workshop log, packing lists, distance practice and scoring work offline." },

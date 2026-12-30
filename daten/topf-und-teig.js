@@ -43,6 +43,12 @@ window.PRODUKT_DATEN = {
       { titel: "Mit dem, was da ist", text: "Vorhandene Zutaten antippen, passende Rezepte ansehen." },
       { titel: "Einkaufsliste", text: "Für jedes Rezept ein eigener Bon." }
     ] },
+    szene: [
+      { titel: "Was koche ich heute?", text: "Die Startseite schlägt jeden Tag etwas anderes zum Kochen und Backen vor.", bild: "bilder/app/topfteig-start.webp" },
+      { titel: "Ein Blick in den Kühlschrank", text: "Du tippst an, was da ist. Vorn stehen die Rezepte, für die am wenigsten fehlt.", bild: "bilder/app/topfteig-vorrat.webp" },
+      { titel: "Einkaufen", text: "Jedes Rezept bekommt seinen eigenen Bon zum Abhaken.", bild: "bilder/app/topfteig-einkauf.webp" },
+      { titel: "An den Herd", text: "Ein Schritt je Seite in großer Schrift, der Wecker ist schon gestellt. Der Bildschirm bleibt an.", bild: "bilder/app/topfteig-schritt.webp" }
+    ],
     funktionen: [
       { gruppe: "Rezept finden", symbol: "suche", liste: [
         { symbol: "suche", name: "Suche & Filter", text: "Nach Gericht, Zutat oder Gerät, dazu nach Art, Zeit, Schwierigkeit und Allergenen." },
@@ -78,13 +84,13 @@ window.PRODUKT_DATEN = {
     ] },
     fragen: [
       { frage: "Muss ich in der App ein Buch auswählen?", antwort: "Nein. Beide Bücher sind von Anfang an drin. Suche, Filter und Einkaufsliste gelten immer für alles." },
-      { frage: "Kann ich Bücher oder App bekommen?", antwort: "Nein. Alles ist nur für den privaten Gebrauch gedacht: Die Bücher sind nicht im Handel, die App ist in keinem Store. Auch einen Download gibt es nicht." },
+      { frage: "Kann ich Bücher oder App bekommen?", antwort: "Die App ja: Die Testfassung für Android lädst du hier auf der Seite, in einem Store ist sie nicht. Die Bücher sind nur für den privaten Gebrauch gedacht, nicht im Handel und nicht zum Herunterladen." },
       { frage: "Gibt es die beiden Bücher noch einzeln?", antwort: "Ja. Es bleiben zwei eigene Bücher in A4, jedes mit eigener Seite hier. Nur die App fasst sie zusammen." },
       { frage: "Welche Daten sammelt die App?", antwort: "Keine. Favoriten, Notizen und eigene Rezepte bleiben auf dem Gerät. Hinaus gehen sie nur, wenn du selbst eine Sicherung speicherst oder die Einkaufsliste teilst. Ins Netz geht die App nur für den Update-Knopf." },
       { frage: "Für welche Geräte ist die App?", antwort: "Für Handys und Tablets mit Android." },
       { frage: "In welcher Sprache sind Bücher und App?", antwort: "Auf Deutsch." }
     ],
-    abschluss: { titel: "Was kommt heute auf den Tisch?", text: "{app.rezepte} Rezepte und Grundrezepte in der App, gebacken oder gekocht.", stand: "Bücher und App nur für den privaten Gebrauch — nicht im Handel, kein Download." }
+    abschluss: { titel: "Was kommt heute auf den Tisch?", text: "{app.rezepte} Rezepte und Grundrezepte in der App, gebacken oder gekocht.", stand: "Privates Projekt — die App kann jeder testen, die Bücher sind nicht im Handel." }
   },
   en: {
     worte: {
@@ -115,6 +121,12 @@ window.PRODUKT_DATEN = {
       { titel: "With what you have", text: "Tap the ingredients you have and see recipes that fit." },
       { titel: "Shopping list", text: "A separate slip for each recipe." }
     ] },
+    szene: [
+      { titel: "What shall I cook today?", text: "The home screen suggests something different to cook and bake every day.", bild: "bilder/app/topfteig-start.webp" },
+      { titel: "A look in the fridge", text: "You tap what you have. The recipes with the fewest missing items come first.", bild: "bilder/app/topfteig-vorrat.webp" },
+      { titel: "Shopping", text: "Every recipe gets its own slip to tick off.", bild: "bilder/app/topfteig-einkauf.webp" },
+      { titel: "To the stove", text: "One step per page in large type, with the timer already set. The screen stays on.", bild: "bilder/app/topfteig-schritt.webp" }
+    ],
     funktionen: [
       { gruppe: "Find a recipe", symbol: "suche", liste: [
         { symbol: "suche", name: "Search & filters", text: "By dish, ingredient or appliance, and by type, time, difficulty and allergens." },
@@ -150,12 +162,12 @@ window.PRODUKT_DATEN = {
     ] },
     fragen: [
       { frage: "Do I have to choose a book in the app?", antwort: "No. Both books are included from the start. Search, filters and shopping list always cover everything." },
-      { frage: "Can I get the books or the app?", antwort: "No. Everything is for private use only: the books are not sold anywhere and the app is not in any store. There is no download either." },
+      { frage: "Can I get the books or the app?", antwort: "The app, yes: you download the test build for Android here on the page; it is not in any store. The books are for private use only, not sold anywhere and not available for download." },
       { frage: "Do the two books still exist separately?", antwort: "Yes. They remain two separate A4 books, each with its own page here. Only the app brings them together." },
       { frage: "What data does the app collect?", antwort: "None. Favourites, notes and your own recipes stay on the device. They only leave it if you save a backup or share the shopping list yourself. The app only goes online for the update button." },
       { frage: "Which devices does the app run on?", antwort: "Android phones and tablets." },
       { frage: "Which language are the books and the app in?", antwort: "German." }
     ],
-    abschluss: { titel: "What’s on the table today?", text: "{app.rezepte} recipes and basics in the app, baked or cooked.", stand: "Books and app for private use only — not for sale, no download." }
+    abschluss: { titel: "What’s on the table today?", text: "{app.rezepte} recipes and basics in the app, baked or cooked.", stand: "Private project — anyone can test the app, the books are not for sale." }
   }
 };

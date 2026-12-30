@@ -3,12 +3,16 @@ window.PRODUKT_DATEN = {
   app: "instinct", seite: "instinct-scoring", stil: "b-grass",
   symbol: "bilder/marke/app-instinct.webp",
   bilder: [
-    { datei: "bilder/app/instinct-start-1100.webp", b: 540, h: 1170 },
-    { datei: "bilder/app/instinct-runde-1100.webp", b: 540, h: 1170 },
-    { datei: "bilder/app/instinct-auswertung-1100.webp", b: 540, h: 1170 },
-    { datei: "bilder/app/instinct-parcours-1100.webp", b: 540, h: 1170 },
-    { datei: "bilder/app/instinct-statistik-1100.webp", b: 540, h: 1170 },
-    { datei: "bilder/app/instinct-ausruestung-1100.webp", b: 540, h: 1170 }
+    { datei: "bilder/app/instinct-start-1100.webp", b: 860, h: 1864 },
+    { datei: "bilder/app/instinct-neue-runde-1100.webp", b: 860, h: 1864 },
+    { datei: "bilder/app/instinct-runde-1100.webp", b: 860, h: 1864 },
+    { datei: "bilder/app/instinct-zwischenstand-1100.webp", b: 860, h: 1864 },
+    { datei: "bilder/app/instinct-auswertung-1100.webp", b: 860, h: 1864 },
+    { datei: "bilder/app/instinct-parcours-1100.webp", b: 860, h: 1864 },
+    { datei: "bilder/app/instinct-statistik-1100.webp", b: 860, h: 1864 },
+    { datei: "bilder/app/instinct-ausruestung-1100.webp", b: 860, h: 1864 },
+    { datei: "bilder/app/instinct-spine-1100.webp", b: 860, h: 1864 },
+    { datei: "bilder/app/instinct-lichtung-1100.webp", b: 860, h: 1864 }
   ],
   de: {
     fakten: ["Fünf Wertungssysteme", "Werten ohne Internet", "Werten bleibt gratis"],
@@ -20,14 +24,25 @@ window.PRODUKT_DATEN = {
       { symbol: "schild", titel: "Der Schütze entscheidet", text: "Die App bewertet und korrigiert nichts. Treffer und Punkte abgeschlossener Runden bleiben unverändert." }
     ],
     erlebnis: { titel: "Fünf Wertungssysteme, eine Scheibe", kurz: "Scheibe", text: "Tipp auf eine Zone — du siehst sofort, was sie in jedem System zählt. Genau diese Umrechnung nimmt dir die App im Parcours ab." },
-    galerie: { text: "Sechs Aufnahmen aus Fassung 1.10.0 im Dunkelmodus. Schützen, Parcours und Punkte darin sind Beispiele.", bilder: [
-      { titel: "Die Startseite", text: "Neue Runde, Profil, Spine-Rechner und Statistiken — die grüne Taste führt direkt zur Runde." },
-      { titel: "Ziel für Ziel", text: "Oben das Tier mit Entfernung, Pflock und Steigung, darunter je Schütze die großen Treffertasten für Spot, Kill, Körper und Vorbeigeschossen." },
+    galerie: { text: "Zehn Aufnahmen aus Fassung 1.10.0 im Dunkelmodus. Schützen, Parcours und Punkte darin sind Beispiele.", bilder: [
+      { titel: "Die Startseite", text: "Neue Runde, Profil, Spine-Rechner und Statistiken. Die grüne Taste führt direkt zur Runde." },
+      { titel: "Die Runde einrichten", text: "Wertungssystem, Variante, Training oder Turnier, Duell, Gruppe und Schützen auf einer Seite." },
+      { titel: "Ziel für Ziel", text: "Oben das Tier mit Entfernung, Pflock und Steigung, darunter je Schütze die großen Tasten für Spot, Kill, Körper und Vorbeigeschossen." },
+      { titel: "Der Zwischenstand", text: "Die Rangliste mitten in der Runde, darunter die letzten Ziele mit den Punkten jedes Schützen." },
       { titel: "Die Auswertung", text: "Das Podium mit den Plätzen eins bis drei, darunter Kennzahlen und alle Schützen mit ihrem Schnitt." },
       { titel: "Der eigene Parcours", text: "Jedes Ziel mit Tier, Entfernung, Pflock und Steigung; Runden und Bilder liegen in eigenen Reitern." },
-      { titel: "Die Statistik", text: "Punkteschnitt, Trefferquote je Zone und Rekord, filterbar nach Schütze, Zuggewicht und Spielmodus." },
-      { titel: "Die Ausrüstung", text: "Bögen mit Zuggewicht und Pfeilsetups mit Spine und Gewicht auf einer Seite." }
+      { titel: "Die Statistik", text: "Punkteschnitt, Trefferquote je Zone und Rekord, filterbar nach Schütze, Zuggewicht und Spielmodus (Premium)." },
+      { titel: "Die Ausrüstung", text: "Bögen mit Zuggewicht und Pfeilsetups mit Spine und Gewicht auf einer Seite." },
+      { titel: "Der Spine-Rechner", text: "Aus Zuggewicht, Pfeillänge, Spitze und Sehne wird eine Empfehlung für Holz und Carbon (Premium)." },
+      { titel: "Die Optik „Lichtung“", text: "Dieselbe Startseite mit Fotos aus dem Wald, wählbar mit Premium+." }
     ] },
+    szene: [
+      { titel: "Am ersten Pflock", text: "Wertungssystem, Schützen und Parcours stehen auf einer Seite. Danach zählt nur noch das Ziel.", bild: "bilder/app/instinct-neue-runde-1100.webp" },
+      { titel: "Ein Tipp je Treffer", text: "Die Tasten sind groß genug für Handschuhe, und die Punkte rechnet die App im gewählten System.", bild: "bilder/app/instinct-runde-1100.webp" },
+      { titel: "Mitten in der Runde", text: "Der Zwischenstand zeigt, wer vorn liegt und was die letzten Ziele gebracht haben. Alles ohne Netz.", bild: "bilder/app/instinct-zwischenstand-1100.webp" },
+      { titel: "Am Ende das Podium", text: "Plätze, Schnitt und Treffer je Zone stehen fest, die Punkte einer fertigen Runde ändert niemand mehr.", bild: "bilder/app/instinct-auswertung-1100.webp" },
+      { titel: "Über viele Runden", text: "Die Statistik zeigt, mit welcher Ausrüstung und auf welche Tiere du besser triffst.", bild: "bilder/app/instinct-statistik-1100.webp" }
+    ],
     funktionen: [
       { gruppe: "Runde", symbol: "ziel", liste: [
         { symbol: "ziel", name: "Fünf Wertungssysteme", text: "IFAA Hunter, IFAA Animal, Scheibe, WA 3D und Freizeit 3D, je mit wählbarer Variante. Eigene Varianten mit 1 bis 3 Pfeilen je Ziel und eigenen Punkten je Zone gehen auch." },
@@ -94,6 +109,18 @@ window.PRODUKT_DATEN = {
     abschluss: { titel: "Dein Parcours. Deine Leistung. Dein Fortschritt.", text: "Der Schütze entscheidet. Die App dokumentiert.", stand: "Im App Store erhältlich — bei Google Play noch im Test." }
   },
   en: {
+    bilder: [
+      { datei: "bilder/app/instinct-start-1100-en.webp", b: 860, h: 1864 },
+      { datei: "bilder/app/instinct-neue-runde-1100-en.webp", b: 860, h: 1864 },
+      { datei: "bilder/app/instinct-runde-1100-en.webp", b: 860, h: 1864 },
+      { datei: "bilder/app/instinct-zwischenstand-1100-en.webp", b: 860, h: 1864 },
+      { datei: "bilder/app/instinct-auswertung-1100-en.webp", b: 860, h: 1864 },
+      { datei: "bilder/app/instinct-parcours-1100-en.webp", b: 860, h: 1864 },
+      { datei: "bilder/app/instinct-statistik-1100-en.webp", b: 860, h: 1864 },
+      { datei: "bilder/app/instinct-ausruestung-1100-en.webp", b: 860, h: 1864 },
+      { datei: "bilder/app/instinct-spine-1100-en.webp", b: 860, h: 1864 },
+      { datei: "bilder/app/instinct-lichtung-1100-en.webp", b: 860, h: 1864 }
+    ],
     fakten: ["Five scoring systems", "Scoring works offline", "Scoring stays free"],
     blickSatz: "The scoring app for traditional and instinctive archery on 3D and field courses — it replaces the paper sheet.",
     vorteile: [
@@ -103,14 +130,25 @@ window.PRODUKT_DATEN = {
       { symbol: "schild", titel: "The archer decides", text: "The app neither judges nor corrects. Hits and points of finished rounds stay unchanged." }
     ],
     erlebnis: { titel: "Five scoring systems, one target", kurz: "Target", text: "Tap a zone and see at once what it counts in every system. That is exactly the conversion the app does for you on the course." },
-    galerie: { text: "Six screens from version 1.10.0 in dark mode. The archers, course and points in them are examples; the screens show the German version.", bilder: [
-      { titel: "The home screen", text: "New round, profile, spine calculator and statistics — the green button leads straight to the round." },
-      { titel: "Target by target", text: "The animal with distance, peg and slope at the top, below it large hit buttons for spot, kill, body and miss for each archer." },
+    galerie: { text: "Ten screens from version 1.10.0 in dark mode. The archers, course and points in them are examples.", bilder: [
+      { titel: "The home screen", text: "New round, profile, spine calculator and statistics. The green button leads straight to the round." },
+      { titel: "Setting up the round", text: "Scoring system, variant, practice or tournament, duel, group and archers on one page." },
+      { titel: "Target by target", text: "The animal with distance, stake and slope at the top, below it large buttons for spot, kill, body and miss for each archer." },
+      { titel: "The standings", text: "The ranking in the middle of the round, followed by the latest targets with every archer’s points." },
       { titel: "The result", text: "The podium with places one to three, followed by key figures and every archer with their average." },
-      { titel: "Your own course", text: "Every target with animal, distance, peg and slope; rounds and photos have tabs of their own." },
-      { titel: "The statistics", text: "Average score, hit rate per zone and record, filtered by archer, draw weight and scoring mode." },
-      { titel: "The gear", text: "Bows with draw weight and arrow setups with spine and weight on one page." }
+      { titel: "Your own course", text: "Every target with animal, distance, stake and slope; rounds and pictures have tabs of their own." },
+      { titel: "The statistics", text: "Average score, hit rate per zone and record, filtered by archer, draw weight and scoring mode (Premium)." },
+      { titel: "The gear", text: "Bows with draw weight and arrow setups with spine and weight on one page." },
+      { titel: "The spine calculator", text: "Draw weight, arrow length, point and string turn into a recommendation for wood and carbon (Premium)." },
+      { titel: "The “Clearing” look", text: "The same home screen with photos from the woods, available with Premium+." }
     ] },
+    szene: [
+      { titel: "At the first stake", text: "Scoring system, archers and course sit on one page. After that, only the target counts.", bild: "bilder/app/instinct-neue-runde-1100-en.webp" },
+      { titel: "One tap per hit", text: "The buttons are large enough for gloves, and the app works out the points in the chosen system.", bild: "bilder/app/instinct-runde-1100-en.webp" },
+      { titel: "In the middle of the round", text: "The standings show who is ahead and what the latest targets brought. All of it offline.", bild: "bilder/app/instinct-zwischenstand-1100-en.webp" },
+      { titel: "The podium at the end", text: "Places, averages and hits per zone are settled, and nobody changes the points of a finished round.", bild: "bilder/app/instinct-auswertung-1100-en.webp" },
+      { titel: "Over many rounds", text: "The statistics show which gear and which animals bring you better hits.", bild: "bilder/app/instinct-statistik-1100-en.webp" }
+    ],
     funktionen: [
       { gruppe: "Round", symbol: "ziel", liste: [
         { symbol: "ziel", name: "Five scoring systems", text: "IFAA Hunter, IFAA Animal, target face, WA 3D and Leisure 3D (20), each with a choice of variant. You can also set up your own with 1 to 3 arrows per target and your own points per zone." },

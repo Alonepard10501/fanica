@@ -2,128 +2,90 @@
 <html lang="de">
 <head>
 <meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>ZeitAnker — Arbeitszeit mit Zeitkonto (im Test)</title>
 <meta name="description" content="ZeitAnker im Test: einstempeln, ausstempeln — Über- und Fehlstunden laufen von allein mit. Zeit auf Projekte aufteilen, Bericht als Excel, PDF oder HTML. Komplett auf dem Gerät, ohne Konto.">
-<meta name="theme-color" content="#07070A">
+<meta name="author" content="FaNiCa">
+<meta name="theme-color" content="#08090b">
 <meta name="color-scheme" content="dark">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="FaNiCa Studio">
+<meta property="og:title" content="ZeitAnker — Arbeitszeit mit Zeitkonto (im Test)">
+<meta property="og:description" content="ZeitAnker im Test: einstempeln, ausstempeln — Über- und Fehlstunden laufen von allein mit. Zeit auf Projekte aufteilen, Bericht als Excel, PDF oder HTML. Komplett auf dem Gerät, ohne Konto.">
+<meta property="og:url" content="https://alonepard10501.github.io/fanica/zeitwissen.html">
+<meta property="og:image" content="https://alonepard10501.github.io/fanica/bilder/welt/og-zeitwissen.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:locale" content="de_DE">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="canonical" href="https://alonepard10501.github.io/fanica/zeitwissen.html">
 <link rel="icon" href="bilder/marke/favicon.svg" type="image/svg+xml">
-<link rel="stylesheet" href="style.css?v=20261230c">
-<link rel="stylesheet" href="gemeinsam.css?v=20261226a">
-<link rel="stylesheet" href="produkt.css?v=20261225f">
-<link rel="stylesheet" href="aufbau.css?v=20261226a">
+<link rel="apple-touch-icon" href="bilder/marke/icon-192.png">
+<link rel="preload" href="studio/schrift/eng-fett.woff" as="font" type="font/woff" crossorigin>
+<link rel="stylesheet" href="studio/welten.css?v=20261230e">
+<link rel="stylesheet" href="studio/seite.css?v=20261230e">
+<link rel="stylesheet" href="studio/licht.css?v=20261230e">
+<link rel="stylesheet" href="studio/funktionen.css?v=20261230e">
+<link rel="stylesheet" href="studio/abschnitte.css?v=20261230e">
+<link rel="stylesheet" href="studio/szenen/zeitwissen.css?v=20261230e">
+<style>@media (prefers-reduced-motion: no-preference) { @view-transition { navigation: auto; } }</style>
 </head>
-<body data-kapitel="zeitwissen">
-
-<a class="sprunglink" href="#inhalt" data-t="nav.sprung">Zum Inhalt springen</a>
-
-<div class="kulisse" aria-hidden="true"
-     style="background:linear-gradient(180deg,#0B0803,#141005 55%,#0C0904)"></div>
-<div class="seiten-grund" aria-hidden="true"></div>
-
-<header class="kopf fest">
- <div class="kopf-innen">
-  <a class="kopf-marke" href="index.html">
-    <img src="bilder/marke/icon-fanica.webp" alt="" width="30" height="30">
-    <span>FaNiCa<b>.</b></span>
-  </a>
-  <nav class="kopf-nav" aria-label="Navigation">
-    <a href="index.html" data-t="startseiteKurz">← Startseite</a>
-    <details class="produktwahl">
-      <summary data-t="nav.apps">Die Apps</summary>
+<body class="seite" data-app="zeitwissen" data-ton="zeitwissen">
+<a class="sprung" href="#inhalt">Zum Inhalt springen</a>
+<main id="inhalt">
+  <section class="auftritt" data-welt="zeitwissen">
+    <div class="bild"><img src="bilder/welt/zeitwissen-1600.webp" srcset="bilder/welt/zeitwissen-900.webp 900w, bilder/welt/zeitwissen-1600.webp 1600w, bilder/welt/zeitwissen-2560.webp 2560w" sizes="100vw" alt="" decoding="async" draggable="false" fetchpriority="high"></div>
+    <div class="schatten"></div>
+    <div class="text"><h1 class="name"><span>ZeitAnker</span></h1><p class="claim">Einstempeln. Fertig. Den Rest rechnet die App.</p></div>
+  </section>
+  <section class="szene" data-szene="zeitwissen"></section>
+  <noscript>
+    <section class="teil">
+      <p>ZeitAnker im Test: einstempeln, ausstempeln — Über- und Fehlstunden laufen von allein mit. Zeit auf Projekte aufteilen, Bericht als Excel, PDF oder HTML. Komplett auf dem Gerät, ohne Konto.</p>
+      <p><a href="https://github.com/Alonepard10501/fanica/releases/download/zeitanker-test-1.0.0/ZeitAnker.apk">APK testen</a> (Fassung 1.1.0 · 65 MB)</p>
+      <h2>Auf einen Blick</h2>
       <ul>
-        <li><a href="fanica-fun.html">FaNiCa Fun</a></li>
-        <li><a href="instinct-scoring.html">Instinct Scoring</a></li>
-        <li><a href="neonpunkt.html">NeonPunkt</a></li>
-        <li><a href="setupleiste.html">SetUpLeiste</a></li>
-        <li><a href="campus-clash.html">Campus Clash</a></li>
-        <li><a href="yourfilm.html">YourFilm</a></li>
-        <li><span class="kopf-hier" aria-current="page">ZeitAnker</span></li>
-        <li><a href="instinct-familie.html">Instinct Familie</a></li>
-        <li><a href="tankspur.html">Tankspur</a></li>
-        <li><a href="scheinbar.html">ScheinBar</a></li>
-        <li><a href="ablesbar.html">AblesBar</a></li>
-        <li><a href="grow-all-in-one.html">Grow All-In-One</a></li>
-        <li><a href="scorewerk.html">ScoreWerk</a></li>
-        <li><a href="topf-und-teig.html">Topf&nbsp;&amp;&nbsp;Teig</a></li>
-        <li><a href="project-empire.html">PROJECT EMPIRE</a></li>
+        <li><strong>Ein Knopf:</strong> Ein Tipp startet die Uhr, ein zweiter beendet sie. Alles andere ist freiwillig.</li>
+        <li><strong>Zeitkonto:</strong> Plus- und Minusstunden laufen fortlaufend gegen dein Soll zusammen, mit Startsaldo und Korrekturen.</li>
+        <li><strong>Projekte und Aufgaben:</strong> Aufgaben teilen die Arbeitszeit nur auf, sie verlängern sie nie; das Projekt-Soll bleibt vom eigenen getrennt.</li>
+        <li><strong>Über Mitternacht:</strong> Schichten über Mitternacht teilt die App auf beide Tage auf; der Beginn wird auf die Sekunde gespeichert, das Ende auf die Minute.</li>
       </ul>
-    </details>
-  </nav>
- </div>
-</header>
-
-<main id="inhalt" class="unterseite produktseite">
-  <div class="huelle">
-
-    <header class="produktkopf">
-      <div class="app-symbol">
-        <img class="symbol-bild" src="bilder/marke/app-zeitwissen.webp"
-             alt="ZeitAnker — App-Symbol" width="128" height="128">
-      </div>
-      <div class="produktkopf-text">
-        <p class="produktkopf-zeile">
-          <span class="produktkopf-nr"><span data-t="meta.kapitelWort">Kapitel</span> 07</span>
-          <span class="produkt-stufe" data-stufe="test" data-t="start.filterTest">Im Test</span></p>
-        <h1>ZeitAnker</h1>
-        <p class="produktkopf-art" data-t="zeitwissen.untertitel"></p>
-        <p class="produktkopf-claim"><b data-t="zeitwissen.claim"></b>
-          <span data-t="zeitwissen.claimZwei"></span></p>
-        <p class="produktkopf-stand" data-t="zeitwissen.statusPille"></p>
-        <div class="produkt-wege" data-wege="zeitwissen" data-webseite></div>
-      </div>
-    </header>
-
-    <nav class="seiten-inhalt" id="seiten-inhalt" data-t="produkt.inhaltName" data-t-attr="aria-label"
-         aria-label="Auf dieser Seite"></nav>
-
-    <div class="aufbau" id="aufbau">
-      <section class="erlebnis" id="erlebnis">
-        <div class="konto" id="zeit-konto">
-          <div class="konto-kopf">
-            <p class="konto-stand">
-              <em data-t="zeitwissen.kontoUeber"></em>
-              <b id="konto-summe">+0:00 h</b>
-            </p>
-            <span class="konto-laeuft" id="konto-laeuft" hidden>
-              <i class="konto-punkt" aria-hidden="true"></i>
-              <span data-t="zeitwissen.kontoLaeuft"></span>
-            </span>
-          </div>
-
-          <div class="konto-buehne" id="konto-buehne"></div>
-
-          <p class="konto-fuss">
-            <span class="konto-deutung" id="konto-deutung"></span>
-            <span data-t="zeitwissen.kontoFuss"></span>
-          </p>
-        </div>
-      </section>
-    </div>
-  </div>
+      <h2>Funktionen</h2>
+      <ul>
+        <li>Ein- und ausstempeln</li>
+        <li>Aufgaben je Projekt</li>
+        <li>Pause auf Knopfdruck</li>
+        <li>Pausen automatisch</li>
+        <li>Überschneidungen</li>
+        <li>Zwei Notizfelder</li>
+        <li>Sollzeit frei wählbar</li>
+        <li>Zeitkonto</li>
+        <li>Vier Zeiträume</li>
+        <li>Eigenes Projekt-Soll</li>
+        <li>Sicherung als Datei</li>
+        <li>Erinnerungen</li>
+        <li>Bericht</li>
+        <li>Verdienst</li>
+        <li>Jahresübersicht</li>
+        <li>Urlaub und Krankheit</li>
+        <li>Feiertage nach Bundesland</li>
+        <li>Beliebig viele Projekte</li>
+        <li>Startbildschirm-Widget</li>
+      </ul>
+      <p><a href="index.html">Alle Projekte</a> · <a href="impressum.html">Impressum</a> · <a href="datenschutz.html">Datenschutz</a> · <a href="bildquellen.html">Bildquellen</a></p>
+    </section>
+  </noscript>
 </main>
-
-<footer class="fuss">
-  <div class="huelle">
-    <div class="fuss-unten">
-      <nav class="fuss-links" data-t="fuss.rechtliches" data-t-attr="aria-label" aria-label="Rechtliches">
-        <a href="index.html" data-t="startseiteFuss">Startseite</a>
-        <a href="impressum.html" data-t="fuss.impressum">Impressum</a>
-        <a href="datenschutz.html" data-t="fuss.datenschutz">Datenschutz</a>
-        <a href="bildquellen.html" data-t="fuss.bildquellen">Bildquellen</a>
-      </nav>
-      <span>© <span id="jahr">2026</span> FaNiCa</span>
-    </div>
-  </div>
-</footer>
-
-<script src="texte.js?v=20261230c"></script>
-<script src="inhalte.js?v=20261230c"></script>
-<script src="symbole.js"></script>
-<script src="daten/zeitwissen.js?v=20261230b"></script>
-<script src="aufbau.js?v=20261226a"></script>
-<script src="wege.js?v=20261226a"></script>
-<script src="app.js?v=20261230c"></script>
-<script src="produkt.js?v=20261225f"></script>
+<script src="daten/buecher.js?v=20261230e"></script>
+<script src="texte-de.js?v=20261230e"></script>
+<script src="texte-en.js?v=20261230e"></script>
+<script src="texte.js?v=20261230e"></script>
+<script src="studio/bezug.js?v=20261230e"></script>
+<script src="studio/worte.js?v=20261230e"></script>
+<script src="studio/kern.js?v=20261230e"></script>
+<script src="studio/instrumente.js?v=20261230e"></script>
+<script src="daten/zeitwissen.js?v=20261230e"></script>
+<script src="studio/szenen/zeitwissen.js?v=20261230e"></script>
+<script src="studio/seite.js?v=20261230e"></script>
 </body>
 </html>

@@ -9,7 +9,7 @@ window.PRODUKT_DATEN = {
     { datei: "bilder/app/zeitanker-4-mehr.webp", b: 540, h: 1200 }
   ],
   de: {
-    fakten: ["Android · iOS", "Ohne Konto", "Erfassen ohne Netz"],
+    fakten: ["Android · iOS vorbereitet", "Ohne Konto", "Erfassen ohne Netz"],
     blickSatz: "Eine Arbeitszeit-App mit Zeitkonto: einstempeln, ausstempeln — Über- und Fehlstunden laufen von allein mit.",
     vorteile: [
       { symbol: "uhr", titel: "Ein Knopf", text: "Ein Tipp startet die Uhr, ein zweiter beendet sie. Alles andere ist freiwillig." },
@@ -24,6 +24,12 @@ window.PRODUKT_DATEN = {
       { titel: "Projekte und Aufgaben", text: "Zeiten unter Projekten bündeln, je Projekt mit eigenen Aufgaben — ohne Premium sind es drei Projekte." },
       { titel: "Mehr", text: "Sollzeit und Pausen, Zeitkonto, Feiertage, Premium, Bericht und Sicherung an einem Ort." }
     ] },
+    szene: [
+      { titel: "Morgens ein Tipp", text: "Projekt wählen, einstempeln. Mehr braucht der Tag nicht.", bild: "bilder/app/zeitanker-1-heute.webp" },
+      { titel: "Dazwischen", text: "„Pause“ hält die Uhr an. Aufgaben teilen die Arbeitszeit auf, sie verlängern sie nicht.", bild: "bilder/app/zeitanker-3-projekte.webp" },
+      { titel: "Am Ende der Woche", text: "Gearbeitet, Soll und Differenz stehen Tag für Tag untereinander.", bild: "bilder/app/zeitanker-2-zeitraum.webp" },
+      { titel: "Über das Jahr", text: "Startsaldo, Korrekturen und Feiertage fließen in das Zeitkonto. Gesichert wird in eine Datei.", bild: "bilder/app/zeitanker-4-mehr.webp" }
+    ],
     funktionen: [
       { gruppe: "Erfassen", symbol: "uhr", liste: [
         { symbol: "uhr", name: "Ein- und ausstempeln", text: "Ein Fingertipp startet die laufende Uhr, ein zweiter beendet sie." },
@@ -71,14 +77,14 @@ window.PRODUKT_DATEN = {
       { frage: "Kann ich vergessene Zeiten nachtragen?", antwort: "Ja. Einträge lassen sich von Hand anlegen, ändern und löschen, auch für vergangene Tage. Pausen wählst du dabei in festen Stufen von 15 bis 60 Minuten." },
       { frage: "Was passiert beim Handywechsel?", antwort: "Unter „Mehr“ erstellst du eine Sicherungsdatei, legst sie ab, wo du willst, und spielst sie auf dem neuen Handy ein. Sie ersetzt dort den vorhandenen Stand; das lässt sich einmal zurücknehmen. Der Premium-Bericht als Excel, PDF oder HTML ist zum Weitergeben da und lässt sich nicht wieder einlesen." },
       { frage: "Was passiert, wenn mein Premium endet?", antwort: "Deine Daten bleiben. Bericht, Verdienst, Jahresübersicht, neue freie Tage und Widget sind dann gesperrt; mehr als drei vorhandene Projekte behältst du, es kommen nur keine neuen dazu." },
-      { frage: "Welches Handy brauche ich?", antwort: "Android 7.0 oder neuer beziehungsweise iOS 15 oder neuer. Auf Tablets passt sich die Ansicht an. Das Widget gibt es nur auf Android." },
+      { frage: "Welches Handy brauche ich?", antwort: "Ein Android-Handy mit Android 7.0 oder neuer. Die Fassung für iPhone und iPad ab iOS 15 ist vorbereitet, lässt sich aber noch nicht laden. Auf Tablets passt sich die Ansicht an. Das Widget gibt es nur auf Android." },
       { frage: "Gibt es Dienstpläne, mehrere Mitarbeiter oder einen Abgleich zwischen Geräten?", antwort: "Nein. ZeitAnker ist für die eigene Arbeitszeit auf einem Gerät gedacht." },
       { frage: "Gibt es die App auf Englisch?", antwort: "Nein, die Oberfläche ist bisher nur auf Deutsch." }
     ],
     abschluss: { titel: "Einstempeln. Fertig.", text: "Den Rest rechnet die App.", stand: "Im Test — noch in keinem Store und nichts zu kaufen." }
   },
   en: {
-    fakten: ["Android · iOS", "No account", "Tracking works offline"],
+    fakten: ["Android · iOS in preparation", "No account", "Tracking works offline"],
     blickSatz: "A working-time app with a time account: clock in, clock out — overtime and shortfall add up on their own.",
     vorteile: [
       { symbol: "uhr", titel: "One button", text: "One tap starts the clock, a second one stops it. Everything else is optional." },
@@ -93,6 +99,12 @@ window.PRODUKT_DATEN = {
       { titel: "Projects and tasks", text: "Group times under projects, each with its own tasks — three projects without Premium." },
       { titel: "More", text: "Target time and breaks, time account, public holidays, Premium, report and backup in one place." }
     ] },
+    szene: [
+      { titel: "One tap in the morning", text: "Pick a project, clock in. The day needs nothing more.", bild: "bilder/app/zeitanker-1-heute.webp" },
+      { titel: "In between", text: "“Pause” stops the clock. Tasks divide your working time, they never extend it.", bild: "bilder/app/zeitanker-3-projekte.webp" },
+      { titel: "At the end of the week", text: "Worked, target and difference are listed day by day.", bild: "bilder/app/zeitanker-2-zeitraum.webp" },
+      { titel: "Across the year", text: "Opening balance, corrections and public holidays feed into the time account. The backup is a file.", bild: "bilder/app/zeitanker-4-mehr.webp" }
+    ],
     funktionen: [
       { gruppe: "Tracking", symbol: "uhr", liste: [
         { symbol: "uhr", name: "Clock in and out", text: "One tap starts the running clock, a second one stops it." },
@@ -140,7 +152,7 @@ window.PRODUKT_DATEN = {
       { frage: "Can I add times I forgot?", antwort: "Yes. You can create, change and delete entries by hand, including for past days. Breaks are chosen in fixed steps from 15 to 60 minutes." },
       { frage: "What happens when I change phones?", antwort: "Under “Mehr” you create a backup file, store it wherever you like and restore it on the new phone. It replaces the data there; you can undo that once. The Premium report as Excel, PDF or HTML is for sharing and cannot be imported again." },
       { frage: "What happens when my Premium ends?", antwort: "Your data stays. Report, earnings, year overview, new days off and the widget are locked; you keep more than three existing projects but cannot add new ones." },
-      { frage: "Which phone do I need?", antwort: "Android 7.0 or later, or iOS 15 or later. The layout adapts to tablets. The widget is available on Android only." },
+      { frage: "Which phone do I need?", antwort: "An Android phone with Android 7.0 or later. The version for iPhone and iPad from iOS 15 is prepared but cannot be downloaded yet. The layout adapts to tablets. The widget is available on Android only." },
       { frage: "Are there shift plans, several employees or syncing between devices?", antwort: "No. ZeitAnker is meant for your own working time on one device." },
       { frage: "Is the app available in English?", antwort: "No, the interface is in German only so far." }
     ],

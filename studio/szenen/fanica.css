@@ -1,0 +1,50 @@
+/* Kinoszene FaNiCa Fun */
+[data-szene=fanica] { background: var(--grund); color: #fff; }
+[data-szene=fanica].belegt:not(.still) { height: 440vh; }
+[data-szene=fanica]::before, [data-szene=fanica]::after { content: ""; position: absolute; z-index: 5; inset: 0 0 auto; height: 20vh; background: linear-gradient(var(--grund), transparent); pointer-events: none; }
+[data-szene=fanica]::after { inset: auto 0 0; height: 9vh; background: linear-gradient(transparent, var(--grund)); }
+.fa-buehne { position: sticky; top: 0; height: 100vh; height: 100svh; overflow: clip; contain: layout paint; background: #0f0d0f; }
+.fa-buehne > * { position: absolute; } .fa-buehne img { max-width: none; }
+.fa-fern { inset: 0; } .fa-fern img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; object-position: 46% 60%; transform-origin: 46% 46%; will-change: transform, opacity; }
+.fa-fern::after { content: ""; position: absolute; inset: 0; background: radial-gradient(90% 80% at 50% 50%, transparent 30%, rgba(8, 5, 7, .72)), linear-gradient(rgba(8, 5, 7, .1), rgba(8, 5, 7, .34)); }
+.fa-rotlicht { inset: 0; opacity: 0; mix-blend-mode: screen; background: radial-gradient(60% 34% at 50% 20%, rgba(255, 22, 10, .5), transparent), radial-gradient(34% 46% at 50% 86%, rgba(255, 20, 8, .5), transparent), linear-gradient(transparent 46%, rgba(190, 8, 4, .26)); pointer-events: none; }
+.fa-strahler { inset: 0; opacity: 0; mix-blend-mode: screen; pointer-events: none; overflow: hidden; } .fa-strahler i { position: absolute; top: -24%; left: 50%; width: 90vh; height: 150vh; margin-left: -45vh; transform-origin: 50% 0; background: conic-gradient(from 166deg at 50% 0, transparent, rgba(255, 232, 208, .6) 14deg, transparent 28deg); -webkit-mask-image: linear-gradient(#000, transparent 82%); mask-image: linear-gradient(#000, transparent 82%); transform: rotate(var(--w)); }
+.fa-strahler i:nth-child(1) { --w: 25deg; left: 74%; } .fa-strahler i:nth-child(2) { --w: -4deg; } .fa-strahler i:nth-child(3) { --w: -27deg; left: 26%; }
+.laeuft .fa-strahler i { animation: fa-schwenk 9s ease-in-out infinite alternate; } .laeuft .fa-strahler i:nth-child(2) { animation-duration: 12s; } @keyframes fa-schwenk { from { transform: rotate(calc(var(--w) - 5deg)); } to { transform: rotate(calc(var(--w) + 5deg)); } }
+.fa-ampel { left: -9vw; top: 1.6rem; width: 97vw; aspect-ratio: 2000/760; transform-origin: 50% 30%; will-change: transform; } .fa-ampel img { position: absolute; inset: 0; width: 100%; height: 100%; }
+.fa-ampel::after { content: ""; position: absolute; left: 99.6%; top: 0; width: 60%; height: 28%; background: url(../../bilder/szene/fanica/ampel-aus.webp) 0 0/166.7% auto no-repeat; }
+.fa-an { opacity: 0; clip-path: inset(0 calc(70.7% - var(--i) * 13.8%) 0 calc(15.5% + var(--i) * 13.8%)); }
+.fa-start { left: 51.5vw; bottom: 5svh; width: min(43vw, 78vh); aspect-ratio: 1154/722; margin-left: calc(min(43vw, 78vh) / -2); transform-origin: 50% 62%; will-change: transform, opacity; } .fa-start img { position: absolute; inset: 0; width: 100%; height: 100%; } .fa-wagen-vorn-wisch { opacity: 0; }
+.fa-lese { inset: 0; background: linear-gradient(90deg, rgba(10, 7, 9, .86), rgba(10, 7, 9, .42) 27%, transparent 42%); pointer-events: none; }
+.fa-fenster { inset: 0; overflow: hidden; will-change: transform; } .fa-innen { position: absolute; inset: 0; will-change: transform; } .fa-innen > * { position: absolute; }
+.fa-telefon { height: var(--t, 70svh); aspect-ratio: 884/1888; padding: 5px; border-radius: 13%/6%; background: linear-gradient(100deg, #8f8c90, #37353a 7%, #0c0b0d 17%, #19181b 80%, #545157 95%, #c5c2c8); box-shadow: 0 0 0 1px #050405, 0 40px 36px -20px #000, 0 0 70px rgba(225, 6, 24, .16); }
+.fa-telefon img { width: 100%; height: 100%; object-fit: cover; border: 6px solid #050506; border-radius: 12%/5.6%; background: #0b0b0d; }
+.fa-telefon::after { content: ""; position: absolute; inset: 11px; border-radius: 11%/5%; background: linear-gradient(118deg, rgba(255, 255, 255, .15), transparent 24%); pointer-events: none; }
+.fa-wort h2 { font: italic 700 clamp(3rem, 6.2vw, 7.2rem)/.86 Eng, sans-serif; text-transform: uppercase; letter-spacing: -.01em; text-shadow: 0 2px 26px rgba(5, 3, 5, .7); } .fa-wort p { margin-top: 1.1rem; font-size: clamp(1.1rem, 1.35vw, 1.5rem); line-height: 1.45; text-shadow: 0 1px 14px #0a0709, 0 0 4px #0a0709; }
+.fa-innen .fa-telefon { right: calc(var(--rand) + 3vw); bottom: 7svh; --t: 72svh; } .fa-innen .fa-wort { left: var(--rand); bottom: 12svh; width: min(23.5vw, 27rem); }
+.fa-wagen { left: 0; bottom: 3svh; width: var(--L); aspect-ratio: 1400/376; visibility: hidden; will-change: transform; } .fa-wagen img { width: 100%; height: 100%; }
+.fa-gischt { left: 0; bottom: -8svh; width: 150vw; height: 78svh; opacity: 0; background: radial-gradient(27% 40% at 72% 70%, rgba(214, 208, 212, .5), transparent), radial-gradient(38% 46% at 44% 54%, rgba(190, 184, 190, .32), transparent), radial-gradient(21% 34% at 22% 60%, rgba(170, 165, 172, .2), transparent); will-change: transform, opacity; pointer-events: none; }
+.fa-podest { left: 50%; bottom: -8svh; width: var(--P); height: calc(var(--P) * .4545); margin-left: calc(var(--P) / -2); transform-origin: 50% 100%; will-change: transform; } .fa-podest > * { position: absolute; }
+.fa-stufe { inset: 0; will-change: transform; } .fa-stufe img { position: absolute; left: 0; top: 0; width: 100%; height: calc(var(--P) * .85227); } .s1 { z-index: 1; }
+.fa-podest .fa-telefon { --t: 55svh; margin-left: calc(var(--t) * -.234); transform-origin: 50% 100%; will-change: transform, opacity; } .fa-podest .fa-telefon:nth-of-type(4) { left: 20.9%; bottom: 56.2%; } .fa-podest .fa-telefon:nth-of-type(5) { left: 50%; bottom: 73.4%; z-index: 0; }
+.fa-buehne > .fa-wort { visibility: hidden; will-change: transform, opacity; } .fa-buehne > .fa-wort:nth-of-type(9) { left: 47vw; top: 30svh; width: min(40vw, 42rem); }
+.fa-buehne > .fa-wort:nth-of-type(10) { inset: auto var(--rand) 34svh; display: grid; grid-template-columns: minmax(0, 27vw) minmax(0, 27vw); justify-content: space-between; align-items: end; } .fa-buehne > .fa-wort:nth-of-type(10) p { margin: 0; }
+.fa-regen { inset: 0; overflow: hidden; pointer-events: none; } .fa-regen i { position: absolute; inset: -600px -77px 0 0; background: var(--regen); } .fa-regen i + i { opacity: .6; inset: -960px -123px 0 0; background-size: 640px 960px; } .laeuft .fa-regen i { animation: regnen .85s linear infinite; } .laeuft .fa-regen i + i { animation: regnen2 .8s linear infinite; }
+
+.fa-fassung { right: calc(var(--rand) + 1vw); bottom: 1.6svh; z-index: 4; font-size: .95rem; color: #e6e1e4; text-shadow: 0 0 4px #0a0709, 0 1px 10px #0a0709; } .fa-still .fa-fassung { padding: 2rem var(--rand) 0; }
+
+/* Hochformat */
+[data-art=hoch] .fa-fassung { right: 0; left: 0; bottom: auto; top: 1.1rem; text-align: center; padding: 0 1rem; }
+[data-art=hoch] .fa-ampel { top: .6rem; left: 50%; width: 128vw; margin-left: -64vw; } [data-art=hoch] .fa-start { left: 50%; bottom: 30svh; width: 118vw; margin-left: -59vw; } [data-art=hoch] .fa-lese { background: linear-gradient(transparent 52%, rgba(10, 7, 9, .84) 74%, #0a0709); }
+[data-art=hoch] .fa-innen .fa-telefon { --t: 45svh; right: 50%; margin-right: calc(45svh * -.234); bottom: auto; top: 20svh; } [data-art=hoch] .fa-wagen { bottom: 14svh; }
+[data-art=hoch] :is(.fa-innen, .fa-buehne) > .fa-wort { inset: auto 0 0; width: auto; display: block; padding: 4.5rem 1.25rem calc(5.5rem + env(safe-area-inset-bottom)); } [data-art=hoch] .fa-buehne > .fa-wort { background: linear-gradient(transparent, rgba(10, 7, 9, .88) 30%, #0a0709 74%); }
+[data-art=hoch] .fa-wort h2 { font-size: clamp(2.5rem, 11.4vw, 3.6rem); } [data-art=hoch] .fa-buehne .fa-wort p { font-size: 1.04rem; line-height: 1.42; margin-top: .7rem; }
+[data-art=hoch] .fa-podest { bottom: 15svh; } [data-art=hoch] .fa-podest .fa-telefon { --t: 47svh; }
+
+@media (max-height: 560px) and (orientation: landscape) { .fa-wort h2 { font-size: 2.3rem; } .fa-wort p { font-size: .98rem; margin-top: .5rem; } }
+
+/* Ruhige Fassung */
+.fa-still { padding-bottom: 5rem; } .fa-stillbild { position: relative; height: min(86svh, 52rem); overflow: hidden; } .fa-stillbild img { max-width: none; } .fa-stillbild > .fa-strecke { width: 100%; height: 100%; object-fit: cover; object-position: 46% 60%; } .fa-stillbild .fa-ampel { position: absolute; left: 1.5vw; } .fa-stillbild .fa-ampel::after { display: none; } .fa-stillbild .fa-ampel::after { content: ""; position: absolute; left: 99.6%; top: 0; width: 60%; height: 28%; background: url(../../bilder/szene/fanica/ampel-aus.webp) 0 0/166.7% auto no-repeat; }
+.fa-an { opacity: 1; } .fa-stillbild > .fa-wagen-vorn { position: absolute; left: 50%; bottom: 7%; width: min(74vw, 44rem); translate: -50% 0; }
+.fa-still ol { list-style: none; margin: 0; padding: 3.5rem var(--rand) 0; display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 15rem), 1fr)); gap: 3rem 2.4rem; } .fa-still .fa-telefon { position: relative; height: auto; width: min(100%, 15rem); } .fa-still .fa-wort { margin-top: 1.5rem; } .fa-still .fa-wort h2 { font-size: 2.5rem; } .fa-still .fa-wort p { font-size: 1.05rem; margin-top: .6rem; }
+[data-szene=fanica].still::before, [data-szene=fanica].still::after { height: 3.5rem; } @media (max-width: 860px) { .fa-stillbild { height: 25rem; } .fa-stillbild .fa-ampel { top: 1rem; } .fa-stillbild > .fa-wagen-vorn { width: 86vw; } }

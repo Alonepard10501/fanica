@@ -24,6 +24,11 @@ window.PRODUKT_DATEN = {
       { titel: "Zu viert in der Stammeszeit", text: "Rohstoffe oben, Spielerübersicht rechts, Befehle unten." },
       { titel: "Start im Industriezeitalter", text: "Späterer Einstieg, mit Öl als fünftem Rohstoff." }
     ] },
+    szene: [
+      { titel: "Am Anfang ein Stamm", text: "Volk, Karte und Startepoche standen vor jeder Partie fest.", bild: "bilder/empire/empire-neue-partie.webp" },
+      { titel: "Zu viert auf der Karte", text: "Rohstoffe sammeln, bauen, Truppen aufstellen, gegen Menschen oder den Computer.", bild: "bilder/empire/empire-stammeszeit.webp" },
+      { titel: "Der Sprung in die nächste Epoche", text: "Mit jedem Aufstieg wechselten die Gebäude ihr Aussehen, und neue Truppen kamen dazu.", bild: "bilder/empire/empire-industriezeitalter.webp" }
+    ],
     funktionen: [
       { gruppe: "Epochen und Völker", symbol: "sanduhr", liste: [
         { symbol: "sanduhr", name: "Acht Epochen", text: "Von der Stammeszeit bis ins Zukunftszeitalter." },
@@ -72,6 +77,11 @@ window.PRODUKT_DATEN = {
       { titel: "Four players in the Tribal Age", text: "Resources at the top, player overview on the right, commands below." },
       { titel: "Starting in the Industrial Age", text: "A later start, with oil as the fifth resource." }
     ] },
+    szene: [
+      { titel: "A tribe at the start", text: "People, map and starting era were set before every match.", bild: "bilder/empire/empire-neue-partie.webp" },
+      { titel: "Four on the map", text: "Gathering resources, building, raising troops, against people or the computer.", bild: "bilder/empire/empire-stammeszeit.webp" },
+      { titel: "The leap into the next era", text: "With every advance the buildings changed their appearance and new troops joined.", bild: "bilder/empire/empire-industriezeitalter.webp" }
+    ],
     funktionen: [
       { gruppe: "Eras and nations", symbol: "sanduhr", liste: [
         { symbol: "sanduhr", name: "Eight eras", text: "From the Tribal Age to the Future Age." },

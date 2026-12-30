@@ -1,0 +1,35 @@
+/* Kinoszene NeonPunkt */
+[data-szene=neonpunkt] { background: #020403; color: #fff; }
+[data-szene=neonpunkt].belegt:not(.still) { height: 440vh; }
+.ne-buehne { --f: #ff10f0; position: sticky; top: 0; height: 100vh; height: 100svh; overflow: clip; contain: layout paint; background: #020403; }
+.ne-buehne > * { position: absolute; }
+.ne-halle { inset: 0; will-change: transform; } .ne-halle canvas { position: absolute; inset: 0; width: 100%; height: 100%; } .ne-halle::after { content: ""; position: absolute; inset: 0; background: linear-gradient(#020403, transparent 16% 88%, #020403); }
+.ne-ton { position: absolute; inset: 0; background: var(--f); mix-blend-mode: multiply; }
+.ne-lese { inset: 0; background: linear-gradient(90deg, rgba(2, 4, 3, .8), rgba(2, 4, 3, .4) 32%, transparent 50%); pointer-events: none; } .ne-lese[data-seite=r] { transform: scaleX(-1); }
+.ne-punkt, .ne-schein, .ne-ring { left: -500px; top: -500px; width: 1000px; height: 1000px; border-radius: 50%; }
+.ne-schein { will-change: transform; }
+.ne-punkt { padding: 0; border: 0; background: radial-gradient(circle, color-mix(in srgb, var(--f) 72%, #fff) 0, var(--f) 50%); cursor: pointer; } .ne-punkt:focus-visible { outline: 14px solid #fff; outline-offset: 30px; }
+.ne-schein { background: radial-gradient(circle, color-mix(in srgb, var(--f) 60%, transparent) 20%, color-mix(in srgb, var(--f) 24%, transparent) 33%, color-mix(in srgb, var(--f) 9%, transparent) 50%, transparent 70%); pointer-events: none; mix-blend-mode: screen; }
+.ne-ring { box-shadow: inset 0 0 0 7px var(--f), inset 0 0 90px var(--f); pointer-events: none; visibility: hidden; }
+.ne-telefon { height: 74svh; aspect-ratio: 562/1222; padding: 5px; border-radius: 13%/6%; background: linear-gradient(100deg, #aab1af, #4a504e 7%, #171a19 17%, #262a29 80%, #636a68 95%, #ccd3d1); box-shadow: 0 0 0 1px #000, 0 40px 40px -20px #000; }
+.ne-telefon img { position: absolute; left: 5px; top: 5px; width: calc(100% - 10px); height: calc(100% - 10px); object-fit: cover; border: 6px solid #020303; border-radius: 12%/5.6%; background: #000; }
+.ne-telefon > i { position: absolute; left: 47.45%; top: 72.55%; width: 13%; aspect-ratio: 1; border-radius: 50%; translate: -50% -50%; background: radial-gradient(#000 60%, transparent 71%); }
+.ne-telefon.eins { box-shadow: 0 0 0 1px #000, 0 0 0 2px rgba(255, 255, 255, .22), 0 0 110px color-mix(in srgb, var(--f) 26%, transparent), 0 40px 40px -20px #000; left: 27vw; top: 14svh; transform-origin: 50% 80%; } .ne-telefon.zwei { right: 17vw; top: 14svh; visibility: hidden; box-shadow: 0 0 0 1px #000, 0 0 120px rgba(57, 255, 20, .14), 0 40px 40px -20px #000; }
+.ne-wort { width: min(34vw, 34rem); } .ne-wort h2 { font: 300 clamp(3rem, 6.6vw, 7.8rem)/.92 Eng, sans-serif; letter-spacing: -.015em; } .ne-wort p { margin-top: 1.2rem; font-size: clamp(1.1rem, 1.4vw, 1.6rem); line-height: 1.45; } .ne-buehne .ne-wort { text-shadow: 0 0 22px rgba(2, 4, 3, .9), 0 0 5px rgba(2, 4, 3, .7); }
+.w0 { left: 53vw; bottom: 15svh; } .w1 { left: var(--rand); bottom: 14svh; } .w2 { right: var(--rand); bottom: 14svh; } .w3 { left: var(--rand); top: 50%; margin-top: -9rem; width: min(38vw, 40rem); }
+.ne-uhr { top: 17svh; display: flex; align-items: baseline; gap: 1rem; font-family: Eng, sans-serif; text-shadow: 0 0 22px rgba(2, 4, 3, .9); } .ne-uhr b { font-weight: 300; font-size: clamp(4.5rem, 10vw, 12rem); line-height: .8; font-variant-numeric: tabular-nums; } .ne-uhr span { font-size: clamp(1.2rem, 1.8vw, 2rem); } .ne-uhr[data-seite=l] { left: var(--rand); } .ne-uhr[data-seite=r] { right: var(--rand); width: min(34vw, 34rem); }
+.ne-voll { left: 50%; top: 50%; color: #020403; font: 300 clamp(8rem, 30vw, 34rem)/.8 Eng, sans-serif; font-variant-numeric: tabular-nums; letter-spacing: -.03em; visibility: hidden; pointer-events: none; }
+
+/* Hochformat */
+[data-art=hoch] .ne-lese, [data-art=hoch] .ne-lese[data-seite=r] { transform: none; background: linear-gradient(transparent 56%, rgba(2, 4, 3, .84) 78%, #020403); }
+[data-art=hoch] .ne-telefon { height: 54svh; top: 8svh; left: 50%; right: auto; margin-left: calc(54svh * -.23); }
+[data-art=hoch] .ne-wort { inset: auto 0 0; width: auto; margin: 0; padding: 0 1.25rem calc(5.7rem + env(safe-area-inset-bottom)); } [data-art=hoch] .ne-wort h2 { font-size: clamp(2.7rem, 12.6vw, 3.8rem); } [data-art=hoch] .ne-wort p { margin-top: .7rem; font-size: 1.05rem; }
+[data-art=hoch] .ne-uhr { top: 6svh; left: 1.25rem; right: auto; width: auto; } [data-art=hoch] .ne-uhr b { font-size: 5rem; }
+
+@media (max-height: 560px) and (orientation: landscape) { .ne-wort h2 { font-size: 2.4rem; } .ne-wort p { margin-top: .5rem; font-size: .98rem; } .ne-uhr b { font-size: 3.4rem; } }
+
+/* Ruhige Fassung */
+.ne-still { --f: #00ffff; padding-bottom: 5rem; } .ne-stillbild { position: relative; height: min(80svh, 48rem); overflow: hidden; } .ne-stillbild img { width: 100%; height: 100%; max-width: none; object-fit: cover; object-position: 70% 50%; } .ne-stillbild::after { content: ""; position: absolute; inset: 0; background: linear-gradient(#020403, transparent 18% 80%, #020403); }
+.ne-still ol { list-style: none; margin: 0; padding: 3rem var(--rand) 0; display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 14rem), 1fr)); gap: 3rem 2.4rem; } .ne-still .ne-telefon { position: relative; height: auto; width: min(100%, 14rem); } .ne-still .ne-wort { width: auto; margin-top: 1.4rem; } .ne-still .ne-wort h2 { font-size: 2.6rem; } .ne-still .ne-wort p { font-size: 1.05rem; margin-top: .6rem; }
+.ne-sprung { position: relative; width: min(100%, 14rem); aspect-ratio: 562/1222; border-radius: 1.4rem; background: #050807; box-shadow: inset 0 0 0 1px #1d2422; } .ne-sprung i { position: absolute; border-radius: 50%; left: 18%; top: 46%; width: 62%; aspect-ratio: 1; background: rgba(255, 16, 240, .16); box-shadow: inset 0 0 0 2px #ff10f0; } .ne-sprung i + i { left: 62%; top: 16%; width: 11%; background: #0ff; box-shadow: 0 0 26px #0ff; }
+@media (max-width: 860px) { .ne-stillbild { height: 24rem; } }

@@ -1,139 +1,85 @@
 # FaNiCa — Entwickler-Website
 
-## 🌐 Die Seite ist online
-
 **https://alonepard10501.github.io/fanica/**
 
-Deine Seite als Entwickler: Wer du bist, was du gebaut hast, wo man es bekommt.
-Vierzehn Projekte, dazu ein gescheitertes — Startseite mit Karussell und Finder, je
-Projekt eine eigene Unterseite — plus Vergleich, „Über mich" und Kontakt. Vollständig auf Deutsch und
-Englisch (Knopf oben rechts).
+Statische Seite aus HTML, CSS und JavaScript, ohne Baukasten und ohne Bauschritt.
+Deutsch und Englisch, umschaltbar oben rechts auf jeder Seite.
 
----
+## Aufbau
 
-## Etwas ändern und neu veröffentlichen
-
-Der Webseiten-Ordner ist gleichzeitig das Git-Repository. Nach einer Änderung im Ordner der Webseite:
-
-```bash
-git add -A
-git commit -m "Was du geändert hast"
-git push
-```
-
-Nach etwa einer Minute ist es live. Der Ordner `_nicht-verwendet/` wird dabei
-automatisch ausgelassen.
-
----
+| Seite | Inhalt |
+|---|---|
+| `index.html` | Bühne mit Rondell, darunter die Wand mit allen Projekten, Vergleich, Über mich, Fragen, Kontakt |
+| `<app>.html` | je App: Auftritt mit Download, eigene Kinoszene, Aufnahmen, Funktionen, Ablauf, Neuerungen, Testfassung, Fragen, Nachbar-Apps |
+| `backbuch.html` · `kochbuch.html` | Unterseiten von `topf-und-teig.html` |
+| `impressum.html` · `datenschutz.html` · `bildquellen.html` | Rechtsseiten |
+| `einladung.html` | Einladung in eine Tipprunde, wird aus der App FaNiCa Fun geöffnet; Adresse nicht ändern |
+| `404.html` | erscheint bei unbekannten Adressen |
+| `ablesebar.html` | leitet auf `ablesbar.html` weiter |
 
 ## Was wo steht
 
 | Datei | Inhalt |
 |---|---|
-| `index.html` | Die Startseite (Gerüst) |
-| **`texte.js`** | **ALLE Texte an einer Stelle** — hier änderst du Inhalte |
-| `inhalte.js` | Baut Karten und Listen aus `texte.js` |
-| `app.js` | Verhalten: Kapitelfarben, Zeitraffer, Spiel, Zielscheibe, QR-Codes |
-| `style.css` | Aussehen |
-| `start.css` · `start.js` | Nur die Startseite: Finder mit Filter nach Zweck, Produkttafel, Vergleich zweier Produkte |
-| `produkt.css` · `produkt.js` | Gerüst aller Produktseiten: Kopf mit Symbol, Stand und Store-Knöpfen, Abschnittsleiste, gekürzte Funktionslisten |
-| `aufbau.js` · `aufbau.css` · `daten/<app>.js` | Der Inhalt jeder Produktseite: eine Vorlage, befüllt aus einer Datendatei je App (DE + EN) |
-| `topf-und-teig.html` · `topf-und-teig.css` | Hauptseite für beide Rezeptbücher und die App; `backbuch.html` und `kochbuch.html` sind ihre Unterseiten |
-| `daten/buecher.js` | Seiten-, Rezept- und Kapitelzahlen beider Bücher, nur hier ändern |
-| `runde.js` | Zahlen der echten Tipprunde, erzeugt aus den App-Daten |
-| `live.js` | Nächstes Rennen und Countdown, bei jedem Aufruf frisch aus einer öffentlichen Quelle |
-| `wege.js` | Store- und Download-Knöpfe aus `BEZUG` für Startseite und Produktseiten |
-| `gemeinsam.css` · `uebergang.js` | Alle Seiten: weicher Seitenwechsel (App-Symbol wandert mit) und das Menü „Die Apps“ auf den Produktseiten |
-| `impressum.html` · `datenschutz.html` · `bildquellen.html` | Rechtsseiten |
-| `bilder/` | Screenshots und Logos, je in normaler und doppelter Auflösung |
-| `_nicht-verwendet/` | Beiseite gelegte Dateien — nichts gelöscht, siehe LIESMICH dort |
+| `studio/bezug.js` | alle Download- und Store-Adressen, Fassung, Größe, Prüfsumme je App |
+| `texte-de.js`, `texte-en.js` | Texte der Startseite, Über mich, Fragen, Kontakt, Vergleich |
+| `daten/<app>.js` | Inhalt jeder Produktseite, Deutsch und Englisch |
+| `daten/buecher.js` | Seiten-, Rezept- und Kapitelzahlen beider Bücher |
+| `studio/worte.js` | Beschriftungen der Bedienung und der Instrumente, Deutsch und Englisch |
+| `studio/kern.js` | Projektliste mit Stand und Filtergruppen, Kopf, Fuß, Bezugsknöpfe, Seitenwechsel |
+| `studio/instrumente.js` | das kleine bedienbare Teil je App |
+| `studio/welten.css` | Farben, Schrift und Instrumente je App |
+| `studio/start.js` · `start.css` | nur Startseite |
+| `studio/seite.js` · `seite.css` | nur Produktseiten |
+| `studio/szenen/<id>.js` · `.css` | eigene Kinoszene einer App |
+| `studio/licht.css` | Lichttisch mit den Aufnahmen und Vollbild |
+| `studio/funktionen.css` | Reiter und Funktionslisten, je App eigene Darstellung |
+| `studio/recht.css` · `recht.js` | Rechtsseiten und `404.html`, Deutsch und Englisch in derselben Datei |
+| `studio/schrift/` | mitgelieferte Schriften samt Lizenz |
+| `runde.js` · `live.js` | Zahlen der echten Tipprunde, nächstes oder letztes Rennen |
+| `bilder/welt/` | Breitbilder je App in 900, 1600 und 2560 Pixel, `og-<id>.jpg` für Vorschauen beim Teilen |
+| `bilder/app/` | Aufnahmen aus den Apps |
 
-### Texte ändern
+## Häufige Handgriffe
 
-Alles Sichtbare steht in **`texte.js`**. Beispiel — Preis bei NeonPunkt:
+**Neue Testfassung:** in `studio/bezug.js` bei der App `datei`, `version`, `groesse` und
+`sha256` ersetzen. Bühne, Wand, Vergleich und Produktseite ziehen nach.
+
+**App ist im Store:** in `studio/bezug.js` `standAndroid` oder `standApple` auf `"live"` setzen,
+in `studio/kern.js` den Stand der App anpassen (`live`, `test`, `bau`, `privat`, `gescheitert`).
+
+**Neue Aufnahmen:** Dateien nach `bilder/app/`, Eintrag in `daten/<app>.js`. Das erste Bild
+läuft auf dem Telefon in der Bühne.
+
+**Neue App:** Zeile in `studio/kern.js`, Eintrag in `studio/bezug.js`, `daten/<app>.js`, Welt in
+`studio/welten.css`, Instrument in `studio/instrumente.js` samt Texten in `studio/worte.js`,
+Breitbilder in `bilder/welt/`, Kachelform in `studio/start.js`, Seite nach dem Muster einer
+vorhandenen Produktseite, Adresse in `sitemap.xml`.
+
+**Kinoszene:** in `studio/szenen/<id>.js` anmelden. Ohne Anmeldung bleibt der Platz unsichtbar.
 
 ```js
-preis: "Die ersten 500 Klicks sind frei. Danach ..."
+window.STUDIO.szene("tankspur", (element, { sprache, daten, app, ruhig, sicher, schleife }) => {
+  element.innerHTML = "…";
+  schleife((sekunden) => { /* Bild für Bild */ }, element);
+});
 ```
 
-Ändern, speichern, Seite neu laden. Kein Build, kein Werkzeug nötig.
+`schleife` läuft mit dem Element als zweitem Wert nur, solange es im Bild ist. Bei `ruhig`
+gibt es keine Bewegung.
 
----
+**Nach jeder Änderung an CSS oder JS** die Kennung `?v=…` in allen HTML-Dateien erhöhen,
+sonst zeigen Browser die alte Fassung.
 
 ## Ansehen
-
-Doppelklick auf `index.html` reicht **nicht** ganz — die Seite lädt Dateien nach.
-Besser ein kleiner lokaler Server, im Ordner der Webseite gestartet:
 
 ```bash
 python -m http.server 8899
 ```
 
-Dann im Browser: `http://127.0.0.1:8899`
+Dann `http://127.0.0.1:8899` öffnen.
 
----
+## Veröffentlichen
 
-## Veröffentlichen (GitHub Pages)
-
-Der ganze Ordner ist fertig zum Hochladen — es gibt nichts zu bauen.
-
-1. Neues Repository anlegen, z. B. `fanica`
-2. Alle Dateien hineinlegen (ohne `_nicht-verwendet/`, das ist nur Ablage)
-3. In den Repository-Einstellungen: *Pages* → Branch `main`, Ordner `/ (root)`
-4. Die Seite liegt dann unter `https://alonepard10501.github.io/fanica/`
-
-Die Datei `.nojekyll` liegt schon dabei — ohne sie ignoriert GitHub Ordner mit
-Unterstrich. In `robots.txt` und `sitemap.xml` steht diese Adresse bereits drin;
-falls du eine andere wählst, dort anpassen.
-
----
-
-## Was die Seite kann
-
-- **Dunkelmodus durchgehend.** Jedes Kapitel hat seine eigene Farbe: Rot für den
-  Einstieg und FaNiCa Fun, Oliv/Waldgrün für Instinct Scoring, Neongrün für NeonPunkt.
-- **Holografischer Hintergrund.** Schimmernde Farbbänder, feine Beugungsstreifen, ein
-  wandernder Lichtreflex und ein kaum sichtbares Gitternetz — alles mit CSS erzeugt,
-  keine einzige Bilddatei. Färbt sich je Kapitel passend mit.
-- **Zeitraffer bei NeonPunkt.** „48 Stunden in zwölf Sekunden": Der Punkt wächst
-  sichtbar, die Uhr läuft mit, der Balken füllt sich. Antippen setzt ihn zurück.
-- **Funktionsumfang je App.** Was die App wirklich kann, in Zahlen und Listen —
-  alles aus dem Quellcode gezählt, nichts geschätzt.
-- **Auf einen Blick.** Vergleichstabelle der drei Apps plus acht häufige Fragen
-  zum Aufklappen.
-- **Erklärt statt aufgezählt:** Bogenarten mit gezeichneten Bögen, Spine-Rechner,
-  Zielscheibe zum Anklicken (zeigt die Punkte in fünf Wertungssystemen), die fünf
-  FaNiCa-Trophäen mit ihren echten Bedingungen, alle 16 NeonPunkt-Farben.
-- **Ein echtes kleines Spiel:** Der NeonPunkt im dritten Kapitel funktioniert
-  wirklich — antippen, er wächst, wechselt die Farbe, zählt mit.
-- **QR-Codes** zu den Web-Fassungen, im Browser selbst erzeugt (kein fremder Dienst).
-- **Zweisprachig:** Deutsch und Englisch vollständig, umschaltbar oben rechts. Neuer
-  Text braucht immer einen Eintrag in beiden Sprachblöcken (`texte.js` bzw. der
-  Datendatei der App).
-- **Nichts von fremden Servern:** keine Cookies, keine Schriften, keine Skripte,
-  kein Tracking. Deshalb braucht die Seite auch kein Zustimmungsbanner.
-- **Scharf auf großen Bildschirmen:** Alle Screenshots liegen zusätzlich in
-  doppelter Auflösung vor; ab 1900 px wächst die ganze Seite mit.
-
----
-
-## Wenn du neue Screenshots hast
-
-Die Bildergalerie jeder Produktseite steht in `daten/<app>.js`. Nur echte
-App-Aufnahmen im Dunkelmodus und keine leeren Zustände („Noch keine Einträge") —
-eine App ohne passende Aufnahmen zeigt lieber keine Galerie.
-
----
-
-## Woher die Zahlen stammen
-
-Alle Angaben sind aus dem Quellcode der Apps gelesen, nicht geschätzt:
-
-- Instinct: Wertungssysteme → `builtin_scoring_systems.dart`, Preise →
-  `upgrade_page.dart`, `premium_service.dart`, Spine-Rechner → `spine_calculator.dart`
-- FaNiCa Fun: Punkte und Trophäen → `lib/rechner.dart`, `lib/modelle.dart`, Preise →
-  `lib/kasse.dart`
-- NeonPunkt: `Parameter.kt`, `Spiel.kt`
-
-**Ändert sich etwas in einer App — Preis, Version, Kennzahl —, muss es hier
-nachgezogen werden**, in `texte.js` und `daten/<app>.js`, jeweils DE und EN.
+GitHub Pages liefert den Zweig `main` direkt aus; nach dem Hochladen ist die Seite in etwa
+einer Minute da. `.nojekyll` muss liegen bleiben.

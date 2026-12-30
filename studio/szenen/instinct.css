@@ -1,0 +1,42 @@
+/* Kinoszene Instinct Scoring */
+[data-szene=instinct] { background: var(--grund); color: #f3f1e4; }
+[data-szene=instinct].belegt:not(.still) { height: 450vh; }
+[data-szene=instinct]::before, [data-szene=instinct]::after { content: ""; position: absolute; z-index: 5; inset: 0 0 auto; height: 34vh; background: linear-gradient(var(--grund), transparent); pointer-events: none; }
+[data-szene=instinct]::after { inset: auto 0 0; height: 13vh; background: linear-gradient(transparent, var(--grund)); }
+.wa-buehne { position: sticky; top: 0; height: 100vh; height: 100svh; overflow: clip; contain: layout paint; background: #23271c; perspective: 1400px; }
+.wa-buehne > * { position: absolute; }
+.wa-fern { inset: 0; } .wa-fern img { position: absolute; inset: 0; width: 100%; height: 100%; max-width: none; object-fit: cover; object-position: 50% 47%; transform-origin: 50% 47%; will-change: transform, opacity; }
+.wa-raum { inset: 0; } .wa-raum img { position: absolute; left: 0; top: 0; height: auto; max-width: none; visibility: hidden; transform-origin: 50% 98.5%; will-change: transform, opacity; } .wa-raum .wa-nebel { transform-origin: 50% 50%; }
+.wa-raum .wa-farn { transform-origin: 50% 62%; }
+.wa-licht { inset: -10%; background: conic-gradient(from 142deg at 50% 6%, transparent 0 7deg, rgba(255, 233, 176, .17) 12deg, transparent 19deg 26deg, rgba(255, 226, 160, .22) 33deg, transparent 41deg 47deg, rgba(255, 233, 176, .13) 53deg, transparent 61deg), radial-gradient(60% 52% at 50% 40%, rgba(255, 224, 158, .26), transparent); pointer-events: none; }
+.wa-abend { inset: 0; background: linear-gradient(rgba(18, 22, 34, .62), rgba(43, 26, 13, .38) 48%, rgba(10, 11, 8, .72)); pointer-events: none; }
+.wa-staub { inset: 0; overflow: hidden; pointer-events: none; opacity: .4; } .wa-staub i { position: absolute; inset: -520px -520px 0 0; background: var(--staub); } .laeuft .wa-staub i { animation: schweben 44s linear infinite; }
+.wa-lese { inset: 0; pointer-events: none; } .wa-lese::before { content: ""; position: absolute; inset: 0; background: linear-gradient(90deg, rgba(13, 15, 9, .86) 6%, rgba(13, 15, 9, .5) 34%, transparent 56%); } .wa-lese[data-seite=r]::before { transform: scaleX(-1); }
+
+.wa-telefon { left: 0; top: 0; width: calc(74svh * .4712); padding: 5px; border-radius: 13%/6%; background: linear-gradient(100deg, #b9b6a8, #56544b 6%, #1d1d19 16%, #2b2b26 80%, #77746a 95%, #d6d2c2); box-shadow: 0 0 0 1px #0b0c08, 0 46px 34px -22px rgba(0, 0, 0, .82), 0 0 90px rgba(10, 12, 6, .5); visibility: hidden; transform-origin: 50% 100%; will-change: transform, opacity; }
+.wa-telefon img { width: 100%; height: auto; border: 6px solid #060705; border-radius: 12%/5.6%; background: #0d100b; }
+.wa-telefon::after { content: ""; position: absolute; inset: 11px; border-radius: 11%/5%; background: linear-gradient(118deg, rgba(255, 250, 225, .16), transparent 24% 82%, rgba(255, 250, 225, .06)); pointer-events: none; }
+.wa-telefon i { position: absolute; right: -3px; top: 24%; width: 4px; height: 9%; border-radius: 0 3px 3px 0; background: #6d6a5f; }
+.wa-wort { max-width: min(33vw, 34rem); left: var(--rand); top: 50%; margin-top: -9rem; visibility: hidden; will-change: transform, opacity; }
+.wa-wort h2 { font: 400 clamp(2.4rem, 4.7vw, 5.2rem)/1.02 var(--serif); letter-spacing: -.012em; text-shadow: 0 2px 30px rgba(8, 10, 5, .8); }
+.wa-wort p { margin-top: 1.2rem; font-size: clamp(1.1rem, 1.35vw, 1.5rem); line-height: 1.5; color: #e9e6d2; text-shadow: 0 1px 16px #0b0d07, 0 0 3px rgba(11, 13, 7, .7); }
+.wa-wort[data-n="1"] { left: auto; right: var(--rand); margin-top: -11rem; }
+.wa-wort[data-n="2"] { margin-top: -5rem; }
+.wa-wort[data-n="3"] { max-width: min(29vw, 30rem); margin-top: -8rem; }
+.wa-spur { list-style: none; margin: 0; padding: 0; right: calc(var(--rand) * .4); top: 50%; display: grid; gap: 1.5rem; translate: 0 -50%; } .wa-spur li { width: .62rem; height: .62rem; border-radius: 50%; box-shadow: 0 0 0 2px rgba(243, 241, 228, .5); transition: background .4s, box-shadow .4s; } .wa-spur .an { background: #a7bc55; box-shadow: 0 0 0 4px rgba(167, 188, 85, .3); }
+
+/* Hochformat */
+[data-art=hoch] .wa-telefon { width: calc(54svh * .4712); }
+[data-art=hoch] .wa-wort { left: 1.25rem; right: 1.25rem; top: auto; bottom: calc(5.2rem + env(safe-area-inset-bottom)); margin: 0; max-width: none; display: block; text-align: left; }
+[data-art=hoch] .wa-wort h2 { font-size: clamp(1.8rem, 8.2vw, 2.6rem); } [data-art=hoch] .wa-wort p { margin-top: .5rem; font-size: 1.04rem; line-height: 1.42; }
+[data-art=hoch] .wa-lese::before { background: linear-gradient(transparent 50%, rgba(13, 15, 9, .82) 72%, rgba(13, 15, 9, .95)); transform: none; } [data-art=hoch] .wa-spur { display: none; }
+
+/* Flache Bühnen */
+@media (max-height: 560px) and (orientation: landscape) { .wa-wort { margin-top: -6rem !important; } .wa-wort h2 { font-size: 1.9rem; } .wa-wort p { font-size: 1rem; margin-top: .6rem; } }
+
+/* Ruhige Fassung */
+.wa-still { position: relative; isolation: isolate; padding: 7rem var(--rand) 5rem; } .wa-still .wa-grund { position: absolute; z-index: -1; inset: 0; width: 100%; height: 100%; object-fit: cover; opacity: .5; }
+.wa-still ol { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 15rem), 1fr)); gap: 3rem 2.4rem; } .wa-still :is(.wa-telefon, .wa-wort) { position: relative; inset: auto; visibility: visible; margin: 0; max-width: 24rem; display: block; } .wa-still .wa-telefon { width: min(100%, 14rem); } .wa-still .wa-wort { margin-top: 1.6rem; text-align: left; } .wa-still .wa-wort h2 { font-size: 1.8rem; } .wa-still .wa-wort p { font-size: 1.05rem; margin-top: .5rem; }
+[data-szene=instinct].still::before, [data-szene=instinct].still::after { height: 3.5rem; }
+@media (min-width: 1100px) { .wa-still ol { grid-template-columns: repeat(5, minmax(0, 1fr)); gap: 1.8rem; } .wa-still .wa-wort h2 { font-size: 1.5rem; } }
+@media (max-width: 860px) { .wa-still .wa-grund { opacity: .28; } }

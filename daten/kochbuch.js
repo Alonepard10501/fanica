@@ -82,7 +82,7 @@ window.PRODUKT_DATEN = {
       { frage: "Gibt es Rezepte ohne Fleisch?", antwort: "Ja. Ein eigenes Kapitel mit {kochbuch.gemuese} Rezepten dreht sich um Gemüse und Vegetarisches, weitere stehen bei Suppen, Salaten und Nudeln." },
       { frage: "Brauche ich besondere Geräte?", antwort: "Für die meisten Rezepte reichen Herd und Backofen. Ein eigenes Kapitel ist für Kontaktgrill und Waffeleisen gedacht. Angaben für Airfryer und Küchenmaschine mit Kochfunktion stehen dabei, wo es passt." },
       { frage: "Wie genau sind die Nährwerte?", antwort: "Es sind Schätzwerte. Wie viel es wirklich ist, hängt von deinen Zutaten und der Portionsgröße ab." },
-      { frage: "Gibt es die Rezepte auch als App?", antwort: "Ja. Die App Topf\u00a0&\u00a0Teig enthält dieses Buch und das Backbuch zusammen. Auch sie ist nur für den privaten Gebrauch." },
+      { frage: "Gibt es die Rezepte auch als App?", antwort: "Ja. Die App Topf\u00a0&\u00a0Teig enthält dieses Buch und das Backbuch zusammen. Die Testfassung für Android liegt auf ihrer Seite." },
       { frage: "In welcher Sprache ist das Buch?", antwort: "Auf Deutsch." }
     ],
     abschluss: { titel: "Was koche ich heute?", text: "{kochbuch.rezepte} Rezepte und Grundrezepte, Schritt für Schritt.", stand: "Nur für den privaten Gebrauch — nicht im Handel, kein Download." }
@@ -155,7 +155,7 @@ window.PRODUKT_DATEN = {
       { frage: "Are there recipes without meat?", antwort: "Yes. One chapter with {kochbuch.gemuese} recipes is all about vegetables and vegetarian dishes, and there are more among the soups, salads and pasta." },
       { frage: "Do I need special appliances?", antwort: "A hob and an oven are enough for most recipes. One chapter is written for contact grill and waffle iron. Settings for air fryer and food processor with cooking function are given where they make sense." },
       { frage: "How exact are the nutrition figures?", antwort: "They are estimates. The real values depend on your ingredients and portion size." },
-      { frage: "Is there an app with the recipes?", antwort: "Yes. The Topf\u00a0&\u00a0Teig app holds this book and the baking book together. It is for private use only as well." },
+      { frage: "Is there an app with the recipes?", antwort: "Yes. The Topf\u00a0&\u00a0Teig app holds this book and the baking book together. The test build for Android is on its page." },
       { frage: "Which language is the book in?", antwort: "German." }
     ],
     abschluss: { titel: "What shall I cook today?", text: "{kochbuch.rezepte} recipes and basics, step by step.", stand: "For private use only — not for sale, no download." }

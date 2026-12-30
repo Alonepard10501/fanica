@@ -1,0 +1,61 @@
+/* Kinoszene der Instinct Familie */
+.pfeilszene { --pf-grund: var(--grund, #170f08); --pf-gold: #e0a955; --pf-serif: var(--serif, "Palatino Linotype", Palatino, "Book Antiqua", Georgia, serif); position: relative; background: var(--pf-grund); color: #f6efe4; padding: 0; }
+.pf-weg { height: 460vh; }
+.pf-buehne { position: sticky; top: 0; height: 100vh; height: 100svh; overflow: clip; contain: layout paint; }
+.pf-bild { position: absolute; inset: 0; isolation: isolate; }
+.pf-bild > :is(img, canvas) { position: absolute; inset: 0; width: 100%; height: 100%; max-width: none; object-fit: cover; }
+.pf-bild canvas { opacity: 0; } .pf-bild canvas.da { opacity: 1; }
+.pf-bild::before, .pf-bild::after { content: ""; position: absolute; z-index: 1; inset: 0 0 auto; height: 20%; background: linear-gradient(var(--pf-grund), transparent); pointer-events: none; }
+.pf-bild::after { inset: auto 0 0; height: 24%; background: linear-gradient(transparent, var(--pf-grund)); }
+.pf-dunkel { position: absolute; inset: 0; opacity: 0; background: radial-gradient(circle at 50% 50%, rgba(12, 7, 3, .10) 0 18vh, rgba(12, 7, 3, .72) 62vh); pointer-events: none; }
+.pf-linien { position: absolute; inset: 0; width: 100%; height: 100%; overflow: visible; pointer-events: none; }
+.pf-linien g { visibility: hidden; } .pf-linien path { stroke: var(--pf-gold); stroke-width: 1.25; fill: none; } .pf-linien circle { fill: var(--pf-gold); stroke: rgba(224, 169, 85, .32); stroke-width: 7; }
+
+.pf-marke { position: absolute; left: 0; top: 0; visibility: hidden; display: flex; gap: .85rem; align-items: flex-start; width: max-content; max-width: min(19rem, 23vw); will-change: transform, opacity; pointer-events: none; text-shadow: 0 1px 14px #0b0603, 0 0 3px #0b0603; }
+.pf-marke img { width: 2.6rem; height: 2.6rem; flex: none; border-radius: 50%; box-shadow: 0 0 0 1px rgba(224, 169, 85, .6), 0 6px 18px rgba(0, 0, 0, .6); }
+.pf-marke p { display: grid; margin: 0; } .pf-marke b { font: italic 400 clamp(1.5rem, 2.1vw, 2.15rem)/1.05 var(--pf-serif); } .pf-marke i { font-style: normal; font-weight: 650; color: var(--pf-gold); line-height: 1.5; } .pf-marke :is(i, span) { font-size: clamp(1rem, 1.05vw, 1.3rem); } .pf-marke span { line-height: 1.4; color: #e6dac8; }
+.pf-marke.kurz span { display: none; } .pf-marke.kurz { gap: .65rem; } .pf-marke.kurz img { width: 2.2rem; height: 2.2rem; } .pf-marke.kurz b { font-size: 1.45rem; }
+
+.pf-kopf, .pf-schluss { position: absolute; left: var(--rand, 5vw); bottom: 8%; max-width: 34rem; text-shadow: 0 2px 26px #0b0603, 0 0 4px rgba(11, 6, 3, .8); }
+.pfeilszene h2 { margin: 0; font: italic 400 clamp(2.7rem, 5.6vw, 5.6rem)/1 var(--pf-serif); letter-spacing: -.01em; }
+.pf-kopf p, .pf-schluss p { margin: 1.1rem 0 0; font-size: clamp(1.05rem, 1.4vw, 1.3rem); line-height: 1.45; color: #eadfce; }
+.pf-schluss { visibility: hidden; bottom: auto; top: 12%; max-width: 22vw; } .pf-schluss h2 { font-size: clamp(2rem, 3.3vw, 3.5rem); } .pf-schluss p { font-size: clamp(1.05rem, 1.1vw, 1.35rem); min-height: 6.2em; } .pf-schluss b { display: block; color: var(--pf-gold); }
+
+.pf-kreis { --pf-i: clamp(3.3rem, min(5vw, 11svh), 6.6rem); position: absolute; left: 0; top: 0; width: 0; height: 0; visibility: hidden; }
+.pf-kreis ul { list-style: none; margin: 0; padding: 0; }
+.pf-kreis li { position: absolute; left: -3.5rem; top: calc(var(--pf-i) / -2); width: 7rem; opacity: 0; will-change: transform, opacity; pointer-events: none; } .pf-kreis.an li { pointer-events: auto; }
+.pf-kreis button { display: grid; justify-items: center; gap: .45rem; width: 100%; padding: 0; border: 0; background: none; color: #fff; font: inherit; cursor: pointer; }
+.pf-kreis img { width: var(--pf-i); height: var(--pf-i); border-radius: 50%; box-shadow: 0 0 0 2px var(--pf-gold), 0 14px 34px rgba(0, 0, 0, .75); transition: transform .3s cubic-bezier(.2, .8, .2, 1); }
+.pf-kreis span { position: relative; z-index: 1; font-size: 1rem; font-weight: 600; line-height: 1.1; text-shadow: 0 1px 8px #0b0603, 0 0 4px #0b0603, 0 0 2px #0b0603; } .pf-kreis :is(button:hover, li.an button) img { transform: scale(1.12); } .pf-kreis .an span { color: var(--pf-gold); }
+.pf-welle { position: absolute; left: -100px; top: -100px; width: 200px; height: 200px; border: 1px solid var(--pf-gold); border-radius: 50%; opacity: 0; will-change: transform, opacity; }
+
+/* Hochformat */
+.pfeilszene[data-art=hoch] .pf-weg { height: 420vh; }
+[data-art=hoch] .pf-bild { inset: 0 0 auto; height: min(100%, 172vw); top: 50%; translate: 0 -50%; }
+[data-art=hoch] .pf-bild::before { height: 14%; } [data-art=hoch] .pf-bild::after { height: 20%; }
+[data-art=hoch] .pf-marke { gap: .55rem; max-width: 47vw; } [data-art=hoch] .pf-marke img { width: 1.9rem; height: 1.9rem; }
+[data-art=hoch] .pf-marke b { font-size: 1.4rem; } [data-art=hoch] .pf-marke i { font-size: .9rem; line-height: 1.35; } [data-art=hoch] .pf-marke span { display: none; } [data-art=hoch] .pf-marke:not(.kurz):is([data-teil=spitze], [data-teil=ring], [data-teil=insert], [data-teil=schaft]) span { display: block; font-size: .95rem; line-height: 1.3; }
+[data-art=hoch] .pf-linien circle { r: 3px; stroke-width: 5; }
+[data-art=hoch] .pf-kopf { bottom: 9%; right: var(--rand, 5vw); }
+[data-art=hoch] .pf-schluss { top: clamp(4rem, 10svh, 5.5rem); left: var(--rand, 5vw); right: var(--rand, 5vw); max-width: none; text-align: center; } [data-art=hoch] .pf-schluss h2 { font-size: 2.1rem; } [data-art=hoch] .pf-schluss p { position: absolute; inset: auto 0; top: calc(100svh - 8.5rem - clamp(4rem, 10svh, 5.5rem)); min-height: 0; font-size: 1rem; }
+[data-art=hoch] .pf-dunkel { background: radial-gradient(circle at 50% 50%, rgba(12, 7, 3, .05) 0 14vw, rgba(12, 7, 3, .66) 62vw); }
+[data-art=hoch] .pf-kreis { --pf-i: clamp(2.7rem, min(14vw, 7.2svh), 6rem); } [data-art=hoch] .pf-kreis li { left: -2.6rem; width: 5.2rem; } [data-art=hoch] .pf-kreis span { font-size: .8rem; }
+
+/* Ruhige Fassung */
+.pfeilszene.still .pf-weg { height: auto; } .pfeilszene.still .pf-buehne { position: relative; height: auto; contain: none; padding: 5rem 0 4rem; }
+.pfeilszene.still .pf-bild { position: relative; inset: auto; top: auto; translate: none; height: auto; aspect-ratio: 16/9; } .pfeilszene.still[data-art=hoch] .pf-bild { aspect-ratio: 2/3; }
+.still :is(canvas, .pf-welle, .pf-dunkel) { display: none; }
+.pfeilszene.still :is(.pf-kopf, .pf-schluss) { position: static; visibility: visible; max-width: none; padding: 0 var(--rand, 5vw); text-align: left; } .pfeilszene.still .pf-schluss p { position: static; min-height: 3em; }
+.pf-teile { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 19rem), 1fr)); gap: 1.6rem 3rem; margin: 1rem 0 4.5rem; padding: 0 var(--rand, 5vw); } .pf-teile dt { font: italic 400 1.5rem/1.2 var(--pf-serif); } .pf-teile i { font: 650 1rem/1.2 "Segoe UI", system-ui, sans-serif; color: var(--pf-gold); margin-left: .5rem; } .pf-teile dd { margin: .3rem 0 0; color: #e6dac8; }
+.pfeilszene.still .pf-kreis { position: static; visibility: visible; width: auto; height: auto; padding: 1.5rem var(--rand, 5vw) 0; } .still .pf-kreis ul { display: flex; flex-wrap: wrap; gap: 1.8rem 1.2rem; } .pfeilszene.still .pf-kreis li { position: static; opacity: 1; pointer-events: auto; }
+.still .pf-bild :is(.pf-marke, .pf-linien) { z-index: 2; }
+
+/* Flache Bühnen */
+@media (max-height: 520px) and (orientation: landscape) {
+  .pf-marke span { display: none; } .pf-marke img, .pf-marke.kurz img { width: 1.7rem; height: 1.7rem; } .pf-marke b, .pf-marke.kurz b { font-size: 1.1rem; } .pf-marke i { font-size: .82rem; line-height: 1.25; } .pf-kreis span { font-size: .75rem; } .pf-kreis button { gap: .1rem; } .pf-kreis { --pf-i: 2.5rem; }
+}
+
+/* Sehr breite Bühnen */
+@media (min-aspect-ratio: 39/20) {
+  .pfeilszene:not(.still) .pf-bild { left: 50%; right: auto; width: 188svh; translate: -50% 0; -webkit-mask-image: linear-gradient(90deg, transparent, #000 14%, #000 86%, transparent); mask-image: linear-gradient(90deg, transparent, #000 14%, #000 86%, transparent); }
+}

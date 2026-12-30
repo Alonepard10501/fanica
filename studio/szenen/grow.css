@@ -1,0 +1,31 @@
+/* Kinoszene Grow All-In-One */
+.gr { background: #070605; color: #f4efe2; }
+.gr-weg { height: 440vh; } .gr[data-art=hoch] .gr-weg { height: 400vh; }
+.gr-buehne { position: sticky; top: 0; height: 100vh; height: 100svh; overflow: clip; contain: layout paint; background: #070605; }
+.gr-film { position: absolute; left: 50%; top: 50%; transform: translate(-50%, -50%); }
+.gr-film > :is(.gr-stand, canvas) { position: absolute; inset: 0; width: 100%; height: 100%; max-width: none; } .gr-film canvas { opacity: 0; } .gr-film canvas.da { opacity: 1; }
+.gr-schmal { -webkit-mask-image: linear-gradient(90deg, transparent, #000 11%, #000 89%, transparent); mask-image: linear-gradient(90deg, transparent, #000 11%, #000 89%, transparent); }
+.gr-flach { -webkit-mask-image: linear-gradient(transparent, #000 9%, #000 93%, transparent); mask-image: linear-gradient(transparent, #000 9%, #000 93%, transparent); }
+.gr-rand { position: absolute; inset: 0; pointer-events: none; background: linear-gradient(#070605, transparent 13%, transparent 90%, #070605); }
+
+.gr-seite { position: absolute; left: 0; top: 0; width: 430px; height: 560px; transform-origin: 0 0; visibility: hidden; color: #21190f; --a: 0%; -webkit-mask-image: linear-gradient(168deg, #000 var(--a), transparent calc(var(--a) + 25%)); mask-image: linear-gradient(168deg, #000 var(--a), transparent calc(var(--a) + 25%)); } .gr-seite.gr-voll { -webkit-mask-image: none; mask-image: none; }
+.gr-rechts { padding: 44px 26px 0 22px; } .gr-rechts small { display: block; font: 600 27px/1 "Segoe UI", system-ui, sans-serif; color: #14502f; } .gr-rechts h3 { font: italic 400 66px/1.04 var(--serif); margin: 18px 0 20px; letter-spacing: -.01em; } .gr-rechts p { font: 400 35px/1.36 var(--serif); }
+.gr-links { padding: 40px 28px 0 26px; font-family: var(--serif); }
+.gr-seite figure { margin: 0; background: #f2ead9; padding: 9px 9px 0; box-shadow: 0 5px 9px rgba(40, 26, 10, .42), 0 0 1px rgba(40, 26, 10, .6); } .gr-seite figure img { width: 100%; height: auto; } .gr-seite figcaption { font: italic 400 28px/1.6 var(--serif); text-align: center; color: #21190f; }
+.gr-foto figure { width: 262px; margin: 6px auto 0; rotate: -2.5deg; } .gr-links[data-i="0"] .gr-foto figure { width: 340px; margin-top: 40px; }
+.gr-links dl { margin: 18px 0 0; } .gr-links dl div { display: flex; justify-content: space-between; gap: 1rem; padding: 7px 0; border-bottom: 1px solid rgba(33, 25, 15, .32); font-size: 28px; white-space: nowrap; } .gr-links dt { color: #4b3d28; } .gr-links dd { margin: 0; font-style: italic; }
+.gr-links ul { list-style: none; padding: 0; margin-top: 64px; } .gr-links li { font: italic 400 46px/1.15 var(--serif); padding: 26px 0 26px 58px; position: relative; border-bottom: 1px solid rgba(33, 25, 15, .32); } .gr-links li::before { content: ""; position: absolute; left: 6px; top: 32px; width: 17px; height: 32px; border: solid #1d6a3f; border-width: 0 4px 4px 0; rotate: 42deg; }
+.gr-paar { display: grid; grid-template-columns: 1fr 1fr; gap: 26px 22px; margin-top: 12px; } .gr-paar figure:nth-child(odd) { rotate: -2deg; } .gr-paar figure:nth-child(even) { rotate: 1.6deg; }
+
+.gr h2 { font: 400 clamp(2.6rem, 4.9vw, 5.2rem)/1.03 var(--serif); } .gr-kopf { position: absolute; right: var(--rand); top: 24%; width: min(38vw, 46rem); text-shadow: 0 2px 26px #070605, 0 0 5px rgba(7, 6, 5, .8); } .gr-kopf p { margin-top: 1.1rem; font-size: clamp(1.05rem, 1.3vw, 1.4rem); color: #ddd6c4; }
+.gr-tag { position: absolute; right: var(--rand); top: 11%; font: italic 400 clamp(3rem, 6.4vw, 7rem)/1 var(--serif); color: #f3e8cf; opacity: 0; font-variant-numeric: tabular-nums; text-shadow: 0 2px 26px #070605; }
+.gr-ende { position: absolute; right: var(--rand); top: 12%; max-width: 21em; text-align: right; visibility: hidden; font: italic 400 clamp(1.3rem, 2.1vw, 2.2rem)/1.3 var(--serif); color: #f3e8cf; text-shadow: 0 2px 20px #070605, 0 0 4px #070605; }
+
+/* Hochformat */
+[data-art=hoch] .gr-kopf { left: var(--rand); right: var(--rand); top: 9%; width: auto; } [data-art=hoch] .gr-tag { top: 7%; } [data-art=hoch] .gr-ende { left: var(--rand); top: 3%; text-align: left; max-width: none; font-size: 1.15rem; }
+[data-art=hoch] .gr-links { display: none; } [data-art=hoch] .gr-rechts { padding: 24px 12px 0 20px; } [data-art=hoch] .gr-rechts small { font-size: 30px; } [data-art=hoch] .gr-rechts h3 { font-size: 72px; } [data-art=hoch] .gr-rechts p { font-size: 35px; line-height: 1.26; }
+
+/* Ruhige Fassung */
+.gr-still .gr-weg { height: auto; } .gr-still .gr-buehne { position: relative; height: auto; contain: none; padding: 6rem 0 5rem; } .gr-still .gr-film { position: relative; left: auto; top: auto; transform: none; margin: 2.5rem 0 3rem; } .gr-still :is(canvas, .gr-rand) { display: none; }
+.gr-still .gr-kopf { position: static; width: auto; padding: 0 var(--rand); } .gr-still .gr-buehne { display: grid; } .gr-still .gr-kopf { order: -1; } .gr-still .gr-ende { position: static; visibility: visible; max-width: none; text-align: left; padding: 2.5rem var(--rand) 0; }
+.gr-liste { list-style: none; display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 15rem), 1fr)); gap: 2.4rem 2rem; padding: 0 var(--rand); } .gr-liste figure { margin: 0 0 1.1rem; } .gr-liste img { width: 100%; height: auto; } .gr-liste figcaption { margin-top: .5rem; color: #cfc6b0; } .gr-liste h3 { font: italic 400 1.8rem/1.15 var(--serif); } .gr-liste p { margin-top: .4rem; color: #ddd6c4; }

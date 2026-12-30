@@ -13,7 +13,7 @@ window.PRODUKT_DATEN = {
   ],
   de: {
     fakten: ["Windows · 64 Bit", "Android", "Ohne Konto"],
-    blickSatz: "Ein Programm für den PC und eine App für das Handy, die Aktien nach festen Regeln bewerten und das eigene Depot auf einer Seite zeigen. Nur für die private Nutzung.",
+    blickSatz: "Ein Programm für den PC und eine App für das Handy, die Aktien nach festen Regeln bewerten und das eigene Depot auf einer Seite zeigen. Ein privates Projekt, die Android-App kann jeder testen.",
     vorteile: [
       { symbol: "liste", titel: "Drei Wertungen", text: "Levermann, Piotroski F-Score und Trend-Template stehen je Aktie nebeneinander." },
       { symbol: "ziel", titel: "Ein Regelsignal", text: "Fünf Stimmen ergeben Kaufen, Halten oder Verkaufen, jede mit Begründung." },
@@ -29,6 +29,12 @@ window.PRODUKT_DATEN = {
       { titel: "Die Favoriten", text: "Eigener Kaufkurs, Gewinn oder Verlust, Punkte und Stufe." },
       { titel: "Die App", text: "Dieselben Bereiche im Hochformat: Übersicht, Chart und Wertungen." }
     ] },
+    szene: [
+      { titel: "Eine Aktie, drei Blickwinkel", text: "Levermann, Piotroski und Trend-Template rechnen unabhängig voneinander.", bild: "bilder/app/scorewerk-bewertung.webp" },
+      { titel: "Der Kurs im Raum", text: "Kerzen in 3D, dazu Unterstützung, Widerstand und erkannte Flaggen.", bild: "bilder/app/scorewerk-chart.webp" },
+      { titel: "Fünf Stimmen, ein Signal", text: "Jede Stimme nennt ihren Grund. Fehlen Daten, steht das dort.", bild: "bilder/app/scorewerk-signale.webp" },
+      { titel: "Das Depot auf einer Seite", text: "Positionen, Wertungen und Verlauf seit dem Stichtag, gespeichert auf dem eigenen Gerät.", bild: "bilder/app/scorewerk-uebersicht.webp" }
+    ],
     funktionen: [
       { gruppe: "Bewerten", symbol: "liste", liste: [
         { symbol: "haken", name: "Levermann", text: "13 Kriterien zu Gewinn, Preis und Kursverlauf mit eigenen Tabellen für Large Caps, Small & Mid Caps und Finanzwerte." },
@@ -69,18 +75,18 @@ window.PRODUKT_DATEN = {
       "Seit 1.5.0: ScoreWerk als App für Android"
     ] },
     fragen: [
-      { frage: "Kann ich ScoreWerk bekommen?", antwort: "Nein. ScoreWerk ist nur für die private Nutzung gebaut; es gibt keinen Download und nichts zu kaufen." },
+      { frage: "Kann ich ScoreWerk bekommen?", antwort: "Die Android-App ja: Die Testfassung lädst du hier auf der Seite. ScoreWerk ist ein privates Projekt, zu kaufen gibt es nichts. Das Programm für Windows gibt es nicht zum Herunterladen." },
       { frage: "Ist das eine Anlageberatung?", antwort: "Nein. Das Programm rechnet feste Regeln nach. Kaufen, Halten und Verkaufen sind das Ergebnis dieser Regeln, keine Empfehlung." },
       { frage: "Auf welchen Geräten läuft es?", antwort: "Als Programm unter Windows (Fassung 1.5.0) und als App für Android (Fassung 1.5.1). Eine iPhone-Fassung ist vorbereitet, aber noch nicht gebaut." },
       { frage: "Braucht ScoreWerk Internet?", antwort: "Nur zum Abrufen von Kursen, Kennzahlen und Index-Listen und für den Update-Knopf. Alles Gespeicherte lässt sich ohne Netz ansehen." },
       { frage: "Woher kommen die Daten?", antwort: "Kurse und Kennzahlen aus frei zugänglichen Finanzquellen im Netz, die Index-Listen aus Wikipedia. Gespeichert wird alles nur auf dem eigenen Gerät." },
       { frage: "In welcher Sprache läuft es?", antwort: "Nur auf Deutsch." }
     ],
-    abschluss: { titel: "Punkte statt Bauchgefühl.", text: "Feste Regeln, nachvollziehbar bis zum einzelnen Wert.", stand: "Private Nutzung — kein Download, nichts zu kaufen." }
+    abschluss: { titel: "Punkte statt Bauchgefühl.", text: "Feste Regeln, nachvollziehbar bis zum einzelnen Wert.", stand: "Privates Projekt — die Android-App kann jeder testen, zu kaufen gibt es nichts." }
   },
   en: {
     fakten: ["Windows · 64-bit", "Android", "No account"],
-    blickSatz: "A program for the PC and an app for the phone that rate shares by fixed rules and show your own portfolio on one page. For private use only.",
+    blickSatz: "A program for the PC and an app for the phone that rate shares by fixed rules and show your own portfolio on one page. A private project; anyone can test the Android app.",
     vorteile: [
       { symbol: "liste", titel: "Three ratings", text: "Levermann, Piotroski F-Score and Trend Template side by side for every share." },
       { symbol: "ziel", titel: "One rule signal", text: "Five votes add up to buy, hold or sell, each with its reason." },
@@ -96,6 +102,12 @@ window.PRODUKT_DATEN = {
       { titel: "The favourites", text: "Your own purchase price, gain or loss, points and level." },
       { titel: "The app", text: "The same areas in portrait format: overview, chart and ratings." }
     ] },
+    szene: [
+      { titel: "One share, three angles", text: "Levermann, Piotroski and Trend Template calculate independently of each other.", bild: "bilder/app/scorewerk-bewertung.webp" },
+      { titel: "The price in space", text: "3D candles with support, resistance and detected flags.", bild: "bilder/app/scorewerk-chart.webp" },
+      { titel: "Five votes, one signal", text: "Every vote states its reason. If data is missing, it says so.", bild: "bilder/app/scorewerk-signale.webp" },
+      { titel: "The portfolio on one page", text: "Positions, ratings and the history since the key date, stored on your own device.", bild: "bilder/app/scorewerk-uebersicht.webp" }
+    ],
     funktionen: [
       { gruppe: "Rate", symbol: "liste", liste: [
         { symbol: "haken", name: "Levermann", text: "13 criteria on earnings, price and price history with separate tables for large caps, small & mid caps and financials." },
@@ -136,13 +148,13 @@ window.PRODUKT_DATEN = {
       "Since 1.5.0: ScoreWerk as an app for Android"
     ] },
     fragen: [
-      { frage: "Can I get ScoreWerk?", antwort: "No. ScoreWerk was built for private use only; there is no download and nothing to buy." },
+      { frage: "Can I get ScoreWerk?", antwort: "The Android app, yes: you download the test build here on the page. ScoreWerk is a private project and there is nothing to buy. The Windows program is not available for download." },
       { frage: "Is this investment advice?", antwort: "No. The program works through fixed rules. Buy, hold and sell are the result of those rules, not a recommendation." },
       { frage: "Which devices does it run on?", antwort: "As a program on Windows (version 1.5.0) and as an app on Android (version 1.5.1). An iPhone version is prepared but not built yet." },
       { frage: "Does ScoreWerk need the internet?", antwort: "Only to fetch prices, key figures and index lists and for the update button. Everything stored can be viewed offline." },
       { frage: "Where does the data come from?", antwort: "Prices and key figures from freely available financial sources on the web, the index lists from Wikipedia. Everything is stored only on your own device." },
       { frage: "Which language does it use?", antwort: "German only." }
     ],
-    abschluss: { titel: "Points, not gut feeling.", text: "Fixed rules, traceable down to every single value.", stand: "Private use — no download, nothing to buy." }
+    abschluss: { titel: "Points, not gut feeling.", text: "Fixed rules, traceable down to every single value.", stand: "Private project — anyone can test the Android app, nothing to buy." }
   }
 };

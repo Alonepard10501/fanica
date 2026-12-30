@@ -1,0 +1,57 @@
+/* Kinoszene Tankspur */
+.ts { background: var(--grund); }
+.ts-weg { height: 460vh; }
+.ts-buehne { position: sticky; top: 0; height: 100vh; height: 100svh; overflow: clip; contain: layout paint; isolation: isolate; }
+.ts-buehne > * { position: absolute; }
+.ts-saeule { inset: 0; } .ts-saeule img { width: 100%; height: 100%; object-fit: cover; object-position: 30% 50%; max-width: none; }
+.ts-saeule::after { content: ""; position: absolute; inset: 0; background: linear-gradient(0deg, rgba(13, 11, 9, .92), transparent 46%), linear-gradient(90deg, transparent 45%, rgba(13, 11, 9, .62) 75%); }
+.ts-land { left: 0; top: 0; width: 1600px; height: 900px; transform-origin: 0 0; will-change: transform; visibility: hidden; } .ts-land img { width: 100%; height: 100%; max-width: none; }
+.ts-nacht { inset: 0; background: #070504; visibility: hidden; }
+.ts-buehne > canvas { inset: 0; width: 100%; height: 100%; pointer-events: none; }
+.ts-buehne::before, .ts-buehne::after { content: ""; position: absolute; z-index: 1; inset: 0 0 auto; height: 14%; background: linear-gradient(var(--grund), transparent); pointer-events: none; } .ts-buehne::after { inset: auto 0 0; height: 18%; background: linear-gradient(transparent, var(--grund)); }
+
+.ts-text { z-index: 3; left: var(--rand); max-width: min(33rem, 42vw); visibility: hidden; text-shadow: 0 2px 24px rgba(7, 5, 4, .9), 0 0 4px rgba(7, 5, 4, .7); }
+.ts-text h2 { font: var(--kopf); font-size: clamp(2.6rem, min(5.4vw, 9.4vh), 5.8rem); line-height: .98; } .ts-text p { margin-top: 1rem; font-size: clamp(1.1rem, 1.45vw, 1.5rem); line-height: 1.45; color: #efe4d8; max-width: 27em; }
+.ts-text.t0 { bottom: 11%; } .ts-text:is(.t1, .t2) { top: 13%; } .ts-text.t3 { top: 12%; } .ts-text.t2 { max-width: 30vw; } .ts-text.t1 { max-width: min(26rem, 28vw); } .ts-text::before { content: ""; position: absolute; z-index: -1; inset: -22% -16%; background: radial-gradient(closest-side, rgba(7, 5, 4, .66), rgba(7, 5, 4, .4) 55%, transparent); }
+
+/* Telefon */
+.ts-tel { z-index: 1; left: 0; top: 0; width: 560px; padding: 9px; border-radius: 72px; background: linear-gradient(105deg, #a2a5aa, #3a3c40 7%, #17181a 26%, #232528 72%, #5a5d62 93%, #c4c7cc); box-shadow: 0 50px 90px -20px rgba(0, 0, 0, .9), 0 0 0 1px rgba(0, 0, 0, .8), inset 0 0 6px rgba(255, 255, 255, .35); }
+.ts-tel::before, .ts-tel::after { content: ""; position: absolute; right: -4px; top: 21%; width: 5px; height: 7%; border-radius: 0 3px 3px 0; background: linear-gradient(90deg, #2a2c2f, #a9acb1); } .ts-tel::after { top: 31%; height: 12%; }
+.ts-glas { position: relative; overflow: hidden; border-radius: 63px; background: #05070b; border: 13px solid #030304; } .ts-glas + .ts-glas { position: absolute; inset: 9px; } .ts-glas img { width: 100%; height: 100%; object-fit: cover; }
+.ts-glas::after { content: ""; position: absolute; inset: 0; background: linear-gradient(118deg, rgba(255, 255, 255, .13), rgba(255, 255, 255, .02) 28%, transparent 40%); pointer-events: none; }
+.ts-glas u { position: absolute; left: var(--x); top: var(--y); width: var(--b); height: 5.9%; border-radius: 18px; opacity: 0; box-shadow: 0 0 0 4px #ff9838, 0 0 34px 4px rgba(255, 152, 56, .55), inset 0 0 26px rgba(255, 152, 56, .32); }
+
+/* Beleg */
+.ts-beleg { z-index: 1; left: 0; top: 0; width: clamp(15rem, 21vw, 24rem); padding: 1.5rem 1.5rem 2.2rem; color: #23201c; font: 500 clamp(.95rem, 1.2vw, 1.28rem)/1.35 var(--mono); background: linear-gradient(97deg, rgba(60, 44, 30, .28), transparent 9% 38%, rgba(70, 52, 36, .13) 40%, transparent 43% 86%, rgba(60, 44, 30, .34)), linear-gradient(178deg, #f4ede0, #d9cdba 62%, #b7a68f); box-shadow: 0 40px 60px -18px rgba(0, 0, 0, .85); overflow: hidden; clip-path: polygon(0 0, 100% 0, 100% 98.4%, 95% 100%, 90% 98.4%, 85% 100%, 80% 98.4%, 75% 100%, 70% 98.4%, 65% 100%, 60% 98.4%, 55% 100%, 50% 98.4%, 45% 100%, 40% 98.4%, 35% 100%, 30% 98.4%, 25% 100%, 20% 98.4%, 15% 100%, 10% 98.4%, 5% 100%, 0 98.4%); }
+.ts-beleg h3 { font: 700 1.5em/1.1 var(--mono); text-align: center; margin-bottom: .7rem; } .ts-beleg p { position: relative; display: flex; justify-content: space-between; gap: 1rem; padding: .32rem .4rem; margin: 0 -.4rem; } .ts-beleg p:nth-of-type(1) { justify-content: center; padding-bottom: 1rem; border-bottom: 2px dashed #6b6052; margin-bottom: .6rem; } .ts-beleg [data-z="3"] { font-size: 1.16em; font-weight: 700; border-top: 2px dashed #6b6052; margin-top: .5rem; padding-top: .7rem; } .ts-beleg b { white-space: nowrap; }
+.ts-beleg p::before { content: ""; position: absolute; z-index: -1; inset: .12rem 0; border-radius: 4px; background: #ffb257; opacity: 0; transform: scaleX(.2); transform-origin: left; transition: opacity .3s, transform .45s var(--ruhe); } .ts-beleg .an::before { opacity: .8; transform: none; } .ts-beleg p { isolation: isolate; }
+.ts-striche { height: 3.2rem; margin-top: 1.2rem; background: repeating-linear-gradient(90deg, #23201c 0 2px, transparent 2px 5px, #23201c 5px 9px, transparent 9px 11px, #23201c 11px 12px, transparent 12px 16px); opacity: .88; }
+.ts-strahl { position: absolute; left: 0; right: 0; top: 0; height: 3px; background: #ff5a1c; box-shadow: 0 0 14px 4px rgba(255, 98, 30, .85), 0 -46px 46px 10px rgba(255, 128, 50, .28); }
+
+/* Kilometerzähler */
+.ts-uhr { z-index: 3; left: var(--rand); bottom: 11%; display: flex; align-items: flex-end; gap: clamp(1.6rem, 3.4vw, 4rem); visibility: hidden; } .ts-uhr small, .ts-jahre small { display: block; font-size: clamp(1rem, 1.1vw, 1.2rem); color: #efe4d8; margin-bottom: .5rem; }
+.ts-zaehler { --z: clamp(3.4rem, 5.4vw, 6rem); display: flex; align-items: center; gap: 4px; padding: 7px; border-radius: 9px; background: linear-gradient(#3a3632, #0d0c0b 30%, #0d0c0b 72%, #4a453f); box-shadow: 0 18px 40px rgba(0, 0, 0, .6), inset 0 0 0 1px #000; } .ts-zaehler em { font: 700 calc(var(--z) * .5)/1 Eng, sans-serif; align-self: flex-end; } .ts-zaehler > span:last-child { padding: 0 .7rem; font-weight: 600; font-size: 1.2rem; }
+.ts-walze { position: relative; width: calc(var(--z) * .62); height: var(--z); overflow: hidden; border-radius: 3px; background: #f3ece0; color: #14110e; } .ts-walze i { display: block; font-style: normal; } .ts-walze i b { display: block; font: 700 calc(var(--z) * .84)/1 Eng, sans-serif; height: var(--z); line-height: var(--z); text-align: center; } .ts-walze::after { content: ""; position: absolute; inset: 0; background: linear-gradient(rgba(6, 5, 4, .93), rgba(6, 5, 4, .1) 30%, transparent 46% 56%, rgba(6, 5, 4, .16) 72%, rgba(6, 5, 4, .95)); } .ts-zaehler em + .ts-walze { background: #ff9838; }
+.ts-ergebnis p { display: flex; align-items: baseline; gap: .7rem; } .ts-ergebnis b { font: 700 clamp(3.6rem, 6vw, 6.6rem)/.9 Eng, sans-serif; color: var(--akzent); } .ts-ergebnis span { font-weight: 600; font-size: 1.15rem; }
+
+.ts-punkt { z-index: 3; left: 0; top: 0; text-align: center; visibility: hidden; text-shadow: 0 1px 10px #070504, 0 0 3px #070504; } .ts-punkt b { display: block; font: 700 clamp(1.7rem, 2.5vw, 2.9rem)/1 Eng, sans-serif; } .ts-punkt span { display: block; white-space: nowrap; font-size: clamp(.9rem, 1vw, 1.1rem); color: #efe4d8; }
+
+.ts-jahre { z-index: 3; left: var(--rand); bottom: 9%; width: 56vw; visibility: hidden; } .ts-wahl { display: flex; gap: 2rem; } .ts-wahl b { font: 700 clamp(1.5rem, 2vw, 2.2rem)/1 Eng, sans-serif; color: #5fe3f5; } .ts-wahl b + b { color: #cbaaff; } .ts-jahre > div { margin-top: clamp(.5rem, 1.7vh, 1.4rem); } .ts-jahre small { margin-bottom: .1rem; } .ts-jahre > div > p { display: grid; grid-template-columns: clamp(8.6rem, 13vw, 14rem) 1fr; align-items: center; padding: .28rem 0; line-height: 1; } .ts-jahre i { height: 1rem; } .ts-jahre div b { font: 700 clamp(1.35rem, 1.9vw, 2.1rem)/1 Eng, sans-serif; color: #a5effa; } .ts-jahre div p + p b { color: #d9c2ff; }
+
+/* Hochformat */
+.ts[data-art=hoch] .ts-weg { height: 430vh; }
+[data-art=hoch] .ts-saeule img { object-position: 24% 50%; } [data-art=hoch] .ts-saeule::after { background: linear-gradient(180deg, rgba(13, 11, 9, .9), rgba(13, 11, 9, .45) 32%, transparent 52%, rgba(13, 11, 9, .75)); }
+[data-art=hoch] .ts-text { left: 1.25rem; right: 1.25rem; max-width: none; top: 5.5%; bottom: auto; } [data-art=hoch] .ts-text h2 { font-size: clamp(2.3rem, 11vw, 3.4rem); } [data-art=hoch] .ts-text p { font-size: 1.08rem; margin-top: .6rem; }
+[data-art=hoch] .ts-beleg { width: 52vw; padding: 1rem .9rem 1.6rem; font-size: .74rem; white-space: nowrap; } [data-art=hoch] .ts-striche { height: 2rem; } [data-art=hoch] .ts-beleg p { gap: .4rem; }
+[data-art=hoch] .ts-uhr { left: 1.25rem; right: 1.25rem; bottom: 6.6rem; justify-content: space-between; gap: 1rem; } [data-art=hoch] .ts-zaehler { --z: 3.1rem; } [data-art=hoch] .ts-zaehler > span:last-child { padding: 0 .4rem; font-size: 1rem; } [data-art=hoch] .ts-ergebnis b { font-size: 3.2rem; } [data-art=hoch] .ts-ergebnis p { flex-direction: column; gap: 0; }
+[data-art=hoch] .ts-punkt b { font-size: 1.3rem; } [data-art=hoch] .ts-punkt span { font-size: .8rem; }
+[data-art=hoch] .ts-jahre { left: 1.25rem; right: 1.25rem; width: auto; bottom: auto; top: 27%; } [data-art=hoch] .ts-jahre > div > p { grid-template-columns: 7.6rem 1fr; }
+
+@media (max-height: 790px) and (max-aspect-ratio: 17/20) {
+  .ts[data-art=hoch] .ts-text h2 { font-size: clamp(1.6rem, 7.6vw, 2.2rem); } .ts[data-art=hoch] .ts-text p, .ts[data-art=hoch] .ts-text.t1 p { font-size: .98rem; line-height: 1.38; margin-top: .4rem; }
+  .ts[data-art=hoch] .ts-jahre { top: 25%; } .ts[data-art=hoch] .ts-jahre b { font-size: 1.12rem; } .ts[data-art=hoch] .ts-jahre small { font-size: .85rem; } .ts[data-art=hoch] .ts-jahre > div { margin-top: .45rem; } .ts[data-art=hoch] .ts-jahre > div > p { line-height: 1.25; }
+}
+
+/* Ruhige Fassung */
+.ts-still { padding-bottom: 4rem; } .ts-stillbild { height: 70vh; overflow: hidden; } .ts-stillbild img { width: 100%; height: 100%; object-fit: cover; -webkit-mask-image: linear-gradient(transparent, #000 18% 74%, transparent); mask-image: linear-gradient(transparent, #000 18% 74%, transparent); }
+.ts-still ol { list-style: none; padding: 0 var(--rand); display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 15rem), 1fr)); gap: 3rem 2.5rem; } .ts-still .ts-tel { position: relative; width: 100%; max-width: 17rem; padding: 5px; border-radius: 36px; } .ts-still .ts-glas { border-width: 6px; border-radius: 31px; } .ts-still h2 { font: var(--kopf); font-size: 1.9rem; margin: 1.6rem 0 .5rem; } .ts-still p { color: var(--leise); }

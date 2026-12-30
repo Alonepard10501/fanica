@@ -1,12 +1,10 @@
-Dieser Ordner ist ABSICHTLICH leer.
+Schriften der Webseite
 
-Die Website laedt KEINE Schriften - weder eigene noch von fremden Servern
-(kein Google Fonts). Sie nutzt nur, was auf dem Geraet schon da ist:
-Saira/Rajdhani (falls installiert), sonst Bahnschrift, Segoe UI oder die
-Systemschrift. Das ist der Grund, warum die Seite ohne Zustimmungsbanner
-auskommt - es wird nichts an Dritte uebertragen.
+Die Seite lädt eigene Schriftdateien aus dem Ordner studio/schrift:
+Eng (schmale Überschriften) und Slab (Serifenbetont).
+Die Zuordnung steht als @font-face in studio/welten.css.
 
-Wenn du spaeter doch eine eigene Schrift einbauen willst, gehoert sie hierher
-und muss in style.css unter --schrift-kopf / --schrift-text eingetragen werden.
-Dann aber die Datenschutzseite anpassen: dort steht ausdruecklich, dass keine
-Schriften geladen werden.
+Alles kommt vom eigenen Webplatz, kein fremder Schriftendienst.
+Fließtext nutzt die Systemschrift des Geräts.
+
+Dieser Ordner selbst bleibt leer.

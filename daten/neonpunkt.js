@@ -22,6 +22,12 @@ window.PRODUKT_DATEN = {
       { titel: "Das Spielfeld", text: "Der Punkt wächst an zufälliger Stelle. Oben in der Mitte stehen Klicks und Spielzeit in Wochen, Tagen, Stunden, Minuten und Sekunden, unten die laufende Sitzung und der Gesamtzähler." },
       { titel: "Die Bestenliste", text: "Bestenliste, Meiste Klicks pro Sitzung und Durchschnitt gehören zu Premium; ohne Premium zeigt die Seite einen Hinweis." }
     ] },
+    szene: [
+      { titel: "Stunde null", text: "Der Punkt ist klein und sitzt irgendwo im Schwarz.", bild: "bilder/app/neonpunkt-start.webp" },
+      { titel: "Er wächst", text: "Gleichmäßig, 48 Stunden lang, auch wenn die App geschlossen ist.", bild: "bilder/app/neonpunkt-spiel.webp" },
+      { titel: "Ein Tipp", text: "Der Punkt springt klein an eine neue Stelle und nimmt die nächste von sechzehn Farben an." },
+      { titel: "Das Ende der Runde", text: "Füllt er den Bildschirm, beendet der nächste Tipp die Runde. Die besten fünf bleiben stehen (Premium).", bild: "bilder/app/neonpunkt-bestenliste.webp" }
+    ],
     funktionen: [
       { gruppe: "Das Spiel", symbol: "ziel", liste: [
         { symbol: "punkt", name: "Der wachsende Punkt", text: "Von zwölf Punkt Radius bis bildschirmfüllend, gleichmäßig über 48 Stunden." },
@@ -87,6 +93,12 @@ window.PRODUKT_DATEN = {
       { titel: "The playfield", text: "The dot grows at a random spot. Clicks and play time in weeks, days, hours, minutes and seconds sit at the top centre, the current session and the total counter at the bottom." },
       { titel: "The leaderboard", text: "The leaderboard, most clicks per session and the average belong to Premium; without Premium the page shows a note." }
     ] },
+    szene: [
+      { titel: "Hour zero", text: "The dot is small and sits somewhere in the black.", bild: "bilder/app/neonpunkt-start.webp" },
+      { titel: "It grows", text: "Evenly, for 48 hours, even when the app is closed.", bild: "bilder/app/neonpunkt-spiel.webp" },
+      { titel: "One tap", text: "The dot jumps to a new spot, small again, and takes the next of sixteen colours." },
+      { titel: "The end of the round", text: "Once it fills the screen, the next tap ends the round. The best five stay on the list (Premium).", bild: "bilder/app/neonpunkt-bestenliste.webp" }
+    ],
     funktionen: [
       { gruppe: "The game", symbol: "ziel", liste: [
         { symbol: "punkt", name: "The growing dot", text: "From a radius of twelve points to full screen, evenly over 48 hours." },

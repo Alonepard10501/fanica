@@ -3,12 +3,15 @@ window.PRODUKT_DATEN = {
   app: "scheinbar", seite: "scheinbar", stil: "b-lantern",
   symbol: "bilder/marke/app-scheinbar.webp",
   bilder: [
-    { datei: "bilder/app/scheinbar-tresor-1022.webp", b: 540, h: 1200 },
-    { datei: "bilder/app/scheinbar-scheine-1022.webp", b: 540, h: 1200 },
-    { datei: "bilder/app/scheinbar-erfassen-1022.webp", b: 540, h: 1200 },
-    { datei: "bilder/app/scheinbar-schein-1022.webp", b: 540, h: 1200 },
-    { datei: "bilder/app/scheinbar-ziehungen-1022.webp", b: 540, h: 1200 },
-    { datei: "bilder/app/scheinbar-statistik-1022.webp", b: 540, h: 1200 }
+    { datei: "bilder/app/scheinbar-tresor-1022.webp", b: 810, h: 1800 },
+    { datei: "bilder/app/scheinbar-scan-1022.webp", b: 810, h: 1800 },
+    { datei: "bilder/app/scheinbar-erfassen-1022.webp", b: 810, h: 1800 },
+    { datei: "bilder/app/scheinbar-scheine-1022.webp", b: 810, h: 1800 },
+    { datei: "bilder/app/scheinbar-schein-1022.webp", b: 810, h: 1800 },
+    { datei: "bilder/app/scheinbar-ziehungen-1022.webp", b: 810, h: 1800 },
+    { datei: "bilder/app/scheinbar-live-1022.webp", b: 810, h: 1800 },
+    { datei: "bilder/app/scheinbar-statistik-1022.webp", b: 810, h: 1800 },
+    { datei: "bilder/app/scheinbar-gewinne-1022.webp", b: 810, h: 1800 }
   ],
   de: {
     fakten: ["Android", "BINGO! · Lotto · Eurojackpot", "Daten auf dem Gerät"],
@@ -20,14 +23,23 @@ window.PRODUKT_DATEN = {
       { symbol: "schild", titel: "Kein Glücksspiel", text: "Keine Tippabgabe, kein Scheinverkauf, keine Vorhersage — die App verwaltet, was schon gespielt ist." }
     ],
     erlebnis: { titel: "Eine BINGO!-Ziehung zum Ausprobieren", kurz: "Trommel", text: "Die Trommel zieht Kugel um Kugel auf eine Beispielkarte und zählt mit, welche Reihe voll wird — so prüft die App jeden BINGO!-Schein." },
-    galerie: { text: "Sechs Ansichten aus Fassung 1.0.22 im Dunkelmodus. Die Scheine darin sind Beispiele; die Statistik gehört zu Premium.", bilder: [
+    galerie: { text: "Neun Ansichten aus Fassung 1.0.22 im Dunkelmodus. Die Scheine darin sind Beispiele; die Statistik gehört zu Premium.", bilder: [
       { titel: "Der Einstieg", text: "Dein Schein liegt auf dem Schreibtisch, darunter der Tresor mit Stand und Fächern; der rote Knopf unten startet den Scan." },
+      { titel: "Nach dem Scan", text: "Oben steht, was aus dem Foto gelesen wurde. Zeitraum, Ziehungstage und Losnummer sind schon eingetragen." },
+      { titel: "Die Tippfelder", text: "Superzahl und Tippfelder wie auf dem Papier. Vor dem Speichern vergleichst du alles mit deinem Schein." },
       { titel: "Die Scheine", text: "Alle Scheine mit ihrem Stand, dazu Suche, Filter und Sortierung. Aktive Scheine und Archiv sind getrennt." },
-      { titel: "Schein erfassen", text: "Superzahl und Tippfelder wie auf dem Papier. Vor dem Speichern vergleichst du alles mit deinem Schein." },
       { titel: "Der Schein im Detail", text: "Der Stand mit Gewinnklasse und deine Tippfelder mit den Treffern." },
       { titel: "Alle Ziehungen", text: "BINGO!, Lotto 6aus49 und Eurojackpot getrennt, dazu die Zahl der Richtigen auf deinem Schein; ohne Premium sind es die letzten zehn." },
-      { titel: "Was die Zahlen sagen", text: "Premium: wie oft jede Zahl gezogen wurde, umschaltbar auf eigene Zahlen und Gewinne, je Zeitfenster und Ziehungstag." }
+      { titel: "BINGO! live", text: "Während der Sendung tippst du die gezogenen Zahlen im Raster an, gespeichert wird bei genau 22." },
+      { titel: "Was die Zahlen sagen", text: "Premium: wie oft jede Zahl gezogen wurde, umschaltbar auf eigene Zahlen und Gewinne, je Zeitfenster und Ziehungstag." },
+      { titel: "Die eigenen Gewinne", text: "Premium: Scheine, Einsatz und Gewinne nach Klasse. Beträge nennt die App nicht, sie schätzt auch keine." }
     ] },
+    szene: [
+      { titel: "Der Zettel auf dem Tisch", text: "Ein Foto genügt. Gelesen wird auf dem Gerät, danach löscht die App die Bildkopie.", bild: "bilder/app/scheinbar-scan-1022.webp" },
+      { titel: "Du hast das letzte Wort", text: "Vor dem Speichern vergleichst du das Gelesene mit dem Papier. Unsichere Stellen sind markiert.", bild: "bilder/app/scheinbar-erfassen-1022.webp" },
+      { titel: "Die Ziehung ist da", text: "Bei jedem Start holt die App neue Ziehungen und rechnet alle Scheine noch einmal durch.", bild: "bilder/app/scheinbar-ziehungen-1022.webp" },
+      { titel: "Treffer oder nicht", text: "Der Schein nennt die Gewinnklasse je Ziehung, die getroffenen Zahlen leuchten.", bild: "bilder/app/scheinbar-schein-1022.webp" }
+    ],
     funktionen: [
       { gruppe: "Erfassen", symbol: "scan", liste: [
         { symbol: "kamera", name: "Schein fotografieren", text: "Aus Kamera oder Galerie; ist der Text gelesen, löscht die App die Bildkopie." },
@@ -79,9 +91,9 @@ window.PRODUKT_DATEN = {
       { frage: "Kann ich meine Scheine sichern?", antwort: "Ja. „Daten sichern“ in den Einstellungen legt Scheine, Ziehungen, Darstellung und Sprache als Datei ab, „Sicherung einspielen“ holt sie zurück. Ohne Premium bleiben danach zehn Scheine aktiv, die übrigen kommen ins Archiv. Ist die Android-Sicherung ins Google-Konto eingeschaltet, sind die Scheine auch darin enthalten." },
       { frage: "Was brauche ich dafür?", antwort: "Ein 64-Bit-Handy ab Android 7.0, für den Scan mit Kamera. Die App gibt es auf Deutsch und Englisch. Ein Profil ist freiwillig." },
       { frage: "Was gilt, wenn ich nur an einem Ziehungstag spiele?", antwort: "Beim Schein wählst du die gespielten Ziehungstage, einen oder beide. Fehlt die Angabe, rechnet die App mit beiden und weist darauf hin; nachtragen kannst du sie über „Bearbeiten“." },
-      { frage: "Wann kommt die App in die Stores?", antwort: "ScheinBar läuft als Testfassung außerhalb der Stores und kommt über einen Update-Knopf in der App. Ein Store-Eintrag steht noch aus." }
+      { frage: "Wann kommt die App in die Stores?", antwort: "ScheinBar ist im Test. Die APK für Android lädst du hier auf der Seite, neue Fassungen holt danach der Update-Knopf in der App. Ein Store-Eintrag steht noch aus." }
     ],
-    abschluss: { titel: "Dein Schein, nachgerechnet.", text: "Fotografieren genügt — den Rest prüft die App.", stand: "Im Test — Testfassung außerhalb der Stores, noch nichts zu kaufen." }
+    abschluss: { titel: "Dein Schein, nachgerechnet.", text: "Fotografieren genügt — den Rest prüft die App.", stand: "Im Test — die Testfassung kann jeder laden, zu kaufen gibt es noch nichts." }
   },
   en: {
     fakten: ["Android", "BINGO! · Lotto · Eurojackpot", "Data on the device"],
@@ -93,14 +105,23 @@ window.PRODUKT_DATEN = {
       { symbol: "schild", titel: "Not gambling", text: "No betting, no ticket sales, no predictions — the app manages what has already been played." }
     ],
     erlebnis: { titel: "A BINGO! draw to try", kurz: "Drum", text: "The drum draws ball after ball onto a sample card and counts which line fills up — the same way the app checks every BINGO! ticket." },
-    galerie: { text: "Six views of version 1.0.22 in dark mode, shown in German. The tickets in them are examples; the statistics are part of Premium.", bilder: [
-      { titel: "The starting point", text: "Your ticket lies on the desk, below it the vault with status and compartments; the red button at the bottom starts the scan." },
-      { titel: "Your tickets", text: "Every ticket with its status, plus search, filters and sorting. Active tickets and archive are kept apart." },
-      { titel: "Capture a ticket", text: "Super number and number fields as on paper. Before saving you compare everything with your ticket." },
-      { titel: "The ticket in detail", text: "The status with prize tier, and your number fields with their hits." },
-      { titel: "Every draw", text: "BINGO!, Lotto 6aus49 and Eurojackpot apart, plus how many you got right on your ticket; without Premium it is the last ten." },
-      { titel: "What the numbers say", text: "Premium: how often each number was drawn, switchable to your own numbers and wins, per time window and draw day." }
+    galerie: { text: "Nine views of version 1.0.22 in dark mode, shown in German. The tickets in them are examples; the statistics are part of Premium.", bilder: [
+      { titel: "The way in", text: "Your ticket lies on the desk, with the safe and its compartments below; the red button at the bottom starts the scan." },
+      { titel: "After the scan", text: "The top line says what was read from the photo. Period, draw days and ticket number are already filled in." },
+      { titel: "The number fields", text: "Super number and number fields as on paper. Before saving, you compare everything with your ticket." },
+      { titel: "The tickets", text: "All tickets with their status, plus search, filters and sorting. Active tickets and archive are separate." },
+      { titel: "One ticket in detail", text: "The status with the prize tier and your number fields with the hits." },
+      { titel: "All draws", text: "BINGO!, Lotto 6aus49 and Eurojackpot kept apart, plus how many numbers match your ticket; without Premium you see the last ten." },
+      { titel: "BINGO! live", text: "During the show you tap the drawn numbers in the grid; it saves at exactly 22." },
+      { titel: "What the numbers say", text: "Premium: how often each number was drawn, switchable to your own numbers and wins, by time span and draw day." },
+      { titel: "Your own wins", text: "Premium: tickets, stakes and wins by tier. The app names no amounts and does not estimate any." }
     ] },
+    szene: [
+      { titel: "The slip on the table", text: "One photo is enough. It is read on the device, then the app deletes the image copy.", bild: "bilder/app/scheinbar-scan-1022.webp" },
+      { titel: "You have the last word", text: "Before saving, you compare what was read with the paper. Uncertain spots are marked.", bild: "bilder/app/scheinbar-erfassen-1022.webp" },
+      { titel: "The draw is in", text: "On every start the app fetches new draws and checks all tickets again.", bild: "bilder/app/scheinbar-ziehungen-1022.webp" },
+      { titel: "A hit or not", text: "The ticket names the prize tier per draw, and the matching numbers light up.", bild: "bilder/app/scheinbar-schein-1022.webp" }
+    ],
     funktionen: [
       { gruppe: "Capture", symbol: "scan", liste: [
         { symbol: "kamera", name: "Photograph the ticket", text: "From camera or gallery; once the text is read, the app deletes the image copy." },
@@ -152,8 +173,8 @@ window.PRODUKT_DATEN = {
       { frage: "Can I back up my tickets?", antwort: "Yes. “Back up data” in the settings saves tickets, draws, appearance and language as a file, and restoring brings them back. Without Premium ten tickets stay active afterwards and the rest go to the archive. If Android backup to your Google account is switched on, the tickets are included there too." },
       { frage: "What do I need?", antwort: "A 64-bit phone with Android 7.0 or later, with a camera for scanning. The app comes in German and English. A profile is optional." },
       { frage: "What if I only play one draw day?", antwort: "You choose the draw days played on the ticket, one or both. If that is missing, the app counts both and says so; you can add it later by editing the ticket." },
-      { frage: "When will it be in the stores?", antwort: "ScheinBar runs as a test build outside the stores and is updated through a button inside the app. A store listing is still to come." }
+      { frage: "When will it be in the stores?", antwort: "ScheinBar is in testing. You download the APK for Android here on the page; after that, the update button inside the app fetches new versions. A store listing is still to come." }
     ],
-    abschluss: { titel: "Your ticket, checked.", text: "A photo is enough — the app checks the rest.", stand: "In testing — test build outside the stores, nothing to buy yet." }
+    abschluss: { titel: "Your ticket, checked.", text: "A photo is enough — the app checks the rest.", stand: "In testing — anyone can download the test build, nothing to buy yet." }
   }
 };

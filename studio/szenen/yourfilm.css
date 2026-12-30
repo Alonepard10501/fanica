@@ -1,0 +1,34 @@
+/* Kinoszene YourFilm */
+.yf { background: var(--grund); }
+.yf-weg { height: 460vh; }
+.yf-buehne { position: sticky; top: 0; height: 100vh; height: 100svh; overflow: clip; contain: layout paint; isolation: isolate; background: #060403; }
+.yf-buehne > * { position: absolute; }
+.yf-grund, .yf-buehne > canvas { inset: 0; width: 100%; height: 100%; } .yf-grund img { width: 100%; height: 100%; object-fit: cover; }
+.yf-buehne::before, .yf-buehne::after { content: ""; position: absolute; z-index: 1; inset: 0 0 auto; height: 14%; background: linear-gradient(var(--grund), transparent); pointer-events: none; } .yf-buehne::after { inset: auto 0 0; height: 16%; background: linear-gradient(transparent, var(--grund)); }
+.yf-schild { z-index: 1; left: 0; top: 0; visibility: hidden; font: 400 clamp(1.25rem, 1.75vw, 2rem)/1.1 Slab, serif; color: #fff3da; text-shadow: 0 2px 16px #050302, 0 0 5px #050302; } .yf-schild b { font-weight: 400; } .yf-schild::before { content: ""; display: inline-block; vertical-align: middle; width: .55em; height: .55em; margin-right: .5em; border-radius: 50%; background: var(--akzent); box-shadow: 0 0 14px var(--akzent); }
+.yf-ring { z-index: 1; left: 0; top: 0; width: min(9vh, 90px); height: 31vh; border-radius: 14px; visibility: hidden; box-shadow: 0 0 0 3px #ffd68a, 0 0 46px 6px rgba(255, 205, 120, .5); }
+
+.yf-text { z-index: 3; visibility: hidden; left: var(--rand); width: 25vw; top: 32%; text-shadow: 0 2px 22px rgba(8, 5, 3, .95), 0 0 5px rgba(8, 5, 3, .85); }
+.yf-text h2 { font: var(--kopf); font-weight: 300; font-size: clamp(2.1rem, min(3.5vw, 6.5vh), 4rem); line-height: 1.06; } .yf-text p { margin-top: .9rem; font-size: clamp(1.1rem, 1.35vw, 1.42rem); line-height: 1.45; color: #f3e9d8; }
+.yf-text::before { content: ""; position: absolute; z-index: -1; inset: -40% -24%; background: radial-gradient(closest-side, rgba(8, 5, 3, .86), rgba(8, 5, 3, .58) 60%, transparent); }
+.yf[data-art=quer] .yf-text::before { inset: -100vh -16vw -100vh calc(var(--rand) * -1.2); background: linear-gradient(90deg, rgba(8, 5, 3, .9), rgba(8, 5, 3, .72) 50%, transparent); }
+
+/* Telefon */
+.yf-tel { z-index: 1; left: 0; top: 0; width: 540px; padding: 9px; border-radius: 72px; background: linear-gradient(105deg, #a2a5aa, #3a3c40 7%, #17181a 26%, #232528 72%, #5a5d62 93%, #c4c7cc); box-shadow: 0 50px 90px -20px rgba(0, 0, 0, .9), 0 0 0 1px rgba(0, 0, 0, .8), inset 0 0 6px rgba(255, 255, 255, .35); }
+.yf-tel::before, .yf-tel::after { content: ""; position: absolute; right: -4px; top: 21%; width: 5px; height: 7%; border-radius: 0 3px 3px 0; background: linear-gradient(90deg, #2a2c2f, #a9acb1); } .yf-tel::after { top: 31%; height: 12%; }
+.yf-glas { position: relative; overflow: hidden; border-radius: 63px; background: #05070b; border: 13px solid #030304; } .yf-glas + .yf-glas { position: absolute; inset: 9px; } .yf-glas img { width: 100%; height: 100%; object-fit: cover; }
+.yf-glas::after { content: ""; position: absolute; inset: 0; background: linear-gradient(118deg, rgba(255, 255, 255, .13), rgba(255, 255, 255, .02) 28%, transparent 40%); pointer-events: none; }
+.yf-tel { z-index: 2; } .yf-glas:nth-child(2) img { filter: saturate(.42) brightness(.72); }
+
+/* Hochformat */
+.yf[data-art=hoch] .yf-weg { height: 430vh; }
+[data-art=hoch] .yf-text:is(.t0, .t1, .t2, .t3) { left: 1.25rem; right: 1.25rem; width: auto; top: 5%; } [data-art=hoch] .yf-text h2 { font-size: clamp(1.9rem, 8.6vw, 2.8rem); } [data-art=hoch] .yf-text p { font-size: 1.08rem; margin-top: .55rem; }
+[data-art=hoch] .yf-buehne::before { height: 34%; background: linear-gradient(rgba(14, 9, 5, .95) 42%, transparent); } [data-art=hoch] .yf-ring { width: 34px; height: 15vh; border-radius: 9px; } [data-art=hoch] .yf-schild { font-size: 1.15rem; }
+
+@media (max-height: 790px) and (max-aspect-ratio: 17/20) {
+  .yf[data-art=hoch] .yf-text h2 { font-size: clamp(1.6rem, 7.6vw, 2.2rem); } .yf[data-art=hoch] .yf-text p, .yf[data-art=hoch] .yf-text.t1 p { font-size: .98rem; line-height: 1.38; margin-top: .4rem; }
+}
+
+/* Ruhige Fassung */
+.yf-still { padding-bottom: 4rem; } .yf-stillbild { height: min(56vw, 88vh); min-height: 60vh; overflow: hidden; } .yf-stillbild img { width: 100%; height: 100%; object-fit: cover; -webkit-mask-image: linear-gradient(transparent, #000 18% 74%, transparent); mask-image: linear-gradient(transparent, #000 18% 74%, transparent); }
+.yf-still ol { list-style: none; padding: 0 var(--rand); display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 15rem), 1fr)); gap: 3rem 2.5rem; } .yf-still .yf-tel { position: relative; width: 100%; max-width: 17rem; padding: 5px; border-radius: 36px; } .yf-still .yf-glas { border-width: 6px; border-radius: 31px; } .yf-still h2 { font: var(--kopf); font-size: 1.9rem; margin: 1.6rem 0 .5rem; } .yf-still p { color: var(--leise); }

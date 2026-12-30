@@ -6,53 +6,44 @@
 <title>Datenschutz — FaNiCa · Falk Carstensen</title>
 <meta name="description" content="Datenschutzerklärung der Entwickler-Website von Falk Carstensen (FaNiCa). Keine Cookies, kein Tracking.">
 <meta name="robots" content="noindex, follow">
-<meta name="theme-color" content="#07070A">
+<meta name="theme-color" content="#08090b">
 <meta name="color-scheme" content="dark">
 <link rel="icon" href="bilder/marke/favicon.svg" type="image/svg+xml">
-<link rel="stylesheet" href="style.css?v=20261230c">
-<link rel="stylesheet" href="gemeinsam.css?v=20261226a">
+<link rel="stylesheet" href="studio/recht.css?v=20261230e">
+<style>@media (prefers-reduced-motion: no-preference) { @view-transition { navigation: auto; } }</style>
 </head>
 <body>
-
-<div class="kulisse" aria-hidden="true"
-     style="background:linear-gradient(180deg,#000,#07070A 55%,#0A0509)"></div>
-<div class="seiten-grund" aria-hidden="true"></div>
-
-<header class="kopf fest">
- <div class="kopf-innen">
-  <a class="kopf-marke" href="index.html">
-    <img src="bilder/marke/icon-fanica.webp" alt="" width="30" height="30">
-    <span>FaNiCa<b>.</b></span>
-  </a>
-  <nav class="kopf-nav" aria-label="Navigation">
-    <a href="index.html" data-t="startseiteKurz">← Startseite</a>
-  </nav>
- </div>
+<a class="sprung" href="#inhalt" data-lang="de">Zum Inhalt springen</a>
+<a class="sprung" href="#content" data-lang="en" lang="en" hidden>Skip to content</a>
+<header class="kopf">
+  <a class="marke" href="index.html"><img src="bilder/marke/logo-fanica.webp" alt="FaNiCa Studio" width="109" height="58"></a>
+  <a class="schriftzug" href="index.html" aria-label="STUDIO, Startseite">STUDIO</a>
+  <button type="button" class="sprache" data-lang="de" data-nach="en" lang="en" aria-label="Switch to English" hidden>EN</button>
+  <button type="button" class="sprache" data-lang="en" data-nach="de" lang="de" aria-label="Auf Deutsch umschalten" hidden>DE</button>
 </header>
 
-<main class="rechtsseite">
-
-  <h1>Datenschutz</h1>
-  <p class="untertitel">Kurz, weil es wenig zu sagen gibt.</p>
-
-  <h2>Diese Website</h2>
-  <p>
-    Diese Seite setzt <strong>keine Cookies</strong>, bindet <strong>keine Schriften oder
-    Skripte von fremden Servern</strong> ein, misst nichts und legt kein Profil über dich
-    an. Einzige Verbindung nach außen sind die unten beschriebenen Live-Renndaten von
-    api.jolpi.ca, die die FaNiCa-Fun-Seite beim Aufruf lädt.
-    Es gibt kein Kontaktformular, keine Anmeldung und keine Analyse-Werkzeuge. Deshalb
-    erscheint auch kein Zustimmungsbanner — es gibt nichts, dem du zustimmen müsstest.
-  </p>
-  <p>
-    Die Sprachumschaltung merkt sich deine Wahl lokal in deinem Browser
-    (<code>localStorage</code>, bei gesperrtem Speicher nur im geöffneten Tab). Außerdem werden abgerufene Renndaten dort bis zu
-    6 Stunden zwischengespeichert. Beide Angaben verlassen dein Gerät nie und werden
-    nirgends übertragen.
-  </p>
-
-  <h2>Server-Protokolle</h2>
-  <p>
+<main data-lang="de" lang="de" id="inhalt" data-titel="Datenschutz — FaNiCa · Falk Carstensen">
+<div class="buehne-recht"><h1>Datenschutz</h1><p>Kurz, weil es wenig zu sagen gibt.</p></div>
+<nav class="wegweiser" aria-label="Rechtliches"><a href="index.html">Startseite</a><a href="impressum.html">Impressum</a><a href="datenschutz.html" aria-current="page">Datenschutz</a><a href="bildquellen.html">Bildquellen</a></nav>
+<div class="rechtsseite">
+  <section>
+    <h2>Diese Website</h2>
+    <div>
+<p>Diese Seite setzt <strong>keine Cookies</strong>, bindet <strong>keine Schriften oder Skripte von fremden Servern</strong> ein, misst nichts und legt kein Profil über dich an. Einzige Verbindung nach außen sind die unten beschriebenen Live-Renndaten von api.jolpi.ca, die die FaNiCa-Fun-Seite beim Aufruf lädt.</p>
+<p>Es gibt keine Anmeldung und keine Analyse-Werkzeuge. Deshalb erscheint auch kein Zustimmungsbanner — es gibt nichts, dem du zustimmen müsstest.</p>
+<p>Die Sprachumschaltung merkt sich deine Wahl lokal in deinem Browser (<code>localStorage</code>, bei gesperrtem Speicher nur im geöffneten Tab). Die Startseite merkt sich im geöffneten Tab, welche App zuletzt vorn stand (<code>sessionStorage</code>). Außerdem werden abgerufene Renndaten bis zu 6 Stunden zwischengespeichert. Diese Angaben verlassen dein Gerät nie und werden nirgends übertragen.</p>
+    </div>
+  </section>
+  <section>
+    <h2>Kontaktformular</h2>
+    <div>
+<p>Das Formular auf der Startseite <strong>sendet nichts an einen Server</strong>. Der Knopf öffnet dein eigenes E-Mail-Programm mit dem vorbereiteten Text. Erst wenn du dort auf Senden gehst, kommt deine Nachricht bei mir an.</p>
+    </div>
+  </section>
+  <section>
+    <h2>Server-Protokolle</h2>
+    <div>
+<p>
     Die Seite liegt auf GitHub Pages (GitHub Inc., 88 Colin P. Kelly Jr. Street, San
     Francisco, CA 94107, USA). Beim Abruf verarbeitet GitHub technisch notwendige
     Verbindungsdaten wie IP-Adresse, Zeitpunkt und abgerufene Datei. Darauf habe ich weder
@@ -60,18 +51,25 @@
     Interesse an der Bereitstellung der Website).
   </p>
   <p>
-    Auch die Testfassungen und das Programm SetUpLeiste liegen bei GitHub. Tippst du auf „APK
-    testen“, lädt dein Browser die Datei von dort; dabei fallen dieselben Verbindungsdaten an.
+    Auch die Testfassungen der Android-Apps und das Programm SetUpLeiste liegen bei GitHub.
+    Tippst du auf einen Knopf zum Herunterladen, lädt dein Browser die Datei direkt von dort;
+    dabei fallen dieselben Verbindungsdaten an. Wer eine Datei lädt, erfahre ich nicht, GitHub
+    zeigt mir nur die Zahl der Abrufe.
   </p>
 
-  <h2>Die Apps</h2>
-  <p>
+  
+    </div>
+  </section>
+  <section>
+    <h2>Die Apps</h2>
+    <div>
+<p>
     Die Apps speichern deine Inhalte grundsätzlich auf deinem Gerät und brauchen kein
     Konto bei mir. Einzelne Funktionen sprechen jedoch Dienste im Internet an:
   </p>
   <ul>
     <li>
-      <strong>FaNiCa Fun</strong> lädt F1-Renndaten und gleicht Tipprunden über die
+      <strong>FaNiCa Fun</strong> lädt Renndaten und gleicht Tipprunden über die
       Weiterleitungs-Server ntfy.sh und ntfy.envs.net ab. Für Bestätigungs- und Passwort-Codes
       geht deine E-Mail-Adresse an meinen Mail-Dienst bei Google (Apps Script), bei Einladungen
       auch die Adresse des Eingeladenen. Rückmeldungen kommen per Mail und über ntfy bei mir an,
@@ -112,8 +110,8 @@
       Store.
     </li>
     <li>
-      <strong>Campus Clash, YourFilm, Tankspur, ScheinBar und AblesBar</strong> fragen auf
-      Knopfdruck bei GitHub nach Updates. Die Erinnerung ans Ablesen in AblesBar entsteht auf
+      <strong>Campus Clash, YourFilm, Tankspur, ScheinBar, AblesBar, Grow All-In-One, ScoreWerk
+      und Topf&nbsp;&amp;&nbsp;Teig</strong> fragen auf Knopfdruck bei GitHub nach Updates. Die Erinnerung ans Ablesen in AblesBar entsteht auf
       dem Gerät; dafür wird nichts übertragen.
     </li>
     <li>
@@ -174,14 +172,15 @@
   </ul>
   <p>
     PROJECT EMPIRE ist eingestellt und wurde nie veröffentlicht; eine eigene Erklärung gibt es
-    deshalb nicht. ScoreWerk nutze ich nur privat, es wird nicht weitergegeben;
-    Kurse und Kennzahlen holt es aus frei zugänglichen Finanzquellen im Netz.
+    deshalb nicht. ScoreWerk ist ein privates Projekt, dessen Android-App du testen kannst.
+    Sie speichert alles auf dem Gerät und holt Kurse und Kennzahlen aus frei zugänglichen
+    Finanzquellen im Netz; dabei erfahren diese Dienste deine IP-Adresse und die abgefragten Werte.
     Topf&nbsp;&amp;&nbsp;Teig besteht aus zwei Büchern und einer App. Die Bücher verarbeiten keine Daten.
-    Die App nutze ich ebenfalls nur privat; sie legt alles auf dem Gerät ab und
-    geht nur für den Update-Knopf ins Netz.
+    Die App kannst du ebenfalls testen; sie legt alles auf dem Gerät ab und geht nur für den
+    Update-Knopf ins Netz.
   </p>
   <p>
-    Grow All-In-One ist eine Testfassung außerhalb der Stores und hat noch keine eigene
+    Grow All-In-One ist eine Testfassung nur für Erwachsene und hat noch keine eigene
     Erklärung. Die Daten liegen auf dem Gerät; Fotos gehen nur hinaus, wenn du die Bildanalyse
     mit eigenem Zugangsschlüssel einschaltest (an Anthropic) oder einen eigenen Rechner im
     Heimnetz einträgst. Mitgeschickt werden dann Angaben zum Durchgang: Sorte, Phase,
@@ -189,8 +188,13 @@
     bei GitHub nach Updates.
   </p>
 
-  <h2>Live-Renndaten (api.jolpi.ca)</h2>
-  <p>
+  
+    </div>
+  </section>
+  <section>
+    <h2>Live-Renndaten (api.jolpi.ca)</h2>
+    <div>
+<p>
     Die FaNiCa-Fun-Seite lädt aktuelle Renndaten (Kalender, Ergebnisse,
     nächstes Rennen) automatisch von der öffentlichen Quelle api.jolpi.ca (Jolpica/Ergast).
     Dabei erhält deren Server technisch bedingt deine IP-Adresse — weitere Daten gehen
@@ -198,53 +202,152 @@
     zwischengespeichert (<code>localStorage</code>), damit die Seite schneller lädt.
   </p>
 
-  <h2>Externe Links</h2>
-  <p>
+  
+    </div>
+  </section>
+  <section>
+    <h2>Externe Links</h2>
+    <div>
+<p>
     Die Knöpfe zu Google Play, App Store und GitHub (Testfassungen und SetUpLeiste) öffnen
     fremde Angebote. Erst wenn du einen dieser Knöpfe anklickst, entsteht eine Verbindung zum
     jeweiligen Anbieter. Ausnahme sind die oben beschriebenen Live-Renndaten, die beim
     Seitenaufruf automatisch geladen werden.
   </p>
 
-  <h2>Kontakt per E-Mail</h2>
-  <p>
+  
+    </div>
+  </section>
+  <section>
+    <h2>Kontakt per E-Mail</h2>
+    <div>
+<p>
     Schreibst du mir eine E-Mail, verarbeite ich deine Angaben ausschließlich zur Bearbeitung
     deiner Anfrage. Rechtsgrundlage ist Art. 6 Abs. 1 lit. b bzw. f DSGVO. Ich lösche die
     Nachrichten, sobald sie nicht mehr gebraucht werden.
   </p>
 
-  <h2>Deine Rechte</h2>
-  <p>
+  
+    </div>
+  </section>
+  <section>
+    <h2>Deine Rechte</h2>
+    <div>
+<p>
     Du hast das Recht auf Auskunft, Berichtigung, Löschung, Einschränkung der Verarbeitung,
     Datenübertragbarkeit und Widerspruch. Außerdem steht dir ein Beschwerderecht bei einer
     Datenschutz-Aufsichtsbehörde zu.
   </p>
 
-  <h2>Verantwortlich</h2>
-  <p>
-    Falk Carstensen · <a href="mailto:fanicafuntipp@gmail.com">fanicafuntipp@gmail.com</a><br>
-    Vollständige Anschrift im <a href="impressum.html">Impressum</a>.
-  </p>
-  <p class="leise">Stand: 30. Dezember 2026</p>
+  
+    </div>
+  </section>
+  <section>
+    <h2>Verantwortlich</h2>
+    <div>
+<p>Falk Carstensen · <a href="mailto:fanicafuntipp@gmail.com">fanicafuntipp@gmail.com</a><br>Vollständige Anschrift im <a href="impressum.html">Impressum</a>.</p>
+<p>Stand: 30. Dezember 2026</p>
+    </div>
+  </section>
+  <a class="heim" href="index.html">Zurück zur Startseite</a>
+</div>
+</main>
 
-  <p style="margin-top:3rem">
-    <a class="knopf knopf-rand" href="index.html">← Zurück zur Startseite</a>
-  </p>
-
+<main data-lang="en" lang="en" id="content" data-titel="Privacy — FaNiCa · Falk Carstensen" hidden>
+<div class="buehne-recht"><h1>Privacy</h1><p>Short, because there is little to say.</p></div>
+<nav class="wegweiser" aria-label="Legal"><a href="index.html">Home</a><a href="impressum.html">Legal notice</a><a href="datenschutz.html" aria-current="page">Privacy</a><a href="bildquellen.html">Image credits</a></nav>
+<div class="rechtsseite">
+  <section>
+    <h2>This website</h2>
+    <div>
+<p>This site sets <strong>no cookies</strong>, loads <strong>no fonts or scripts from other servers</strong>, measures nothing and builds no profile of you. The only outside connection is the live race data from api.jolpi.ca described below, which the FaNiCa Fun page loads when you open it.</p>
+<p>There is no login and no analytics. That is why there is no consent banner — there is nothing for you to agree to.</p>
+<p>The language switch remembers your choice locally in your browser (<code>localStorage</code>, or only in the open tab if storage is blocked). The home page remembers in the open tab which app was last in front (<code>sessionStorage</code>). Race data is also cached for up to 6 hours. None of this ever leaves your device.</p>
+    </div>
+  </section>
+  <section>
+    <h2>Contact form</h2>
+    <div>
+<p>The form on the home page <strong>sends nothing to a server</strong>. The button opens your own email program with the prepared text. Your message only reaches me once you press send there.</p>
+    </div>
+  </section>
+  <section>
+    <h2>Server logs</h2>
+    <div>
+<p>The site is hosted on GitHub Pages (GitHub Inc., 88 Colin P. Kelly Jr. Street, San Francisco, CA 94107, USA). When a page is requested, GitHub processes technically necessary connection data such as IP address, time and requested file. I have neither influence on nor access to it. The legal basis is Art. 6(1)(f) GDPR (legitimate interest in providing the website).</p>
+<p>The test versions of the Android apps and the SetUpLeiste program are also hosted on GitHub. If you tap a download button, your browser loads the file directly from there and the same connection data arises. I do not learn who downloads a file; GitHub only shows me the number of downloads.</p>
+    </div>
+  </section>
+  <section>
+    <h2>The apps</h2>
+    <div>
+<p>The apps generally store your content on your device and need no account with me. Some functions do contact services on the internet:</p>
+<ul>
+<li><strong>FaNiCa Fun</strong> loads race data and syncs prediction groups via the relay servers ntfy.sh and ntfy.envs.net. For confirmation and password codes your email address goes to my mail service at Google (Apps Script), for invitations also the address of the invited person. Feedback reaches me by mail and via ntfy, diagnostics at the press of a button via ntfy.</li>
+<li><strong>Instinct Scoring</strong> looks up tournaments and updates online when you tap, and the state of your subscription in the store at start. The app only loads an unlock list for Premium if you are signed in with a profile and do not have Premium+ yet; your email address is not sent. Purchases go through the store. The course search sends the postcode to Nominatim and the coordinates to Overpass (services for OpenStreetMap data).</li>
+<li><strong>Instinct Familie</strong> (not yet available) sends the coordinates of the chosen place and the text of the place search to Open-Meteo for the weather, and a postcode to zippopotam.us. The scoring part uses the same services as Instinct Scoring.</li>
+<li><strong>Campus Clash</strong> reports game ID, player name, level, subject levels, strength, points and the title, gender and colour of the character to ntfy.sh and ntfy.envs.net, even without friends. Alliance chat and member list are additionally encrypted; invitations, direct messages and player status are not. An invitation contains the key of the alliance.</li>
+<li><strong>YourFilm</strong> only sends an extract of your collection via ntfy.sh or ntfy.envs.net if you have connected friends, together with a random ID of the app and your display name. Lending messages work the same way — over HTTPS, but not end-to-end encrypted. Once you have viewed your friend code, the app connects to these servers for up to 30 days even without friends, without sending anything from the collection. Barcodes are looked up at UPCitemdb, also when you open a film that has no price; film titles at Wikidata, Wikipedia and Cinemeta, and with your own key also at TMDb.</li>
+<li><strong>ScheinBar</strong> loads the draws and checks the subscription in the store; <strong>NeonPunkt</strong> and <strong>ZeitAnker</strong> only need a connection for the subscription in the store.</li>
+<li><strong>Campus Clash, YourFilm, Tankspur, ScheinBar, AblesBar, Grow All-In-One, ScoreWerk and Topf&nbsp;&amp;&nbsp;Teig</strong> ask GitHub for updates at the press of a button. The reading reminder in AblesBar is created on the device; nothing is transmitted for it.</li>
+<li><strong>SetUpLeiste</strong> continuously contacts the Cloudflare server 1.1.1.1 for its ping display and loads test data from speed.cloudflare.com for the line measurement only at the press of a button; its values stay in %APPDATA%\SetUpLeiste.</li>
+</ul>
+<p>Where the camera reads text or codes — in Campus Clash, YourFilm, Tankspur, ScheinBar and AblesBar — Google’s ML&nbsp;Kit is built in. A component that comes with it (Google Data Transport) sends technical usage data to Google, without any action by the app and without a way to turn it off; according to Google, images and your entries are not part of it, and I receive none of it. The Android backup (in your Google account if enabled, and when moving to a new device) includes the data of FaNiCa Fun, Instinct Scoring, Instinct Familie, ZeitAnker, Tankspur, ScheinBar, AblesBar and Grow All-In-One, and for NeonPunkt the score, purchase and trial state and language; Campus Clash and YourFilm are excluded. The details are in the policy of each app (in German):</p>
+<ul>
+<li><a href="https://alonepard10501.github.io/instinct-scoring/datenschutz.html" target="_blank" rel="noopener" hreflang="de">Instinct Scoring — privacy policy</a></li>
+<li><a href="https://alonepard10501.github.io/fanica-fun/datenschutz.html" target="_blank" rel="noopener" hreflang="de">FaNiCa Fun — privacy policy</a></li>
+<li><a href="https://alonepard10501.github.io/fanica-fun/neonpunkt-datenschutz.html" target="_blank" rel="noopener" hreflang="de">NeonPunkt — privacy policy</a></li>
+<li><a href="https://alonepard10501.github.io/fanica-fun/zeitanker-datenschutz.html" target="_blank" rel="noopener" hreflang="de">ZeitAnker — privacy policy</a></li>
+<li><a href="https://alonepard10501.github.io/fanica-fun/tankspur-datenschutz.html" target="_blank" rel="noopener" hreflang="de">Tankspur — privacy policy</a></li>
+<li><a href="https://alonepard10501.github.io/fanica-fun/yourfilm-datenschutz.html" target="_blank" rel="noopener" hreflang="de">YourFilm — privacy policy</a></li>
+<li><a href="https://alonepard10501.github.io/fanica-fun/campus-clash-datenschutz.html" target="_blank" rel="noopener" hreflang="de">Campus Clash — privacy policy</a></li>
+<li><a href="https://alonepard10501.github.io/fanica-fun/scheinbar-datenschutz.html" target="_blank" rel="noopener" hreflang="de">ScheinBar — privacy policy</a></li>
+<li><a href="https://alonepard10501.github.io/fanica-fun/ablesebar-datenschutz.html" target="_blank" rel="noopener" hreflang="de">AblesBar — privacy policy</a> (still under its old name AbleseBar)</li>
+</ul>
+<p>PROJECT EMPIRE has been discontinued and was never released, so it has no policy of its own. ScoreWerk is a private project whose Android app you can test. It stores everything on the device and gets prices and key figures from freely accessible financial sources online; these services learn your IP address and the requested values. Topf&nbsp;&amp;&nbsp;Teig consists of two books and an app. The books process no data. You can test the app as well; it keeps everything on the device and only goes online for the update button.</p>
+<p>Grow All-In-One is a test version for adults only and has no policy of its own yet. The data stays on the device; photos only leave it if you turn on image analysis with your own access key (to Anthropic) or enter your own computer on the home network. Details of the grow are then sent along: strain, phase, readings, lamp, area and the latest findings. At the press of a button the app also asks GitHub for updates.</p>
+    </div>
+  </section>
+  <section>
+    <h2>Live race data (api.jolpi.ca)</h2>
+    <div>
+<p>The FaNiCa Fun page automatically loads current race data (calendar, results, next race) from the public source api.jolpi.ca (Jolpica/Ergast). For technical reasons that server receives your IP address — no other data is sent. The race data is cached locally in your browser for up to 6 hours (<code>localStorage</code>) so that the page loads faster.</p>
+    </div>
+  </section>
+  <section>
+    <h2>External links</h2>
+    <div>
+<p>The buttons for Google Play, App Store and GitHub (test versions and SetUpLeiste) open third-party offers. A connection to the provider is only made when you click one of these buttons. The exception is the live race data described above, which is loaded automatically with the page.</p>
+    </div>
+  </section>
+  <section>
+    <h2>Contact by email</h2>
+    <div>
+<p>If you write me an email, I process your details only to handle your request. The legal basis is Art. 6(1)(b) or (f) GDPR. I delete the messages as soon as they are no longer needed.</p>
+    </div>
+  </section>
+  <section>
+    <h2>Your rights</h2>
+    <div>
+<p>You have the right to access, rectification, erasure, restriction of processing, data portability and objection. You may also lodge a complaint with a data protection supervisory authority.</p>
+    </div>
+  </section>
+  <section>
+    <h2>Responsible</h2>
+    <div>
+<p>Falk Carstensen · <a href="mailto:fanicafuntipp@gmail.com">fanicafuntipp@gmail.com</a><br>Full address in the <a href="impressum.html">legal notice</a>.</p>
+<p>As of 30 December 2026. The German version is authoritative.</p>
+    </div>
+  </section>
+  <a class="heim" href="index.html">Back to the home page</a>
+</div>
 </main>
 
 <footer class="fuss">
-  <div class="huelle">
-    <div class="fuss-unten">
-      <nav class="fuss-links" aria-label="Rechtliches">
-        <a href="impressum.html">Impressum</a>
-        <a href="datenschutz.html">Datenschutz</a>
-        <a href="bildquellen.html">Bildquellen</a>
-      </nav>
-      <span>© 2026 FaNiCa · Falk Carstensen</span>
-    </div>
-  </div>
+  <p><img src="bilder/marke/logo-fanica.webp" alt="" width="109" height="58"> © 2026 FaNiCa · Falk Carstensen</p>
+  <nav data-lang="de" lang="de" aria-label="Fußzeile"><a href="index.html">Startseite</a><a href="impressum.html">Impressum</a><a href="datenschutz.html">Datenschutz</a><a href="bildquellen.html">Bildquellen</a></nav>
+  <nav data-lang="en" lang="en" aria-label="Footer" hidden><a href="index.html">Home</a><a href="impressum.html">Legal notice</a><a href="datenschutz.html">Privacy</a><a href="bildquellen.html">Image credits</a></nav>
 </footer>
-
+<script src="studio/recht.js?v=20261230e"></script>
 </body>
 </html>
