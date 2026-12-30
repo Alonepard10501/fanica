@@ -38,11 +38,11 @@ window.PRODUKT_DATEN = {
         { symbol: "stapel", name: "Gesamtzähler", text: "Alle Klicks über alle Runden hinweg." }
       ] },
       { gruppe: "Rund ums Spiel", symbol: "telefon", liste: [
-        { symbol: "monitor", name: "Widget", text: "Der Punkt auf dem Startbildschirm — ein Tipp darauf zählt wie in der App." },
+        { symbol: "monitor", name: "Widget", text: "Der Punkt auf dem Startbildschirm — ein Tipp darauf zählt für die Runde, aber nicht für „Meiste Klicks pro Sitzung“." },
         { symbol: "download", name: "Nichts geht verloren", text: "Punkt, Klicks und Spielzeit bleiben nach dem Schließen genau erhalten." },
         { symbol: "globus", name: "16 Sprachen", text: "Deutsch, Englisch, Spanisch, Französisch, Italienisch, Portugiesisch, Niederländisch, Polnisch, Türkisch, Russisch, Ukrainisch, Arabisch, Hindi, Chinesisch, Japanisch und Koreanisch." },
         { symbol: "buch", name: "Einführung", text: "Zehn Seiten erklären beim ersten Start alles, jederzeit über „? Einführung“ wieder aufrufbar." },
-        { symbol: "wiederholen", name: "Reset", text: "Die Runde beginnt von vorn, die Klicks stehen wieder auf null." }
+        { symbol: "wiederholen", name: "Reset", text: "Pausiert die Runde ohne Premium bei 500 Klicks, trägt dieser Knopf sie in die Bestenliste ein und führt zurück zum Start." }
       ] }
     ],
     schritte: [
@@ -103,11 +103,11 @@ window.PRODUKT_DATEN = {
         { symbol: "stapel", name: "Total counter", text: "All clicks across all rounds." }
       ] },
       { gruppe: "Around the game", symbol: "telefon", liste: [
-        { symbol: "monitor", name: "Widget", text: "The dot on your home screen — a tap on it counts just like in the app." },
+        { symbol: "monitor", name: "Widget", text: "The dot on your home screen — a tap on it counts for the round, but not for “Most clicks per session”." },
         { symbol: "download", name: "Nothing gets lost", text: "Dot, clicks and play time are kept exactly when you close the app." },
         { symbol: "globus", name: "16 languages", text: "German, English, Spanish, French, Italian, Portuguese, Dutch, Polish, Turkish, Russian, Ukrainian, Arabic, Hindi, Chinese, Japanese and Korean." },
         { symbol: "buch", name: "Guide", text: "Ten pages explain everything on first start; reopen any time via “? Guide”." },
-        { symbol: "wiederholen", name: "Reset", text: "The round starts over, clicks back to zero." }
+        { symbol: "wiederholen", name: "Reset", text: "When a round without Premium pauses at 500 clicks, this button adds it to the leaderboard and takes you back to the start." }
       ] }
     ],
     schritte: [

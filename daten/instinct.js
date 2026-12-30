@@ -17,7 +17,7 @@ window.PRODUKT_DATEN = {
       { symbol: "ziel", titel: "Ein Tipp je Treffer", text: "Trefferzone antippen, die App rechnet die Punkte im gewählten Wertungssystem aus." },
       { symbol: "offline", titel: "Werten ohne Netz", text: "Runden, Parcours und Statistik liegen auf dem Gerät, ohne Werbung und ohne Tracking — im Wald wie zu Hause." },
       { symbol: "telefon", titel: "Gebaut für draußen", text: "Große, erhabene Tasten für Spot, Kill, Körper und Vorbei, gut zu treffen auch mit Handschuh." },
-      { symbol: "schild", titel: "Der Schütze entscheidet", text: "Die App bewertet und korrigiert nichts. Abgeschlossene Runden bleiben unverändert." }
+      { symbol: "schild", titel: "Der Schütze entscheidet", text: "Die App bewertet und korrigiert nichts. Treffer und Punkte abgeschlossener Runden bleiben unverändert." }
     ],
     erlebnis: { titel: "Fünf Wertungssysteme, eine Scheibe", kurz: "Scheibe", text: "Tipp auf eine Zone — du siehst sofort, was sie in jedem System zählt. Genau diese Umrechnung nimmt dir die App im Parcours ab." },
     galerie: { text: "Sechs Aufnahmen aus Fassung 1.10.0 im Dunkelmodus. Schützen, Parcours und Punkte darin sind Beispiele.", bilder: [
@@ -45,7 +45,7 @@ window.PRODUKT_DATEN = {
         { symbol: "rechner", name: "Spine-Rechner", text: "Empfiehlt den passenden Holzspine in Pfund und Carbonspine als Zahl und übernimmt ihn als Pfeilsetup (Premium)." }
       ] },
       { gruppe: "Statistik (Premium)", symbol: "diagramm", liste: [
-        { symbol: "diagramm", name: "Schnitt und Trefferquote", text: "Punkteschnitt, Trefferquote je Zone, Ziele, Pfeile und Bestwert aus deinen letzten zehn Runden." },
+        { symbol: "diagramm", name: "Schnitt und Trefferquote", text: "Punkteschnitt und Trefferquote je Zone aus deinen letzten zehn Runden. Runden, Ziele, Pfeile und Rekord zählen über alle abgeschlossenen Runden." },
         { symbol: "kurve", name: "Punkteverlauf", text: "Deine Punkte über die Zeit als Liniendiagramm." },
         { symbol: "hoch", name: "Zuggewicht-Vergleich", text: "Mit welcher Bogenstärke du tatsächlich besser triffst." },
         { symbol: "stern", name: "Nach Tierart", text: "Der Punkteschnitt je Tiermotiv zeigt, welche Ziele dir liegen." },
@@ -84,11 +84,11 @@ window.PRODUKT_DATEN = {
     },
     fragen: [
       { frage: "Was kostet Instinct Scoring?", antwort: "Die App ist gratis, und Runden werten bleibt kostenlos. Premium kostet 1,99 €, Premium+ 2,99 € — im App Store je Monat, bei Google Play je vier Wochen. Im Jahr sind es 19,99 € bzw. 29,99 €." },
-      { frage: "Brauche ich Internet oder ein Konto?", antwort: "Zum Werten nicht, und ein Konto brauchst du nie; das Profil liegt auf deinem Gerät. Netz brauchen nur Turnierliste, Parcours-Suche, Updates und der Abo-Kauf. Die Parcours-Suche schickt dafür die Postleitzahl an OpenStreetMap-Dienste." },
+      { frage: "Brauche ich Internet oder ein Konto?", antwort: "Zum Werten nicht, und ein Konto brauchst du nie; das Profil liegt auf deinem Gerät. Netz brauchen nur Turnierliste, Parcours-Suche, Updates und das Abo, dessen Stand die App beim Start im Store abfragt. Bist du mit einem Profil angemeldet und hast noch kein Premium+, lädt sie außerdem eine Freischaltliste für Premium. Die Parcours-Suche schickt dafür die Postleitzahl an OpenStreetMap-Dienste." },
       { frage: "Welche Wertungen kennt die App?", antwort: "IFAA Hunter mit 20/16/12, IFAA Animal mit bis zu drei Pfeilen (20/16/12, dann 14/10/8, dann 8/6/4), WA 3D mit 11/10/8/5, Scheibe mit 5/4/3 und Freizeit 3D mit 20/18/16/14/10/8. Die Punkte können von der aktuellen Verbandsregel abweichen; für dein Turnier legst du eine eigene Variante mit eigenen Punkten an." },
       { frage: "Auf welchen Geräten läuft die App?", antwort: "Auf iPhone und iPad ab iOS 15, auf Android ab Version 7.0. Bei Google Play ist sie noch im Test." },
       { frage: "Was geht ohne Abo nicht?", antwort: "Statistik, Profil, Turniere, Spine-Rechner, Gruppen, das Löschen von Einträgen und das Einspielen einer Sicherung brauchen Premium. Die Historie zeigt gratis die letzte Runde, mit Premium die letzten drei und mit Premium+ alle." },
-      { frage: "Wie kündige ich das Abo?", antwort: "Im App Store oder bei Google Play unter „Abos“. Der Knopf „Premium beenden“ in der App kündigt das Abo nicht." },
+      { frage: "Wie kündige ich das Abo?", antwort: "Im App Store oder bei Google Play unter „Abos“. In der App führt „Abo verwalten“ dorthin. „Premium beenden“ siehst du nur in der kostenlosen Testzeit; der Knopf beendet nur diese." },
       { frage: "Wer steckt hinter der App?", antwort: "Instinct Scoring entsteht in Kooperation von Bogensport Instinct und FaNiCa Fun — entwickelt von Bogenschützen für Bogenschützen." }
     ],
     abschluss: { titel: "Dein Parcours. Deine Leistung. Dein Fortschritt.", text: "Der Schütze entscheidet. Die App dokumentiert.", stand: "Im App Store erhältlich — bei Google Play noch im Test." }
@@ -100,20 +100,20 @@ window.PRODUKT_DATEN = {
       { symbol: "ziel", titel: "One tap per hit", text: "Tap the hit zone; the app works out the points in the chosen scoring system." },
       { symbol: "offline", titel: "Scores without a signal", text: "Rounds, courses and statistics are kept on the device, without ads or tracking — in the woods as at home." },
       { symbol: "telefon", titel: "Built for outdoors", text: "Large raised buttons for spot, kill, body and miss, easy to hit even with a glove." },
-      { symbol: "schild", titel: "The archer decides", text: "The app neither judges nor corrects. Finished rounds stay unchanged." }
+      { symbol: "schild", titel: "The archer decides", text: "The app neither judges nor corrects. Hits and points of finished rounds stay unchanged." }
     ],
     erlebnis: { titel: "Five scoring systems, one target", kurz: "Target", text: "Tap a zone and see at once what it counts in every system. That is exactly the conversion the app does for you on the course." },
     galerie: { text: "Six screens from version 1.10.0 in dark mode. The archers, course and points in them are examples; the screens show the German version.", bilder: [
       { titel: "The home screen", text: "New round, profile, spine calculator and statistics — the green button leads straight to the round." },
       { titel: "Target by target", text: "The animal with distance, peg and slope at the top, below it large hit buttons for spot, kill, body and miss for each archer." },
       { titel: "The result", text: "The podium with places one to three, followed by key figures and every archer with their average." },
-      { titel: "Your own course", text: "Every target with animal, distance, peg and slope; rounds and pictures have tabs of their own." },
+      { titel: "Your own course", text: "Every target with animal, distance, peg and slope; rounds and photos have tabs of their own." },
       { titel: "The statistics", text: "Average score, hit rate per zone and record, filtered by archer, draw weight and scoring mode." },
       { titel: "The gear", text: "Bows with draw weight and arrow setups with spine and weight on one page." }
     ] },
     funktionen: [
       { gruppe: "Round", symbol: "ziel", liste: [
-        { symbol: "ziel", name: "Five scoring systems", text: "IFAA Hunter, IFAA Animal, target face, WA 3D and Club 3D, each with a choice of variant. You can also set up your own with 1 to 3 arrows per target and your own points per zone." },
+        { symbol: "ziel", name: "Five scoring systems", text: "IFAA Hunter, IFAA Animal, target face, WA 3D and Leisure 3D (20), each with a choice of variant. You can also set up your own with 1 to 3 arrows per target and your own points per zone." },
         { symbol: "wiederholen", name: "Training or tournament", text: "A switch sets whether the round is saved as training or as a tournament." },
         { symbol: "gruppe", name: "Several archers", text: "Several archers in the same round, up to three for free. Unlimited archers, groups, and custom colours and symbols with Premium, teams in duel mode with Premium+." },
         { symbol: "duell", name: "Duel mode", text: "Teams compete against each other, their points are added up (Premium+)." },
@@ -121,14 +121,14 @@ window.PRODUKT_DATEN = {
         { symbol: "uhr", name: "Pause and resume", text: "A running round can be continued later at any time." }
       ] },
       { gruppe: "Courses and gear", symbol: "ort", liste: [
-        { symbol: "ort", name: "Your own courses", text: "Every target with animal, distance, peg and slope — set up once, always in the round. Target photos are free and kept in the “Pictures” tab." },
+        { symbol: "ort", name: "Your own courses", text: "Every target with animal, distance, peg and slope — set up once, always in the round. Target photos are free and kept in the “Photos” tab." },
         { symbol: "suche", name: "Course search", text: "Find archery ranges and courses in Germany, Austria and Switzerland by postcode and radius, using OpenStreetMap data (Premium+)." },
         { symbol: "pfeil", name: "Bows and arrow setups", text: "Type, draw weight, bow length and brace height, plus shaft, spine, length, FOC, fletching and point." },
         { symbol: "stapel", name: "Gear per round", text: "The gear is recorded for each round — the history stays right even after a change." },
         { symbol: "rechner", name: "Spine calculator", text: "Recommends the matching wood spine in pounds and carbon spine as a number and saves it as an arrow setup (Premium)." }
       ] },
       { gruppe: "Statistics (Premium)", symbol: "diagramm", liste: [
-        { symbol: "diagramm", name: "Average and hit rate", text: "Average score, hit rate per zone, targets, arrows and best score from your last ten rounds." },
+        { symbol: "diagramm", name: "Average and hit rate", text: "Average score and hit rate per zone from your last ten rounds. Rounds, targets, arrows and record count across all finished rounds." },
         { symbol: "kurve", name: "Score history", text: "Your points over time as a line chart." },
         { symbol: "hoch", name: "Draw weight comparison", text: "Which bow weight you actually hit better with." },
         { symbol: "stern", name: "By animal", text: "The average per animal shows which targets suit you." },
@@ -167,11 +167,11 @@ window.PRODUKT_DATEN = {
     },
     fragen: [
       { frage: "What does Instinct Scoring cost?", antwort: "The app is free, and scoring rounds stays free. Premium costs €1.99, Premium+ €2.99 — per month on the App Store, every four weeks on Google Play. A year costs €19.99 or €29.99." },
-      { frage: "Do I need internet or an account?", antwort: "Not for scoring, and you never need an account; the profile is kept on your device. Only the tournament list, course search, updates and buying a subscription need a connection. The course search sends the postcode to OpenStreetMap services." },
-      { frage: "Which scoring systems does it know?", antwort: "IFAA Hunter with 20/16/12, IFAA Animal with up to three arrows (20/16/12, then 14/10/8, then 8/6/4), WA 3D with 11/10/8/5, target face with 5/4/3 and Club 3D with 20/18/16/14/10/8. The points may differ from the current federation rules; for your tournament you can set up your own variant with your own points." },
+      { frage: "Do I need internet or an account?", antwort: "Not for scoring, and you never need an account; the profile is kept on your device. Only the tournament list, course search, updates and the subscription need a connection; the app checks its status with the store at launch. If you are signed in with a profile and don’t have Premium+ yet, it also loads a list of Premium unlocks. The course search sends the postcode to OpenStreetMap services." },
+      { frage: "Which scoring systems does it know?", antwort: "IFAA Hunter with 20/16/12, IFAA Animal with up to three arrows (20/16/12, then 14/10/8, then 8/6/4), WA 3D with 11/10/8/5, target face with 5/4/3 and Leisure 3D (20) with 20/18/16/14/10/8. The points may differ from the current federation rules; for your tournament you can set up your own variant with your own points." },
       { frage: "Which devices does the app run on?", antwort: "iPhone and iPad with iOS 15 or later, Android 7.0 or later. On Google Play it is still in testing." },
       { frage: "What needs a subscription?", antwort: "Statistics, profile, tournaments, spine calculator, groups, deleting entries and restoring a backup need Premium. The history shows the last round for free, the last three with Premium and all of them with Premium+." },
-      { frage: "How do I cancel the subscription?", antwort: "In the App Store or on Google Play under “Subscriptions”. The “End Premium” button in the app does not cancel the subscription." },
+      { frage: "How do I cancel the subscription?", antwort: "In the App Store or on Google Play under “Subscriptions”. “Manage subscription” in the app takes you there. “End Premium” only appears during the free trial and ends just that." },
       { frage: "Who is behind the app?", antwort: "Instinct Scoring is a cooperation between Bogensport Instinct and FaNiCa Fun — made by archers for archers." }
     ],
     abschluss: { titel: "Your course. Your performance. Your progress.", text: "The archer decides. The app documents.", stand: "Available on the App Store — still in testing on Google Play." }

@@ -37,13 +37,13 @@ window.PRODUKT_DATEN = {
         { symbol: "kalender", name: "Eine Ablesung im Monat", text: "Je Zähler und Monat gilt ein Stand; ein zweiter ersetzt den ersten." },
         { symbol: "glocke", name: "Warnung bei Sprüngen", text: "Ist der Verbrauch mindestens fünfmal so hoch wie im Schnitt der letzten Monate, fragt die App vor dem Speichern nach." },
         { symbol: "uhr", name: "Erinnerung", text: "Auf Wunsch eine Mitteilung am letzten Tag des Monats, nur wenn noch Zähler offen sind. Die Uhrzeit stellst du ein." },
-        { symbol: "wiederholen", name: "Zählerwechsel", text: "Fällt der Stand unter den alten, fragt die App nach dem Anfangsstand des neuen Zählers. Was der alte Zähler seit der letzten Ablesung noch gezählt hat, rechnet die App nicht mit." }
+        { symbol: "wiederholen", name: "Zählerwechsel", text: "Fällt der Stand unter den alten, fragt die App nach dem Anfangsstand des neuen Zählers und, wenn du ihn kennst, nach dem letzten Stand des alten. Lässt du den weg, fehlt der Verbrauch bis zum Tausch." }
       ] },
       { gruppe: "Objekt", symbol: "haus", liste: [
         { symbol: "stift", name: "Erstanlage in fünf Schritten", text: "Art, Adresse, Wohnung, Mietvertrag mit Stichtag und Zähler — Pflicht ist nur die Bezeichnung." },
         { symbol: "haus", name: "Wohnsituation", text: "Mietwohnung, Zweifamilienhaus mit eigener Wohnung oder Mehrfamilienhaus — das Zähler-Set passt sich an." },
         { symbol: "ebenen", name: "Wohnung und Haus", text: "Wohnungs- und Hauszähler getrennt, eigene Zähler lassen sich ergänzen oder abschalten." },
-        { symbol: "kalender", name: "Freier Stichtag", text: "Die Abrechnungsperiode endet zum Kalenderjahr (31.12.) oder an einem eigenen Stichtag, etwa dem 31. Mai laut Mietvertrag." },
+        { symbol: "kalender", name: "Eigener Stichtag", text: "Die Abrechnungsperiode endet zum Kalenderjahr (31.12.) oder an einem anderen Monatsende, etwa dem 31. Mai laut Mietvertrag. Gerechnet wird in ganzen Monaten." },
         { symbol: "ordner", name: "Mehrere Objekte", text: "„Neues Objekt (Umzug)“ legt einen eigenen Datenraum an, das alte bleibt einsehbar." }
       ] },
       { gruppe: "Kosten", symbol: "euro", liste: [
@@ -60,7 +60,7 @@ window.PRODUKT_DATEN = {
         { symbol: "kurve", name: "Drei Diagramme", text: "Monatsverbrauch je Jahr, Jahressummen und Kostenverlauf." },
         { symbol: "wiederholen", name: "Vorjahr im Blick", text: "Die Übersicht stellt den Verbrauch dem Vorjahr gegenüber." },
         { symbol: "diagramm", name: "Bereichsseiten", text: "Gas, Wasser und Strom einzeln, mit Monatsverbrauch und Jahresvergleich." },
-        { symbol: "download", name: "CSV-Einfuhr und -Ausfuhr", text: "Ablesungen, Kostensätze und Stammdaten einlesen und ausgeben; jede übersprungene Zeile wird mit Grund gemeldet. Eigene Posten sind nur in der Sicherungsdatei enthalten." },
+        { symbol: "download", name: "CSV-Einfuhr und -Ausfuhr", text: "Ablesungen, Kostensätze und Stammdaten einlesen und ausgeben; jede übersprungene Zeile wird mit Grund gemeldet. Eigene Posten gehören zu den Kostensätzen." },
         { symbol: "export", name: "Sicherung", text: "Alle Daten des gewählten Objekts als Datei sichern und in dasselbe Objekt wieder einspielen, bei mehreren Objekten je eine Sicherung. Prüfe vor dem Einspielen, welches Objekt gewählt ist." },
         { symbol: "palette", name: "Farben und Sprache", text: "Bereichsfarben aus gedeckten Tönen, hell oder dunkel, Deutsch oder Englisch." }
       ] }
@@ -81,9 +81,9 @@ window.PRODUKT_DATEN = {
       { frage: "Kostet AblesBar etwas?", antwort: "Die Testfassung ist kostenlos; eine Bezahlfunktion gibt es in der App nicht." },
       { frage: "Muss ich jeden Zähler fotografieren?", antwort: "Nein. Die Eingabe von Hand ist gleichwertig. Ein Foto liefert nur einen Vorschlag, den du bestätigst oder korrigierst." },
       { frage: "Kann ich damit für Mieter abrechnen?", antwort: "Noch nicht. Die App rechnet die eigene Wohnung; Kosten auf weitere Wohneinheiten verteilt sie bisher nicht." },
-      { frage: "Welche Angaben brauchen die Heizkosten?", antwort: "Zustandszahl, Brennwert und Flächen trägst du selbst ein; sie stehen auf der Gasrechnung und im Mietvertrag. Ohne sie bleiben die Heizkosten unvollständig. In einer Mietwohnung mit eigenem Gaszähler stellst du den Verbrauchsanteil auf 100 %." },
+      { frage: "Welche Angaben brauchen die Heizkosten?", antwort: "Zustandszahl, Brennwert und Flächen trägst du selbst ein; sie stehen auf der Gasrechnung und im Mietvertrag. Ohne sie bleiben die Heizkosten unvollständig. Gibt es keinen Gaszähler für das ganze Haus, zählt dein eigener Gasverbrauch von selbst zu 100 %." },
       { frage: "Ersetzt das die Abrechnung vom Vermieter?", antwort: "Nein. Die App rechnet mit den Werten, die du einträgst. „Abrechnung prüfen“ zeigt, wo die Beträge deines Vermieters davon abweichen; eine Rechtsberatung ist das nicht. Verbindlich ist die Abrechnung von Vermieter oder Versorger." },
-      { frage: "Was brauche ich dafür?", antwort: "Ein Handy ab Android 7.0, für die Foto-Ablesung mit Kamera. Die App gibt es auf Deutsch und Englisch. Du kannst ein Profil anlegen oder als Gast starten." },
+      { frage: "Was brauche ich dafür?", antwort: "Ein 64-Bit-Handy ab Android 7.0, für die Foto-Ablesung mit Kamera. Die App gibt es auf Deutsch und Englisch. Du kannst ein Profil anlegen oder als Gast starten." },
       { frage: "Wo liegen meine Daten?", antwort: "Auf dem Gerät — ohne Server und ohne externes Konto, und jedes Profil wie auch der Gast hat einen eigenen Datenraum. Die App selbst geht nur für den Update-Knopf ins Netz. Googles ML Kit, das die Texterkennung mitbringt, kann technische Nutzungsdaten an Google senden, nie das Foto und nie die Ziffern; und ist die Android-Sicherung ins Google-Konto eingeschaltet, nimmt Android die App-Daten darin auf." },
       { frage: "Wann kommt die App in die Stores?", antwort: "AblesBar läuft als Android-Testfassung außerhalb der Stores und kommt über einen Update-Knopf in der App. Ein Store-Eintrag steht noch aus." }
     ],
@@ -116,13 +116,13 @@ window.PRODUKT_DATEN = {
         { symbol: "kalender", name: "One reading a month", text: "One reading counts per meter and month; a second one replaces the first." },
         { symbol: "glocke", name: "Jump warning", text: "If consumption is at least five times the average of recent months, the app asks before saving." },
         { symbol: "uhr", name: "Reminder", text: "If you like, a notification on the last day of the month, only when meters are still open. You set the time." },
-        { symbol: "wiederholen", name: "Meter replacement", text: "If the reading falls below the old one, the app asks for the starting value of the new meter. What the old meter counted since the last reading is not included." }
+        { symbol: "wiederholen", name: "Meter replacement", text: "If the reading falls below the old one, the app asks for the starting value of the new meter and, if you know it, the last reading of the old one. If you leave that out, the consumption up to the change is missing." }
       ] },
       { gruppe: "Property", symbol: "haus", liste: [
         { symbol: "stift", name: "Set-up in five steps", text: "Type, address, flat, tenancy with cut-off date and meters — only the name is required." },
         { symbol: "haus", name: "Living situation", text: "Rented flat, two-family house you live in or apartment building — the meter set adapts." },
         { symbol: "ebenen", name: "Flat and building", text: "Flat and building meters kept apart; add your own meters or switch some off." },
-        { symbol: "kalender", name: "Free cut-off date", text: "The billing period ends with the calendar year (31 December) or on a cut-off date of your own, such as 31 May from the lease." },
+        { symbol: "kalender", name: "Your own cut-off date", text: "The billing period ends with the calendar year (31 December) or at the end of another month, such as 31 May from the lease. The app works in whole months." },
         { symbol: "ordner", name: "Several properties", text: "“New property (move)” creates its own data space; the old one stays viewable." }
       ] },
       { gruppe: "Costs", symbol: "euro", liste: [
@@ -139,7 +139,7 @@ window.PRODUKT_DATEN = {
         { symbol: "kurve", name: "Three charts", text: "Monthly consumption per year, annual totals and cost history." },
         { symbol: "wiederholen", name: "Last year in view", text: "The overview sets consumption against the previous year." },
         { symbol: "diagramm", name: "Area pages", text: "Gas, water and electricity on their own, with monthly consumption and year comparison." },
-        { symbol: "download", name: "CSV import and export", text: "Import and export readings, cost rates and base data; every skipped line is reported with its reason. Your own items are only included in the backup file." },
+        { symbol: "download", name: "CSV import and export", text: "Import and export readings, cost rates and base data; every skipped line is reported with its reason. Your own items are part of the cost rates." },
         { symbol: "export", name: "Backup", text: "Save all data of the selected property as a file and restore it into the same property, with one backup each for several properties. Check which property is selected before restoring." },
         { symbol: "palette", name: "Colours and language", text: "Area colours from muted tones, light or dark, German or English." }
       ] }
@@ -160,9 +160,9 @@ window.PRODUKT_DATEN = {
       { frage: "Does AblesBar cost anything?", antwort: "The test build is free; the app has no payment function." },
       { frage: "Do I have to photograph every meter?", antwort: "No. Typing by hand is just as good. A photo only gives a suggestion that you confirm or correct." },
       { frage: "Can I bill tenants with it?", antwort: "Not yet. The app calculates your own flat; it does not yet split costs across further units." },
-      { frage: "Which details do the heating costs need?", antwort: "You enter the correction factor, calorific value and floor areas yourself; they are on the gas bill and in the lease. Without them the heating costs stay incomplete. In a rented flat with its own gas meter, you set the usage share to 100 %." },
+      { frage: "Which details do the heating costs need?", antwort: "You enter the correction factor, calorific value and floor areas yourself; they are on the gas bill and in the lease. Without them the heating costs stay incomplete. If there is no gas meter for the whole building, your own gas use counts at 100 % automatically." },
       { frage: "Does it replace the landlord’s statement?", antwort: "No. The app calculates with the values you enter. The statement check shows where your landlord’s amounts differ; it is not legal advice. The statement from your landlord or supplier is the binding one." },
-      { frage: "What do I need?", antwort: "A phone with Android 7.0 or later, with a camera for photo readings. The app comes in German and English. You can create a profile or start as a guest." },
+      { frage: "What do I need?", antwort: "A 64-bit phone with Android 7.0 or later, with a camera for photo readings. The app comes in German and English. You can create a profile or start as a guest." },
       { frage: "Where is my data?", antwort: "On the device — no server and no outside account, and every profile as well as the guest has a data space of its own. The app itself only goes online for the update button. Google’s ML Kit, which provides the text recognition, may send technical usage data to Google, never the photo and never the digits; and if Android backup to your Google account is switched on, Android includes the app data in it." },
       { frage: "When will it be in the stores?", antwort: "AblesBar runs as an Android test build outside the stores and is updated through a button inside the app. A store listing is still to come." }
     ],

@@ -10,7 +10,7 @@ window.PRODUKT_DATEN = {
     { datei: "bilder/app/tankspur-auto.webp", b: 540, h: 1200 }
   ],
   de: {
-    fakten: ["Android · iOS", "Kostenlos, ohne Werbung", "Deutsch und Englisch"],
+    fakten: ["Android · iPhone geplant", "Kostenlos, ohne Werbung", "Deutsch und Englisch"],
     blickSatz: "Ein Tankbuch, das mitrechnet: Betankung eintragen oder den Beleg fotografieren — Verbrauch, Kosten je 100 km und Jahresbilanz folgen von selbst.",
     vorteile: [
       { symbol: "rechner", titel: "Zwei Werte genügen", text: "Literpreis mal Menge ergibt den Gesamtpreis — und rückwärts. Den dritten Wert füllt die App." },
@@ -19,10 +19,10 @@ window.PRODUKT_DATEN = {
       { symbol: "schild", titel: "Nichts wird geschätzt", text: "Fehlt eine Angabe, bleibt das Feld leer. Die App rechnet nur mit dem, was eingetragen ist." }
     ],
     erlebnis: { titel: "Preis mal Liter", kurz: "Säule", text: "Der Literpreis steht fest, Menge und Betrag laufen mit — so berechnet Tankspur auch beim Beleg den Gesamtpreis." },
-    galerie: { text: "Fünf Aufnahmen aus Fassung 1.0.0 im Dunkelmodus, mit den fünf Reitern der App. Die Betankungen darin sind erfundene Beispieldaten.", bilder: [
+    galerie: { text: "Fünf Aufnahmen aus der internen Testfassung 1.0.0 im Dunkelmodus, mit den fünf Reitern der App. Die Betankungen darin sind erfundene Beispieldaten.", bilder: [
       { titel: "Die Übersicht", text: "Letzte Betankung, Preis-Trend gegen die letzten zwölf Betankungen und die Zahlen des Jahres: Ausgaben, Strecke, Getankt, Verbrauch." },
       { titel: "Die Einträge", text: "Jede Betankung mit Datum, Tankstelle, Literpreis, Menge und Strecke — rechts Gesamtpreis und Verbrauch auf 100 km." },
-      { titel: "Jahre im Vergleich", text: "Ausgaben und Kilometer je Jahr in einem Diagramm, darunter der Verbrauch je Jahr." },
+      { titel: "Ausgaben und Kilometer je Jahr", text: "Hier das Beispieljahr 2025, darunter der Verbrauch. Jedes weitere Jahr bekommt einen eigenen Balken." },
       { titel: "Literpreis im Verlauf", text: "Der Preis über alle Betankungen, darunter günstigster und teuerster Preis sowie der Mittelwert." },
       { titel: "Meine Fahrzeuge", text: "Das aktive Fahrzeug mit Kraftstoff, Fahrzeugdaten und letzter Tankfüllung — gewechselt wird per Knopf." }
     ] },
@@ -69,14 +69,14 @@ window.PRODUKT_DATEN = {
       { frage: "Kann ich meine bisherigen Tankdaten übernehmen?", antwort: "Ja, als CSV-Datei über „Daten einführen“ im Profil. Beim Gerätewechsel nimmt die CSV die Betankungen mit, nicht aber Fahrzeuge, Kraftstoff, Fotos und Kilometerstand; die Betankungen landen beim gerade aktiven Fahrzeug. Stelle vor dem Ausgeben Liter und Kilometer ein." },
       { frage: "Was ist, wenn ich nicht volltanke?", antwort: "Die App rechnet jede Betankung so, als wäre der Tank danach voll. Nach einer Teilbetankung ist der Verbrauch dieser Strecke deshalb zu niedrig und der nächste zu hoch." },
       { frage: "Kann ich mein Passwort zurücksetzen?", antwort: "Nein. Das Profil liegt nur auf deinem Gerät, es gibt keinen Server, der es zurücksetzen könnte. Schreib dir das Passwort auf und gib deine Betankungen ab und zu als CSV aus; eine eigene automatische Sicherung hat die App nicht." },
-      { frage: "Welches Handy brauche ich?", antwort: "Android 7.0 oder neuer beziehungsweise iOS 15.5 oder neuer. Für Beleg- und Tacho-Foto braucht die App die Kamera, alles andere geht ohne." },
+      { frage: "Welches Handy brauche ich?", antwort: "Android 7.0 oder neuer. Eine Fassung für iPhones ab iOS 15.5 ist geplant. Für Beleg- und Tacho-Foto braucht die App die Kamera, alles andere geht ohne." },
       { frage: "Gibt es ein helles Design?", antwort: "Nein, die App ist durchgehend dunkel." },
-      { frage: "Wann kommt die App in die Stores?", antwort: "Tankspur ist im Test. In Google Play und im App Store steht die App noch nicht." }
+      { frage: "Wann kommt die App in die Stores?", antwort: "Tankspur ist auf Android im Test, eine Fassung für das iPhone ist geplant. In Google Play und im App Store steht die App noch nicht." }
     ],
     abschluss: { titel: "Was das Auto wirklich kostet.", text: "Tanken, eintippen — den Rest rechnet die App.", stand: "Im Test — noch in keinem Store." }
   },
   en: {
-    fakten: ["Android · iOS", "Free, no ads", "German and English"],
+    fakten: ["Android · iPhone planned", "Free, no ads", "German and English"],
     blickSatz: "A fuel log that does the maths: enter a fill-up or photograph the receipt — consumption, cost per 100 km and the yearly total follow by themselves.",
     vorteile: [
       { symbol: "rechner", titel: "Two values are enough", text: "Price per litre times quantity gives the total — and back. The app fills in the third value." },
@@ -85,10 +85,10 @@ window.PRODUKT_DATEN = {
       { symbol: "schild", titel: "Nothing is guessed", text: "If a value is missing, the field stays empty. The app only works with what you entered." }
     ],
     erlebnis: { titel: "Price times litres", kurz: "Pump", text: "The price per litre is fixed, quantity and amount run along — this is also how Tankspur works out the total from a receipt." },
-    galerie: { text: "Five screens from version 1.0.0 in dark mode, with the app’s five tabs. The fill-ups shown are made-up sample data.", bilder: [
+    galerie: { text: "Five screens from the internal test version 1.0.0 in dark mode, with the app’s five tabs. The fill-ups shown are made-up sample data.", bilder: [
       { titel: "The overview", text: "Last fill-up, price trend against the last twelve fill-ups and the year’s figures: spending, distance, fuel, consumption." },
       { titel: "The entries", text: "Every fill-up with date, station, price per litre, amount and distance — on the right total price and consumption per 100 km." },
-      { titel: "Years compared", text: "Spending and kilometres per year in one chart, with consumption per year below." },
+      { titel: "Spending and kilometres per year", text: "Here the sample year 2025, with consumption below. Every further year gets a bar of its own." },
       { titel: "Price over time", text: "The price across all fill-ups, with cheapest and dearest price and the average below." },
       { titel: "My vehicles", text: "The active vehicle with fuel, vehicle data and last fill-up — switched with a button." }
     ] },
@@ -135,9 +135,9 @@ window.PRODUKT_DATEN = {
       { frage: "Can I bring my existing fuel data?", antwort: "Yes, as a CSV file via “Import data” in the profile. When you change phones, the CSV carries your fill-ups but not vehicles, fuel type, photos or odometer reading; the fill-ups are assigned to the vehicle that is active. Switch to litres and kilometres before exporting." },
       { frage: "What if I don’t fill the tank completely?", antwort: "The app treats every fill-up as a full tank. After a partial fill, consumption for that stretch is therefore too low and the next one too high." },
       { frage: "Can I reset my password?", antwort: "No. The profile exists only on your device, and there is no server that could reset it. Write the password down and export your fill-ups as CSV from time to time; the app has no automatic backup of its own." },
-      { frage: "Which phone do I need?", antwort: "Android 7.0 or later, or iOS 15.5 or later. Receipt and odometer photos need the camera; everything else works without it." },
+      { frage: "Which phone do I need?", antwort: "Android 7.0 or later. A version for iPhones with iOS 15.5 or later is planned. Receipt and odometer photos need the camera; everything else works without it." },
       { frage: "Is there a light theme?", antwort: "No, the app is dark throughout." },
-      { frage: "When will it be in the stores?", antwort: "Tankspur is in testing and not yet on Google Play or the App Store." }
+      { frage: "When will it be in the stores?", antwort: "Tankspur is in testing on Android, and an iPhone version is planned. It is not yet on Google Play or the App Store." }
     ],
     abschluss: { titel: "What your car really costs.", text: "Refuel, type it in — the app does the rest.", stand: "In testing — not in any store yet." }
   }

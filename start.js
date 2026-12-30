@@ -9,7 +9,7 @@
     instinct:    { stil: "b-grass",   bilder: ["app/instinct-start-1100", "app/instinct-runde-1100", "app/instinct-auswertung-1100"] },
     setupleiste: { stil: "b-lantern", bilder: [] },
     neonpunkt:   { stil: "b-helix",   bilder: ["app/neonpunkt-spiel", "app/neonpunkt-start", "app/neonpunkt-bestenliste"] },
-    yourfilm:    { stil: "b-heat",    bilder: ["app/yourfilm-regal", "app/yourfilm-start", "app/yourfilm-statistik"] },
+    yourfilm:    { stil: "b-heat",    bilder: ["app/yourfilm-sammlung", "app/yourfilm-regal", "app/yourfilm-statistik"] },
     zeitwissen:  { stil: "b-heat",    bilder: ["app/zeitanker-1-heute", "app/zeitanker-2-zeitraum"] },
     tankspur:    { stil: "b-heat",    bilder: ["app/tankspur-uebersicht", "app/tankspur-preis", "app/tankspur-jahre"] },
     scheinbar:   { stil: "b-lantern", bilder: ["app/scheinbar-tresor-1022", "app/scheinbar-schein-1022", "app/scheinbar-ziehungen-1022"] },

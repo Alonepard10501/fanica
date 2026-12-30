@@ -29,7 +29,7 @@ Geprüft wird nur über einen echten lokalen Server, nie per Datei-URL.
 | Test-APKs (`testapk` in `BEZUG`) | YourFilm 2.9.0 (Repo `yourfilm-releases`) · NeonPunkt 2.32 und ZeitAnker 1.1.0 (Releases im Repo `fanica`, bei ZeitAnker weiter unter der Kennung `zeitanker-test-1.0.0`) |
 | Store-Gegenprobe 30.12.2026 | FaNiCa Play und Apple 1.210.0 · Instinct Apple 1.10.0 (seit 29.12.2026), Play 404 · NeonPunkt Play 404, Apple-Lookup `resultCount 0` · Campus Clash, YourFilm, ZeitAnker, Tankspur, ScheinBar, AblesBar in keinem Store · SetUpLeiste-Download erreichbar (2,5 MB), einziges Release `setupleiste-v1.0.0` |
 | „Neu in der App“ (`daten/<app>.js`) | FaNiCa 1.210.0 · Campus Clash 4.22.0 · ScheinBar 1.0.22 · YourFilm 2.9.0 · ZeitAnker 1.1.0 · AblesBar 1.5.0 · Instinct 1.10.0 · ScoreWerk 1.5.1 · Topf & Teig 2.1.0 — `aufbau.js` zeigt höchstens fünf Punkte, DE und EN |
-| Stand je Produkt | erhältlich: FaNiCa Fun, Instinct Scoring, SetUpLeiste · im Test (nicht in den Stores): NeonPunkt (Play-Test), YourFilm, ZeitAnker, Tankspur, ScheinBar, AblesBar, Grow All-In-One · in Arbeit: Campus Clash, Instinct Familie · gescheitert (Stufe `gescheitert`, roter Stempel über Karte, Karussellkarte und Produktkopf): PROJECT EMPIRE · privat (Stufe `privat`): ScoreWerk (eigene Beschriftung `scorewerk.stufe`), Topf & Teig — steht als `data-stand` an jeder Finder-Zeile in `index.html` |
+| Stand je Produkt | erhältlich: FaNiCa Fun, Instinct Scoring, SetUpLeiste · im Test (nicht in den Stores): NeonPunkt (Play-Test), YourFilm, ZeitAnker, Tankspur, ScheinBar, AblesBar, Grow All-In-One (Tankspur: Android im Test, iPhone geplant) · in Arbeit: Campus Clash, Instinct Familie · gescheitert (Stufe `gescheitert`, roter Stempel über Karte, Karussellkarte und Produktkopf): PROJECT EMPIRE · privat (Stufe `privat`): ScoreWerk (eigene Beschriftung `scorewerk.stufe`), Topf & Teig — steht als `data-stand` an jeder Finder-Zeile in `index.html` |
 
 ## So arbeitet die Seite heute (nicht brechen)
 
@@ -176,8 +176,9 @@ Geprüft wird nur über einen echten lokalen Server, nie per Datei-URL.
     „← Topf & Teig“ im Kopf, Umschalter `.buchwechsel` in `topf-und-teig.css`, `teilVon` und `anderesBuch` in
     den Datendateien. Der Finder nennt beide Titel und verlinkt sie (`teile` in `start.js`).
   - Seiten-, Rezept- und Kapitelzahlen beider Bücher stehen nur in `daten/buecher.js`. Texte setzen sie über
-    Platzhalter ein (`{backbuch.rezepte}`, `{kochbuch.seiten}`, `{beide.rezepte}`). Auch die Rezeptzahl
+    Platzhalter ein (`{backbuch.rezepte}`, `{kochbuch.seiten}`, `{app.rezepte}`). Auch die Rezeptzahl
     je Kapitel steht dort.
+  - Die App führt eine eigene Zahl (`app.rezepte`, davon `app.ab18` nach Altersbestätigung), nicht die Summe der Bücher.
   - Alles zur App steht nur auf der Hauptseite. Die App kennt keine Buchwahl, das sagt die Seite auch so.
   - Hinweis „Nur für den privaten Gebrauch — nicht im Handel“, kein Kauf, kein Preis, kein Download, kein PDF.
   - Hauptseite und Finder zeigen Aufnahmen aus der App (`bilder/app/topfteig-*.webp`, 540 × 1200), die Buchseiten

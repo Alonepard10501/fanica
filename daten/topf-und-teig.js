@@ -20,7 +20,7 @@ window.PRODUKT_DATEN = {
       bilder: ["So sieht die App aus", "Bilder"], funktionen: ["Das kann die App", "Funktionen"],
       schritte: ["So kommst du zum Essen", "Ablauf"], abschluss: "Stand"
     },
-    fakten: ["Zwei Bücher in A4", "{beide.rezepte} Rezepte & Grundrezepte", "Eine App für Android", "Ohne Internet und Konto"],
+    fakten: ["Zwei Bücher in A4", "{app.rezepte} Rezepte in der App", "Eine App für Android", "Ohne Internet und Konto"],
     buecherSatz: "Jedes Buch steht für sich und hat seine eigene Seite. In der App sind sie zusammen.",
     buecher: [
       { titel: "Das große Back- & Konditorbuch", text: "Vom Rührteig bis zur Festtagstorte, dazu Weihnachtsgebäck, Kekse, Brot, Cremes und Waffeln.",
@@ -37,7 +37,7 @@ window.PRODUKT_DATEN = {
     ],
     galerie: { text: "Aufnahmen aus der App. Tippe ein Bild an, um es groß zu sehen.", bilder: [
       { titel: "Start", text: "Vorschläge zum Kochen und Backen, jeden Tag andere." },
-      { titel: "Rezepte mit Filter", text: "Eine Liste für beide Bücher, hier leichte Rezepte bis eine Stunde." },
+      { titel: "Rezepte mit Filter", text: "Eine Liste für beide Bücher, hier leichte Airfryer-Rezepte bis eine Stunde." },
       { titel: "Rezept mit Küchenbon", text: "Portionen anpassen und Zutaten abhaken." },
       { titel: "Schritt für Schritt", text: "Große Schrift und der Wecker gleich darunter." },
       { titel: "Mit dem, was da ist", text: "Vorhandene Zutaten antippen, passende Rezepte ansehen." },
@@ -84,7 +84,7 @@ window.PRODUKT_DATEN = {
       { frage: "Für welche Geräte ist die App?", antwort: "Für Handys und Tablets mit Android." },
       { frage: "In welcher Sprache sind Bücher und App?", antwort: "Auf Deutsch." }
     ],
-    abschluss: { titel: "Was kommt heute auf den Tisch?", text: "{beide.rezepte} Rezepte und Grundrezepte, gebacken oder gekocht.", stand: "Bücher und App nur für den privaten Gebrauch — nicht im Handel, kein Download." }
+    abschluss: { titel: "Was kommt heute auf den Tisch?", text: "{app.rezepte} Rezepte und Grundrezepte in der App, gebacken oder gekocht.", stand: "Bücher und App nur für den privaten Gebrauch — nicht im Handel, kein Download." }
   },
   en: {
     worte: {
@@ -92,7 +92,7 @@ window.PRODUKT_DATEN = {
       bilder: ["What the app looks like", "Images"], funktionen: ["What the app can do", "Features"],
       schritte: ["From idea to table", "How it works"], abschluss: "Status"
     },
-    fakten: ["Two A4 books", "{beide.rezepte} recipes & basics", "One Android app", "No internet, no account"],
+    fakten: ["Two A4 books", "{app.rezepte} recipes in the app", "One Android app", "No internet, no account"],
     buecherSatz: "Each book stands on its own and has its own page. In the app they are together.",
     buecher: [
       { titel: "Das große Back- & Konditorbuch", text: "The big baking book: from simple sponge to festive layer cake, plus Christmas baking, cookies, bread, creams and waffles.",
@@ -109,7 +109,7 @@ window.PRODUKT_DATEN = {
     ],
     galerie: { text: "Screens from the app, which is in German. Tap an image to see it large.", bilder: [
       { titel: "Home", text: "Ideas for cooking and baking, different every day." },
-      { titel: "Recipes with filters", text: "One list for both books, here easy recipes that take up to an hour." },
+      { titel: "Recipes with filters", text: "One list for both books, here easy air fryer recipes that take up to an hour." },
       { titel: "Recipe with kitchen slip", text: "Adjust the portions and tick off the ingredients." },
       { titel: "Step by step", text: "Large type with the timer right below." },
       { titel: "With what you have", text: "Tap the ingredients you have and see recipes that fit." },
@@ -156,6 +156,6 @@ window.PRODUKT_DATEN = {
       { frage: "Which devices does the app run on?", antwort: "Android phones and tablets." },
       { frage: "Which language are the books and the app in?", antwort: "German." }
     ],
-    abschluss: { titel: "What’s on the table today?", text: "{beide.rezepte} recipes and basics, baked or cooked.", stand: "Books and app for private use only — not for sale, no download." }
+    abschluss: { titel: "What’s on the table today?", text: "{app.rezepte} recipes and basics in the app, baked or cooked.", stand: "Books and app for private use only — not for sale, no download." }
   }
 };

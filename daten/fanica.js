@@ -12,7 +12,7 @@ window.PRODUKT_DATEN = {
   ],
   de: {
     fakten: ["Android · iOS", "Ohne Geldeinsatz", "Bis zu zehn Spieler je Runde"],
-    blickSatz: "Eine private Tipprunde für Motorsport-Freunde: Vor jedem Rennen tippt ihr die ersten fünf Plätze, ab 2027 je nach Gruppe auch zehn — um Punkte, Trophäen und Ehre.",
+    blickSatz: "Eine private Tipprunde für Motorsport-Freunde: Vor jedem Rennen tippt ihr die ersten fünf Plätze, ab 2027 mit einer neueren Fassung je nach Gruppe auch zehn — um Punkte, Trophäen und Ehre.",
     vorteile: [
       { symbol: "auge", titel: "Kein Abschreiben", text: "Die Tipps der anderen siehst du erst, wenn du selbst final getippt hast — ohne eigenen Tipp erst zum Rennstart." },
       { symbol: "pokal", titel: "Klare Wertung", text: "Drei Punkte für den exakten Platz, einer für den richtigen Fahrer auf falschem Platz." },
@@ -31,7 +31,7 @@ window.PRODUKT_DATEN = {
     funktionenSatz: "Stand 1.210 — im App Store und bei Google Play.",
     funktionen: [
       { gruppe: "Tippen", symbol: "ziel", liste: [
-        { symbol: "liste", name: "Dein Tipp", text: "Fünf Fahrer in der Reihenfolge wählen, in der sie ins Ziel kommen. Ab 2027 legt der Organisator fest, ob ihr fünf oder zehn Plätze tippt." },
+        { symbol: "liste", name: "Dein Tipp", text: "Fünf Fahrer in der Reihenfolge wählen, in der sie ins Ziel kommen. Ab 2027 legt der Organisator fest, ob ihr fünf oder zehn Plätze tippt; dafür braucht ihr eine neuere Fassung als 1.210." },
         { symbol: "kalender", name: "Ab dem Qualifying", text: "Die Tippliste öffnet mit dem Qualifying — mit den Fahrern dieses Wochenendes, Ersatzfahrer eingeschlossen." },
         { symbol: "stift", name: "Nur final", text: "Ein abgeschickter Tipp ist verbindlich; wann er abgegeben wurde, sieht jeder in der Runde." },
         { symbol: "haken", name: "Automatisch eintragen", text: "Ein Haken übernimmt die Quali-Top-5 oder die Startaufstellung: Liegt sie schon vor, fragt die App, sonst trägt sie vier Stunden vor Tippschluss ein. Der Haken gilt nur für das laufende Wochenende." },
@@ -131,7 +131,7 @@ window.PRODUKT_DATEN = {
   },
   en: {
     fakten: ["Android · iOS", "No money involved", "Up to ten players per round"],
-    blickSatz: "A private prediction game for motorsport friends: before every race you predict the top five, from 2027 the top ten if your group chooses — for points, trophies and bragging rights.",
+    blickSatz: "A private prediction game for motorsport friends: before every race you predict the top five, from 2027 with a newer version the top ten if your group chooses — for points, trophies and bragging rights.",
     vorteile: [
       { symbol: "auge", titel: "No copying", text: "You only see everyone else’s picks once you have made your own final pick — without one, not until the race starts." },
       { symbol: "pokal", titel: "Clear scoring", text: "Three points for the exact place, one for the right driver in the wrong place." },
@@ -150,7 +150,7 @@ window.PRODUKT_DATEN = {
     funktionenSatz: "As of 1.210 — on the App Store and Google Play.",
     funktionen: [
       { gruppe: "Predicting", symbol: "ziel", liste: [
-        { symbol: "liste", name: "Your pick", text: "Choose five drivers in the order you expect them to finish. From 2027 the organizer decides whether you pick five or ten places." },
+        { symbol: "liste", name: "Your pick", text: "Choose five drivers in the order you expect them to finish. From 2027 the organizer decides whether you pick five or ten places; this needs a newer version than 1.210." },
         { symbol: "kalender", name: "From qualifying", text: "The pick list opens with qualifying — with the drivers of that weekend, reserve drivers included." },
         { symbol: "stift", name: "Final only", text: "A submitted pick is binding; everyone in the round sees when it was made." },
         { symbol: "haken", name: "Fill in automatically", text: "A tick takes over the qualifying top five or the starting grid: if it is already known the app asks, otherwise it fills in four hours before the deadline. The tick only applies to the current weekend." },

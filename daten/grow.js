@@ -4,7 +4,7 @@ window.PRODUKT_DATEN = {
   symbol: "bilder/marke/app-grow.webp",
   bilder: [],
   de: {
-    fakten: ["Android ab 7.0", "Oberfläche deutsch", "Ohne Online-Konto", "Nur für Erwachsene"],
+    fakten: ["Android ab 7.0", "Deutsch, Tagebuch auch englisch", "Ohne Online-Konto", "Nur für Erwachsene"],
     blickSatz: "Ein Anbau-Tagebuch und eine Lernhilfe für Erwachsene, im Rahmen der geltenden Gesetze.",
     vorteile: [
       { symbol: "buch", titel: "Tagebuch", text: "Pflanzen, Durchgänge, Werte und Fotos an einem Ort." },
@@ -45,7 +45,7 @@ window.PRODUKT_DATEN = {
     abschluss: { titel: "Festhalten. Planen. Lernen.", text: "Nur für Erwachsene, im Rahmen der geltenden Gesetze.", stand: "Im Test — kein Store, kein Download, nichts zu kaufen." }
   },
   en: {
-    fakten: ["Android 7.0 or later", "German interface", "No online account", "Adults only"],
+    fakten: ["Android 7.0 or later", "In German, diary also in English", "No online account", "Adults only"],
     blickSatz: "A growing diary and learning aid for adults, within the applicable laws.",
     vorteile: [
       { symbol: "buch", titel: "Diary", text: "Plants, runs, values and photos in one place." },

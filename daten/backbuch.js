@@ -21,7 +21,7 @@ window.PRODUKT_DATEN = {
     blickSatz: "Ein Backbuch für die eigene Küche: vom Rührteig bis zur Festtagstorte, mit allen Angaben zu einem Rezept auf einen Blick.",
     vorteile: [
       { symbol: "buch", titel: "Eine Doppelseite", text: "Du blätterst beim Backen nicht um: Zutaten und Schritte liegen nebeneinander." },
-      { symbol: "liste", titel: "Einkaufsliste dabei", text: "Zu jedem Rezept stehen Einkaufsliste und Utensilien schon fertig da." },
+      { symbol: "liste", titel: "Einkaufsliste dabei", text: "Auf jeder Rezept-Doppelseite stehen Einkaufsliste und Utensilien schon fertig da." },
       { symbol: "thermometer", titel: "Drei Geräte", text: "Angaben für Backofen, Airfryer und Küchenmaschine mit Kochfunktion, wo es passt." },
       { symbol: "werkzeug", titel: "Typische Fehler", text: "Was schiefgehen kann, steht beim Rezept, zusammen mit Tipps und Varianten." }
     ],
@@ -40,7 +40,7 @@ window.PRODUKT_DATEN = {
         { symbol: "ebenen", name: "Grundlagen & Grundteige", text: "Fünf Grundteige, Zutatenkunde und Umrechnungstabelle." },
         { symbol: "haken", name: "Klassische & moderne Kuchen", text: "{backbuch.kuchen} Rezepte." },
         { symbol: "stern", name: "Torten & Festtagskonditorei", text: "{backbuch.torten} Rezepte." },
-        { symbol: "geschenk", name: "Weihnachtsbäckerei", text: "{backbuch.weihnachten} Rezepte, das größte Kapitel." },
+        { symbol: "geschenk", name: "Weihnachtsbäckerei", text: "{backbuch.weihnachten} Rezepte und ein Nachschlageteil, das größte Kapitel." },
         { symbol: "wetter", name: "Sommer-, Kühlschrank- & Eistorten", text: "{backbuch.sommer} Rezepte." },
         { symbol: "herz", name: "Muffins, Cupcakes & Kleingebäck", text: "{backbuch.muffins} Rezepte." },
         { symbol: "disc", name: "Kekse, Cookies & Brownies", text: "{backbuch.kekse} Rezepte." },
@@ -71,7 +71,7 @@ window.PRODUKT_DATEN = {
     fragen: [
       { frage: "Kann ich das Buch bekommen?", antwort: "Nein. Es ist nur für den privaten Gebrauch gedacht und nicht im Handel. Auch einen Download gibt es nicht." },
       { frage: "Für welche Geräte sind die Rezepte?", antwort: "Die meisten für den Backofen, dazu kommen Angaben für Airfryer und Küchenmaschine mit Kochfunktion, wo es passt. Für Waffeln brauchst du ein Waffeleisen, für Pfannkuchen eine Pfanne. Manches aus dem Kühlschrank-Kapitel wird gar nicht gebacken." },
-      { frage: "Steht jedes Rezept auf einer Doppelseite?", antwort: "Ja, bis auf Cremes, Füllungen und Glasuren. Die sind kürzer und stehen als Karten zu mehreren auf einer Seite." },
+      { frage: "Steht jedes Rezept auf einer Doppelseite?", antwort: "Ja, bis auf Cremes, Füllungen und Glasuren. Die sind kürzer, kommen ohne Einkaufsliste und Utensilien aus und stehen als Karten zu mehreren auf einer Seite." },
       { frage: "Wie genau sind die Nährwerte?", antwort: "Es sind Schätzwerte. Wie viel es wirklich ist, hängt von deinen Zutaten und der Stückgröße ab." },
       { frage: "Gibt es die Rezepte auch als App?", antwort: "Ja. Die App Topf\u00a0&\u00a0Teig enthält dieses Buch und das Kochbuch zusammen. Auch sie ist nur für den privaten Gebrauch." },
       { frage: "In welcher Sprache ist das Buch?", antwort: "Auf Deutsch." }
@@ -87,7 +87,7 @@ window.PRODUKT_DATEN = {
     blickSatz: "A baking book for your own kitchen: from simple sponge to festive layer cake, with everything about a recipe in view at once.",
     vorteile: [
       { symbol: "buch", titel: "One double page", text: "No page turning while you bake: ingredients and steps sit side by side." },
-      { symbol: "liste", titel: "Shopping list included", text: "Every recipe comes with its shopping list and the utensils you need." },
+      { symbol: "liste", titel: "Shopping list included", text: "Every double-page recipe comes with its shopping list and the utensils you need." },
       { symbol: "thermometer", titel: "Three appliances", text: "Settings for oven, air fryer and food processor with cooking function where they make sense." },
       { symbol: "werkzeug", titel: "Common mistakes", text: "What can go wrong is noted with the recipe, along with tips and variations." }
     ],
@@ -106,7 +106,7 @@ window.PRODUKT_DATEN = {
         { symbol: "ebenen", name: "Basics & basic doughs", text: "Five basic doughs, a guide to ingredients and a conversion table." },
         { symbol: "haken", name: "Classic & modern cakes", text: "{backbuch.kuchen} recipes." },
         { symbol: "stern", name: "Layer cakes & festive patisserie", text: "{backbuch.torten} recipes." },
-        { symbol: "geschenk", name: "Christmas baking", text: "{backbuch.weihnachten} recipes, the largest chapter." },
+        { symbol: "geschenk", name: "Christmas baking", text: "{backbuch.weihnachten} recipes and a reference section, the largest chapter." },
         { symbol: "wetter", name: "Summer, fridge & ice cream cakes", text: "{backbuch.sommer} recipes." },
         { symbol: "herz", name: "Muffins, cupcakes & small bakes", text: "{backbuch.muffins} recipes." },
         { symbol: "disc", name: "Biscuits, cookies & brownies", text: "{backbuch.kekse} recipes." },
@@ -137,7 +137,7 @@ window.PRODUKT_DATEN = {
     fragen: [
       { frage: "Can I get the book?", antwort: "No. It is for private use only and not sold anywhere. There is no download either." },
       { frage: "Which appliances are the recipes for?", antwort: "Mostly for the oven, with settings for air fryer and food processor with cooking function where they make sense. Waffles need a waffle iron, pancakes a pan. Some of the fridge cakes aren’t baked at all." },
-      { frage: "Is every recipe on a double page?", antwort: "Yes, except for creams, fillings and glazes. They are shorter and appear as cards, several to a page." },
+      { frage: "Is every recipe on a double page?", antwort: "Yes, except for creams, fillings and glazes. They are shorter, have no shopping list or utensils and appear as cards, several to a page." },
       { frage: "How exact are the nutrition figures?", antwort: "They are estimates. The real values depend on your ingredients and portion size." },
       { frage: "Is there an app with the recipes?", antwort: "Yes. The Topf\u00a0&\u00a0Teig app holds this book and the cookbook together. It is for private use only as well." },
       { frage: "Which language is the book in?", antwort: "German." }

@@ -61,8 +61,8 @@ window.PRODUKT_DATEN = {
       { titel: "Abrufen", text: "„Kurse abrufen“ holt Kurse und Kennzahlen, die Wertungen entstehen von selbst." },
       { titel: "Ansehen", text: "Übersicht, Signale, Zonen und Verlauf vergleichen." }
     ],
-    neu: { version: "1.5.1", datum: "26.12.2026", punkte: [
-      "Fehler beim Start behoben",
+    neu: { version: "1.5.1 (Android-App)", datum: "26.12.2026", punkte: [
+      "Fehler beim Start der Android-App behoben",
       "Update-Knopf in der Android-App",
       "Seit 1.5.0: Depot-Übersicht mit 3D-Diagrammen und Vergleich zum Stichtag",
       "Seit 1.5.0: Piotroski F-Score, Trend-Template und Regelsignal aus fünf Stimmen",
@@ -71,7 +71,7 @@ window.PRODUKT_DATEN = {
     fragen: [
       { frage: "Kann ich ScoreWerk bekommen?", antwort: "Nein. ScoreWerk ist nur für die private Nutzung gebaut; es gibt keinen Download und nichts zu kaufen." },
       { frage: "Ist das eine Anlageberatung?", antwort: "Nein. Das Programm rechnet feste Regeln nach. Kaufen, Halten und Verkaufen sind das Ergebnis dieser Regeln, keine Empfehlung." },
-      { frage: "Auf welchen Geräten läuft es?", antwort: "Als Programm unter Windows und als App für Android. Eine iPhone-Fassung ist vorbereitet, aber noch nicht gebaut." },
+      { frage: "Auf welchen Geräten läuft es?", antwort: "Als Programm unter Windows (Fassung 1.5.0) und als App für Android (Fassung 1.5.1). Eine iPhone-Fassung ist vorbereitet, aber noch nicht gebaut." },
       { frage: "Braucht ScoreWerk Internet?", antwort: "Nur zum Abrufen von Kursen, Kennzahlen und Index-Listen und für den Update-Knopf. Alles Gespeicherte lässt sich ohne Netz ansehen." },
       { frage: "Woher kommen die Daten?", antwort: "Kurse und Kennzahlen aus frei zugänglichen Finanzquellen im Netz, die Index-Listen aus Wikipedia. Gespeichert wird alles nur auf dem eigenen Gerät." },
       { frage: "In welcher Sprache läuft es?", antwort: "Nur auf Deutsch." }
@@ -128,8 +128,8 @@ window.PRODUKT_DATEN = {
       { titel: "Fetch", text: "One button fetches prices and key figures; the ratings follow by themselves." },
       { titel: "Look", text: "Compare overview, signals, zones and history." }
     ],
-    neu: { version: "1.5.1", datum: "26 Dec 2026", punkte: [
-      "Start-up error fixed",
+    neu: { version: "1.5.1 (Android app)", datum: "26 Dec 2026", punkte: [
+      "Start-up error in the Android app fixed",
       "Update button in the Android app",
       "Since 1.5.0: portfolio overview with 3D charts and comparison with the reference date",
       "Since 1.5.0: Piotroski F-Score, trend template and a rule signal from five votes",
@@ -138,7 +138,7 @@ window.PRODUKT_DATEN = {
     fragen: [
       { frage: "Can I get ScoreWerk?", antwort: "No. ScoreWerk was built for private use only; there is no download and nothing to buy." },
       { frage: "Is this investment advice?", antwort: "No. The program works through fixed rules. Buy, hold and sell are the result of those rules, not a recommendation." },
-      { frage: "Which devices does it run on?", antwort: "As a program on Windows and as an app on Android. An iPhone version is prepared but not built yet." },
+      { frage: "Which devices does it run on?", antwort: "As a program on Windows (version 1.5.0) and as an app on Android (version 1.5.1). An iPhone version is prepared but not built yet." },
       { frage: "Does ScoreWerk need the internet?", antwort: "Only to fetch prices, key figures and index lists and for the update button. Everything stored can be viewed offline." },
       { frage: "Where does the data come from?", antwort: "Prices and key figures from freely available financial sources on the web, the index lists from Wikipedia. Everything is stored only on your own device." },
       { frage: "Which language does it use?", antwort: "German only." }

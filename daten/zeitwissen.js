@@ -29,7 +29,7 @@ window.PRODUKT_DATEN = {
         { symbol: "uhr", name: "Ein- und ausstempeln", text: "Ein Fingertipp startet die laufende Uhr, ein zweiter beendet sie." },
         { symbol: "liste", name: "Aufgaben je Projekt", text: "Aufgaben laufen innerhalb der Arbeitszeit mit; eine neue kann die vorige automatisch pausieren." },
         { symbol: "sanduhr", name: "Pause auf Knopfdruck", text: "Die Arbeitszeit steht still, die Pause läuft sichtbar mit, „Weiter“ setzt fort. Mehrere Pausen je Eintrag sind möglich." },
-        { symbol: "sanduhr", name: "Pausen automatisch", text: "Auf Wunsch zieht die App beim Ausstempeln ab einer eingestellten Dauer eine feste Pause ab, mit einer zweiten Stufe für lange Tage. Bei Einträgen von Hand wählst du die Pause selbst." },
+        { symbol: "sanduhr", name: "Pausen automatisch", text: "Auf Wunsch zieht die App beim Ausstempeln ab einer eingestellten Dauer eine feste Pause ab, mit einer zweiten Stufe für lange Tage. Bei Einträgen von Hand ist diese Pause vorausgewählt, du kannst sie ändern." },
         { symbol: "kreuz", name: "Überschneidungen", text: "Zwei Einträge zur selben Zeit meldet die App, bevor sie gespeichert werden." },
         { symbol: "stift", name: "Zwei Notizfelder", text: "Je Eintrag eine Arbeitsnotiz für den Kunden und eine Notiz für dich." }
       ] },
@@ -39,7 +39,7 @@ window.PRODUKT_DATEN = {
         { symbol: "kalender", name: "Vier Zeiträume", text: "Tag, Woche, Monat und — mit Premium — Jahr zeigen dieselben Zeiten in vier Zoomstufen." },
         { symbol: "ordner", name: "Eigenes Projekt-Soll", text: "Jedes Projekt kann eigene Stunden und ein eigenes Zeitkonto führen, getrennt vom persönlichen." },
         { symbol: "export", name: "Sicherung als Datei", text: "Alle Daten in eine Datei schreiben, auf einem neuen Gerät einspielen und das Einspielen einmal zurücknehmen — ohne Premium." },
-        { symbol: "glocke", name: "Erinnerungen", text: "Eine Meldung, wenn das Tagessoll erreicht ist, und eine tägliche Erinnerung ans Einstempeln zur gewählten Uhrzeit. Wochen- und Monatssoll meldet die App, solange sie geöffnet ist." }
+        { symbol: "glocke", name: "Erinnerungen", text: "Bei laufender Uhr eine Meldung, wenn Tages-, Wochen- oder Monatssoll erreicht ist, auch bei geschlossener App. Dazu eine tägliche Erinnerung ans Einstempeln zur gewählten Uhrzeit." }
       ] },
       { gruppe: "Premium", symbol: "stern", liste: [
         { symbol: "export", name: "Bericht", text: "Der gewählte Zeitraum als Excel, PDF oder HTML zum Weitergeben." },
@@ -52,7 +52,7 @@ window.PRODUKT_DATEN = {
       ] }
     ],
     schritte: [
-      { titel: "Einrichten", text: "Arbeitstage, Stunden, Wochenbeginn und Erinnerungen — vier Fragen beim ersten Start." },
+      { titel: "Einrichten", text: "Arbeitstage, Stunden, Wochenbeginn, Pausen und Erinnerungen — fünf Fragen beim ersten Start." },
       { titel: "Einstempeln", text: "Auf „Heute“ ein Projekt antippen und einstempeln. Die Uhr läuft sichtbar mit, „Pause“ hält sie an." },
       { titel: "Ausstempeln", text: "Am Feierabend ein Tipp — Saldo und Zeitkonto rechnet die App, auf Wunsch zieht sie auch die Pause ab." }
     ],
@@ -98,7 +98,7 @@ window.PRODUKT_DATEN = {
         { symbol: "uhr", name: "Clock in and out", text: "One tap starts the running clock, a second one stops it." },
         { symbol: "liste", name: "Tasks per project", text: "Tasks run inside your working time; a new one can pause the previous one automatically." },
         { symbol: "sanduhr", name: "Break at the push of a button", text: "Working time stops, the break runs visibly, and one tap resumes. Several breaks per entry are possible." },
-        { symbol: "sanduhr", name: "Automatic breaks", text: "If you want, the app deducts a fixed break when you clock out after a set duration, with a second level for long days. For manual entries you choose the break yourself." },
+        { symbol: "sanduhr", name: "Automatic breaks", text: "If you want, the app deducts a fixed break when you clock out after a set duration, with a second level for long days. For manual entries this break is preselected, and you can change it." },
         { symbol: "kreuz", name: "Overlaps", text: "Two entries at the same time are flagged before they are saved." },
         { symbol: "stift", name: "Two note fields", text: "Per entry a work note for the client and a note for yourself." }
       ] },
@@ -108,7 +108,7 @@ window.PRODUKT_DATEN = {
         { symbol: "kalender", name: "Four periods", text: "Day, week, month and — with Premium — year show the same times at four zoom levels." },
         { symbol: "ordner", name: "Own project target", text: "Each project can keep its own hours and time account, separate from your personal one." },
         { symbol: "export", name: "Backup file", text: "Write all data to a file, restore it on a new device and undo the restore once — no Premium needed." },
-        { symbol: "glocke", name: "Reminders", text: "An alert when the daily target is reached and a daily reminder to clock in at a time you choose. Weekly and monthly targets are announced while the app is open." }
+        { symbol: "glocke", name: "Reminders", text: "While the clock is running, an alert when the daily, weekly or monthly target is reached, even with the app closed. Plus a daily reminder to clock in at a time you choose." }
       ] },
       { gruppe: "Premium", symbol: "stern", liste: [
         { symbol: "export", name: "Report", text: "The chosen period as Excel, PDF or HTML to pass on." },
@@ -121,7 +121,7 @@ window.PRODUKT_DATEN = {
       ] }
     ],
     schritte: [
-      { titel: "Set up", text: "Working days, hours, start of the week and reminders — four questions on first launch." },
+      { titel: "Set up", text: "Working days, hours, start of the week, breaks and reminders — five questions on first launch." },
       { titel: "Clock in", text: "Tap a project on “Today” and clock in. The clock runs visibly, and “Pause” stops it." },
       { titel: "Clock out", text: "One tap at the end of the day — the app works out balance and time account, and deducts the break if you switch that on." }
     ],

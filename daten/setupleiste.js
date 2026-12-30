@@ -8,11 +8,11 @@ window.PRODUKT_DATEN = {
     blickSatz: "Eine schmale Leiste mittig am oberen Bildschirmrand, die live zeigt, was der Rechner gerade tut — und nebenbei Bestwerte sammelt.",
     vorteile: [
       { symbol: "monitor", titel: "Immer im Blick", text: "Die Leiste bleibt über allen Fenstern — im Spiel, beim Rendern, beim Arbeiten." },
-      { symbol: "zahnrad", titel: "Vierzehn Anzeigen", text: "Von Ping über Auslastung bis Watt, jede einzeln an- und abschaltbar." },
+      { symbol: "zahnrad", titel: "Vierzehn Anzeigen", text: "Von Ping über Auslastung bis Watt, jede einzeln an- und abschaltbar. Ein weiteres Feld für FPS bleibt derzeit leer." },
       { symbol: "pokal", titel: "Bestwerte", text: "Elf Bestwerte für Heute, Woche, Monat, Jahr und gesamt — Höchst- und Tiefstwerte, dazu Datenmengen und die längste Laufzeit." },
-      { symbol: "schild", titel: "Ehrlich beschriftet", text: "Was geschätzt oder umgerechnet ist, steht dabei — auch in der Leiste selbst." }
+      { symbol: "schild", titel: "Ehrlich beschriftet", text: "Die Prozessor-Watt sind geschätzt, der Akkustand in mAh ist umgerechnet. Das steht im Zahnrad-Menü; in der Leiste trägt nur der Akku ein Sternchen." }
     ],
-    erlebnis: { titel: "So sieht die Leiste aus", kurz: "Leiste", text: "Nachgebaut im Hausstil — dieselben Felder und Beschriftungen wie im Programm." },
+    erlebnis: { titel: "So sieht die Leiste aus", kurz: "Leiste", text: "Nachgebaut im Hausstil, mit den wichtigsten Feldern des Programms und leicht gekürzten Beschriftungen." },
     funktionen: [
       { gruppe: "Live-Werte", symbol: "monitor", liste: [
         { symbol: "globus", name: "Ping und Netz", text: "Antwortzeit ins Internet, dazu was gerade empfangen und gesendet wird." },
@@ -26,7 +26,7 @@ window.PRODUKT_DATEN = {
         { symbol: "kalender", name: "Sechs Spalten", text: "Heute, Woche, Monat, Jahr und Gesamt, dazu „Möglich“ — ein fester Richtwert für Temperatur und Watt." },
         { symbol: "download", name: "Leitung messen", text: "Ein Knopf lädt rund 25 MB Testdaten und führt das Ergebnis getrennt nach WLAN und Kabel, gedacht für Leitungen bis etwa 400 Mbit/s." },
         { symbol: "flamme", name: "Stromzähler", text: "Grafikkarte und Prozessor zusammen, aufsummiert für Tag, Woche, Monat, Jahr und gesamt; ohne NVIDIA-Karte nur der Prozessor." },
-        { symbol: "auge", name: "Aufzeichnen und Anzeigen getrennt", text: "Zwei Schalter je Bestwert: Einer setzt das Aufzeichnen bis zum nächsten Start aus, der andere blendet den Wert in der Liste aus." }
+        { symbol: "auge", name: "Aufzeichnen und Anzeigen getrennt", text: "Zwei Schalter je Bestwert: Einer blendet den Wert in der Liste aus. Der andere setzt das Aufzeichnen bis zum nächsten Start aus und löscht die bisherigen Werte; Leitungsmessung und Datenmengen laufen trotzdem weiter." }
       ] },
       { gruppe: "Bedienung", symbol: "zahnrad", liste: [
         { symbol: "zahnrad", name: "Zahnrad", text: "Klappliste zum An- und Abwählen jeder Anzeige, dazu die Größe Klein, Mittel oder Groß." },
@@ -62,11 +62,11 @@ window.PRODUKT_DATEN = {
     blickSatz: "A slim bar centred at the top of the screen that shows live what your machine is doing — and collects records along the way.",
     vorteile: [
       { symbol: "monitor", titel: "Always in view", text: "The bar stays above every window — while gaming, rendering or working." },
-      { symbol: "zahnrad", titel: "Fourteen readings", text: "From ping to load to watts, each one can be switched on and off." },
+      { symbol: "zahnrad", titel: "Fourteen readings", text: "From ping to load to watts, each one can be switched on and off. A further field for FPS currently stays empty." },
       { symbol: "pokal", titel: "Records", text: "Eleven records for today, week, month, year and in total — highs and lows, plus data volumes and the longest uptime." },
-      { symbol: "schild", titel: "Honestly labelled", text: "Whatever is estimated or converted says so — in the bar itself, too." }
+      { symbol: "schild", titel: "Honestly labelled", text: "Processor watts are estimated, battery mAh is converted. The gear menu says so; in the bar itself only the battery carries an asterisk." }
     ],
-    erlebnis: { titel: "What the bar looks like", kurz: "Bar", text: "Rebuilt in the house style — the same fields and labels as in the program." },
+    erlebnis: { titel: "What the bar looks like", kurz: "Bar", text: "Rebuilt in the house style with the program’s main fields. The labels are translated here; the program itself is in German." },
     funktionen: [
       { gruppe: "Live readings", symbol: "monitor", liste: [
         { symbol: "globus", name: "Ping and network", text: "Response time to the internet, plus what is being received and sent right now." },
@@ -80,7 +80,7 @@ window.PRODUKT_DATEN = {
         { symbol: "kalender", name: "Six columns", text: "Today, week, month, year and total, plus “possible” — a fixed guide value for temperature and watts." },
         { symbol: "download", name: "Measure your line", text: "One button loads about 25 MB of test data and keeps the result separately for Wi-Fi and cable, meant for lines up to roughly 400 Mbit/s." },
         { symbol: "flamme", name: "Power meter", text: "Graphics card and processor together, summed up for day, week, month, year and total; without an NVIDIA card the processor only." },
-        { symbol: "auge", name: "Recording and showing apart", text: "Two switches per record: one pauses recording until the next start, the other hides the value in the list." }
+        { symbol: "auge", name: "Recording and showing apart", text: "Two switches per record: one hides the value in the list. The other pauses recording until the next start and deletes the values so far; line test and data volumes keep recording regardless." }
       ] },
       { gruppe: "Controls", symbol: "zahnrad", liste: [
         { symbol: "zahnrad", name: "Gear", text: "Drop-down to pick every reading, plus the size small, medium or large." },
