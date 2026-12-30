@@ -78,7 +78,9 @@
     const fahrt = !erste && !ruhig;
     neu.className = fahrt ? `kommt ${richtung < 0 ? "links" : "rechts"}` : "steht";
     alt.forEach((a) => { a.className = `geht ${richtung < 0 ? "links" : "rechts"}`; a.inert = true; });
-    kulisse.append(neu); beleben(neu);
+    kulisse.append(neu);
+    document.querySelector(".steuer").style.setProperty("--akzent", getComputedStyle(neu).getPropertyValue("--akzent"));
+    beleben(neu);
     const weg = () => alt.forEach((a) => a.remove());
     if (fahrt) setTimeout(weg, 1050); else weg();
     punkte.forEach((p, k) => (k === i ? p.setAttribute("aria-current", "true") : p.removeAttribute("aria-current")));

@@ -20,8 +20,8 @@
 .beschrift b { display: block; font: var(--kopf); font-size: clamp(1.5rem, 2.3vw, 2.2rem); line-height: 1.12; margin-bottom: .5rem; }
 .beschrift span { color: var(--leise); font-size: 1.08rem; }
 .blaettern { grid-area: blatt; display: flex; align-items: center; gap: .9rem; }
-.blaettern button { min-width: 3.1rem; height: 3.1rem; padding: 0; border: 0; border-radius: 50%; background: #fff; color: #08090b; font-size: 1.6rem; line-height: 1; }
-.blaettern .voll { margin-left: .6rem; padding: 0; border-radius: 0; background: none; color: var(--tinte); font-size: 1rem; font-weight: 650; white-space: nowrap; text-decoration: underline; text-decoration-color: var(--akzent); text-decoration-thickness: 2px; text-underline-offset: .35em; }
+.blaettern button { min-width: 3.1rem; height: 3.1rem; padding: 0 0 .16em; border-radius: 50%; --schein: color-mix(in srgb, var(--akzent) 62%, #fff); border: 2px solid var(--schein); background: rgba(8, 9, 12, .82); color: #fff; box-shadow: 0 0 .5rem var(--schein), 0 0 1.4rem color-mix(in srgb, var(--schein) 60%, transparent), inset 0 0 .7rem color-mix(in srgb, var(--schein) 45%, transparent); text-shadow: 0 0 .35rem var(--schein), 0 0 .9rem var(--schein); font: 700 2.1rem/1 "Segoe UI", Roboto, system-ui, sans-serif; }
+.blaettern .voll { margin-left: .6rem; padding: 0; border: 0; border-radius: 0; background: none; box-shadow: none; text-shadow: none; color: var(--tinte); font-family: inherit; font-size: 1rem; font-weight: 650; white-space: nowrap; text-decoration: underline; text-decoration-color: var(--akzent); text-decoration-thickness: 2px; text-underline-offset: .35em; }
 .blaettern small { min-width: 5.4rem; text-align: center; font-size: 1rem; font-variant-numeric: tabular-nums; }
 
 @media (min-width: 1101px) { .lichttisch:not(.breit) .lupe { margin-top: -10.5rem; } .aufnahmen > .vorsatz { max-width: 52ch; } }
