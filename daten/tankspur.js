@@ -3,14 +3,17 @@ window.PRODUKT_DATEN = {
   app: "tankspur", seite: "tankspur", stil: "b-heat",
   symbol: "bilder/marke/app-tankspur.webp",
   bilder: [
-    { datei: "bilder/app/tankspur-uebersicht-101.webp", b: 860, h: 1864 },
-    { datei: "bilder/app/tankspur-eingabe-101.webp", b: 860, h: 1864 },
-    { datei: "bilder/app/tankspur-eintraege-101.webp", b: 860, h: 1864 },
-    { datei: "bilder/app/tankspur-jahre-101.webp", b: 860, h: 1864 },
-    { datei: "bilder/app/tankspur-preis-101.webp", b: 860, h: 1864 },
-    { datei: "bilder/app/tankspur-vergleich-101.webp", b: 860, h: 1864 },
-    { datei: "bilder/app/tankspur-stellen-101.webp", b: 860, h: 1864 },
-    { datei: "bilder/app/tankspur-auto-101.webp", b: 860, h: 1864 }
+    { datei: "bilder/app/tankspur-strecke-110.webp", b: 860, h: 1865 },
+    { datei: "bilder/app/tankspur-mehr-110.webp", b: 860, h: 1865 },
+    { datei: "bilder/app/tankspur-eingabe-110.webp", b: 860, h: 1865 },
+    { datei: "bilder/app/tankspur-uebersicht-110.webp", b: 860, h: 1865 },
+    { datei: "bilder/app/tankspur-eintraege-110.webp", b: 860, h: 1865 },
+    { datei: "bilder/app/tankspur-jahre-110.webp", b: 860, h: 1865 },
+    { datei: "bilder/app/tankspur-preis-110.webp", b: 860, h: 1865 },
+    { datei: "bilder/app/tankspur-vergleich-110.webp", b: 860, h: 1865 },
+    { datei: "bilder/app/tankspur-stellen-110.webp", b: 860, h: 1865 },
+    { datei: "bilder/app/tankspur-auto-110.webp", b: 860, h: 1865 },
+    { datei: "bilder/app/tankspur-kosten-110.webp", b: 860, h: 1865 }
   ],
   de: {
     fakten: ["Android · iPhone geplant", "Kostenlos, ohne Werbung", "Deutsch und Englisch"],
@@ -22,21 +25,24 @@ window.PRODUKT_DATEN = {
       { symbol: "schild", titel: "Nichts wird geschätzt", text: "Fehlt eine Angabe, bleibt das Feld leer. Die App rechnet nur mit dem, was eingetragen ist." }
     ],
     erlebnis: { titel: "Preis mal Liter", kurz: "Säule", text: "Der Literpreis steht fest, Menge und Betrag laufen mit — so berechnet Tankspur auch beim Beleg den Gesamtpreis." },
-    galerie: { text: "Acht Aufnahmen aus der Testfassung 1.0.1 im Dunkelmodus. Die Betankungen darin sind erfundene Beispieldaten.", bilder: [
-      { titel: "Die Übersicht", text: "Letzte Betankung, Preis-Trend gegen die letzten zwölf Betankungen und die Zahlen des Jahres für das gewählte Auto, jeweils gegen das Vorjahr." },
-      { titel: "Tanken erfassen", text: "Preis und Menge genügen, den Gesamtpreis rechnet die App. Neu ist das Häkchen „Nicht vollgetankt“, oben rechts startet der Beleg-Scan." },
+    galerie: { text: "Elf Ansichten aus der Testfassung 1.1.0. Die Betankungen darin sind erfundene Beispieldaten.", bilder: [
+      { titel: "Deine Strecke", text: "Die Hauptseite: letzte Betankung, Preis, Verbrauch und Ausgaben als Wegpunkte an einer Nachtstraße, oben die Kilometer des Jahres." },
+      { titel: "Mehr", text: "Ein Tipp öffnet alle übrigen Bereiche. „Tanken eintragen“ bleibt immer daneben." },
+      { titel: "Die Übersicht", text: "Letzte Betankung, Preis-Trend gegen die letzten zwölf Betankungen und die Zahlen des Jahres für das gewählte Auto, verglichen mit demselben Tag im Vorjahr." },
+      { titel: "Tanken erfassen", text: "Preis und Menge genügen, den Gesamtpreis rechnet die App. Das Häkchen „Nicht vollgetankt“ gilt für Teilfüllungen, oben rechts startet der Beleg-Scan." },
       { titel: "Die Einträge", text: "Jede Betankung mit Datum, Tankstelle, Literpreis, Menge und Strecke — rechts Gesamtpreis und Verbrauch auf 100 km." },
-      { titel: "Ausgaben und Kilometer je Jahr", text: "Drei Jahre nebeneinander, darunter der Verbrauch. Oben wählst du ein Auto oder alle Fahrzeuge." },
+      { titel: "Jahr für Jahr", text: "Der Verbrauch im Diagramm, darunter Betankungen, Kilometer, Menge und Ausgaben als Tabelle." },
       { titel: "Literpreis im Verlauf", text: "Der Preis über alle Betankungen, darunter günstigster und teuerster Preis sowie der Mittelwert." },
       { titel: "Zwei Jahre im Vergleich", text: "Betankungen, Ausgaben, Strecke, Verbrauch und Kosten je 100 km Zeile für Zeile." },
       { titel: "Tankstellen im Vergleich", text: "Sortiert nach dem mittleren Literpreis, dazu, was du dort insgesamt bezahlt hast." },
-      { titel: "Meine Fahrzeuge", text: "Das aktive Fahrzeug mit Kraftstoff, Fahrzeugdaten und letzter Tankfüllung — gewechselt wird per Knopf." }
+      { titel: "Meine Fahrzeuge", text: "Das aktive Fahrzeug mit Kraftstoff und Fahrzeugdaten — gewechselt wird per Knopf." },
+      { titel: "Autokosten", text: "Versicherung, Steuer, Reifen und Prüfung neben dem Tanken: was das Auto im Jahr zusammen kostet." }
     ] },
     szene: [
-      { titel: "An der Säule", text: "Preis und Menge eintippen oder den Beleg fotografieren. Den Gesamtpreis rechnet die App.", bild: "bilder/app/tankspur-eingabe-101.webp" },
-      { titel: "Auf der Straße", text: "Aus der Strecke bis zum nächsten Tanken wird der Verbrauch, auch wenn der Tank einmal nicht voll wurde.", bild: "bilder/app/tankspur-eintraege-101.webp" },
-      { titel: "Am Monatsende", text: "Der Preis-Trend zeigt, ob du zuletzt günstiger oder teurer getankt hast als sonst.", bild: "bilder/app/tankspur-uebersicht-101.webp" },
-      { titel: "Nach ein paar Jahren", text: "Zwei Jahre nebeneinander zeigen, was sich bei Kosten, Strecke und Verbrauch verändert hat.", bild: "bilder/app/tankspur-vergleich-101.webp" }
+      { titel: "An der Säule", text: "Preis und Menge eintippen oder den Beleg fotografieren. Den Gesamtpreis rechnet die App.", bild: "bilder/app/tankspur-eingabe-110.webp" },
+      { titel: "Auf der Straße", text: "Aus der Strecke bis zum nächsten Tanken wird der Verbrauch, auch wenn der Tank einmal nicht voll wurde.", bild: "bilder/app/tankspur-eintraege-110.webp" },
+      { titel: "Am Monatsende", text: "Der Preis-Trend zeigt, ob du zuletzt günstiger oder teurer getankt hast als sonst.", bild: "bilder/app/tankspur-uebersicht-110.webp" },
+      { titel: "Nach ein paar Jahren", text: "Zwei Jahre nebeneinander zeigen, was sich bei Kosten, Strecke und Verbrauch verändert hat.", bild: "bilder/app/tankspur-vergleich-110.webp" }
     ],
     funktionen: [
       { gruppe: "Erfassen", symbol: "zapfsaeule", liste: [
@@ -50,12 +56,13 @@ window.PRODUKT_DATEN = {
       ] },
       { gruppe: "Fahrzeuge", symbol: "werkzeug", liste: [
         { symbol: "liste", name: "Fahrzeugkatalog", text: "26 Hersteller mit ihren Modellen offline im Gerät — oder frei eintippen." },
-        { symbol: "stapel", name: "Mehrere Fahrzeuge", text: "Jedes Auto mit eigenen Daten und eigenem Foto. Übersicht und Statistik zeigen das aktive Fahrzeug; bei mehreren wählst du dort ein anderes oder „Alle Fahrzeuge“." },
-        { symbol: "tropfen", name: "Elf Kraftstoffe", text: "Von Super E5 bis Strom und Wasserstoff; eine Abweichung gilt nur für die eine Tankung." },
+        { symbol: "stapel", name: "Mehrere Fahrzeuge", text: "Jedes Auto mit eigenen Daten und eigenem Foto. Strecke, Übersicht und Statistik zeigen das aktive Fahrzeug; bei mehreren wählst du ein anderes, in Übersicht und Statistik auch „Alle Fahrzeuge“." },
+        { symbol: "tropfen", name: "Elf Kraftstoffe", text: "Von Super E5 bis Strom und Wasserstoff; eine Abweichung gilt nur für die eine Tankung. Strom zählt in kWh, Erdgas und Wasserstoff in kg." },
+        { symbol: "euro", name: "Autokosten", text: "Versicherung, Steuer, Werkstatt, Reifen, Prüfung, Pflege und Parken je Auto eintragen. Die Tankstatistik bleibt davon getrennt." },
         { symbol: "ordner", name: "Archivieren statt löschen", text: "Ein abgegebenes Fahrzeug behält seine ganze Historie." }
       ] },
       { gruppe: "Auswertung", symbol: "diagramm", liste: [
-        { symbol: "hoch", name: "Jahresübersicht", text: "Ausgaben, Strecke, getankte Liter und Verbrauch, jeweils mit dem Vergleich zum Vorjahr." },
+        { symbol: "hoch", name: "Jahresübersicht", text: "Ausgaben, Strecke, getankte Menge und Verbrauch. Das laufende Jahr wird mit demselben Tag im Vorjahr verglichen." },
         { symbol: "kurve", name: "Preis-Trend", text: "Der letzte Literpreis gegen das Mittel der letzten zwölf Betankungen." },
         { symbol: "uhr", name: "Hochrechnung", text: "Was das Jahr kostet, wenn es im gleichen Tempo weitergeht — ab drei Betankungen." },
         { symbol: "pokal", name: "Rekorde", text: "Günstigster und teuerster Literpreis, sparsamste und durstigste Strecke, größte Betankung." },
@@ -64,26 +71,25 @@ window.PRODUKT_DATEN = {
       ] },
       { gruppe: "Daten und Profil", symbol: "zahnrad", liste: [
         { symbol: "download", name: "CSV einlesen", text: "Vorhandene Aufzeichnungen übernehmen; Doppelte werden übersprungen." },
-        { symbol: "export", name: "CSV ausgeben", text: "Alle Betankungen mit Fahrzeug und Kraftstoff als Excel-taugliche CSV-Datei teilen, immer in Litern und Kilometern." },
+        { symbol: "export", name: "CSV ausgeben", text: "Alle Betankungen mit Fahrzeug und Kraftstoff als Excel-taugliche CSV-Datei teilen, in Kilometern und Litern, bei Strom und Gas in kWh oder kg." },
         { symbol: "stapel", name: "Sicherung als Datei", text: "Betankungen, Fahrzeuge mit Fotos, Vorgaben und Einstellungen in einer Datei sichern und wieder einspielen. Was nur auf dem Gerät steht, bleibt erhalten." },
         { symbol: "schloss", name: "Wiederherstellungscode", text: "Mit einem Code aus 16 Zeichen setzt du ein vergessenes Passwort neu." },
-        { symbol: "globus", name: "Sprache, Einheit, Währung", text: "Deutsch oder Englisch, Kilometer oder Meilen, Liter oder Gallonen (UK und USA) und neun Währungen — getrennt einstellbar. Einige Diagramme zeigen immer Euro und Kilometer." },
+        { symbol: "globus", name: "Sprache, Einheit, Währung", text: "Deutsch oder Englisch, Kilometer oder Meilen, Liter oder Gallonen (UK und USA) und neun Währungen — getrennt einstellbar." },
         { symbol: "person", name: "Profil auf dem Gerät", text: "Mehrere Fahrer auf einem Handy, jeder mit eigenen Daten — oder erst mal ganz ohne Profil." },
         { symbol: "kreuz", name: "Konto und Daten löschen", text: "Ein Profil samt Betankungen, Fahrzeugen, Fahrzeugfotos und Vorgaben lässt sich in der App löschen." }
       ] }
     ],
     schritte: [
       { titel: "Fahrzeug anlegen", text: "Hersteller und Modell aus dem Katalog wählen und den Kraftstoff ergänzen. Kilometerstand und Tankgröße trägst du danach beim Fahrzeug ein." },
-      { titel: "Tanken eintragen", text: "Der Knopf „Tanken“ öffnet das Formular — von Hand ausfüllen oder den Beleg fotografieren." },
-      { titel: "Auswertung ablesen", text: "Übersicht und Statistik zeigen Ausgaben, Verbrauch und Preise, Jahr für Jahr." }
+      { titel: "Tanken eintragen", text: "Der Knopf „Tanken eintragen“ öffnet das Formular — von Hand ausfüllen oder den Beleg fotografieren." },
+      { titel: "Auswertung ablesen", text: "Die Startseite zeigt das Wichtigste, Übersicht und Statistik zeigen Ausgaben, Verbrauch und Preise, Jahr für Jahr." }
     ],
-    neu: { version: "1.0.2", datum: "Testfassung vom 30.12.2026", punkte: [
-      "Mehr Sicherheit bei der Anmeldung; Konten und Daten auf dem Handy bleiben erhalten",
-      "Häkchen „Nicht vollgetankt“ für Teilfüllungen",
-      "Wiederherstellungscode für ein vergessenes Passwort",
-      "Sicherung mit Fahrzeugen, Fotos und Einstellungen in einer Datei",
-      "Übersicht und Statistik zeigen das aktive Auto oder alle Fahrzeuge",
-      "Die CSV-Datei nennt Fahrzeug und Kraftstoff, immer in Litern und Kilometern"
+    neu: { version: "1.1.0", datum: "Testfassung vom 31.12.2026", punkte: [
+      "Neue Hauptseite „Deine Strecke“ und ein Nachtlook auf allen Seiten",
+      "„Tanken eintragen“ und „Mehr“ ersetzen die fünf Reiter",
+      "Strom in kWh, Erdgas und Wasserstoff in kg; frühere Werte prüft die App einmal mit dir",
+      "Autokosten: Versicherung, Steuer, Werkstatt, Reifen und mehr je Auto",
+      "Gelöschtes lässt sich zurückholen, das laufende Jahr wird mit demselben Tag im Vorjahr verglichen"
     ] },
     fragen: [
       { frage: "Kostet Tankspur etwas?", antwort: "Nein. Tankspur ist kostenlos, ohne Käufe und ohne Werbung." },
@@ -101,14 +107,17 @@ window.PRODUKT_DATEN = {
   },
   en: {
     bilder: [
-      { datei: "bilder/app/tankspur-uebersicht-101-en.webp", b: 860, h: 1864 },
-      { datei: "bilder/app/tankspur-eingabe-101-en.webp", b: 860, h: 1864 },
-      { datei: "bilder/app/tankspur-eintraege-101-en.webp", b: 860, h: 1864 },
-      { datei: "bilder/app/tankspur-jahre-101-en.webp", b: 860, h: 1864 },
-      { datei: "bilder/app/tankspur-preis-101-en.webp", b: 860, h: 1864 },
-      { datei: "bilder/app/tankspur-vergleich-101-en.webp", b: 860, h: 1864 },
-      { datei: "bilder/app/tankspur-stellen-101-en.webp", b: 860, h: 1864 },
-      { datei: "bilder/app/tankspur-auto-101-en.webp", b: 860, h: 1864 }
+      { datei: "bilder/app/tankspur-strecke-110-en.webp", b: 860, h: 1865 },
+      { datei: "bilder/app/tankspur-mehr-110-en.webp", b: 860, h: 1865 },
+      { datei: "bilder/app/tankspur-eingabe-110-en.webp", b: 860, h: 1865 },
+      { datei: "bilder/app/tankspur-uebersicht-110-en.webp", b: 860, h: 1865 },
+      { datei: "bilder/app/tankspur-eintraege-110-en.webp", b: 860, h: 1865 },
+      { datei: "bilder/app/tankspur-jahre-110-en.webp", b: 860, h: 1865 },
+      { datei: "bilder/app/tankspur-preis-110-en.webp", b: 860, h: 1865 },
+      { datei: "bilder/app/tankspur-vergleich-110-en.webp", b: 860, h: 1865 },
+      { datei: "bilder/app/tankspur-stellen-110-en.webp", b: 860, h: 1865 },
+      { datei: "bilder/app/tankspur-auto-110-en.webp", b: 860, h: 1865 },
+      { datei: "bilder/app/tankspur-kosten-110-en.webp", b: 860, h: 1865 }
     ],
     fakten: ["Android · iPhone planned", "Free, no ads", "German and English"],
     blickSatz: "A fuel log that does the maths: enter a fill-up or photograph the receipt — consumption, cost per 100 km and the yearly total follow by themselves.",
@@ -119,21 +128,24 @@ window.PRODUKT_DATEN = {
       { symbol: "schild", titel: "Nothing is guessed", text: "If a value is missing, the field stays empty. The app only works with what you entered." }
     ],
     erlebnis: { titel: "Price times litres", kurz: "Pump", text: "The price per litre is fixed, quantity and amount run along — this is also how Tankspur works out the total from a receipt." },
-    galerie: { text: "Eight screens from test version 1.0.1 in dark mode. The fill-ups shown are made-up sample data.", bilder: [
-      { titel: "The overview", text: "Last fill-up, price trend against the last twelve fill-ups and the year’s figures for the chosen car, each compared with the previous year." },
-      { titel: "Record a fill-up", text: "Price and volume are enough, the app works out the total. New is the “Not filled up” tick box; the receipt scan starts at the top right." },
+    galerie: { text: "Eleven views from test version 1.1.0. The fill-ups shown are made-up sample data.", bilder: [
+      { titel: "Your route", text: "The home screen: last fill-up, price, consumption and spending as waypoints on a road at night, with the year’s distance at the top." },
+      { titel: "More", text: "One tap opens all other areas. “Add fill-up” always stays next to it." },
+      { titel: "The overview", text: "Last fill-up, price trend against the last twelve fill-ups and the year’s figures for the chosen car, compared with the same day last year." },
+      { titel: "Record a fill-up", text: "Price and volume are enough, the app works out the total. The “Not filled up” tick box is for partial fills; the receipt scan starts at the top right." },
       { titel: "The entries", text: "Every fill-up with date, station, price per litre, amount and distance — on the right total price and consumption per 100 km." },
-      { titel: "Spending and kilometres per year", text: "Three years side by side, with consumption below. At the top you choose one car or all vehicles." },
+      { titel: "Year by year", text: "Consumption as a chart, with fill-ups, distance, volume and spending in a table below." },
       { titel: "Price over time", text: "The price across all fill-ups, with cheapest and dearest price and the average below." },
       { titel: "Two years compared", text: "Fill-ups, spending, distance, consumption and cost per 100 km, row by row." },
       { titel: "Stations compared", text: "Sorted by average price per litre, plus what you have paid there in total." },
-      { titel: "My vehicles", text: "The active vehicle with fuel, vehicle data and last fill-up — switched with a button." }
+      { titel: "My vehicles", text: "The active vehicle with fuel and vehicle data — switched with a button." },
+      { titel: "Car costs", text: "Insurance, tax, tyres and inspection next to fuel: what the car costs in a year altogether." }
     ] },
     szene: [
-      { titel: "At the pump", text: "Type in price and volume or photograph the receipt. The app works out the total.", bild: "bilder/app/tankspur-eingabe-101-en.webp" },
-      { titel: "On the road", text: "The distance to the next fill-up becomes your consumption, even if the tank was not full once.", bild: "bilder/app/tankspur-eintraege-101-en.webp" },
-      { titel: "At the end of the month", text: "The price trend shows whether you recently paid less or more than usual.", bild: "bilder/app/tankspur-uebersicht-101-en.webp" },
-      { titel: "After a few years", text: "Two years side by side show what changed in cost, distance and consumption.", bild: "bilder/app/tankspur-vergleich-101-en.webp" }
+      { titel: "At the pump", text: "Type in price and volume or photograph the receipt. The app works out the total.", bild: "bilder/app/tankspur-eingabe-110-en.webp" },
+      { titel: "On the road", text: "The distance to the next fill-up becomes your consumption, even if the tank was not full once.", bild: "bilder/app/tankspur-eintraege-110-en.webp" },
+      { titel: "At the end of the month", text: "The price trend shows whether you recently paid less or more than usual.", bild: "bilder/app/tankspur-uebersicht-110-en.webp" },
+      { titel: "After a few years", text: "Two years side by side show what changed in cost, distance and consumption.", bild: "bilder/app/tankspur-vergleich-110-en.webp" }
     ],
     funktionen: [
       { gruppe: "Logging", symbol: "zapfsaeule", liste: [
@@ -147,12 +159,13 @@ window.PRODUKT_DATEN = {
       ] },
       { gruppe: "Vehicles", symbol: "werkzeug", liste: [
         { symbol: "liste", name: "Vehicle catalogue", text: "26 makes with their models offline on the device — or type your own." },
-        { symbol: "stapel", name: "Several vehicles", text: "Each car with its own data and photo. Overview and statistics show the active vehicle; with several, you choose another one or “All vehicles” there." },
-        { symbol: "tropfen", name: "Eleven fuels", text: "From Super E5 to electricity and hydrogen; a deviation applies to that one fill-up only." },
+        { symbol: "stapel", name: "Several vehicles", text: "Each car with its own data and photo. Route, overview and statistics show the active vehicle; with several, you choose another one, and “All vehicles” in overview and statistics." },
+        { symbol: "tropfen", name: "Eleven fuels", text: "From Super E5 to electricity and hydrogen; a deviation applies to that one fill-up only. Electricity counts in kWh, natural gas and hydrogen in kg." },
+        { symbol: "euro", name: "Car costs", text: "Enter insurance, tax, repairs, tyres, inspection, care and parking per car. The fuel statistics stay separate." },
         { symbol: "ordner", name: "Archive, don’t delete", text: "A vehicle you no longer drive keeps its full history." }
       ] },
       { gruppe: "Analysis", symbol: "diagramm", liste: [
-        { symbol: "hoch", name: "Year overview", text: "Spending, distance, litres and consumption, each compared with the previous year." },
+        { symbol: "hoch", name: "Year overview", text: "Spending, distance, volume and consumption. The current year is compared with the same day last year." },
         { symbol: "kurve", name: "Price trend", text: "The latest price per litre against the average of the last twelve fill-ups." },
         { symbol: "uhr", name: "Projection", text: "What the year will cost at the same pace — from three fill-ups onwards." },
         { symbol: "pokal", name: "Records", text: "Cheapest and dearest price per litre, most frugal and thirstiest stretch, largest fill-up." },
@@ -161,26 +174,25 @@ window.PRODUKT_DATEN = {
       ] },
       { gruppe: "Data and profile", symbol: "zahnrad", liste: [
         { symbol: "download", name: "Import CSV", text: "Bring in existing records; duplicates are skipped." },
-        { symbol: "export", name: "Export CSV", text: "Share all fill-ups with vehicle and fuel as an Excel-ready CSV file, always in litres and kilometres." },
+        { symbol: "export", name: "Export CSV", text: "Share all fill-ups with vehicle and fuel as an Excel-ready CSV file, in kilometres and litres, or kWh and kg for electricity and gas." },
         { symbol: "stapel", name: "Backup as a file", text: "Save fill-ups, vehicles with photos, presets and settings in one file and restore them. Anything found only on the device is kept." },
         { symbol: "schloss", name: "Recovery code", text: "A 16-character code lets you set a new password if you forget yours." },
-        { symbol: "globus", name: "Language, units, currency", text: "German or English, kilometres or miles, litres or gallons (UK and US) and nine currencies — set separately. Some charts always show euros and kilometres." },
+        { symbol: "globus", name: "Language, units, currency", text: "German or English, kilometres or miles, litres or gallons (UK and US) and nine currencies — set separately." },
         { symbol: "person", name: "Profile on the device", text: "Several drivers on one phone, each with their own data — or start without a profile." },
         { symbol: "kreuz", name: "Delete account and data", text: "A profile with its fill-ups, vehicles, vehicle photos and presets can be deleted inside the app." }
       ] }
     ],
     schritte: [
       { titel: "Add a vehicle", text: "Pick make and model from the catalogue and add the fuel type. Odometer reading and tank size are entered afterwards in the vehicle." },
-      { titel: "Log a fill-up", text: "The “Fill up” button opens the form — fill it in by hand or photograph the receipt." },
-      { titel: "Read the analysis", text: "Overview and statistics show spending, consumption and prices, year by year." }
+      { titel: "Log a fill-up", text: "The “Add fill-up” button opens the form — fill it in by hand or photograph the receipt." },
+      { titel: "Read the analysis", text: "The home screen shows what matters most, overview and statistics show spending, consumption and prices, year by year." }
     ],
-    neu: { version: "1.0.2", datum: "Test build of 30 Dec 2026", punkte: [
-      "Safer sign-in; accounts and data on the phone are kept",
-      "“Not filled up” tick box for partial fills",
-      "Recovery code for a forgotten password",
-      "Backup with vehicles, photos and settings in one file",
-      "Overview and statistics show the active car or all vehicles",
-      "The CSV file names vehicle and fuel, always in litres and kilometres"
+    neu: { version: "1.1.0", datum: "Test build of 31 Dec 2026", punkte: [
+      "A new home screen, “Your route”, and a night look on every page",
+      "“Add fill-up” and “More” replace the five tabs",
+      "Electricity in kWh, natural gas and hydrogen in kg; the app checks earlier values with you once",
+      "Car costs: insurance, tax, repairs, tyres and more for each car",
+      "Deleted items can be restored, and the current year is compared with the same day last year"
     ] },
     fragen: [
       { frage: "Does Tankspur cost anything?", antwort: "No. Tankspur is free, with no purchases and no ads." },

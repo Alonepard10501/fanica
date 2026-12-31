@@ -5,7 +5,7 @@
   /// Straßenverlauf im Luftbild mit 1600 mal 900 Punkten.
   const WEG = [[826, 912], [850, 874], [867, 850], [883, 826], [898, 802], [911, 778], [921, 754], [928, 730], [932, 706], [934, 682], [932, 658], [926, 634], [916, 610], [904, 586], [889, 562], [874, 538], [861, 514], [852, 490], [847, 466], [846, 442], [850, 418], [864, 394], [887, 370], [915, 346], [946, 322], [965, 298], [971, 274], [965, 250], [947, 226], [928, 202], [909, 178], [893, 154], [884, 130], [893, 106], [921, 82], [945, 58], [941, 34], [948, 18]];
   /// Preislinie im Bildschirmfoto der Übersicht, Anteile von Breite und Höhe.
-  const TREND = [[.0756, .4587], [.1081, .4504], [.1407, .4439], [.1733, .4423], [.2058, .4396], [.2221, .4388], [.2384, .4396], [.2547, .4431], [.2872, .4514], [.3198, .459], [.3523, .4659], [.3686, .4686], [.3849, .4692], [.4012, .4622], [.4174, .4512], [.4337, .4394], [.45, .4297], [.4663, .4273], [.4826, .4308], [.5151, .441], [.5477, .4504], [.5802, .4579], [.5965, .4611], [.6128, .4633], [.6291, .4592], [.6453, .4474], [.6616, .4337], [.6779, .4211], [.6942, .4139], [.7105, .416], [.743, .4249], [.7756, .438], [.7919, .4485], [.8081, .4598], [.8244, .471], [.8407, .48], [.857, .482], [.8733, .4775], [.9058, .4646], [.9221, .4571]];
+  const TREND = [[.0733, .6469], [.0942, .652], [.1163, .6568], [.1372, .6609], [.1581, .6619], [.1802, .6625], [.2012, .6627], [.2221, .6633], [.2442, .6595], [.2651, .6507], [.286, .6421], [.3081, .6373], [.3291, .6378], [.3512, .6381], [.3721, .6386], [.393, .6365], [.4151, .6252], [.436, .6134], [.457, .6048], [.4791, .6062], [.5, .6091], [.5209, .6121], [.543, .6145], [.564, .6265], [.5849, .6432], [.607, .6582], [.6279, .6555], [.6488, .6373], [.6709, .6155], [.6919, .6019], [.7128, .6048], [.7349, .6113], [.7558, .619], [.7779, .6295], [.7988, .6448], [.8198, .6601], [.8419, .6721], [.8628, .6708], [.8837, .6633], [.9058, .6534], [.9267, .644]];
   const FAHRTEN = [["2026-09-18", 5], ["2026-09-21", 5.7], ["2026-10-08", 5.4], ["2026-10-18", 5.1], ["2026-11-15", 6], ["2026-11-18", 5.2], ["2026-12-22", 5.8]];
   const WORTE = {
     de: { beleg: "Tankbeleg", zeilen: [["Super E10", ""], ["Menge", "24,50 L"], ["Preis je Liter", "1,679 €"], ["Gesamtpreis", "41,14 €"]], strecke: "Strecke", menge: "Menge", verbrauch: "Verbrauch", einheit: "L/100 km", ort: "de-DE",
@@ -40,7 +40,7 @@
     const L = sprache === "en" ? "en" : "de", W = WORTE[L], S = daten[L].szene, zahl = (n, k) => n.toLocaleString(W.ort, { minimumFractionDigits: k, maximumFractionDigits: k });
     const tag = (d) => new Date(d + "T12:00:00Z").toLocaleDateString(W.ort, { day: "numeric", month: "short" });
     const bild = (n, k = "") => `<img src="${new URL(`szene/tankspur/${n}-1600.webp`, ORT)}" srcset="${new URL(`szene/tankspur/${n}-1600.webp`, ORT)} 1600w, ${new URL(`szene/tankspur/${n}-2400.webp`, ORT)} 2400w" sizes="(max-aspect-ratio: 1/1) 178vh, 130vw" class="${k}" alt="" decoding="async">`;
-    const tel = (i, innen = "") => `<div class="ts-glas wisch"><img src="${sicher(S[i].bild)}" width="860" height="1864" alt="" decoding="async">${innen}</div>`;
+    const tel = (i, innen = "") => `<div class="ts-glas wisch"><img src="${sicher(S[i].bild)}" width="860" height="1865" alt="" decoding="async">${innen}</div>`;
     element.classList.add("ts");
     if (ruhig) {
       element.innerHTML = `<div class="ts-still"><div class="ts-stillbild"><img src="${new URL("welt/tankspur-1600.webp", ORT)}" alt="" loading="lazy"></div><ol>${S.map((s, i) => `<li><div class="ts-tel">${tel(i)}</div><h2>${sicher(s.titel)}</h2><p>${sicher(s.text)}</p></li>`).join("")}</ol></div>`;
@@ -50,8 +50,8 @@
     element.innerHTML = `<div class="ts-weg"><div class="ts-buehne">
       <div class="ts-saeule">${bild("saeule")}</div>
       <div class="ts-land">${bild("strasse")}</div><div class="ts-nacht"></div>
-      <div class="ts-beleg" aria-hidden="true"><h3>${W.beleg}</h3><p><span>${tag("2026-12-30")}</span></p>${W.zeilen.map(([a, b], i) => `<p data-z="${i}"><span>${a}</span><b>${b}</b></p>`).join("")}<div class="ts-striche"></div><i class="ts-strahl"></i></div>
-      <div class="ts-tel" aria-hidden="true">${tel(0, '<u style="--x:51.2%;--y:38.5%;--b:45%"></u><u style="--x:3.8%;--y:38.5%;--b:45%"></u><u style="--x:3.8%;--y:45.8%;--b:92.4%"></u>')}${[1, 2, 3].map((i) => tel(i)).join("")}</div>
+      <div class="ts-beleg" aria-hidden="true"><h3>${W.beleg}</h3><p><span>${tag("2026-12-31")}</span></p>${W.zeilen.map(([a, b], i) => `<p data-z="${i}"><span>${a}</span><b>${b}</b></p>`).join("")}<div class="ts-striche"></div><i class="ts-strahl"></i></div>
+      <div class="ts-tel" aria-hidden="true">${tel(0, '<u style="--x:51.2%;--y:51.6%;--b:45%"></u><u style="--x:3.8%;--y:51.6%;--b:45%"></u><u style="--x:3.8%;--y:59.2%;--b:92.4%"></u>')}${[1, 2, 3].map((i) => tel(i)).join("")}</div>
       <canvas aria-hidden="true"></canvas>
       <div class="ts-uhr" aria-hidden="true"><div><small>${W.strecke}</small><p class="ts-zaehler">${ziffer.repeat(3)}<em>${L === "en" ? "." : ","}</em>${ziffer}<span>km</span></p></div><div class="ts-ergebnis"><small>${W.verbrauch}</small><p><b></b><span>${W.einheit}</span></p></div></div>
       ${FAHRTEN.map(([d, v]) => `<p class="ts-punkt" aria-hidden="true"><b>${zahl(v, 1)}</b><span>${tag(d)}</span></p>`).join("")}
@@ -127,7 +127,7 @@
         }
         const o = da * (1 - sanft(teil(p, .83, .85))), kuehl = ew;
         if (o > 0) {
-          const f = `${misch(255, 40, kuehl) | 0},${misch(112, 216, kuehl) | 0},${misch(26, 242, kuehl) | 0}`;
+          const f = `${misch(255, 245, kuehl) | 0},${misch(112, 168, kuehl) | 0},${misch(26, 78, kuehl) | 0}`;
           if (hebt < 1) { const e = 1 - weich(hebt); band(P, 30, `rgba(255,120,40,${.030 * o * e})`); band(P, 18, `rgba(255,110,34,${.045 * o * e})`); band(P, .5, `rgba(255,36,18,${.9 * o * e})`, 1.15); band(P, 1.5, `rgba(255,40,16,${.24 * o * e})`, 1.15); }
           leucht(P, f, o);
           const k = P[P.length - 1]; if (k) schein(k[0], k[1], Math.max(26, k[2] * 9) * (1 + hebt * .3), f, o * (1 - .35 * hebt));
@@ -137,7 +137,7 @@
           if (e > 0 && k) { const oben = x[1] >= 5.35, rand = klemme(k[0], B * .04 + 24, B * .96 - 24); schein(k[0], k[1], breit * 8, "255,150,60", e); punkte[i].style.transform = `translate3d(${rand.toFixed(1)}px,${(k[1] + (oben ? -1 : 1) * breit * 5).toFixed(1)}px,0) translate(${i === 3 ? "-4%" : i === 2 ? "-22%" : "-50%"},${oben ? "-100%" : "0"})`; }
         });
         const j = Math.min(sanft(teil(p, .865, .885)), 1); zeig(jahre, j);
-        if (j > 0) reihen.forEach((el, i) => { const g = Math.max(W.jahre[i][3], W.jahre[i][4]); [...el.querySelectorAll("i")].forEach((z, k) => { const e = weich(teil(p, .87 + i * .018 + k * .008, .945 + i * .012)), r2 = z.getBoundingClientRect(), x0 = r2.left - o0.left, y0 = r2.top - o0.top + r2.height / 2, l = r2.width * (W.jahre[i][3 + k] / g) * e, rgb = k ? "176,124,255" : "40,216,242"; if (l < 4) return; const Q = []; for (let n = 0; n <= 20; n++) Q.push([x0 + l * n / 20, y0, breit * (.35 + .65 * n / 20)]); leucht(Q, rgb, 1); schein(x0 + l, y0, breit * 9, rgb, 1); }); });
+        if (j > 0) reihen.forEach((el, i) => { const g = Math.max(W.jahre[i][3], W.jahre[i][4]); [...el.querySelectorAll("i")].forEach((z, k) => { const e = weich(teil(p, .87 + i * .018 + k * .008, .945 + i * .012)), r2 = z.getBoundingClientRect(), x0 = r2.left - o0.left, y0 = r2.top - o0.top + r2.height / 2, l = r2.width * (W.jahre[i][3 + k] / g) * e, rgb = k ? "190,202,211" : "245,168,78"; if (l < 4) return; const Q = []; for (let n = 0; n <= 20; n++) Q.push([x0 + l * n / 20, y0, breit * (.35 + .65 * n / 20)]); leucht(Q, rgb, 1); schein(x0 + l, y0, breit * 9, rgb, 1); }); });
       }
       const ab = Math.min(sanft(teil(p, .275, .30)), 1 - sanft(teil(p, .555, .575))); zeig(uhr, ab, `translate3d(0,${((1 - ab) * 24).toFixed(1)}px,0)`);
       if (ab > 0) {
