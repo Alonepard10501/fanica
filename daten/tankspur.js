@@ -85,6 +85,7 @@ window.PRODUKT_DATEN = {
       { titel: "Auswertung ablesen", text: "Die Startseite zeigt das Wichtigste, Übersicht und Statistik zeigen Ausgaben, Verbrauch und Preise, Jahr für Jahr." }
     ],
     neu: { version: "1.1.1", datum: "Testfassung vom 01.01.2027", punkte: [
+      "Der Reiter „Muster“ friert nicht mehr ein, wenn der Preis immer gleich ist",
       "Die Diagramme der Statistik haben gleichmäßig geteilte Achsen",
       "Im Jahresbild liegt die Kilometerlinie vor den Balken",
       "Seit 1.1.0: Neue Hauptseite „Deine Strecke“ und ein Nachtlook auf allen Seiten",
@@ -189,6 +190,7 @@ window.PRODUKT_DATEN = {
       { titel: "Read the analysis", text: "The home screen shows what matters most, overview and statistics show spending, consumption and prices, year by year." }
     ],
     neu: { version: "1.1.1", datum: "Test build of 1 Jan 2027", punkte: [
+      "The “Patterns” tab no longer freezes when the price is always the same",
       "The charts in the statistics have evenly spaced axes",
       "In the yearly chart, the distance line lies in front of the bars",
       "Since 1.1.0: A new home screen, “Your road”, and a night look on every page",
