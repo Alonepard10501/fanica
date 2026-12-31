@@ -19,7 +19,7 @@
     fanica: {
       android: PLAY + "com.fanica.fun",
       apple: APPLE + "fanica-fun/id6795424070",
-      standAndroid: "live", standApple: "live", version: "1.210", aufnahmen: "1.211"
+      standAndroid: "live", standApple: "live", version: "1.212"
     },
     instinct: {
       android: PLAY + "de.bogensportinstinct.instinct_scoring",
@@ -30,10 +30,10 @@
     neonpunkt: {
       android: PLAY + "de.fanica.neonpunkt",
       apple: APPLE + "id6795088815",
-      standAndroid: "test", standApple: "spaeter", version: "2.32",
-      testapk: apk("fanica/releases/download/neonpunkt-test-2.32/NeonPunkt.apk",
-        "2.32", "2 MB", false, AB8,
-        "b5f83e208f4a65de1177dd4881c945a0cbac34b4f005e4c5141642b7a4e49539")
+      standAndroid: "test", standApple: "spaeter", version: "2.33",
+      testapk: apk("fanica/releases/download/neonpunkt-test-2.33/NeonPunkt.apk",
+        "2.33", "3 MB", false, AB8,
+        "1567bde3278e9d911ad060d47aa6b7932347a42897783d01bc16f59e36ad3d5f")
     },
     setupleiste: {
       windows: RELEASES + "fanica/releases/download/setupleiste-v1.0.0/SetUpLeiste-Setup-1.0.0.exe",
@@ -59,24 +59,24 @@
         "dd931d95f58e5f258379ffe918209dbe97b67b0f3756bb9c950ba11d748f772c")
     },
     familie: {
-      version: "1.1.0",
-      testapk: apk("fanica/releases/download/familie-test-1.1.0/Instinct-Familie.apk",
-        "1.1.0", "117 MB", false, AB7,
-        "bd6030fa50e7a28af68af626bbf340952b73307863d8e60f4aa889c91917814c"),
+      version: "1.1.1",
+      testapk: apk("fanica/releases/download/familie-test-1.1.1/Instinct-Familie.apk",
+        "1.1.1", "123 MB", false, AB7,
+        "6452c63585e133712718968013ca07f30ad6c8e7364455893c4c636b70ff5946"),
       hinweis: {
-        de: "1.0.1 auf dem Handy? Einfach darüber installieren. Ältere Testfassung: erst Daten sichern, dann deinstallieren.",
-        en: "1.0.1 on your phone? Just install over it. Older test build: back up your data first, then uninstall it."
+        de: "1.1.0 oder 1.0.1 auf dem Handy? Einfach darüber installieren. Ältere Testfassung: erst Daten sichern, dann deinstallieren.",
+        en: "1.1.0 or 1.0.1 on your phone? Just install over it. Older test build: back up your data first, then uninstall it."
       },
       wechsel: {
-        de: "Über die Fassung 1.0.1 lässt sie sich direkt installieren, deine Daten bleiben. Testfassungen vor 1.0.1 sind anders signiert: Sichere zuerst deine Daten und deinstalliere dann die alte Fassung; dabei verschwinden ihre Daten vom Gerät. Neue Testfassungen gibt es hier auf der Seite.",
-        en: "It installs directly over version 1.0.1 and keeps your data. Test builds before 1.0.1 have a different signature: Back up your data first, then uninstall the old build; its data is removed from the device. New test builds appear here on the page."
+        de: "Über die Fassungen 1.1.0 und 1.0.1 lässt sie sich direkt installieren, deine Daten bleiben. Testfassungen vor 1.0.1 sind anders signiert: Sichere zuerst deine Daten und deinstalliere dann die alte Fassung; dabei verschwinden ihre Daten vom Gerät. Neue Testfassungen gibt es hier auf der Seite.",
+        en: "It installs directly over versions 1.1.0 and 1.0.1 and keeps your data. Test builds before 1.0.1 have a different signature: Back up your data first, then uninstall the old build; its data is removed from the device. New test builds appear here on the page."
       }
     },
     tankspur: {
-      version: "1.0.2",
-      testapk: apk("fanica/releases/download/tankspur-test-1.0.2/Tankspur.apk",
-        "1.0.2", "92 MB", false, AB7,
-        "a2032cfbca2b90fea58c37dc9441b62d3f37f7ebefe7146e720d7fa430a006da")
+      version: "1.1.0",
+      testapk: apk("fanica/releases/download/tankspur-test-1.1.0/Tankspur.apk",
+        "1.1.0", "93 MB", false, AB7,
+        "2a23733339a61b9d73c4c868bab195e8659ee4393b49116fc671de756d1ae773")
     },
     scheinbar: {
       version: "1.0.23",
@@ -95,16 +95,16 @@
       hinweis: { de: "Nur für Erwachsene. Im Test, hier kein Download.", en: "Adults only. In testing, no download here." }
     },
     scorewerk: {
-      version: "1.5.1",
-      testapk: apk("scorewerk-releases/releases/download/v1.5.1/ScoreWerk.apk",
-        "1.5.1", "79 MB", true, AB7_64,
-        "1d2b9796a69ed14e4a1132ed102da396c70d4db6787e09069d8f4b5928b519df")
+      version: "1.6.0",
+      testapk: apk("scorewerk-releases/releases/download/v1.6.0/ScoreWerk.apk",
+        "1.6.0", "80 MB", true, AB7_64,
+        "71e904dd9052a5eccc1909f7b4f868be991b6260caf70f26853b351270e6269c")
     },
     topfteig: {
-      version: "2.1.0",
-      testapk: apk("topf-und-teig-releases/releases/download/v2.1.0/Topf-und-Teig.apk",
-        "2.1.0", "51 MB", true, AB7_64,
-        "480d5196e41ab149ed3251ced108c9ed70746fdf5a2506eacbcd5a86bb31a61b")
+      version: "2.2.0",
+      testapk: apk("topf-und-teig-releases/releases/download/v2.2.0/Topf-und-Teig.apk",
+        "2.2.0", "54 MB", true, AB7_64,
+        "860b2a8bc2e2095f87372672daad04bbd1a0df4daa59012426f3927cafeacbed")
     },
     empire: {
       hinweis: { de: "Eingestellt, kein Download", en: "Discontinued, no download" }
