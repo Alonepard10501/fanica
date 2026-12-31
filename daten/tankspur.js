@@ -8,8 +8,8 @@ window.PRODUKT_DATEN = {
     { datei: "bilder/app/tankspur-eingabe-110.webp", b: 860, h: 1865 },
     { datei: "bilder/app/tankspur-uebersicht-110.webp", b: 860, h: 1865 },
     { datei: "bilder/app/tankspur-eintraege-110.webp", b: 860, h: 1865 },
-    { datei: "bilder/app/tankspur-jahre-110.webp", b: 860, h: 1865 },
-    { datei: "bilder/app/tankspur-preis-110.webp", b: 860, h: 1865 },
+    { datei: "bilder/app/tankspur-jahre-111.webp", b: 860, h: 1865 },
+    { datei: "bilder/app/tankspur-preis-111.webp", b: 860, h: 1865 },
     { datei: "bilder/app/tankspur-vergleich-110.webp", b: 860, h: 1865 },
     { datei: "bilder/app/tankspur-stellen-110.webp", b: 860, h: 1865 },
     { datei: "bilder/app/tankspur-auto-110.webp", b: 860, h: 1865 },
@@ -25,13 +25,13 @@ window.PRODUKT_DATEN = {
       { symbol: "schild", titel: "Nichts wird geschätzt", text: "Fehlt eine Angabe, bleibt das Feld leer. Die App rechnet nur mit dem, was eingetragen ist." }
     ],
     erlebnis: { titel: "Preis mal Liter", kurz: "Säule", text: "Der Literpreis steht fest, Menge und Betrag laufen mit — so berechnet Tankspur auch beim Beleg den Gesamtpreis." },
-    galerie: { text: "Elf Ansichten aus der Testfassung 1.1.0. Die Betankungen darin sind erfundene Beispieldaten.", bilder: [
+    galerie: { text: "Elf Ansichten aus den Testfassungen 1.1.0 und 1.1.1. Die Betankungen darin sind erfundene Beispieldaten.", bilder: [
       { titel: "Deine Strecke", text: "Die Hauptseite: letzte Betankung, Preis, Verbrauch und Ausgaben als Wegpunkte an einer Nachtstraße, oben die Kilometer des Jahres." },
       { titel: "Mehr", text: "Ein Tipp öffnet alle übrigen Bereiche." },
       { titel: "Die Übersicht", text: "Letzte Betankung, Preis-Trend gegen die letzten zwölf Betankungen und die Zahlen des Jahres für das gewählte Auto, verglichen mit demselben Tag im Vorjahr." },
       { titel: "Tanken erfassen", text: "Preis und Menge genügen, den Gesamtpreis rechnet die App. Das Häkchen „Nicht vollgetankt“ gilt für Teilfüllungen, oben rechts startet der Beleg-Scan." },
       { titel: "Die Einträge", text: "Jede Betankung mit Datum, Tankstelle, Literpreis, Menge, Strecke und Verbrauch auf 100 km — rechts der Gesamtpreis." },
-      { titel: "Jahr für Jahr", text: "Der Verbrauch im Diagramm, darunter Betankungen, Kilometer, Menge und Ausgaben als Tabelle." },
+      { titel: "Jahr für Jahr", text: "Die Ausgaben als Balken, die Kilometer als Linie davor. Darunter folgen der Verbrauch je Jahr und alle Werte als Tabelle." },
       { titel: "Literpreis im Verlauf", text: "Der Preis über alle Betankungen, darunter günstigster und teuerster Preis sowie der Mittelwert." },
       { titel: "Zwei Jahre im Vergleich", text: "Betankungen, Ausgaben, Strecke, Verbrauch und Kosten je 100 km Zeile für Zeile." },
       { titel: "Tankstellen im Vergleich", text: "Sortiert nach dem mittleren Literpreis, dazu, was du dort insgesamt bezahlt hast." },
@@ -84,9 +84,10 @@ window.PRODUKT_DATEN = {
       { titel: "Tanken eintragen", text: "Der Knopf „Tanken eintragen“ öffnet das Formular — von Hand ausfüllen oder den Beleg fotografieren." },
       { titel: "Auswertung ablesen", text: "Die Startseite zeigt das Wichtigste, Übersicht und Statistik zeigen Ausgaben, Verbrauch und Preise, Jahr für Jahr." }
     ],
-    neu: { version: "1.1.0", datum: "Testfassung vom 31.12.2026", punkte: [
-      "Neue Hauptseite „Deine Strecke“ und ein Nachtlook auf allen Seiten",
-      "„Tanken eintragen“ und „Mehr“ ersetzen die fünf Reiter",
+    neu: { version: "1.1.1", datum: "Testfassung vom 01.01.2027", punkte: [
+      "Die Diagramme der Statistik haben gleichmäßig geteilte Achsen",
+      "Im Jahresbild liegt die Kilometerlinie vor den Balken",
+      "Seit 1.1.0: Neue Hauptseite „Deine Strecke“ und ein Nachtlook auf allen Seiten",
       "Strom in kWh, Erdgas und Wasserstoff in kg; frühere Werte prüft die App einmal mit dir",
       "Autokosten: Versicherung, Steuer, Werkstatt, Reifen und mehr je Auto",
       "Gelöschtes lässt sich zurückholen, das laufende Jahr wird mit demselben Tag im Vorjahr verglichen"
@@ -101,7 +102,7 @@ window.PRODUKT_DATEN = {
       { frage: "Kann ich mein Passwort zurücksetzen?", antwort: "Ja, mit dem Wiederherstellungscode. Die App zeigt ihn dir nach dem Anlegen des Profils; schreib ihn auf und bewahre ihn getrennt vom Handy auf. Über „Passwort vergessen?“ setzt du damit ein neues, danach bekommst du einen neuen Code. Ohne Passwort und ohne Code kommst du nicht mehr an die Daten, denn einen Server gibt es nicht." },
       { frage: "Welches Handy brauche ich?", antwort: "Android 7.0 oder neuer. Eine Fassung für iPhones ab iOS 15.5 ist geplant. Für Beleg- und Tacho-Foto braucht die App die Kamera, alles andere geht ohne." },
       { frage: "Gibt es ein helles Design?", antwort: "Nein, die App ist durchgehend dunkel." },
-      { frage: "Wann kommt die App in die Stores?", antwort: "Tankspur ist auf Android im Test, die APK zum Ausprobieren gibt es hier auf der Seite. Eine Fassung für das iPhone ist geplant. In Google Play und im App Store steht die App noch nicht." }
+      { frage: "Wann kommt die App in die Stores?", antwort: "Tankspur ist auf Android im Test, die APK zum Ausprobieren gibt es hier auf der Seite. Neue Fassungen findet danach „Auf Update prüfen“ im Profil. Eine Fassung für das iPhone ist geplant. In Google Play und im App Store steht die App noch nicht." }
     ],
     abschluss: { titel: "Was das Auto wirklich kostet.", text: "Tanken, eintippen — den Rest rechnet die App.", stand: "Im Test — die Testfassung kann jeder laden, in keinem Store." }
   },
@@ -112,8 +113,8 @@ window.PRODUKT_DATEN = {
       { datei: "bilder/app/tankspur-eingabe-110-en.webp", b: 860, h: 1865 },
       { datei: "bilder/app/tankspur-uebersicht-110-en.webp", b: 860, h: 1865 },
       { datei: "bilder/app/tankspur-eintraege-110-en.webp", b: 860, h: 1865 },
-      { datei: "bilder/app/tankspur-jahre-110-en.webp", b: 860, h: 1865 },
-      { datei: "bilder/app/tankspur-preis-110-en.webp", b: 860, h: 1865 },
+      { datei: "bilder/app/tankspur-jahre-111-en.webp", b: 860, h: 1865 },
+      { datei: "bilder/app/tankspur-preis-111-en.webp", b: 860, h: 1865 },
       { datei: "bilder/app/tankspur-vergleich-110-en.webp", b: 860, h: 1865 },
       { datei: "bilder/app/tankspur-stellen-110-en.webp", b: 860, h: 1865 },
       { datei: "bilder/app/tankspur-auto-110-en.webp", b: 860, h: 1865 },
@@ -128,13 +129,13 @@ window.PRODUKT_DATEN = {
       { symbol: "schild", titel: "Nothing is guessed", text: "If a value is missing, the field stays empty. The app only works with what you entered." }
     ],
     erlebnis: { titel: "Price times litres", kurz: "Pump", text: "The price per litre is fixed, quantity and amount run along — this is also how Tankspur works out the total from a receipt." },
-    galerie: { text: "Eleven views from test version 1.1.0. The fill-ups shown are made-up sample data.", bilder: [
+    galerie: { text: "Eleven views from test versions 1.1.0 and 1.1.1. The fill-ups shown are made-up sample data.", bilder: [
       { titel: "Your road", text: "The home screen: last fill-up, price, consumption and spending as waypoints on a road at night, with the year’s distance at the top." },
       { titel: "More", text: "One tap opens all other areas." },
       { titel: "The overview", text: "Last fill-up, price trend against the last twelve fill-ups and the year’s figures for the chosen car, compared with the same day last year." },
       { titel: "Record a fill-up", text: "Price and volume are enough, the app works out the total. The “Not filled up” tick box is for partial fills; the receipt scan starts at the top right." },
       { titel: "The entries", text: "Every fill-up with date, station, price per litre, amount, distance and consumption per 100 km — on the right the total price." },
-      { titel: "Year by year", text: "Consumption as a chart, with fill-ups, distance, volume and spending in a table below." },
+      { titel: "Year by year", text: "Spending as bars, with distance as a line in front. Consumption per year and all figures as a table follow below." },
       { titel: "Price over time", text: "The price across all fill-ups, with cheapest and dearest price and the average below." },
       { titel: "Two years compared", text: "Fill-ups, spending, distance, consumption and cost per 100 km, row by row." },
       { titel: "Stations compared", text: "Sorted by average price per litre, plus what you have paid there in total." },
@@ -187,9 +188,10 @@ window.PRODUKT_DATEN = {
       { titel: "Log a fill-up", text: "The “Add fill-up” button opens the form — fill it in by hand or photograph the receipt." },
       { titel: "Read the analysis", text: "The home screen shows what matters most, overview and statistics show spending, consumption and prices, year by year." }
     ],
-    neu: { version: "1.1.0", datum: "Test build of 31 Dec 2026", punkte: [
-      "A new home screen, “Your road”, and a night look on every page",
-      "“Add fill-up” and “More” replace the five tabs",
+    neu: { version: "1.1.1", datum: "Test build of 1 Jan 2027", punkte: [
+      "The charts in the statistics have evenly spaced axes",
+      "In the yearly chart, the distance line lies in front of the bars",
+      "Since 1.1.0: A new home screen, “Your road”, and a night look on every page",
       "Electricity in kWh, natural gas and hydrogen in kg; the app checks earlier values with you once",
       "Car costs: insurance, tax, repairs, tyres and more for each car",
       "Deleted items can be restored, and the current year is compared with the same day last year"
@@ -204,7 +206,7 @@ window.PRODUKT_DATEN = {
       { frage: "Can I reset my password?", antwort: "Yes, with the recovery code. The app shows it after you create the profile; write it down and keep it away from your phone. Under “Forgot password?” you use it to set a new one and then receive a new code. Without the password and without the code the data is out of reach, because there is no server." },
       { frage: "Which phone do I need?", antwort: "Android 7.0 or later. A version for iPhones with iOS 15.5 or later is planned. Receipt and odometer photos need the camera; everything else works without it." },
       { frage: "Is there a light theme?", antwort: "No, the app is dark throughout." },
-      { frage: "When will it be in the stores?", antwort: "Tankspur is in testing on Android; the APK to try out is here on the page. An iPhone version is planned. It is not yet on Google Play or the App Store." }
+      { frage: "When will it be in the stores?", antwort: "Tankspur is in testing on Android; the APK to try out is here on the page. After that, “Check for update” in the profile finds new versions. An iPhone version is planned. It is not yet on Google Play or the App Store." }
     ],
     abschluss: { titel: "What your car really costs.", text: "Refuel, type it in — the app does the rest.", stand: "In testing — anyone can download the test build, not in any store yet." }
   }

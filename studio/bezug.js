@@ -73,10 +73,10 @@
       }
     },
     tankspur: {
-      version: "1.1.0",
-      testapk: apk("fanica/releases/download/tankspur-test-1.1.0/Tankspur.apk",
-        "1.1.0", "93 MB", false, AB7,
-        "2a23733339a61b9d73c4c868bab195e8659ee4393b49116fc671de756d1ae773")
+      version: "1.1.1",
+      testapk: apk("tankspur-releases/releases/download/v1.1.1/Tankspur.apk",
+        "1.1.1", "93 MB", true, AB7,
+        "a7245cbc2b4177b213196eba2f08ae3eeecb879e82238bf74eab02dc4ff91a7a")
     },
     scheinbar: {
       version: "1.0.23",

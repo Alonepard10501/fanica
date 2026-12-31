@@ -499,7 +499,7 @@ TEXTE.de = {
       { f: "Kann ich meine Daten mitnehmen?",
         a: "Bei mehreren Apps ja. Instinct Scoring sichert Runden, Schützen, Parcours, Ausrüstung, Gruppen, Turniere und Zielfotos in einer Datei, dazu CSV-Export und Rundenberichte als PDF; ein Backup wird vor dem Einspielen geprüft. FaNiCa Fun, YourFilm, ZeitAnker, Tankspur, AblesBar, ScheinBar, ScoreWerk, Topf\u00a0&\u00a0Teig und die Instinct Familie legen eine Sicherungsdatei an und spielen sie wieder ein, Campus Clash sichert den Spielstand als Text. Tankspur teilt die Tankungen außerdem als CSV." },
       { f: "Kommen noch Updates?",
-        a: "Ja, die Apps werden weiterentwickelt; nur PROJECT EMPIRE ist eingestellt. Updates laufen über den Store, aus dem du die App installiert hast; die Testfassungen von Campus Clash, YourFilm, ScheinBar, AblesBar, Grow All-In-One, ScoreWerk und Topf\u00a0&\u00a0Teig prüfen auf Knopfdruck selbst, ob es eine neue Fassung gibt. Für NeonPunkt, ZeitAnker, Tankspur und die Instinct Familie liegt die neueste Testfassung auf ihrer Seite." }
+        a: "Ja, die Apps werden weiterentwickelt; nur PROJECT EMPIRE ist eingestellt. Updates laufen über den Store, aus dem du die App installiert hast; die Testfassungen von Campus Clash, YourFilm, Tankspur, ScheinBar, AblesBar, Grow All-In-One, ScoreWerk und Topf\u00a0&\u00a0Teig prüfen auf Knopfdruck selbst, ob es eine neue Fassung gibt. Für NeonPunkt, ZeitAnker und die Instinct Familie liegt die neueste Testfassung auf ihrer Seite." }
     ]
   },
   kontakt: {

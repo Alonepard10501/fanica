@@ -476,7 +476,7 @@ TEXTE.en = {
       { f: "Can I take my data with me?",
         a: "In several apps, yes. Instinct Scoring backs up rounds, archers, courses, gear, groups, tournaments and target photos in one file, plus CSV export and round reports as PDF; a backup is verified before it is restored. FaNiCa Fun, YourFilm, ZeitAnker, Tankspur, AblesBar, ScheinBar, ScoreWerk, Topf\u00a0&\u00a0Teig and the Instinct Family create a backup file and restore it, and Campus Clash saves the game state as text. Tankspur also shares fill-ups as CSV." },
       { f: "Will there be more updates?",
-        a: "Yes, the apps are still being developed; only PROJECT EMPIRE has been discontinued. Updates come through the store you installed the app from; the test builds of Campus Clash, YourFilm, ScheinBar, AblesBar, Grow All-In-One, ScoreWerk and Topf\u00a0&\u00a0Teig check for a new version themselves at the push of a button. For NeonPunkt, ZeitAnker, Tankspur and the Instinct Family, the latest test build is on their page." }
+        a: "Yes, the apps are still being developed; only PROJECT EMPIRE has been discontinued. Updates come through the store you installed the app from; the test builds of Campus Clash, YourFilm, Tankspur, ScheinBar, AblesBar, Grow All-In-One, ScoreWerk and Topf\u00a0&\u00a0Teig check for a new version themselves at the push of a button. For NeonPunkt, ZeitAnker and the Instinct Family, the latest test build is on their page." }
     ]
   },
   ueber: {
