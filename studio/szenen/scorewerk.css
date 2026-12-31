@@ -24,7 +24,7 @@
 
 /* Hochformat */
 [data-art=hoch] .sw-text { right: var(--rand); max-width: none; } [data-art=hoch] .sw-station { bottom: 11%; left: var(--rand); right: var(--rand); max-width: none; width: auto; translate: none; text-align: left; } [data-art=hoch] .sw-station p { margin-top: .5rem; } [data-art=hoch] .sw-marken span { font-size: .84rem; } [data-art=hoch] .sw-warte { left: 34%; top: 40%; } [data-art=hoch] .sw-warte::after { background: linear-gradient(transparent 58%, #05060c 96%); } [data-art=hoch] .sw-kopf { bottom: 13%; }
-[data-art=hoch] .sw-schirm { border-radius: 26px; overflow: hidden; } [data-art=hoch] .sw-schirm:not([data-i="2"]) img { aspect-ratio: 312 / 679; object-fit: cover; border-radius: 23px; }
+[data-art=hoch] .sw-schirm { border-radius: 26px; overflow: hidden; } [data-art=hoch] .sw-schirm:not([data-i="2"]) img { aspect-ratio: 824 / 1830; object-fit: cover; border-radius: 23px; }
 
 [data-art=hoch] .sw-schirm[data-i="2"] { aspect-ratio: 1 / .92; border-radius: 16px; } [data-art=hoch] .sw-schirm[data-i="2"] img { width: 172%; margin-left: -27.5%; border-radius: 0; }
 

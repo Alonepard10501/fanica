@@ -6,7 +6,7 @@
     de: { titel: "Ordnung im<br>Sternenmeer.", unter: "Vier Blicke auf ein Depot aus erfundenen Firmen.", regeln: ["Levermann", "Piotroski", "Trend-Template"], stimmen: ["Levermann", "Piotroski", "Trend", "Chartmuster", "Zone"], oben: "Widerstand", unten: "Unterstützung", signal: "Ein Signal", ende: "Punkte statt<br>Bauchgefühl.", fuss: "Firmen, Kurse und Wertungen in dieser Szene sind erfunden. Keine Anlageberatung." },
     en: { titel: "Order in a<br>sea of stars.", unter: "Four views of a portfolio of invented companies.", regeln: ["Levermann", "Piotroski", "Trend Template"], stimmen: ["Levermann", "Piotroski", "Trend", "Chart pattern", "Zone"], oben: "Resistance", unten: "Support", signal: "One signal", ende: "Points, not<br>gut feeling.", fuss: "The companies, prices and ratings in this scene are invented. Not investment advice." }
   };
-  const HANDY = { 0: "handy-bewertung.webp", 1: "handy-chart.webp", 3: "handy-uebersicht.webp" };
+  const HANDY = { 0: "handy-bewertung-160.webp", 1: "handy-chart-160.webp", 3: "handy-uebersicht-160.webp" };
   const TAGE = 260, SCHRITT = 25, LANG = TAGE * SCHRITT;
   const klemme = (x, a = 0, b = 1) => Math.min(b, Math.max(a, x)), mische = (a, b, t) => a + (b - a) * t;
   const sanft = (x) => { x = klemme(x); return x * x * (3 - 2 * x); }, weich = (x) => { x = klemme(x); return x * x * x * (x * (6 * x - 15) + 10); };
