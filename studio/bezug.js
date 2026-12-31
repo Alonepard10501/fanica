@@ -59,17 +59,17 @@
         "dd931d95f58e5f258379ffe918209dbe97b67b0f3756bb9c950ba11d748f772c")
     },
     familie: {
-      version: "1.0.1",
-      testapk: apk("fanica/releases/download/familie-test-1.0.1/Instinct-Familie.apk",
-        "1.0.1", "110 MB", false, AB7,
-        "11f23657866cc7f00f0b0456f3cacda0806fc932cb3c12c21b4b145c4f972239"),
+      version: "1.1.0",
+      testapk: apk("fanica/releases/download/familie-test-1.1.0/Instinct-Familie.apk",
+        "1.1.0", "117 MB", false, AB7,
+        "bd6030fa50e7a28af68af626bbf340952b73307863d8e60f4aa889c91917814c"),
       hinweis: {
-        de: "Frühere Testfassung auf dem Handy? Erst Daten sichern, dann die alte deinstallieren.",
-        en: "Earlier test build on your phone? Back up your data first, then uninstall the old one."
+        de: "1.0.1 auf dem Handy? Einfach darüber installieren. Ältere Testfassung: erst Daten sichern, dann deinstallieren.",
+        en: "1.0.1 on your phone? Just install over it. Older test build: back up your data first, then uninstall it."
       },
       wechsel: {
-        de: "Diese Fassung ist neu signiert und lässt sich nicht über eine frühere Testfassung installieren. Sichere zuerst deine Daten und deinstalliere dann die alte Fassung; dabei verschwinden ihre Daten vom Gerät. Neue Testfassungen gibt es hier auf der Seite.",
-        en: "This build has a new signature and cannot be installed over an earlier test build. Back up your data first, then uninstall the old build; its data is removed from the device. New test builds appear here on the page."
+        de: "Über die Fassung 1.0.1 lässt sie sich direkt installieren, deine Daten bleiben. Testfassungen vor 1.0.1 sind anders signiert: Sichere zuerst deine Daten und deinstalliere dann die alte Fassung; dabei verschwinden ihre Daten vom Gerät. Neue Testfassungen gibt es hier auf der Seite.",
+        en: "It installs directly over version 1.0.1 and keeps your data. Test builds before 1.0.1 have a different signature: Back up your data first, then uninstall the old build; its data is removed from the device. New test builds appear here on the page."
       }
     },
     tankspur: {
