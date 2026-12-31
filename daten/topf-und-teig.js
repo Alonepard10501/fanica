@@ -7,12 +7,13 @@ window.PRODUKT_DATEN = {
     { seite: "kochbuch", bild: "bilder/app/kochbuch-umschlag.webp", b: 1240, h: 877 }
   ],
   bilder: [
-    { datei: "bilder/app/topfteig-start.webp", b: 540, h: 1200 },
-    { datei: "bilder/app/topfteig-rezepte.webp", b: 540, h: 1200 },
-    { datei: "bilder/app/topfteig-rezept.webp", b: 540, h: 1200 },
-    { datei: "bilder/app/topfteig-schritt.webp", b: 540, h: 1200 },
-    { datei: "bilder/app/topfteig-vorrat.webp", b: 540, h: 1200 },
-    { datei: "bilder/app/topfteig-einkauf.webp", b: 540, h: 1200 }
+    { datei: "bilder/app/topfteig-start-220.webp", b: 824, h: 1830 },
+    { datei: "bilder/app/topfteig-herd-220.webp", b: 824, h: 1830 },
+    { datei: "bilder/app/topfteig-rezepte-220.webp", b: 824, h: 1830 },
+    { datei: "bilder/app/topfteig-rezept-220.webp", b: 824, h: 1830 },
+    { datei: "bilder/app/topfteig-schritt-220.webp", b: 824, h: 1830 },
+    { datei: "bilder/app/topfteig-vorrat-220.webp", b: 824, h: 1830 },
+    { datei: "bilder/app/topfteig-einkauf-220.webp", b: 824, h: 1830 }
   ],
   de: {
     worte: {
@@ -36,18 +37,19 @@ window.PRODUKT_DATEN = {
       { symbol: "offline", titel: "Alles auf dem Gerät", text: "Läuft ohne Internet, ohne Konto und ohne Werbung." }
     ],
     galerie: { text: "Aufnahmen aus der App. Tippe ein Bild an, um es groß zu sehen.", bilder: [
-      { titel: "Start", text: "Vorschläge zum Kochen und Backen, jeden Tag andere." },
-      { titel: "Rezepte mit Filter", text: "Eine Liste für beide Bücher, hier leichte Airfryer-Rezepte bis eine Stunde." },
+      { titel: "Start", text: "Die Schiefertafel nennt einen Vorschlag für heute und führt mit einem Tipp zur Suche." },
+      { titel: "Wenn etwas auf dem Herd steht", text: "Das laufende Rezept steht mit Schritt und Uhr auf der Startseite. „Weiterkochen“ führt dorthin zurück." },
+      { titel: "Rezepte mit Filter", text: "Eine Liste für beide Bücher, hier leichte Grillrezepte bis eine Stunde." },
       { titel: "Rezept mit Küchenbon", text: "Portionen anpassen und Zutaten abhaken." },
       { titel: "Schritt für Schritt", text: "Große Schrift und der Wecker gleich darunter." },
       { titel: "Mit dem, was da ist", text: "Vorhandene Zutaten antippen, passende Rezepte ansehen." },
       { titel: "Einkaufsliste", text: "Für jedes Rezept ein eigener Bon." }
     ] },
     szene: [
-      { titel: "Was koche ich heute?", text: "Die Startseite schlägt jeden Tag etwas anderes zum Kochen und Backen vor.", bild: "bilder/app/topfteig-start.webp" },
-      { titel: "Ein Blick in den Kühlschrank", text: "Du tippst an, was da ist. Vorn stehen die Rezepte, für die am wenigsten fehlt.", bild: "bilder/app/topfteig-vorrat.webp" },
-      { titel: "Einkaufen", text: "Jedes Rezept bekommt seinen eigenen Bon zum Abhaken.", bild: "bilder/app/topfteig-einkauf.webp" },
-      { titel: "An den Herd", text: "Ein Schritt je Seite in großer Schrift, der Wecker ist schon gestellt. Der Bildschirm bleibt an.", bild: "bilder/app/topfteig-schritt.webp" }
+      { titel: "Was koche ich heute?", text: "Die Startseite ist eine Schiefertafel und schlägt jeden Tag etwas anderes vor.", bild: "bilder/app/topfteig-start-220.webp" },
+      { titel: "Ein Blick in den Kühlschrank", text: "Du tippst an, was da ist. Vorn stehen die Rezepte, für die am wenigsten fehlt.", bild: "bilder/app/topfteig-vorrat-220.webp" },
+      { titel: "Einkaufen", text: "Jedes Rezept bekommt seinen eigenen Bon zum Abhaken.", bild: "bilder/app/topfteig-einkauf-220.webp" },
+      { titel: "An den Herd", text: "Ein Schritt je Seite in großer Schrift, der Wecker ist schon gestellt. Der Bildschirm bleibt an.", bild: "bilder/app/topfteig-schritt-220.webp" }
     ],
     funktionen: [
       { gruppe: "Rezept finden", symbol: "suche", liste: [
@@ -57,10 +59,11 @@ window.PRODUKT_DATEN = {
         { symbol: "stern", name: "Für heute", text: "Vorschläge auf der Startseite, auf Wunsch immer wieder andere." }
       ] },
       { gruppe: "Kochen & Backen", symbol: "flamme", liste: [
-        { symbol: "rechner", name: "Mengen umrechnen", text: "Portionen anpassen, beim Backen auch auf die eigene Form." },
+        { symbol: "rechner", name: "Mengen umrechnen", text: "Portionen anpassen, die Zutaten rechnen mit. Für eine andere Backform gibt es einen Umrechner." },
         { symbol: "liste", name: "Zutaten abhaken", text: "Die Zutaten stehen auf einem Küchenbon. Was bereitliegt, hakst du ab." },
         { symbol: "haken", name: "Ein Schritt je Seite", text: "Große Schrift, Zeiten und Temperaturen sind farbig hervorgehoben." },
-        { symbol: "glocke", name: "Wecker im Schritt", text: "Die Zeit steht schon da, du tippst nur auf Start." }
+        { symbol: "glocke", name: "Wecker im Schritt", text: "Die Zeit steht schon da, du tippst nur auf Start." },
+        { symbol: "flamme", name: "Weiterkochen", text: "Die App merkt sich Rezept, Schritt und Menge bis zu 72 Stunden und zeigt sie auf der Startseite." }
       ] },
       { gruppe: "Merken & Einkaufen", symbol: "herz", liste: [
         { symbol: "liste", name: "Einkaufsliste", text: "Zutaten in der gewählten Menge übernehmen, abhaken und teilen." },
@@ -68,7 +71,7 @@ window.PRODUKT_DATEN = {
         { symbol: "kamera", name: "Eigene Rezepte", text: "Selbst anlegen, auch mit Foto." },
         { symbol: "buch", name: "Küchenwissen", text: "Tabellen und Tipps aus beiden Büchern, dazu ein Umrechner." },
         { symbol: "export", name: "Sicherung", text: "Favoriten, Notizen und eigene Rezepte in eine Datei sichern und wieder einlesen." },
-        { symbol: "palette", name: "Hell oder dunkel", text: "Umschaltbar oder wie auf deinem Gerät, dazu drei Schriftgrößen." }
+        { symbol: "palette", name: "Hell oder dunkel", text: "Umschaltbar oder wie auf deinem Gerät, dazu drei Schriftgrößen. Handy und Tablet haben eigene Aufteilungen." }
       ] }
     ],
     schritte: [
@@ -76,11 +79,12 @@ window.PRODUKT_DATEN = {
       { titel: "Bereitlegen", text: "Menge einstellen und Zutaten abhaken. Was fehlt, kommt auf die Einkaufsliste." },
       { titel: "Loslegen", text: "Einen Schritt nach dem anderen, mit Wecker." }
     ],
-    neu: { version: "2.1.0", datum: "26.12.2026", punkte: [
-      "Neue Fassungen holt die App über einen Update-Knopf in den Einstellungen",
-      "Seit 2.0.0: Back- und Kochbuch zusammen in einer App",
-      "Seit 2.0.0: „Mit dem, was da ist“ findet Rezepte zu deinen Zutaten",
-      "Seit 2.0.0: jeden Tag Vorschläge zum Kochen und Backen"
+    neu: { version: "2.2.0", datum: "31.12.2026", punkte: [
+      "Neues Aussehen mit Küchenfotos und Kupfer, hell und dunkel",
+      "Die Startseite ist eine Schiefertafel mit einem Vorschlag für heute",
+      "Läuft ein Rezept, zeigt die Startseite Schritt und Uhr, „Weiterkochen“ führt zurück",
+      "Rezepte ohne eigenes Bild zeigen ein passendes Küchenfoto",
+      "Eigene Aufteilung für Tablets und eine kurze Einführung beim ersten Start"
     ] },
     fragen: [
       { frage: "Muss ich in der App ein Buch auswählen?", antwort: "Nein. Beide Bücher sind von Anfang an drin. Suche, Filter und Einkaufsliste gelten immer für alles." },
@@ -114,18 +118,19 @@ window.PRODUKT_DATEN = {
       { symbol: "offline", titel: "All on the device", text: "Works without internet, without an account and without ads." }
     ],
     galerie: { text: "Screens from the app, which is in German. Tap an image to see it large.", bilder: [
-      { titel: "Home", text: "Ideas for cooking and baking, different every day." },
-      { titel: "Recipes with filters", text: "One list for both books, here easy air fryer recipes that take up to an hour." },
+      { titel: "Home", text: "The slate shows one idea for today and takes you to the search with a tap." },
+      { titel: "When something is on the stove", text: "The recipe in progress is on the home screen with its step and timer. “Weiterkochen” (keep cooking) takes you back." },
+      { titel: "Recipes with filters", text: "One list for both books, here easy grill recipes that take up to an hour." },
       { titel: "Recipe with kitchen slip", text: "Adjust the portions and tick off the ingredients." },
       { titel: "Step by step", text: "Large type with the timer right below." },
       { titel: "With what you have", text: "Tap the ingredients you have and see recipes that fit." },
       { titel: "Shopping list", text: "A separate slip for each recipe." }
     ] },
     szene: [
-      { titel: "What shall I cook today?", text: "The home screen suggests something different to cook and bake every day.", bild: "bilder/app/topfteig-start.webp" },
-      { titel: "A look in the fridge", text: "You tap what you have. The recipes with the fewest missing items come first.", bild: "bilder/app/topfteig-vorrat.webp" },
-      { titel: "Shopping", text: "Every recipe gets its own slip to tick off.", bild: "bilder/app/topfteig-einkauf.webp" },
-      { titel: "To the stove", text: "One step per page in large type, with the timer already set. The screen stays on.", bild: "bilder/app/topfteig-schritt.webp" }
+      { titel: "What shall I cook today?", text: "The home screen is a slate that suggests something different every day.", bild: "bilder/app/topfteig-start-220.webp" },
+      { titel: "A look in the fridge", text: "You tap what you have. The recipes with the fewest missing items come first.", bild: "bilder/app/topfteig-vorrat-220.webp" },
+      { titel: "Shopping", text: "Every recipe gets its own slip to tick off.", bild: "bilder/app/topfteig-einkauf-220.webp" },
+      { titel: "To the stove", text: "One step per page in large type, with the timer already set. The screen stays on.", bild: "bilder/app/topfteig-schritt-220.webp" }
     ],
     funktionen: [
       { gruppe: "Find a recipe", symbol: "suche", liste: [
@@ -135,10 +140,11 @@ window.PRODUKT_DATEN = {
         { symbol: "stern", name: "For today", text: "Suggestions on the home screen, with new ones whenever you like." }
       ] },
       { gruppe: "Cook & bake", symbol: "flamme", liste: [
-        { symbol: "rechner", name: "Scaling amounts", text: "Adjust the portions or, when baking, match your own tin." },
+        { symbol: "rechner", name: "Scaling amounts", text: "Adjust the portions and the ingredients follow. A converter covers a different baking tin." },
         { symbol: "liste", name: "Tick off ingredients", text: "The ingredients are listed on a kitchen slip. Tick off what is ready." },
         { symbol: "haken", name: "One step per page", text: "Large type, with times and temperatures picked out in colour." },
-        { symbol: "glocke", name: "Timer in the step", text: "The time is already set, you just tap start." }
+        { symbol: "glocke", name: "Timer in the step", text: "The time is already set, you just tap start." },
+        { symbol: "flamme", name: "Keep cooking", text: "The app remembers recipe, step and amount for up to 72 hours and shows them on the home screen." }
       ] },
       { gruppe: "Save & shop", symbol: "herz", liste: [
         { symbol: "liste", name: "Shopping list", text: "Add ingredients in the chosen amount, tick them off and share the list." },
@@ -146,7 +152,7 @@ window.PRODUKT_DATEN = {
         { symbol: "kamera", name: "Your own recipes", text: "Add your own, with a photo if you like." },
         { symbol: "buch", name: "Kitchen know-how", text: "Tables and tips from both books, plus a converter." },
         { symbol: "export", name: "Backup", text: "Save favourites, notes and your own recipes to a file and load them again." },
-        { symbol: "palette", name: "Light or dark", text: "Switch between them or follow your device, in three text sizes." }
+        { symbol: "palette", name: "Light or dark", text: "Switch between them or follow your device, in three text sizes. Phones and tablets each have their own layout." }
       ] }
     ],
     schritte: [
@@ -154,11 +160,12 @@ window.PRODUKT_DATEN = {
       { titel: "Get ready", text: "Set the amount and tick off the ingredients. Anything missing goes on the shopping list." },
       { titel: "Start", text: "One step after another, with a timer." }
     ],
-    neu: { version: "2.1.0", datum: "26 Dec 2026", punkte: [
-      "The app gets new versions through an update button in the settings",
-      "Since 2.0.0: baking book and cookbook together in one app",
-      "Since 2.0.0: “With what you have” finds recipes for your ingredients",
-      "Since 2.0.0: suggestions for cooking and baking every day"
+    neu: { version: "2.2.0", datum: "31 Dec 2026", punkte: [
+      "A new look with kitchen photos and copper, light and dark",
+      "The home screen is a slate with one idea for today",
+      "With a recipe in progress, the home screen shows step and timer, and one tap takes you back",
+      "Recipes without a picture of their own show a matching kitchen photo",
+      "A separate layout for tablets and a short introduction on first start"
     ] },
     fragen: [
       { frage: "Do I have to choose a book in the app?", antwort: "No. Both books are included from the start. Search, filters and shopping list always cover everything." },

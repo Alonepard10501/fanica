@@ -35,7 +35,7 @@
   window.STUDIO.szene("topfteig", (el, { sprache, ruhig, sicher }) => {
     const S = window.STUDIO, W = WORTE[sprache] || WORTE.de, stationen = S.feld("topfteig", "szene") || [], schluss = S.feld("topfteig", "abschluss") || {};
     el.classList.add("tt"); el.classList.toggle("tt-still", ruhig);
-    const tele = (i) => `<div class="tt-telefon"><div class="tt-glas"><img src="${sicher(stationen[i].bild)}" alt="" width="540" height="1200" loading="lazy"></div></div>`;
+    const tele = (i) => `<div class="tt-telefon"><div class="tt-glas"><img src="${sicher(stationen[i].bild)}" alt="" width="824" height="1830" loading="lazy"></div></div>`;
     if (ruhig) {
       el.innerHTML = `<div class="tt-ruhe"><div class="tt-ruhekopf"><h2>${W.titel}</h2><p>${W.unter}</p><img src="${PFAD}schuessel3.webp" alt="" loading="lazy"></div><ol>${stationen.map((x, i) => `<li>${tele(i)}<h3>${sicher(x.titel)}</h3><p>${sicher(x.text)}</p></li>`).join("")}</ol><div class="tt-ruheende"><h2>${sicher(schluss.titel || "")}</h2></div></div>`;
       return;
@@ -49,7 +49,7 @@
         ${["tomaten", "zwiebel", "kraeuter", "korb", "topf", "brett", "holz", "zucker", "milch", "butter", "eier"].map((n) => ding(n)).join("")}
         ${buch("backbuch", "zimtschnecken")}${buch("kochbuch", "paella")}
         ${SEITEN.map(([b, n]) => `<img class="tt-blatt" data-spaet="${PFAD}seite-${b}-${n}.webp" alt="" decoding="async">`).join("")}
-        <div class="tt-telefon tt-haupt"><i class="tt-telschatten"></i><div class="tt-glas">${SCHIRME.map((x, i) => `<img ${i ? "data-spaet" : "src"}="${sicher(stationen[i].bild)}" alt="" width="540" height="1200" decoding="async">`).join("")}</div></div>
+        <div class="tt-telefon tt-haupt"><i class="tt-telschatten"></i><div class="tt-glas">${SCHIRME.map((x, i) => `<img ${i ? "data-spaet" : "src"}="${sicher(stationen[i].bild)}" alt="" width="824" height="1830" decoding="async">`).join("")}</div></div>
       </div>
       <div class="tt-licht"></div>
       <div class="tt-text tt-kopf"><h2>${W.titel}</h2><p>${W.unter}</p></div>
