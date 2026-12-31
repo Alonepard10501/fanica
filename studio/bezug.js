@@ -79,10 +79,10 @@
         "2a23733339a61b9d73c4c868bab195e8659ee4393b49116fc671de756d1ae773")
     },
     scheinbar: {
-      version: "1.0.23",
-      testapk: apk("scheinbar-releases/releases/download/v1.0.23-2024/ScheinBar.apk",
-        "1.0.23", "42 MB", true, AB7_64,
-        "8051814652a87c3ee3bf4ad693da2a24f8a6dfbd45ba395473a8401060bb48c1")
+      version: "1.0.24",
+      testapk: apk("scheinbar-releases/releases/download/v1.0.24-2025/ScheinBar.apk",
+        "1.0.24", "42 MB", true, AB7_64,
+        "c3e7de50d96aaa798cd8cb2725ac96df894f22c6b1e44c9d3b4fd39522f1c9bd")
     },
     ablesbar: {
       version: "1.5.1",
