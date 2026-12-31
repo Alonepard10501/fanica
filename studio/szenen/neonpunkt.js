@@ -10,7 +10,7 @@
     const HALLE = { quer: { b: 1760, h: 990, x: 0.7074, y: 0.4151, r: [0.0053, 0.0076, 0.0109, 0.0157, 0.0225, 0.0322, 0.0463, 0.0664, 0.0953, 0.1368] }, hoch: { b: 900, h: 1600, x: 0.5762, y: 0.4047, r: [0.0109, 0.0156, 0.0224, 0.0322, 0.0462, 0.0663, 0.0951, 0.1365, 0.196, 0.2812] } }, N = 10;
     const klemme = (x, a = 0, b = 1) => Math.min(b, Math.max(a, x)), sanft = (x) => { x = klemme(x); return x * x * (3 - 2 * x); }, weg = (p, a, b) => klemme((p - a) / (b - a)), misch = (a, b, t) => a + (b - a) * t;
     const wort = (s, n) => `<div class="ne-wort w${n}"><h2>${sicher(s.titel)}</h2><p>${sicher(s.text)}</p></div>`;
-    const schirm = (s) => `<img src="${sicher(s.bild)}" alt="" width="540" height="1200" decoding="sync">`;
+    const schirm = (s) => `<img src="${sicher(s.bild)}" alt="" width="824" height="1830" decoding="sync">`;
 
     if (ruhig) {
       el.classList.add("still");
