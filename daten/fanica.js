@@ -17,15 +17,15 @@ window.PRODUKT_DATEN = {
   ],
   de: {
     fakten: ["Android · iOS", "Ohne Geldeinsatz", "Bis zu zehn Spieler je Runde"],
-    blickSatz: "Eine private Tipprunde für Motorsport-Freunde: Vor jedem Rennen tippt ihr die ersten fünf Plätze, ab 2027 mit einer neueren Fassung je nach Gruppe auch zehn — um Punkte, Trophäen und Ehre.",
+    blickSatz: "Eine private Tipprunde für Motorsport-Freunde: Vor jedem Rennen tippt ihr die ersten fünf Plätze, ab 2027 mit Fassung 1.212 je nach Gruppe auch zehn — um Punkte, Trophäen und Ehre.",
     vorteile: [
       { symbol: "auge", titel: "Kein Abschreiben", text: "Die Tipps der anderen siehst du erst, wenn du selbst final getippt hast — ohne eigenen Tipp erst zum Rennstart." },
       { symbol: "pokal", titel: "Klare Wertung", text: "Drei Punkte für den exakten Platz, einer für den richtigen Fahrer auf falschem Platz." },
-      { symbol: "gruppe", titel: "Private Runden", text: "Bis zu zehn Spieler je Runde, hinein kommt nur, wer einen Code vom Organisator hat." },
+      { symbol: "gruppe", titel: "Private Runden", text: "Bis zu zehn Spieler je Runde, hinein kommt nur, wen der Organisator hereinlässt." },
       { symbol: "sync", titel: "Ergebnis kommt selbst", text: "Die App holt Ergebnis und Startaufstellung aus öffentlichen Datenquellen und rechnet die Punkte aus." }
     ],
     erlebnis: { titel: "Rennkalender und eine echte Runde", kurz: "Live", text: "Der Countdown zum nächsten Lauf, in der Winterpause das letzte Rennen, und die Zahlen der Tipprunde, für die FaNiCa Fun gebaut wurde." },
-    galerie: { text: "So sieht das nächste Update 1.211 aus. In den Stores gibt es derzeit 1.210; die neue Gestaltung kommt mit dem Update. Die Mitspieler sind erfunden.", bilder: [
+    galerie: { text: "So sieht die App im neuen Aussehen aus, aufgenommen in Fassung 1.211. Bei Google Play gibt es sie seit 1.212, im App Store folgt sie; dort ist noch 1.210 zu haben. Die Mitspieler sind erfunden.", bilder: [
       { titel: "Start und Tabelle", text: "Der Countdown vor der Flagge des Gastgeberlands, die ersten drei als Wagen in ihrer Spielerfarbe, darunter die Rangliste mit Trophäen, Quoten und Punkten." },
       { titel: "Dein Tipp", text: "Fünf Lampen zählen bis zum Tippschluss, deine ersten fünf stehen in der Startaufstellung. Darunter wählst du die Fahrer in Teamfarben, hier in einer Gruppe mit zehn Plätzen." },
       { titel: "Das Ergebnis", text: "Das Treppchen des Tages mit den Helmen der Runde. Darunter liegt jeder Tipp offen, umschaltbar auf das Ergebnis, auf Welt und WM." },
@@ -38,7 +38,7 @@ window.PRODUKT_DATEN = {
       { titel: "Optik „Classic“", text: "Dieselbe Startseite in ruhigen Farben, mit der Strecke neben dem Countdown." },
       { titel: "Optik „Rennen“", text: "Drei Wagen im Tunnel, der Führende vorn. Zwischen den drei Optiken wechselst du im Profil." }
     ] },
-    funktionenSatz: "Stand 1.210 — im App Store und bei Google Play.",
+    funktionenSatz: "Stand: Google Play 1.212, App Store 1.210. Wo sich beide unterscheiden, steht es dabei.",
     szene: [
       { titel: "Vor dem Rennen", text: "Bis acht Stunden vor dem Start gibst du deinen Tipp ab. Was die anderen getippt haben, siehst du erst danach.", bild: "bilder/app/fanica-tippen-1211.webp" },
       { titel: "Nach der Zielflagge", text: "Ergebnis und Punkte kommen von selbst, und jeder Tipp der Runde liegt offen.", bild: "bilder/app/fanica-ergebnisse-1211.webp" },
@@ -47,7 +47,7 @@ window.PRODUKT_DATEN = {
     ],
     funktionen: [
       { gruppe: "Tippen", symbol: "ziel", liste: [
-        { symbol: "liste", name: "Dein Tipp", text: "Fünf Fahrer in der Reihenfolge wählen, in der sie ins Ziel kommen. Ab 2027 legt der Organisator fest, ob ihr fünf oder zehn Plätze tippt; dafür braucht ihr eine neuere Fassung als 1.210." },
+        { symbol: "liste", name: "Dein Tipp", text: "Fünf Fahrer in der Reihenfolge wählen, in der sie ins Ziel kommen. Ab 2027 legt der Organisator fest, ob ihr fünf oder zehn Plätze tippt; dafür braucht ihr Fassung 1.212." },
         { symbol: "kalender", name: "Ab dem Qualifying", text: "Die Tippliste öffnet mit dem Qualifying — mit den Fahrern dieses Wochenendes, Ersatzfahrer eingeschlossen." },
         { symbol: "stift", name: "Nur final", text: "Ein abgeschickter Tipp ist verbindlich; wann er abgegeben wurde, sieht jeder in der Runde." },
         { symbol: "haken", name: "Automatisch eintragen", text: "Ein Haken übernimmt die Quali-Top-5 oder die Startaufstellung: Liegt sie schon vor, fragt die App, sonst trägt sie vier Stunden vor Tippschluss ein. Der Haken gilt nur für das laufende Wochenende." },
@@ -56,7 +56,7 @@ window.PRODUKT_DATEN = {
         { symbol: "kalender", name: "Rennkalender", text: "Alle Rennen mit Countdown, Sessions, Streckenlänge und Rundenzahl; Quali, Tippschluss und Rennen lassen sich in den eigenen Kalender übernehmen." }
       ] },
       { gruppe: "Punkte", symbol: "pokal", liste: [
-        { symbol: "rechner", name: "3 – 1 – 0", text: "Drei Punkte für den exakten Platz, einer für einen Fahrer aus den ersten Fünf auf falschem Platz, sonst null. Höchstens 15 je Rennen; der Organisator kann die Werte ändern." },
+        { symbol: "rechner", name: "3 – 1 – 0", text: "Drei Punkte für den exakten Platz, einer für einen Fahrer aus den ersten Fünf auf falschem Platz, sonst null. Bei fünf Plätzen höchstens 15 je Rennen. Der Organisator kann die Werte für 2026 ändern, ab 2027 gelten in 1.212 überall 3 und 1." },
         { symbol: "stern", name: "Diamant", text: "Ab 15 Punkten im Rennen, also alle fünf exakt. Der Organisator kann die Schwelle nur für 2026 ändern, ab 2027 zählt immer die volle Punktzahl." },
         { symbol: "pokal", name: "Tagessieg und Podest", text: "Den Tagessieg holt, wer das Rennen allein mit den meisten Punkten beendet; das Podest geht an die ersten drei Plätze." },
         { symbol: "ziel", name: "GoldTipp", text: "Wenn du als Einziger der Runde einen Fahrer auf den richtigen Platz gesetzt hast." },
@@ -65,11 +65,11 @@ window.PRODUKT_DATEN = {
       ] },
       { gruppe: "Runde leiten", symbol: "gruppe", liste: [
         { symbol: "plus", name: "Runde gründen", text: "Kostenlos, auch mehrere. Wer eine Runde gründet, ist ihr Organisator." },
-        { symbol: "schloss", name: "Einladen", text: "Jeder Code gilt für genau einen Mitspieler; verschickt wird er als Link oder per E-Mail." },
+        { symbol: "schloss", name: "Einladen", text: "In 1.212 finden Mitspieler deine Gruppe über die Suche und fragen an, du nimmst sie auf. In 1.210 verschickst du einen Code je Mitspieler als Link oder per E-Mail." },
         { symbol: "zahnrad", name: "Spiel steuern", text: "Starten, pausieren und beenden — eine Pause verschiebt den Tippschluss um dieselbe Zeit." },
-        { symbol: "rechner", name: "Eigene Punkteregeln", text: "Punkte für exakt und dabei festlegen und entscheiden, ob Trophäen als Punkte mitzählen." },
+        { symbol: "rechner", name: "Eigene Punkteregeln", text: "Entscheiden, ob Trophäen als Punkte mitzählen; für 2026 auch die Punkte für exakt und dabei. Ab 2027 stehen die Regeln fest, sobald du die Saison startest." },
         { symbol: "auge", name: "Vergleichsplatz „Quali“", text: "Ein automatischer Mitspieler tippt immer die Quali-Top-5. Er belegt einen der zehn Plätze und lässt sich für einen echten Mitspieler freigeben." },
-        { symbol: "person", name: "Nachzügler", text: "Wer nach dem dritten Rennen einsteigt, beginnt mit der niedrigsten Punktzahl der Runde." },
+        { symbol: "person", name: "Nachzügler", text: "Wer später einsteigt, beginnt mit den Punkten des Letzten: in 1.212 ab dem dritten Rennen und nur mit dessen Tipp-Punkten." },
         { symbol: "stift", name: "Tipp nachtragen", text: "Zwischen Tippschluss und Rennstart trägt der Organisator für andere nach." },
         { symbol: "glocke", name: "Anstupsen", text: "Erinnert alle ohne finalen Tipp per Benachrichtigung, höchstens einmal pro Stunde." }
       ] },
@@ -100,27 +100,28 @@ window.PRODUKT_DATEN = {
       { gruppe: "Profil", symbol: "telefon", liste: [
         { symbol: "palette", name: "Farbe und Symbol", text: "Eigene Spielerfarbe und eines von 70 Symbolen je Gruppe. Gratis wählst du beides einmal aus 15 Farben, mit Premium jederzeit neu aus 59." },
         { symbol: "zahnrad", name: "Anzeige", text: "Dunkles Design, Schrift in drei Größen und Tastentöne zum Einschalten." },
-        { symbol: "globus", name: "13 Sprachen", text: "Deutsch, Englisch, Französisch, Spanisch, Italienisch, Portugiesisch (Brasilien), Niederländisch, Ungarisch, Japanisch, Chinesisch (vereinfacht), Arabisch, Malaiisch und Aserbaidschanisch." },
-        { symbol: "download", name: "Sicherung", text: "Einmal im Monat von selbst, dazu jederzeit als Datei. Damit ziehen Konto, Gruppen, Tipps und Punkte auf ein neues Handy um." },
+        { symbol: "globus", name: "18 Sprachen", text: "Deutsch, Englisch, Französisch, Spanisch, Italienisch, Portugiesisch (Brasilien), Niederländisch, Ungarisch, Japanisch, Chinesisch (vereinfacht), Arabisch, Malaiisch und Aserbaidschanisch, in 1.212 dazu Polnisch, Türkisch, Indonesisch, Koreanisch und Chinesisch (traditionell)." },
+        { symbol: "palette", name: "Drei Optiken", text: "Neon Hell, Classic oder Rennen, umschaltbar im Profil (ab 1.212)." },
+        { symbol: "download", name: "Sicherung", text: "Ab 1.212 bei jedem Konto dabei: Auf einem neuen Handy genügt die Anmeldung. Dazu jederzeit als Datei, die Konto, Gruppen, Tipps und Punkte mitnimmt." },
         { symbol: "schild", name: "Konto löschen", text: "Direkt im Profil. In der Runde bleiben nur Spitzname und Punkte, damit die Tabelle der anderen stimmt." },
         { symbol: "buch", name: "Hilfe und Rückmeldung", text: "Rundgang durch die App, durchsuchbare Hilfe und eine Nachricht direkt an den Entwickler." },
         { symbol: "chip", name: "Voraussetzungen", text: "Android ab 7, iPhone und iPad ab Version 15; im App Store 32,5 MB groß." }
       ] }
     ],
     schritte: [
-      { titel: "Profil anlegen", text: "E-Mail, Name, Spielername und Passwort, dann den Code aus der E-Mail eingeben. Das Profil liegt auf deinem Gerät; auf ein neues Handy nimmst du es mit der Sicherung mit." },
-      { titel: "Runde gründen oder beitreten", text: "Eine eigene Runde gründen oder mit dem Beitritts-Code des Organisators dazukommen." },
+      { titel: "Profil anlegen", text: "E-Mail, Name, Spielername und Passwort, fertig. In 1.210 gibst du danach noch den Code aus der E-Mail ein." },
+      { titel: "Runde gründen oder beitreten", text: "Eine eigene Runde gründen oder über „Gruppe suchen“ anfragen, in 1.210 mit dem Beitritts-Code des Organisators." },
       { titel: "Tippen und abwarten", text: "Bis acht Stunden vor dem Start tippen — Ergebnis, Punkte und Tabelle kommen von selbst." }
     ],
-    neu: { version: "1.210.0", datum: "App Store 20.10.2026 · Google Play 14.11.2026", punkte: [
-      "13 Sprachen: Neu installiert startet die App in der Sprache des Geräts, umstellbar im Profil unter „Sprache“",
-      "Die Haken bei Qualifying und Startaufstellung bleiben leer, bis du selbst einen setzt, und gelten nur für das laufende Rennwochenende",
-      "Erfolge in fünf Stufen von Grau bis Orange, mit Sammler-Rang und neuen Gesamt- und Fahrer-Erfolgen",
-      "Gruppen-Erfolge je Saison: Ein Knopf unter der Bestenliste zeigt, wer in der Gruppe vorn liegt (Premium)",
-      "Triumphe: bis zu zehn eigene Erfolge mit einem Stern markieren, sichtbar für alle Mitspieler (Premium)"
+    neu: { version: "1.212.0", datum: "Google Play 31.12.2026 · der App Store folgt", punkte: [
+      "Drei Optiken zur Wahl: Neon Hell, Classic und Rennen",
+      "Premium ist zurzeit für alle kostenlos",
+      "Die Weltrangliste startet mit der Saison 2027, wer dort erscheinen will, schaltet sie selbst ein",
+      "Ab 2027 gelten in allen Gruppen 3 und 1 Punkte je Tipp; die übrigen Regeln sind wählbar, bis der Organisator die Saison startet",
+      "Private Nachrichten laufen nur noch verschlüsselt, und die E-Mail-Adresse lässt sich selbst ändern"
     ] },
     preise: {
-      satz: "Tippen kostet nichts, dauerhaft. Premium öffnet den Rückblick.",
+      satz: "Tippen kostet nichts, dauerhaft. Premium öffnet den Rückblick und ist in Fassung 1.212 zurzeit für alle kostenlos. Die Preise hier gelten für 1.210 im App Store.",
       karten: [
         { name: "Gratis", preis: "0 €", zusatz: "für immer", punkte: [
           "Mitspielen und tippen", "Eigene Runden gründen und leiten", "Punkte und Tabelle fortlaufend", "Aktuelles und letztes Rennen, Wochenende als PDF", "Chat, Erinnerungen und Kalender-Export", "15 Spielerfarben, Farbe und Symbol einmal wählbar", "Triumphe der Mitspieler ansehen"
@@ -134,12 +135,12 @@ window.PRODUKT_DATEN = {
       fuss: "Mit dem Jahres-Abo bleibt die Historie des bezahlten Jahres sichtbar, auch wenn Premium endet; das 4-Wochen-Abo gilt nur, solange es läuft. Premium gilt in allen deinen Gruppen, verlängert sich automatisch und ist im Store-Konto kündbar."
     },
     fragen: [
-      { frage: "Was kostet FaNiCa Fun?", antwort: "Tippen, Punkte, Tabelle und Chat sind dauerhaft kostenlos. Premium für den Rückblick kostet 1,99 € je 4 Wochen oder 14,99 € im Jahr. Wer mag, gibt ein freiwilliges Trinkgeld (1,99, 4,99 oder 9,99 €); es schaltet nichts frei." },
+      { frage: "Was kostet FaNiCa Fun?", antwort: "Tippen, Punkte, Tabelle und Chat sind dauerhaft kostenlos. Premium für den Rückblick ist in Fassung 1.212 zurzeit für alle kostenlos; in 1.210 im App Store kostet es 1,99 € je 4 Wochen oder 14,99 € im Jahr. Ein laufendes Abo endet nicht von selbst, du kündigst es im Store. Wer mag, gibt ein freiwilliges Trinkgeld (1,99, 4,99 oder 9,99 €); es schaltet nichts frei." },
       { frage: "Wird um Geld gespielt?", antwort: "Nein. Getippt wird ohne Geldeinsatz und ohne Gewinne, nur um Punkte und Trophäen. Gedacht ist die App ab 18 Jahren; die Store-Freigabe hängt vom Land ab, in Deutschland 16+ im App Store und USK ab 16 bei Google Play. Hilfe bei Glücksspielsucht gibt es unter check-dein-spiel.de." },
       { frage: "Was passiert, wenn ich einen Tipp vergesse?", antwort: "Ohne Tipp und ohne Haken gibt es für das Rennen null Punkte, Strafpunkte gibt es nicht. Zwischen Tippschluss und Rennstart kann der Organisator deinen Tipp noch nachtragen; Erinnerungen und der Haken für Quali oder Startaufstellung helfen, nichts zu verpassen." },
-      { frage: "Gibt es einen Server?", antwort: "Einen eigenen Server gibt es nicht. Die Geräte einer Runde gleichen sich über die Weiterleitungsdienste ntfy.sh und ntfy.envs.net ab — öffne die App am Rennwochenende einmal, damit alles ankommt. Für Bestätigungs-, Passwort- und Einladungscodes geht die E-Mail-Adresse an meinen Mail-Dienst bei Google (Apps Script)." },
-      { frage: "Wie nehme ich alles auf ein neues Handy mit?", antwort: "Speichere im Profil unter „Sicherung“ eine Datei und lade sie auf dem neuen Handy über „Ich bin schon dabei“. Nur mit E-Mail und Passwort geht es dort nicht, weil dein Konto auf dem Gerät liegt und nicht auf einem Server." },
-      { frage: "Kann jemand meine Nachrichten mitlesen?", antwort: "Der Abgleich läuft verschlüsselt übertragen über fremde Weiterleitungsdienste, dort liegen die Inhalte aber nicht Ende-zu-Ende-verschlüsselt; Einzelchats sind nur verschleiert. Schreib dort nichts Vertrauliches." },
+      { frage: "Gibt es einen Server?", antwort: "Ab Fassung 1.212 ja: Mein eigener Dienst bei Cloudflare, mit Datenbanken in der EU, führt Konto, Gruppen, Profilsicherung und auf Wunsch die Weltrangliste und liefert die Renndaten. Tipps und Chat gehen weiter von Gerät zu Gerät über die Weiterleitungen ntfy.sh und ntfy.envs.net — öffne die App am Rennwochenende einmal, damit alles ankommt. Fassung 1.210 kommt ohne eigenen Dienst aus. E-Mails, etwa bei „Passwort vergessen“, verschickt Google (Apps Script)." },
+      { frage: "Wie nehme ich alles auf ein neues Handy mit?", antwort: "Ab Fassung 1.212 meldest du dich dort mit E-Mail und Passwort an, Gruppen, Tipps und Punkte kommen aus deiner Profilsicherung. In 1.210 speicherst du im Profil unter „Sicherung“ eine Datei und lädst sie auf dem neuen Handy über „Ich bin schon dabei“. Chat und Nachrichten ziehen nicht mit um." },
+      { frage: "Kann jemand meine Nachrichten mitlesen?", antwort: "Ist deine Gruppe auf die neue Fassung umgezogen, sind Tipps und Chat verschlüsselt, den Schlüssel haben nur die Mitglieder; Einzelchats laufen über denselben Kanal. Solange eine Gruppe noch mit 1.210 spielt, liegen die Inhalte unverschlüsselt auf fremden Weiterleitungen, Einzelchats sind dort nur verschleiert. Schreib dann nichts Vertrauliches." },
       { frage: "Auf welchen Geräten läuft die App?", antwort: "Auf Android ab Version 7 sowie auf iPhone und iPad ab Version 15. Die Widgets für den Startbildschirm gibt es nur auf Android." },
       { frage: "Gehört die App zur Formel 1?", antwort: "Nein. FaNiCa Fun ist eine unabhängige Fan-App ohne Verbindung zur Formula One Group; die Rennergebnisse stammen aus öffentlichen Datenquellen." }
     ],
@@ -160,15 +161,15 @@ window.PRODUKT_DATEN = {
       { datei: "bilder/app/fanica-start-rennen-1211-en.webp", b: 860, h: 1864 }
     ],
     fakten: ["Android · iOS", "No money involved", "Up to ten players per round"],
-    blickSatz: "A private prediction game for motorsport friends: before every race you predict the top five, from 2027 with a newer version the top ten if your group chooses — for points, trophies and bragging rights.",
+    blickSatz: "A private prediction game for motorsport friends: before every race you predict the top five, from 2027 with version 1.212 the top ten if your group chooses — for points, trophies and bragging rights.",
     vorteile: [
       { symbol: "auge", titel: "No copying", text: "You only see everyone else’s picks once you have made your own final pick — without one, not until the race starts." },
       { symbol: "pokal", titel: "Clear scoring", text: "Three points for the exact place, one for the right driver in the wrong place." },
-      { symbol: "gruppe", titel: "Private rounds", text: "Up to ten players per round; only those with a code from the organizer get in." },
+      { symbol: "gruppe", titel: "Private rounds", text: "Up to ten players per round; only those the organizer lets in can join." },
       { symbol: "sync", titel: "Results arrive by themselves", text: "The app fetches the result and starting grid from public data sources and works out the points." }
     ],
     erlebnis: { titel: "Race calendar and a real round", kurz: "Live", text: "The countdown to the next race, during the winter break the last race, and the numbers of the prediction round FaNiCa Fun was built for." },
-    galerie: { text: "This is what the next update 1.211 looks like. The stores currently offer 1.210; the new design arrives with the update. The players are made up.", bilder: [
+    galerie: { text: "This is the new design, captured in version 1.211. Google Play has it since 1.212, the App Store will follow; it still offers 1.210. The players are made up.", bilder: [
       { titel: "Home and table", text: "The countdown in front of the host country’s flag, the top three as cars in their player colour, and the table with trophies, rates and points below." },
       { titel: "Your pick", text: "Five lights count down to the deadline and your first five stand on the grid. Below you choose the drivers in team colours, here in a group that predicts ten places." },
       { titel: "The result", text: "The podium of the day with the helmets of the round. Every pick is open below, with switches to the result, the world and the championship." },
@@ -181,7 +182,7 @@ window.PRODUKT_DATEN = {
       { titel: "The “Classic” look", text: "The same home screen in calm colours, with the track next to the countdown." },
       { titel: "The “Rennen” look", text: "Three cars in the tunnel, the leader in front. You switch between the three looks in your profile." }
     ] },
-    funktionenSatz: "As of 1.210 — on the App Store and Google Play.",
+    funktionenSatz: "As of Google Play 1.212, App Store 1.210. Where the two differ, it says so.",
     szene: [
       { titel: "Before the race", text: "You hand in your pick until eight hours before the start. You only see what the others chose afterwards.", bild: "bilder/app/fanica-tippen-1211-en.webp" },
       { titel: "After the flag", text: "Result and points arrive by themselves, and every pick of the round is open.", bild: "bilder/app/fanica-ergebnisse-1211-en.webp" },
@@ -190,7 +191,7 @@ window.PRODUKT_DATEN = {
     ],
     funktionen: [
       { gruppe: "Predicting", symbol: "ziel", liste: [
-        { symbol: "liste", name: "Your pick", text: "Choose five drivers in the order you expect them to finish. From 2027 the organizer decides whether you pick five or ten places; this needs a newer version than 1.210." },
+        { symbol: "liste", name: "Your pick", text: "Choose five drivers in the order you expect them to finish. From 2027 the organizer decides whether you pick five or ten places; this needs version 1.212." },
         { symbol: "kalender", name: "From qualifying", text: "The pick list opens with qualifying — with the drivers of that weekend, reserve drivers included." },
         { symbol: "stift", name: "Final only", text: "A submitted pick is binding; everyone in the round sees when it was made." },
         { symbol: "haken", name: "Fill in automatically", text: "A tick takes over the qualifying top five or the starting grid: if it is already known the app asks, otherwise it fills in four hours before the deadline. The tick only applies to the current weekend." },
@@ -199,7 +200,7 @@ window.PRODUKT_DATEN = {
         { symbol: "kalender", name: "Race calendar", text: "Every race with countdown, sessions, track length and number of laps; qualifying, deadline and race can be added to your own calendar." }
       ] },
       { gruppe: "Points", symbol: "pokal", liste: [
-        { symbol: "rechner", name: "3 – 1 – 0", text: "Three points for the exact place, one for a top-five driver in the wrong place, otherwise none. At most 15 per race; the organizer can change the values." },
+        { symbol: "rechner", name: "3 – 1 – 0", text: "Three points for the exact place, one for a top-five driver in the wrong place, otherwise none. With five places at most 15 per race. The organizer can change the values for 2026; from 2027, 3 and 1 apply everywhere in 1.212." },
         { symbol: "stern", name: "Diamond", text: "From 15 points in a race, meaning all five exact. The organizer can change the threshold for 2026 only; from 2027 it always takes the full score." },
         { symbol: "pokal", name: "Race win and podium", text: "The race win goes to the player who alone scores the most points in a race; the podium goes to the top three places." },
         { symbol: "ziel", name: "GoldTipp", text: "When you are the only one in the round to put a driver in the right place." },
@@ -208,11 +209,11 @@ window.PRODUKT_DATEN = {
       ] },
       { gruppe: "Running a round", symbol: "gruppe", liste: [
         { symbol: "plus", name: "Start a round", text: "Free, and you can start several. Whoever starts a round is its organizer." },
-        { symbol: "schloss", name: "Invite", text: "Each code is valid for exactly one player; send it as a link or by e-mail." },
+        { symbol: "schloss", name: "Invite", text: "In 1.212 players find your group through the search and ask to join, and you let them in. In 1.210 you send one code per player as a link or by e-mail." },
         { symbol: "zahnrad", name: "Control the game", text: "Start, pause and end — a pause moves the deadline by the same time." },
-        { symbol: "rechner", name: "Own scoring rules", text: "Set the points for exact and in the top five, and decide whether trophies count as points." },
+        { symbol: "rechner", name: "Own scoring rules", text: "Decide whether trophies count as points; for 2026 also the points for exact and in the top five. From 2027 the rules are fixed once you start the season." },
         { symbol: "auge", name: "“Quali” as a yardstick", text: "An automatic player always picks the qualifying top five. It takes one of the ten places and can be freed for a real player." },
-        { symbol: "person", name: "Latecomers", text: "Anyone joining after the third race starts with the lowest score in the round." },
+        { symbol: "person", name: "Latecomers", text: "Anyone joining later starts with the points of the last player: in 1.212 from the third race on, and only with that player’s pick points." },
         { symbol: "stift", name: "Enter picks for others", text: "Between the deadline and the race start the organizer can fill in for others." },
         { symbol: "glocke", name: "Nudge", text: "Reminds everyone without a final pick by notification, at most once an hour." }
       ] },
@@ -243,27 +244,28 @@ window.PRODUKT_DATEN = {
       { gruppe: "Profile", symbol: "telefon", liste: [
         { symbol: "palette", name: "Colour and symbol", text: "Your own player colour and one of 70 symbols per group. Free: choose both once, from 15 colours. Premium: change any time, from 59." },
         { symbol: "zahnrad", name: "Display", text: "Dark design, three text sizes and optional key sounds." },
-        { symbol: "globus", name: "13 languages", text: "German, English, French, Spanish, Italian, Portuguese (Brazil), Dutch, Hungarian, Japanese, Chinese (simplified), Arabic, Malay and Azerbaijani." },
-        { symbol: "download", name: "Backup", text: "Once a month by itself, and as a file whenever you like. It moves your account, groups, picks and points to a new phone." },
+        { symbol: "globus", name: "18 languages", text: "German, English, French, Spanish, Italian, Portuguese (Brazil), Dutch, Hungarian, Japanese, Chinese (simplified), Arabic, Malay and Azerbaijani; in 1.212 also Polish, Turkish, Indonesian, Korean and Chinese (traditional)." },
+        { symbol: "palette", name: "Three looks", text: "Neon Hell, Classic or Rennen, switchable in the profile (from 1.212)." },
+        { symbol: "download", name: "Backup", text: "From 1.212 included with every account: on a new phone, signing in is enough. Plus a file whenever you like, which takes account, groups, picks and points along." },
         { symbol: "schild", name: "Delete your account", text: "Right in your profile. Only your nickname and points stay in the round, so the others’ table remains correct." },
         { symbol: "buch", name: "Help and feedback", text: "A tour of the app, searchable help and a message straight to the developer." },
         { symbol: "chip", name: "Requirements", text: "Android 7 or later, iPhone and iPad from version 15; 32.5 MB on the App Store." }
       ] }
     ],
     schritte: [
-      { titel: "Create your profile", text: "E-mail, name, player name and password, then enter the code from the e-mail. The profile is kept on your device; the backup takes it to a new phone." },
-      { titel: "Start or join a round", text: "Start your own round or join with the organizer’s join code." },
+      { titel: "Create your profile", text: "E-mail, name, player name and password, done. In 1.210 you then enter the code from the e-mail." },
+      { titel: "Start or join a round", text: "Start your own round or ask to join through the group search, in 1.210 with the organizer’s join code." },
       { titel: "Predict and wait", text: "Pick until eight hours before the start — result, points and table follow by themselves." }
     ],
-    neu: { version: "1.210.0", datum: "App Store 20 Oct 2026 · Google Play 14 Nov 2026", punkte: [
-      "13 languages: a fresh install starts in your device’s language, switch in Profile under “Language”",
-      "The ticks for qualifying and starting grid stay empty until you set one yourself and only apply to the current race weekend",
-      "Achievements in five tiers from grey to orange, with a collector rank and new overall and driver achievements",
-      "Group achievements per season: a button below the standings shows who leads the group (Premium)",
-      "Triumphs: mark up to ten of your achievements with a star, visible to all players (Premium)"
+    neu: { version: "1.212.0", datum: "Google Play 31 Dec 2026 · App Store to follow", punkte: [
+      "Three looks to choose from: Neon Hell, Classic and Rennen",
+      "Premium is currently free for everyone",
+      "The world ranking starts with the 2027 season; if you want to appear there, you switch it on yourself",
+      "From 2027 every group plays with 3 and 1 points per pick; the other rules can be chosen until the organizer starts the season",
+      "Private messages are always encrypted now, and you can change your e-mail address yourself"
     ] },
     preise: {
-      satz: "Predicting is free, for good. Premium opens the look back.",
+      satz: "Predicting is free, for good. Premium opens the look back and is currently free for everyone in version 1.212. The prices here apply to 1.210 on the App Store.",
       karten: [
         { name: "Free", preis: "€0", zusatz: "forever", punkte: [
           "Play along and predict", "Start and run your own rounds", "Points and table, always up to date", "Current and last race, weekend as PDF", "Chat, reminders and calendar export", "15 player colours, choose colour and symbol once", "View other players’ triumphs"
@@ -277,12 +279,12 @@ window.PRODUKT_DATEN = {
       fuss: "With the yearly subscription, the history of the paid year stays visible even after Premium ends; the 4-week subscription only counts while it runs. Premium applies in all your groups, renews automatically and can be cancelled in your store account."
     },
     fragen: [
-      { frage: "What does FaNiCa Fun cost?", antwort: "Predicting, points, table and chat are free for good. Premium for the look back costs €1.99 per 4 weeks or €14.99 a year. If you like, you can leave an optional tip (€1.99, €4.99 or €9.99); it unlocks nothing." },
+      { frage: "What does FaNiCa Fun cost?", antwort: "Predicting, points, table and chat are free for good. Premium for the look back is currently free for everyone in version 1.212; in 1.210 on the App Store it costs €1.99 per 4 weeks or €14.99 a year. A running subscription does not end by itself, you cancel it in the store. If you like, you can leave an optional tip (€1.99, €4.99 or €9.99); it unlocks nothing." },
       { frage: "Is money involved?", antwort: "No. You predict without any stake and without prizes, only for points and trophies. The app is meant for ages 18 and up; the store rating depends on the country; in Germany it is 16+ on the App Store and USK 16 on Google Play. Help with gambling addiction is available at check-dein-spiel.de." },
       { frage: "What if I forget a pick?", antwort: "Without a pick and without a tick the race scores zero; there are no penalty points. Between the deadline and the race start the organizer can still enter your pick; reminders and the tick for qualifying or starting grid help you not to miss one." },
-      { frage: "Is there a server?", antwort: "There is no server of my own. The devices of a round sync through the relay services ntfy.sh and ntfy.envs.net — open the app once on race weekend so everything arrives. For confirmation, password and invitation codes the e-mail address goes to my mail service at Google (Apps Script)." },
-      { frage: "How do I move everything to a new phone?", antwort: "Save a file under “Backup” in your profile and load it on the new phone via the option for returning players. E-mail and password alone are not enough there, because your account is kept on the device and not on a server." },
-      { frage: "Can anyone read my messages?", antwort: "Syncing uses an encrypted connection to third-party relay services, but the contents are not end-to-end encrypted there; one-to-one chats are only obfuscated. Don’t write anything confidential." },
+      { frage: "Is there a server?", antwort: "From version 1.212, yes: my own service at Cloudflare, with databases in the EU, keeps account, groups, profile backup and, if you want, the world ranking, and it delivers the race data. Picks and chat still travel from device to device through the relays ntfy.sh and ntfy.envs.net — open the app once on race weekend so everything arrives. Version 1.210 works without a service of my own. E-mails, such as for a forgotten password, are sent by Google (Apps Script)." },
+      { frage: "How do I move everything to a new phone?", antwort: "From version 1.212 you sign in there with e-mail and password; groups, picks and points come from your profile backup. In 1.210 you save a file under “Backup” in your profile and load it on the new phone via the option for returning players. Chat and messages do not move along." },
+      { frage: "Can anyone read my messages?", antwort: "Once your group has moved to the new version, picks and chat are encrypted and only the members hold the key; one-to-one chats use the same channel. As long as a group still plays with 1.210, the contents sit unencrypted on third-party relays and one-to-one chats are only obfuscated. Don’t write anything confidential then." },
       { frage: "Which devices does the app run on?", antwort: "Android 7 or later, and iPhone and iPad from version 15. The home screen widgets are only available on Android." },
       { frage: "Is the app part of Formula 1?", antwort: "No. FaNiCa Fun is an independent fan app with no connection to the Formula One Group; race results come from public data sources." }
     ],
