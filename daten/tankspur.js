@@ -27,10 +27,10 @@ window.PRODUKT_DATEN = {
     erlebnis: { titel: "Preis mal Liter", kurz: "Säule", text: "Der Literpreis steht fest, Menge und Betrag laufen mit — so berechnet Tankspur auch beim Beleg den Gesamtpreis." },
     galerie: { text: "Elf Ansichten aus der Testfassung 1.1.0. Die Betankungen darin sind erfundene Beispieldaten.", bilder: [
       { titel: "Deine Strecke", text: "Die Hauptseite: letzte Betankung, Preis, Verbrauch und Ausgaben als Wegpunkte an einer Nachtstraße, oben die Kilometer des Jahres." },
-      { titel: "Mehr", text: "Ein Tipp öffnet alle übrigen Bereiche. „Tanken eintragen“ bleibt immer daneben." },
+      { titel: "Mehr", text: "Ein Tipp öffnet alle übrigen Bereiche." },
       { titel: "Die Übersicht", text: "Letzte Betankung, Preis-Trend gegen die letzten zwölf Betankungen und die Zahlen des Jahres für das gewählte Auto, verglichen mit demselben Tag im Vorjahr." },
       { titel: "Tanken erfassen", text: "Preis und Menge genügen, den Gesamtpreis rechnet die App. Das Häkchen „Nicht vollgetankt“ gilt für Teilfüllungen, oben rechts startet der Beleg-Scan." },
-      { titel: "Die Einträge", text: "Jede Betankung mit Datum, Tankstelle, Literpreis, Menge und Strecke — rechts Gesamtpreis und Verbrauch auf 100 km." },
+      { titel: "Die Einträge", text: "Jede Betankung mit Datum, Tankstelle, Literpreis, Menge, Strecke und Verbrauch auf 100 km — rechts der Gesamtpreis." },
       { titel: "Jahr für Jahr", text: "Der Verbrauch im Diagramm, darunter Betankungen, Kilometer, Menge und Ausgaben als Tabelle." },
       { titel: "Literpreis im Verlauf", text: "Der Preis über alle Betankungen, darunter günstigster und teuerster Preis sowie der Mittelwert." },
       { titel: "Zwei Jahre im Vergleich", text: "Betankungen, Ausgaben, Strecke, Verbrauch und Kosten je 100 km Zeile für Zeile." },
@@ -72,11 +72,11 @@ window.PRODUKT_DATEN = {
       { gruppe: "Daten und Profil", symbol: "zahnrad", liste: [
         { symbol: "download", name: "CSV einlesen", text: "Vorhandene Aufzeichnungen übernehmen; Doppelte werden übersprungen." },
         { symbol: "export", name: "CSV ausgeben", text: "Alle Betankungen mit Fahrzeug und Kraftstoff als Excel-taugliche CSV-Datei teilen, in Kilometern und Litern, bei Strom und Gas in kWh oder kg." },
-        { symbol: "stapel", name: "Sicherung als Datei", text: "Betankungen, Fahrzeuge mit Fotos, Vorgaben und Einstellungen in einer Datei sichern und wieder einspielen. Was nur auf dem Gerät steht, bleibt erhalten." },
+        { symbol: "stapel", name: "Sicherung als Datei", text: "Betankungen, Autokosten, Fahrzeuge mit Fotos, Vorgaben und Einstellungen in einer Datei sichern und wieder einspielen. Was nur auf dem Gerät steht, bleibt erhalten." },
         { symbol: "schloss", name: "Wiederherstellungscode", text: "Mit einem Code aus 16 Zeichen setzt du ein vergessenes Passwort neu." },
         { symbol: "globus", name: "Sprache, Einheit, Währung", text: "Deutsch oder Englisch, Kilometer oder Meilen, Liter oder Gallonen (UK und USA) und neun Währungen — getrennt einstellbar." },
         { symbol: "person", name: "Profil auf dem Gerät", text: "Mehrere Fahrer auf einem Handy, jeder mit eigenen Daten — oder erst mal ganz ohne Profil." },
-        { symbol: "kreuz", name: "Konto und Daten löschen", text: "Ein Profil samt Betankungen, Fahrzeugen, Fahrzeugfotos und Vorgaben lässt sich in der App löschen." }
+        { symbol: "kreuz", name: "Konto und Daten löschen", text: "Ein Profil samt Betankungen, Autokosten, Fahrzeugen, Fahrzeugfotos und Vorgaben lässt sich in der App löschen." }
       ] }
     ],
     schritte: [
@@ -96,7 +96,7 @@ window.PRODUKT_DATEN = {
       { frage: "Brauche ich ein Konto?", antwort: "Nein. Ein Profil entsteht nur auf dem Gerät und trennt die Daten mehrerer Fahrer; einen Tankspur-Server gibt es nicht. Ausprobieren geht auch ganz ohne Profil." },
       { frage: "Werden Belege in eine Cloud geschickt?", antwort: "Nein. Die Texterkennung läuft auf dem Gerät, und erkannte Werte sind nur Vorschläge, die du bestätigst. Die App selbst geht nur ins Netz, wenn du im Profil auf „Auf Update prüfen“ tippst; Googles ML Kit, das die Erkennung mitbringt, kann technische Nutzungsdaten an Google senden — nie das Foto und nie den erkannten Text." },
       { frage: "Kann ich meine bisherigen Tankdaten übernehmen?", antwort: "Ja, als CSV-Datei über „Daten einführen“ im Profil. Zahlen, die nicht lesbar oder unwahrscheinlich hoch sind, meldet die App mit Datum." },
-      { frage: "Was mache ich beim Handywechsel?", antwort: "Unter „Sicherung“ im Profil speicherst du eine Datei mit Betankungen, Fahrzeugen samt Fotos, Vorgaben und Einstellungen und spielst sie auf dem neuen Handy ein. Vorher siehst du, was darin steht. Die Datei ist nicht verschlüsselt, bewahre sie also sicher auf." },
+      { frage: "Was mache ich beim Handywechsel?", antwort: "Unter „Sicherung“ im Profil speicherst du eine Datei mit Betankungen, Autokosten, Fahrzeugen samt Fotos, Vorgaben und Einstellungen und spielst sie auf dem neuen Handy ein. Vorher siehst du, was darin steht. Die Datei ist nicht verschlüsselt, bewahre sie also sicher auf." },
       { frage: "Was ist, wenn ich nicht volltanke?", antwort: "Dann setzt du das Häkchen „Nicht vollgetankt“. Menge und Strecke zählen beim Verbrauch der nächsten Volltankung mit." },
       { frage: "Kann ich mein Passwort zurücksetzen?", antwort: "Ja, mit dem Wiederherstellungscode. Die App zeigt ihn dir nach dem Anlegen des Profils; schreib ihn auf und bewahre ihn getrennt vom Handy auf. Über „Passwort vergessen?“ setzt du damit ein neues, danach bekommst du einen neuen Code. Ohne Passwort und ohne Code kommst du nicht mehr an die Daten, denn einen Server gibt es nicht." },
       { frage: "Welches Handy brauche ich?", antwort: "Android 7.0 oder neuer. Eine Fassung für iPhones ab iOS 15.5 ist geplant. Für Beleg- und Tacho-Foto braucht die App die Kamera, alles andere geht ohne." },
@@ -129,11 +129,11 @@ window.PRODUKT_DATEN = {
     ],
     erlebnis: { titel: "Price times litres", kurz: "Pump", text: "The price per litre is fixed, quantity and amount run along — this is also how Tankspur works out the total from a receipt." },
     galerie: { text: "Eleven views from test version 1.1.0. The fill-ups shown are made-up sample data.", bilder: [
-      { titel: "Your route", text: "The home screen: last fill-up, price, consumption and spending as waypoints on a road at night, with the year’s distance at the top." },
-      { titel: "More", text: "One tap opens all other areas. “Add fill-up” always stays next to it." },
+      { titel: "Your road", text: "The home screen: last fill-up, price, consumption and spending as waypoints on a road at night, with the year’s distance at the top." },
+      { titel: "More", text: "One tap opens all other areas." },
       { titel: "The overview", text: "Last fill-up, price trend against the last twelve fill-ups and the year’s figures for the chosen car, compared with the same day last year." },
       { titel: "Record a fill-up", text: "Price and volume are enough, the app works out the total. The “Not filled up” tick box is for partial fills; the receipt scan starts at the top right." },
-      { titel: "The entries", text: "Every fill-up with date, station, price per litre, amount and distance — on the right total price and consumption per 100 km." },
+      { titel: "The entries", text: "Every fill-up with date, station, price per litre, amount, distance and consumption per 100 km — on the right the total price." },
       { titel: "Year by year", text: "Consumption as a chart, with fill-ups, distance, volume and spending in a table below." },
       { titel: "Price over time", text: "The price across all fill-ups, with cheapest and dearest price and the average below." },
       { titel: "Two years compared", text: "Fill-ups, spending, distance, consumption and cost per 100 km, row by row." },
@@ -159,7 +159,7 @@ window.PRODUKT_DATEN = {
       ] },
       { gruppe: "Vehicles", symbol: "werkzeug", liste: [
         { symbol: "liste", name: "Vehicle catalogue", text: "26 makes with their models offline on the device — or type your own." },
-        { symbol: "stapel", name: "Several vehicles", text: "Each car with its own data and photo. Route, overview and statistics show the active vehicle; with several, you choose another one, and “All vehicles” in overview and statistics." },
+        { symbol: "stapel", name: "Several vehicles", text: "Each car with its own data and photo. “Your road”, overview and statistics show the active vehicle; with several, you choose another one, and “All vehicles” in overview and statistics." },
         { symbol: "tropfen", name: "Eleven fuels", text: "From Super E5 to electricity and hydrogen; a deviation applies to that one fill-up only. Electricity counts in kWh, natural gas and hydrogen in kg." },
         { symbol: "euro", name: "Car costs", text: "Enter insurance, tax, repairs, tyres, inspection, care and parking per car. The fuel statistics stay separate." },
         { symbol: "ordner", name: "Archive, don’t delete", text: "A vehicle you no longer drive keeps its full history." }
@@ -175,11 +175,11 @@ window.PRODUKT_DATEN = {
       { gruppe: "Data and profile", symbol: "zahnrad", liste: [
         { symbol: "download", name: "Import CSV", text: "Bring in existing records; duplicates are skipped." },
         { symbol: "export", name: "Export CSV", text: "Share all fill-ups with vehicle and fuel as an Excel-ready CSV file, in kilometres and litres, or kWh and kg for electricity and gas." },
-        { symbol: "stapel", name: "Backup as a file", text: "Save fill-ups, vehicles with photos, presets and settings in one file and restore them. Anything found only on the device is kept." },
+        { symbol: "stapel", name: "Backup as a file", text: "Save fill-ups, car costs, vehicles with photos, presets and settings in one file and restore them. Anything found only on the device is kept." },
         { symbol: "schloss", name: "Recovery code", text: "A 16-character code lets you set a new password if you forget yours." },
         { symbol: "globus", name: "Language, units, currency", text: "German or English, kilometres or miles, litres or gallons (UK and US) and nine currencies — set separately." },
         { symbol: "person", name: "Profile on the device", text: "Several drivers on one phone, each with their own data — or start without a profile." },
-        { symbol: "kreuz", name: "Delete account and data", text: "A profile with its fill-ups, vehicles, vehicle photos and presets can be deleted inside the app." }
+        { symbol: "kreuz", name: "Delete account and data", text: "A profile with its fill-ups, car costs, vehicles, vehicle photos and presets can be deleted inside the app." }
       ] }
     ],
     schritte: [
@@ -188,7 +188,7 @@ window.PRODUKT_DATEN = {
       { titel: "Read the analysis", text: "The home screen shows what matters most, overview and statistics show spending, consumption and prices, year by year." }
     ],
     neu: { version: "1.1.0", datum: "Test build of 31 Dec 2026", punkte: [
-      "A new home screen, “Your route”, and a night look on every page",
+      "A new home screen, “Your road”, and a night look on every page",
       "“Add fill-up” and “More” replace the five tabs",
       "Electricity in kWh, natural gas and hydrogen in kg; the app checks earlier values with you once",
       "Car costs: insurance, tax, repairs, tyres and more for each car",
@@ -199,7 +199,7 @@ window.PRODUKT_DATEN = {
       { frage: "Do I need an account?", antwort: "No. A profile exists only on the device and keeps several drivers apart; there is no Tankspur server. You can also try it without a profile." },
       { frage: "Are receipts sent to a cloud?", antwort: "No. Text recognition runs on the device, and recognised values are only suggestions you confirm. The app itself only goes online when you tap “Check for update” in the profile; Google’s ML Kit, which provides the recognition, may send technical usage data to Google — never the photo and never the recognised text." },
       { frage: "Can I bring my existing fuel data?", antwort: "Yes, as a CSV file via “Import data” in the profile. The app reports numbers that are unreadable or implausibly high, with the date." },
-      { frage: "What do I do when I change phones?", antwort: "Under “Backup” in the profile you save a file with fill-ups, vehicles including photos, presets and settings and restore it on the new phone. You see what is in it first. The file is not encrypted, so keep it somewhere safe." },
+      { frage: "What do I do when I change phones?", antwort: "Under “Backup” in the profile you save a file with fill-ups, car costs, vehicles including photos, presets and settings and restore it on the new phone. You see what is in it first. The file is not encrypted, so keep it somewhere safe." },
       { frage: "What if I don’t fill the tank completely?", antwort: "Then you tick “Not filled up”. Volume and distance count towards the consumption of the next full fill-up." },
       { frage: "Can I reset my password?", antwort: "Yes, with the recovery code. The app shows it after you create the profile; write it down and keep it away from your phone. Under “Forgot password?” you use it to set a new one and then receive a new code. Without the password and without the code the data is out of reach, because there is no server." },
       { frage: "Which phone do I need?", antwort: "Android 7.0 or later. A version for iPhones with iOS 15.5 or later is planned. Receipt and odometer photos need the camera; everything else works without it." },

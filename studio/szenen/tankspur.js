@@ -116,6 +116,7 @@
       if (los > 0 && los < 1) {
         const y = H * .58, l = weich(los), a = Math.sin(Math.PI * los); [[-.035, "255,58,26"], [.03, "255,58,26"], [0, "255,150,60"]].forEach(([d, rgb]) => { const P = []; for (let i = 0; i <= 24; i++) { const u = i / 24; P.push([B * (l * 2.1 - 1.1 + u * 1.1), y + H * d * (1 + u) + H * .05 * u * u, H * .010 * (.2 + u) * Math.min(1, (1 - u) * 7)]); } leucht(P, rgb, a); });
       }
+      const j = sanft(teil(p, .865, .885)); zeig(jahre, j); if (da <= 0) punkte.forEach((k) => zeig(k, 0));
       if (da > 0) {
         const wohin = teil(p, .70, .745), zurueck = teil(p, .835, .885), r = glas[2].getBoundingClientRect(), o0 = buehne.getBoundingClientRect(), breit = Math.max(2.2, H * .0042), P = [], ende = hebt > 0 ? N - 1 : kopfI, ew = weich(wohin);
         for (let i = 0; i <= ende; i++) {
@@ -136,7 +137,6 @@
           const e = Math.min(sanft((p - .612 - i * .006) / .02), 1 - sanft(teil(p, .70, .715))), k = P[Math.round(i / 6 * (N - 1))]; zeig(punkte[i], e);
           if (e > 0 && k) { const oben = x[1] >= 5.35, rand = klemme(k[0], B * .04 + 24, B * .96 - 24); schein(k[0], k[1], breit * 8, "255,150,60", e); punkte[i].style.transform = `translate3d(${rand.toFixed(1)}px,${(k[1] + (oben ? -1 : 1) * breit * 5).toFixed(1)}px,0) translate(${i === 3 ? "-4%" : i === 2 ? "-22%" : "-50%"},${oben ? "-100%" : "0"})`; }
         });
-        const j = Math.min(sanft(teil(p, .865, .885)), 1); zeig(jahre, j);
         if (j > 0) reihen.forEach((el, i) => { const g = Math.max(W.jahre[i][3], W.jahre[i][4]); [...el.querySelectorAll("i")].forEach((z, k) => { const e = weich(teil(p, .87 + i * .018 + k * .008, .945 + i * .012)), r2 = z.getBoundingClientRect(), x0 = r2.left - o0.left, y0 = r2.top - o0.top + r2.height / 2, l = r2.width * (W.jahre[i][3 + k] / g) * e, rgb = k ? "190,202,211" : "245,168,78"; if (l < 4) return; const Q = []; for (let n = 0; n <= 20; n++) Q.push([x0 + l * n / 20, y0, breit * (.35 + .65 * n / 20)]); leucht(Q, rgb, 1); schein(x0 + l, y0, breit * 9, rgb, 1); }); });
       }
       const ab = Math.min(sanft(teil(p, .275, .30)), 1 - sanft(teil(p, .555, .575))); zeig(uhr, ab, `translate3d(0,${((1 - ab) * 24).toFixed(1)}px,0)`);

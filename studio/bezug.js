@@ -64,12 +64,12 @@
         "1.1.1", "123 MB", false, AB7,
         "6452c63585e133712718968013ca07f30ad6c8e7364455893c4c636b70ff5946"),
       hinweis: {
-        de: "1.1.0 oder 1.0.1 auf dem Handy? Einfach darüber installieren. Ältere Testfassung: erst Daten sichern, dann deinstallieren.",
-        en: "1.1.0 or 1.0.1 on your phone? Just install over it. Older test build: back up your data first, then uninstall it."
+        de: "1.1.0 oder 1.0.1 auf dem Handy? Erst Daten sichern, dann darüber installieren. Ältere Testfassung: erst Daten sichern, dann deinstallieren.",
+        en: "1.1.0 or 1.0.1 on your phone? Back up your data first, then install over it. Older test build: back up your data first, then uninstall it."
       },
       wechsel: {
-        de: "Über die Fassungen 1.1.0 und 1.0.1 lässt sie sich direkt installieren, deine Daten bleiben. Testfassungen vor 1.0.1 sind anders signiert: Sichere zuerst deine Daten und deinstalliere dann die alte Fassung; dabei verschwinden ihre Daten vom Gerät. Neue Testfassungen gibt es hier auf der Seite.",
-        en: "It installs directly over versions 1.1.0 and 1.0.1 and keeps your data. Test builds before 1.0.1 have a different signature: Back up your data first, then uninstall the old build; its data is removed from the device. New test builds appear here on the page."
+        de: "Über die Fassungen 1.1.0 und 1.0.1 lässt sie sich direkt installieren, deine Daten bleiben dabei auf dem Gerät. Sichere sie trotzdem vorher. Testfassungen vor 1.0.1 sind anders signiert: Sichere zuerst deine Daten und deinstalliere dann die alte Fassung; dabei verschwinden ihre Daten vom Gerät. Neue Testfassungen gibt es hier auf der Seite.",
+        en: "It installs directly over versions 1.1.0 and 1.0.1 and leaves your data on the device. Back it up first all the same. Test builds before 1.0.1 have a different signature: Back up your data first, then uninstall the old build; its data is removed from the device. New test builds appear here on the page."
       }
     },
     tankspur: {

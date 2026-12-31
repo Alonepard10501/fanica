@@ -23,7 +23,7 @@ window.PRODUKT_DATEN = {
     galerie: { text: "Sechs Ansichten aus Fassung 2.33 mit erfundenen Spielständen.", bilder: [
       { titel: "Der Start", text: "Der runde Knopf startet die Runde. Darunter steht, was gratis ist, ganz unten warten Einführung, Premium und Sprache." },
       { titel: "Das Spielfeld", text: "Der Punkt wächst an zufälliger Stelle. Oben in der Mitte stehen Klicks und Spielzeit in Wochen, Tagen, Stunden, Minuten und Sekunden, unten die laufende Sitzung und der Gesamtzähler." },
-      { titel: "Nach einem Tag", text: "Derselbe Punkt, lange nicht angetippt. Er wächst weiter, bis er alles füllt." },
+      { titel: "Nach einem Tag", text: "Ein Punkt, lange nicht angetippt. Er wächst weiter, bis er alles füllt." },
       { titel: "Die Bestenliste", text: "Die besten Runden mit Klicks und Dauer, darüber der Durchschnitt und die Längste Geduld: So lange ist ein Punkt höchstens gewachsen." },
       { titel: "Bestenliste ohne Premium", text: "Die Plätze sind zu sehen, ihre Werte liegen hinter dem Schloss. Die Längste Geduld bleibt gratis." },
       { titel: "Premium", text: "Endlose Klicks, beide Bestenlisten und der Durchschnitt, je vier Wochen oder im Jahr." }
@@ -113,7 +113,7 @@ window.PRODUKT_DATEN = {
     galerie: { text: "Six views from version 2.33 with invented scores.", bilder: [
       { titel: "The start", text: "The round button starts the game. Below it you see what is free, and guide, Premium and language wait at the bottom." },
       { titel: "The playfield", text: "The dot grows at a random spot. Clicks and play time in weeks, days, hours, minutes and seconds sit at the top centre, the current session and the total counter at the bottom." },
-      { titel: "After a day", text: "The same dot, untouched for a long time. It keeps growing until it fills everything." },
+      { titel: "After a day", text: "A dot, untouched for a long time. It keeps growing until it fills everything." },
       { titel: "The leaderboard", text: "The best rounds with clicks and duration, above them the average and your longest patience: the longest a dot has ever grown." },
       { titel: "Leaderboard without Premium", text: "The places are visible, their values are locked. Longest patience stays free." },
       { titel: "Premium", text: "Unlimited clicks, both leaderboards and the average, per four weeks or per year." }

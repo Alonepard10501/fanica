@@ -8,6 +8,8 @@
     const FARBEN = ["#FF10F0", "#00FFFF", "#FFFF00", "#FF9F00", "#BC13FE", "#FF3131", "#1F51FF", "#ADFF2F", "#00FF7F", "#7DF9FF", "#FF6EC7", "#FFD300", "#00BFFF", "#6F00FF", "#FF4D6D", "#39FF14"];
     /// Ort des Punkts im Hallenbild und seine Radien je Bild, gemessen in Bildbreiten.
     const HALLE = { quer: { b: 1760, h: 990, x: 0.7074, y: 0.4151, r: [0.0053, 0.0076, 0.0109, 0.0157, 0.0225, 0.0322, 0.0463, 0.0664, 0.0953, 0.1368] }, hoch: { b: 900, h: 1600, x: 0.5762, y: 0.4047, r: [0.0109, 0.0156, 0.0224, 0.0322, 0.0462, 0.0663, 0.0951, 0.1365, 0.196, 0.2812] } }, N = 10;
+    /// Größe der App-Aufnahme und Mitte und Radius des Punkts darin, in Bildpunkten.
+    const APP = { b: 824, h: 1830, x: 391, y: 1327.5, r: 24.5 };
     const klemme = (x, a = 0, b = 1) => Math.min(b, Math.max(a, x)), sanft = (x) => { x = klemme(x); return x * x * (3 - 2 * x); }, weg = (p, a, b) => klemme((p - a) / (b - a)), misch = (a, b, t) => a + (b - a) * t;
     const wort = (s, n) => `<div class="ne-wort w${n}"><h2>${sicher(s.titel)}</h2><p>${sicher(s.text)}</p></div>`;
     const schirm = (s) => `<img src="${sicher(s.bild)}" alt="" width="824" height="1830" decoding="sync">`;
@@ -27,7 +29,7 @@
     const q = (s) => el.querySelector(s), buehne = q(".ne-buehne"), halle = q(".ne-halle"), leinwand = q("canvas"), g = leinwand.getContext("2d", { alpha: false }), t1 = q(".eins"), t2 = q(".zwei"), [start, spiel, fleck] = t1.children, worte = [0, 1, 2, 3].map((n) => q(`.w${n}`));
     const punkt = q(".ne-punkt"), schein = q(".ne-schein"), ring = q(".ne-ring"), uhr = q(".ne-uhr"), ziffern = q(".ne-uhr b"), voll = q(".ne-voll"), lese = q(".ne-lese");
     const bilder = { quer: [], hoch: [] };
-    let B = 0, H = 0, art = "", M = null, A = null, jetzt = -1, ziel = 0, sicht = false, laeuft = false, zeit = 0, extra = 0, stoss = 0, farbe = "", gemalt = "";
+    let B = 0, H = 0, art = "", M = null, A = null, T = null, jetzt = -1, ziel = 0, sicht = false, laeuft = false, zeit = 0, extra = 0, stoss = 0, farbe = "", gemalt = "";
 
     function laden() {
       if (bilder[art].length) return;
@@ -37,7 +39,9 @@
     function messen() {
       B = buehne.clientWidth; H = buehne.clientHeight; art = B / H < .8 ? "hoch" : "quer"; el.dataset.art = art; M = HALLE[art];
       const s = Math.max(B / M.b, H / M.h); A = { s, x: (B - M.b * s) / 2, y: (H - M.h * s) / 2 };
-      const f = Math.min(devicePixelRatio || 1, M.b / Math.min(B, M.b * s), 1.5); leinwand.width = Math.round(B * f); leinwand.height = Math.round(H * f); A.f = f; gemalt = ""; laden();
+      const f = Math.min(devicePixelRatio || 1, M.b / Math.min(B, M.b * s), 1.5); leinwand.width = Math.round(B * f); leinwand.height = Math.round(H * f); A.f = f; gemalt = "";
+      const rb = spiel.clientWidth, rh = spiel.clientHeight, v = Math.max(rb / APP.b, rh / APP.h), px = spiel.offsetLeft + spiel.clientLeft + rb / 2 + (APP.x - APP.b / 2) * v, py = spiel.offsetTop + spiel.clientTop + rh / 2 + (APP.y - APP.h / 2) * v;
+      T = { x: t1.offsetLeft + px, y: t1.offsetTop + py, r: APP.r * v }; fleck.style.cssText += `left:${px}px;top:${py}px;width:${T.r * 4.4}px`; laden();
     }
     /// Hallenbild zwischen zwei Wachstumsstufen, auf Wunsch gespiegelt.
     function licht(i, spiegel, kraft) {
@@ -54,9 +58,9 @@
       if (!H || !M) return;
       const p = jetzt, zwei = p >= .485, flug = sanft(weg(p, .1, .185)), w1 = weg(p, .185, .455), w2 = weg(p, .515, .74), flut = weg(p, .72, .8), aus = sanft(weg(p, .855, .9)), tipp = sanft(weg(p, .465, .485));
       const nr = (zwei ? 1 : 0) + extra, neu = FARBEN[((nr % 16) + 16) % 16]; if (neu !== farbe) { farbe = neu; buehne.style.setProperty("--f", neu); }
-      const ort = { x: A.x + M.x * M.b * A.s, y: A.y + M.y * M.h * A.s }, tr = t1.offsetHeight, tx = t1.offsetLeft + t1.offsetWidth * .4745, ty = t1.offsetTop + tr * .7255;
+      const ort = { x: A.x + M.x * M.b * A.s, y: A.y + M.y * M.h * A.s };
       let i = zwei ? w2 * 9 : w1 * 7.6, r = radius(i), x = zwei ? B - ort.x : ort.x, y = ort.y;
-      if (!zwei) { const r0 = t1.offsetWidth * .0295; r = misch(r0, r, flug); x = misch(tx, x, flug); y = misch(ty, y, flug) - Math.sin(flug * Math.PI) * H * .08; r *= 1 - tipp * .94; }
+      if (!zwei) { r = misch(T.r, r, flug); x = misch(T.x, x, flug); y = misch(T.y, y, flug) - Math.sin(flug * Math.PI) * H * .08; r *= 1 - tipp * .94; }
       else { const auf = sanft(weg(p, .487, .515)); r *= auf; const weit = Math.hypot(Math.max(x, B - x), Math.max(y, H - y)) * 1.04; r = misch(r, weit, flut * flut * flut); if (aus) { const zx = t2.offsetLeft + t2.offsetWidth / 2, zy = t2.offsetTop + t2.offsetHeight * .5; x = misch(x, zx, aus); y = misch(y, zy, aus); r = misch(r, 0, Math.sqrt(aus)); } }
       r *= 1 + stoss * .16;
       const an = 1; punkt.style.visibility = schein.style.visibility = an && r > .6 ? "visible" : "hidden";
